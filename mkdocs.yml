@@ -56,6 +56,8 @@ nav:
       - Packaging and testing: info/packaging.md
   - Blueprint Resources:
       - Workflow: blueprints/index.md
+      - First Blueprint mod: blueprints/first-mod.md
+      - Replace an asset: blueprints/replacement-mod.md
       - Reading nodes: guides/node-connections.md
       - Game objects: guides/object-map.md
       - Events and lifecycle: guides/events-and-lifecycle.md

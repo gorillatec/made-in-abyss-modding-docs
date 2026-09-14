@@ -6,7 +6,13 @@ Script overlays use the game's `Script/` mount paths. Preserve each edited file'
 ../../../MadeInAbyss-BSFD/Script/Scenario/Map/MapEvent09.as
 ```
 
-Use UnrealPak from a compatible Unreal installation to build a pak from a response file. Each response-file entry maps a source file to its intended mount path. Consult your UnrealPak version's help for invocation options.
+These are raw source overlays: **do not cook `.as` files as Unreal assets**. Stage the edited file under `PakRoot/MadeInAbyss-BSFD/Script/Scenario/Map/MapEvent09.as`. Its response-file entry is:
+
+```text
+"PakRoot/MadeInAbyss-BSFD/Script/Scenario/Map/MapEvent09.as" "../../../MadeInAbyss-BSFD/Script/Scenario/Map/MapEvent09.as"
+```
+
+Follow [Create and inspect the pak](../info/packaging.md#5-create-and-inspect-the-pak) to resolve local input paths and run UnrealPak. Change the output name from `AbyssHello.pak` to your overlay name, for example `ScenarioChange_P.pak`, and use your script entries rather than the widget example. Skip the asset-cooking steps. The archive listing should contain only the scripts you chose and their required new files.
 
 Include only changed scripts and any new files needed by them. Keep an unmodified baseline for comparison. Two mods that replace the same script path conflict; pak ordering cannot merge their source changes.
 

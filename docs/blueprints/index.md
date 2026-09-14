@@ -2,6 +2,8 @@
 
 Start with the object that owns the behavior. Inventory changes, UI messages, world pickups, and database queries often involve different objects.
 
+For a complete first build, follow [a visible startup message](first-mod.md), then [cook and package it](../info/packaging.md). To change existing content, use [replace one asset](replacement-mod.md).
+
 ## Editing workflow
 
 1. Locate the Blueprint and inspect its parent class, implemented interfaces, components and defaults.
