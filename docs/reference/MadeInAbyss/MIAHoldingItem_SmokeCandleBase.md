@@ -1,0 +1,81 @@
+# AMIAHoldingItem_SmokeCandleBase
+
+[Docs home](../../README.md) · [Module index](README.md) · [Find a function](../functions/README.md)
+
+**Class · MadeInAbyss** · Source header
+
+This page records the SDK declarations and type connections. It does not recover the game’s internal call order or Blueprint graphs. Native SDK implementations are editor stubs. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
+
+```cpp
+class MADEINABYSS_API AMIAHoldingItem_SmokeCandleBase : public AMIAHoldingItem_SmokeCandleTorchBase
+```
+
+## Inheritance and interfaces
+
+- [AMIAHoldingItem_SmokeCandleTorchBase](MIAHoldingItem_SmokeCandleTorchBase.md)
+
+Members below are declared in this header. Follow the parent links for inherited functions. Implementing an interface does not subscribe an object to another instance’s calls.
+
+## Functions
+
+| Function | Node kind |
+| --- | --- |
+| [OnEndOverlap](#fn-onendoverlap) | callable |
+| [OnBeginOverlap](#fn-onbeginoverlap) | callable |
+
+<a id="fn-onendoverlap"></a>
+### OnEndOverlap
+
+Header line 20 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void OnEndOverlap(UPrimitiveComponent* OverlappedComp, AActor* OtherActor, UPrimitiveComponent* OtherComp, int32 OtherBodyIndex);
+```
+
+**Target:** a live `AMIAHoldingItem_SmokeCandleBase` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `OverlappedComp` | Input | `UPrimitiveComponent*` | — |
+| `OtherActor` | Input | `AActor*` | — |
+| `OtherComp` | Input | `UPrimitiveComponent*` | — |
+| `OtherBodyIndex` | Input | `int32` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-onbeginoverlap"></a>
+### OnBeginOverlap
+
+Header line 23 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void OnBeginOverlap(UPrimitiveComponent* OverlappedComp, AActor* OtherActor, UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult& SweepResult);
+```
+
+**Target:** a live `AMIAHoldingItem_SmokeCandleBase` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `OverlappedComp` | Input | `UPrimitiveComponent*` | — |
+| `OtherActor` | Input | `AActor*` | — |
+| `OtherComp` | Input | `UPrimitiveComponent*` | — |
+| `OtherBodyIndex` | Input | `int32` | — |
+| `bFromSweep` | Input | `bool` | — |
+| `SweepResult` | Input | `const FHitResult&` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+## Reflected properties
+
+These are declared fields, not proof of live ownership or a guarantee that a referenced object has been initialized. A struct is data; an object reference identifies an instance.
+
+### GimmickClass
+
+Header line 15 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+TSubclassOf<AActor> GimmickClass;
+```

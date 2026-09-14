@@ -1,0 +1,63 @@
+# UMIAGA_Player_ClimbBattleBase
+
+[Docs home](../../README.md) · [Module index](README.md) · [Find a function](../functions/README.md)
+
+**Class · MadeInAbyss** · Source header
+
+This page records the SDK declarations and type connections. It does not recover the game’s internal call order or Blueprint graphs. Native SDK implementations are editor stubs. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
+
+```cpp
+class MADEINABYSS_API UMIAGA_Player_ClimbBattleBase : public UMIAGA_PlayerBase
+```
+
+## Inheritance and interfaces
+
+- [UMIAGA_PlayerBase](MIAGA_PlayerBase.md)
+
+Members below are declared in this header. Follow the parent links for inherited functions. Implementing an interface does not subscribe an object to another instance’s calls.
+
+## Functions
+
+| Function | Node kind |
+| --- | --- |
+| [OnAttachedHoldingItem](#fn-onattachedholdingitem) | callable |
+| [BP_OnDetachedHoldingItem](#fn-bp_ondetachedholdingitem) | Blueprint implementation event; callable |
+
+<a id="fn-onattachedholdingitem"></a>
+### OnAttachedHoldingItem
+
+Header line 13 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void OnAttachedHoldingItem(const FMIAHoldingItemInfo& currentItemInfo, const FMIAHoldingItemInfo& prevItemInfo);
+```
+
+**Target:** a live `UMIAGA_Player_ClimbBattleBase` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `currentItemInfo` | Input | `const FMIAHoldingItemInfo&` | [FMIAHoldingItemInfo](MIAHoldingItemInfo.md) |
+| `prevItemInfo` | Input | `const FMIAHoldingItemInfo&` | [FMIAHoldingItemInfo](MIAHoldingItemInfo.md) |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-bp_ondetachedholdingitem"></a>
+### BP_OnDetachedHoldingItem
+
+Header line 16 · C++ access: `public` · Blueprint implementation event; callable
+
+```cpp
+UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
+void BP_OnDetachedHoldingItem(const FMIAHoldingItemInfo& prevItemInfo);
+```
+
+**Target:** a live `UMIAGA_Player_ClimbBattleBase` instance or a derived instance. Drag from that typed object reference to find the node.
+
+**Implementation:** supplied by a Blueprint override. The native declaration alone does not supply its behavior or widget layout.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `prevItemInfo` | Input | `const FMIAHoldingItemInfo&` | [FMIAHoldingItemInfo](MIAHoldingItemInfo.md) |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.

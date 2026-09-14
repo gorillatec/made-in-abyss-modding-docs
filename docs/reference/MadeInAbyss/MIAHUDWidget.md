@@ -1,0 +1,269 @@
+# UMIAHUDWidget
+
+[Docs home](../../README.md) · [Module index](README.md) · [Find a function](../functions/README.md)
+
+**Class · MadeInAbyss** · Source header
+
+This page records the SDK declarations and type connections. It does not recover the game’s internal call order or Blueprint graphs. Native SDK implementations are editor stubs. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
+
+```cpp
+class MADEINABYSS_API UMIAHUDWidget : public UPauseUserWidget
+```
+
+## Inheritance and interfaces
+
+- [UPauseUserWidget](PauseUserWidget.md)
+
+Members below are declared in this header. Follow the parent links for inherited functions. Implementing an interface does not subscribe an object to another instance’s calls.
+
+## Functions
+
+| Function | Node kind |
+| --- | --- |
+| [ShowPlateOmitAnime](#fn-showplateomitanime) | overridable native event; callable |
+| [ShowPlate](#fn-showplate) | overridable native event; callable |
+| [SetRisingLoad](#fn-setrisingload) | overridable native event; callable |
+| [SetDisplayLimit](#fn-setdisplaylimit) | overridable native event; callable |
+| [IsShowPlate](#fn-isshowplate) | pure |
+| [ForceHideProcess](#fn-forcehideprocess) | overridable native event; callable |
+| [AnimeSkipIn](#fn-animeskipin) | overridable native event; callable |
+| [AnimeOut](#fn-animeout) | overridable native event; callable |
+| [AnimeIn](#fn-animein) | overridable native event; callable |
+
+<a id="fn-showplateomitanime"></a>
+### ShowPlateOmitAnime
+
+Header line 32 · C++ access: `public` · overridable native event; callable
+
+```cpp
+UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
+void ShowPlateOmitAnime(const bool bDisplay);
+```
+
+**Target:** a live `UMIAHUDWidget` instance or a derived instance. Drag from that typed object reference to find the node.
+
+**Implementation:** Blueprint override or native fallback. The fallback compiled in this SDK is a stub, not the shipped game implementation.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `bDisplay` | Input | `const bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-showplate"></a>
+### ShowPlate
+
+Header line 35 · C++ access: `public` · overridable native event; callable
+
+```cpp
+UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
+void ShowPlate(const bool bDisplay);
+```
+
+**Target:** a live `UMIAHUDWidget` instance or a derived instance. Drag from that typed object reference to find the node.
+
+**Implementation:** Blueprint override or native fallback. The fallback compiled in this SDK is a stub, not the shipped game implementation.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `bDisplay` | Input | `const bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-setrisingload"></a>
+### SetRisingLoad
+
+Header line 38 · C++ access: `public` · overridable native event; callable
+
+```cpp
+UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
+bool SetRisingLoad(const bool bFlag);
+```
+
+**Target:** a live `UMIAHUDWidget` instance or a derived instance. Drag from that typed object reference to find the node.
+
+**Implementation:** Blueprint override or native fallback. The fallback compiled in this SDK is a stub, not the shipped game implementation.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `bFlag` | Input | `const bool` | — |
+| Return value | Output | `bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-setdisplaylimit"></a>
+### SetDisplayLimit
+
+Header line 41 · C++ access: `public` · overridable native event; callable
+
+```cpp
+UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
+bool SetDisplayLimit(const bool bFlag);
+```
+
+**Target:** a live `UMIAHUDWidget` instance or a derived instance. Drag from that typed object reference to find the node.
+
+**Implementation:** Blueprint override or native fallback. The fallback compiled in this SDK is a stub, not the shipped game implementation.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `bFlag` | Input | `const bool` | — |
+| Return value | Output | `bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-isshowplate"></a>
+### IsShowPlate
+
+Header line 44 · C++ access: `public` · pure
+
+```cpp
+UFUNCTION(BlueprintCallable, BlueprintPure)
+bool IsShowPlate() const;
+```
+
+**Target:** a live `UMIAHUDWidget` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| Return value | Output | `bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-forcehideprocess"></a>
+### ForceHideProcess
+
+Header line 47 · C++ access: `public` · overridable native event; callable
+
+```cpp
+UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
+bool ForceHideProcess();
+```
+
+**Target:** a live `UMIAHUDWidget` instance or a derived instance. Drag from that typed object reference to find the node.
+
+**Implementation:** Blueprint override or native fallback. The fallback compiled in this SDK is a stub, not the shipped game implementation.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| Return value | Output | `bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-animeskipin"></a>
+### AnimeSkipIn
+
+Header line 50 · C++ access: `public` · overridable native event; callable
+
+```cpp
+UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
+void AnimeSkipIn();
+```
+
+**Target:** a live `UMIAHUDWidget` instance or a derived instance. Drag from that typed object reference to find the node.
+
+**Implementation:** Blueprint override or native fallback. The fallback compiled in this SDK is a stub, not the shipped game implementation.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| — | No value parameters | `void` return | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-animeout"></a>
+### AnimeOut
+
+Header line 53 · C++ access: `public` · overridable native event; callable
+
+```cpp
+UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
+void AnimeOut(const float DelayTime);
+```
+
+**Target:** a live `UMIAHUDWidget` instance or a derived instance. Drag from that typed object reference to find the node.
+
+**Implementation:** Blueprint override or native fallback. The fallback compiled in this SDK is a stub, not the shipped game implementation.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `DelayTime` | Input | `const float` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-animein"></a>
+### AnimeIn
+
+Header line 56 · C++ access: `public` · overridable native event; callable
+
+```cpp
+UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
+void AnimeIn(const float DelayTime);
+```
+
+**Target:** a live `UMIAHUDWidget` instance or a derived instance. Drag from that typed object reference to find the node.
+
+**Implementation:** Blueprint override or native fallback. The fallback compiled in this SDK is a stub, not the shipped game implementation.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `DelayTime` | Input | `const float` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+## Reflected properties
+
+These are declared fields, not proof of live ownership or a guarantee that a referenced object has been initialized. A struct is data; an object reference identifies an instance.
+
+### InOutRef
+
+Header line 12 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+UWidgetAnimation* InOutRef;
+```
+
+### bIsEndedInOutAnime
+
+Header line 15 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+bool bIsEndedInOutAnime;
+```
+
+### bIsPlayOut
+
+Header line 18 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+bool bIsPlayOut;
+```
+
+### bHidedPlate
+
+Header line 21 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+bool bHidedPlate;
+```
+
+### bDisplayLimit
+
+Header line 24 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+bool bDisplayLimit;
+```
+
+### bRisingLoad
+
+Header line 27 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+bool bRisingLoad;
+```

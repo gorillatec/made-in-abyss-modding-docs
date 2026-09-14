@@ -1,0 +1,108 @@
+# AMIARopeSwingHelper
+
+[Docs home](../../README.md) · [Module index](README.md) · [Find a function](../functions/README.md)
+
+**Class · MadeInAbyss** · Source header
+
+This page records the SDK declarations and type connections. It does not recover the game’s internal call order or Blueprint graphs. Native SDK implementations are editor stubs. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
+
+```cpp
+class MADEINABYSS_API AMIARopeSwingHelper : public AActor
+```
+
+## Inheritance and interfaces
+
+- `AActor` (engine/external)
+
+Members below are declared in this header. Follow the parent links for inherited functions. Implementing an interface does not subscribe an object to another instance’s calls.
+
+## Functions
+
+| Function | Node kind |
+| --- | --- |
+| [SetCapsuleWorldLocation](#fn-setcapsuleworldlocation) | callable |
+| [AddCapsuleWorldOffset](#fn-addcapsuleworldoffset) | callable |
+
+<a id="fn-setcapsuleworldlocation"></a>
+### SetCapsuleWorldLocation
+
+Header line 30 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void SetCapsuleWorldLocation(FVector NewLocation);
+```
+
+**Target:** a live `AMIARopeSwingHelper` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `NewLocation` | Input | `FVector` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-addcapsuleworldoffset"></a>
+### AddCapsuleWorldOffset
+
+Header line 33 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void AddCapsuleWorldOffset(FVector Offset);
+```
+
+**Target:** a live `AMIARopeSwingHelper` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `Offset` | Input | `FVector` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+## Reflected properties
+
+These are declared fields, not proof of live ownership or a guarantee that a referenced object has been initialized. A struct is data; an object reference identifies an instance.
+
+### SceneComponent
+
+Header line 16 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
+USceneComponent* SceneComponent;
+```
+
+### SphereComponent
+
+Header line 19 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
+USphereComponent* SphereComponent;
+```
+
+### CapsuleComponent
+
+Header line 22 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
+UCapsuleComponent* CapsuleComponent;
+```
+
+### ConstraintComponent
+
+Header line 25 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
+UPhysicsConstraintComponent* ConstraintComponent;
+```
+
+## Where this type connects
+
+Reverse references from declared inheritance, fields, return types, and parameters. These are type edges, not runtime calls.
+
+| Referencing type | Connection | Member / parameter |
+| --- | --- | --- |
+| [AMIAPlayerBase](MIAPlayerBase.md) | property | `RopeSwingHelper` |

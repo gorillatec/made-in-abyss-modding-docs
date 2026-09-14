@@ -1,0 +1,103 @@
+# UModularCharaSettingFunctionLibrary
+
+[Docs home](../../README.md) · [Module index](README.md) · [Find a function](../functions/README.md)
+
+**Class · MadeInAbyss** · Source header
+
+This page records the SDK declarations and type connections. It does not recover the game’s internal call order or Blueprint graphs. Native SDK implementations are editor stubs. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
+
+```cpp
+class MADEINABYSS_API UModularCharaSettingFunctionLibrary : public UBlueprintFunctionLibrary
+```
+
+## Inheritance and interfaces
+
+- `UBlueprintFunctionLibrary` (engine/external)
+
+Members below are declared in this header. Follow the parent links for inherited functions. Implementing an interface does not subscribe an object to another instance’s calls.
+
+## Functions
+
+| Function | Node kind |
+| --- | --- |
+| [GetOptionPartsArrayString](#fn-getoptionpartsarraystring) | callable; static |
+| [GetEquipCostumeStructString](#fn-getequipcostumestructstring) | callable; static |
+| [GetAppearanceStructString](#fn-getappearancestructstring) | callable; static |
+| [ExportCSVFromLines](#fn-exportcsvfromlines) | callable; static |
+
+<a id="fn-getoptionpartsarraystring"></a>
+### GetOptionPartsArrayString
+
+Header line 14 · C++ access: `public` · callable; static
+
+```cpp
+UFUNCTION(BlueprintCallable)
+static FString GetOptionPartsArrayString(const TArray<int32>& Parts);
+```
+
+**Target:** static function; no live instance of this class is required. World-context parameters still need an object in the active world.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `Parts` | Input | `const TArray<int32>&` | — |
+| Return value | Output | `FString` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-getequipcostumestructstring"></a>
+### GetEquipCostumeStructString
+
+Header line 17 · C++ access: `public` · callable; static
+
+```cpp
+UFUNCTION(BlueprintCallable)
+static FString GetEquipCostumeStructString(const FMIAEquipCostume Costume);
+```
+
+**Target:** static function; no live instance of this class is required. World-context parameters still need an object in the active world.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `Costume` | Input | `const FMIAEquipCostume` | [FMIAEquipCostume](MIAEquipCostume.md) |
+| Return value | Output | `FString` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-getappearancestructstring"></a>
+### GetAppearanceStructString
+
+Header line 20 · C++ access: `public` · callable; static
+
+```cpp
+UFUNCTION(BlueprintCallable)
+static FString GetAppearanceStructString(const FMIACharacterAppearance Appearance);
+```
+
+**Target:** static function; no live instance of this class is required. World-context parameters still need an object in the active world.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `Appearance` | Input | `const FMIACharacterAppearance` | [FMIACharacterAppearance](MIACharacterAppearance.md) |
+| Return value | Output | `FString` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-exportcsvfromlines"></a>
+### ExportCSVFromLines
+
+Header line 23 · C++ access: `public` · callable; static
+
+```cpp
+UFUNCTION(BlueprintCallable)
+static bool ExportCSVFromLines(const TArray<FString>& CSVLines, const FString& Filename);
+```
+
+**Target:** static function; no live instance of this class is required. World-context parameters still need an object in the active world.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `CSVLines` | Input | `const TArray<FString>&` | — |
+| `Filename` | Input | `const FString&` | — |
+| Return value | Output | `bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.

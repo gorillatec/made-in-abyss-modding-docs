@@ -1,0 +1,89 @@
+site_name: Abyss Modding Docs
+site_description: Blueprint, AngelScript and game-data resources for Made in Abyss modders.
+docs_dir: docs
+site_dir: site
+use_directory_urls: false
+theme:
+  name: material
+  font: false
+  icon:
+    logo: material/compass-outline
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Light theme
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Dark theme
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+plugins:
+  - search
+extra_css:
+  - stylesheets/extra.css
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Info:
+      - Welcome: README.md
+      - Setup: info/setup.md
+      - Scope and limitations: info/scope.md
+      - Packaging and testing: info/packaging.md
+  - Blueprint Resources:
+      - Workflow: blueprints/index.md
+      - Reading nodes: guides/node-connections.md
+      - Game objects: guides/object-map.md
+      - Events and lifecycle: guides/events-and-lifecycle.md
+      - Function recipes: guides/function-recipes.md
+      - Items and world data: guides/items-and-depth.md
+      - Dialogue and input: guides/dialogue-and-input.md
+  - AngelScript Resources:
+      - Code layout: angelscript/index.md
+      - Editing features: angelscript/editing.md
+      - Packaging scripts: angelscript/packaging.md
+  - Game Data:
+      - Overview: catalog/index.md
+      - Items: catalog/items.md
+      - Maps: catalog/maps.md
+      - Enemies: catalog/enemies.md
+      - Quests: catalog/quests.md
+      - Recipes: catalog/recipes.md
+      - Characters: catalog/characters.md
+      - Skills: catalog/skills.md
+  - API Reference:
+      - Browse types: reference/README.md
+      - Find a function: reference/functions/README.md
+      - MadeInAbyss: reference/MadeInAbyss/README.md
+      - USoundPlugin: reference/USoundPlugin/README.md
+      - LoadingScreen: reference/LoadingScreen/README.md
+      - MIAAlt: reference/MIAAlt/README.md
+      - AngelscriptCode: reference/AngelscriptCode/README.md
+      - CascadeExtensionPlugin: reference/CascadeExtensionPlugin/README.md
+validation:
+  nav:
+    omitted_files: ignore

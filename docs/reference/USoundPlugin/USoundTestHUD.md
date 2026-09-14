@@ -1,0 +1,155 @@
+# AUSoundTestHUD
+
+[Docs home](../../README.md) · [Module index](README.md) · [Find a function](../functions/README.md)
+
+**Class · USoundPlugin** · Source header
+
+This page records the SDK declarations and type connections. It does not recover the game’s internal call order or Blueprint graphs. Native SDK implementations are editor stubs. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
+
+```cpp
+class USOUNDPLUGIN_API AUSoundTestHUD : public AHUD
+```
+
+## Inheritance and interfaces
+
+- `AHUD` (engine/external)
+
+Members below are declared in this header. Follow the parent links for inherited functions. Implementing an interface does not subscribe an object to another instance’s calls.
+
+## Functions
+
+| Function | Node kind |
+| --- | --- |
+| [MenuUp](#fn-menuup) | callable |
+| [MenuRight](#fn-menuright) | callable |
+| [MenuOn](#fn-menuon) | callable |
+| [MenuOk](#fn-menuok) | callable |
+| [MenuLeft](#fn-menuleft) | callable |
+| [MenuDown](#fn-menudown) | callable |
+| [MenuCancel](#fn-menucancel) | callable |
+
+<a id="fn-menuup"></a>
+### MenuUp
+
+Header line 12 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void MenuUp();
+```
+
+**Target:** a live `AUSoundTestHUD` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| — | No value parameters | `void` return | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-menuright"></a>
+### MenuRight
+
+Header line 15 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void MenuRight();
+```
+
+**Target:** a live `AUSoundTestHUD` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| — | No value parameters | `void` return | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-menuon"></a>
+### MenuOn
+
+Header line 18 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void MenuOn();
+```
+
+**Target:** a live `AUSoundTestHUD` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| — | No value parameters | `void` return | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-menuok"></a>
+### MenuOk
+
+Header line 21 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void MenuOk();
+```
+
+**Target:** a live `AUSoundTestHUD` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| — | No value parameters | `void` return | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-menuleft"></a>
+### MenuLeft
+
+Header line 24 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void MenuLeft();
+```
+
+**Target:** a live `AUSoundTestHUD` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| — | No value parameters | `void` return | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-menudown"></a>
+### MenuDown
+
+Header line 27 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void MenuDown();
+```
+
+**Target:** a live `AUSoundTestHUD` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| — | No value parameters | `void` return | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-menucancel"></a>
+### MenuCancel
+
+Header line 30 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void MenuCancel();
+```
+
+**Target:** a live `AUSoundTestHUD` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| — | No value parameters | `void` return | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.

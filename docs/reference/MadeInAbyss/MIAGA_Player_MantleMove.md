@@ -1,0 +1,90 @@
+# UMIAGA_Player_MantleMove
+
+[Docs home](../../README.md) · [Module index](README.md) · [Find a function](../functions/README.md)
+
+**Class · MadeInAbyss** · Source header
+
+This page records the SDK declarations and type connections. It does not recover the game’s internal call order or Blueprint graphs. Native SDK implementations are editor stubs. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
+
+```cpp
+class MADEINABYSS_API UMIAGA_Player_MantleMove : public UMIAGA_Player_ClimbBase
+```
+
+## Inheritance and interfaces
+
+- [UMIAGA_Player_ClimbBase](MIAGA_Player_ClimbBase.md)
+
+Members below are declared in this header. Follow the parent links for inherited functions. Implementing an interface does not subscribe an object to another instance’s calls.
+
+## Functions
+
+| Function | Node kind |
+| --- | --- |
+| [Internal_OnTick](#fn-internal_ontick) | callable |
+
+<a id="fn-internal_ontick"></a>
+### Internal_OnTick
+
+Header line 30 · C++ access: `private` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void Internal_OnTick(float deltaTime);
+```
+
+**Target:** a live `UMIAGA_Player_MantleMove` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `deltaTime` | Input | `float` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+## Reflected properties
+
+These are declared fields, not proof of live ownership or a guarantee that a referenced object has been initialized. A struct is data; an object reference identifies an instance.
+
+### Step50Montage
+
+Header line 12 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+UAnimMontage* Step50Montage;
+```
+
+### Step70Montage
+
+Header line 15 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+UAnimMontage* Step70Montage;
+```
+
+### Step100Montage
+
+Header line 18 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+UAnimMontage* Step100Montage;
+```
+
+### Play_SlotA_Montage
+
+Header line 21 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+UAnimMontage* Play_SlotA_Montage;
+```
+
+### Play_SlotB_Montage
+
+Header line 24 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+UAnimMontage* Play_SlotB_Montage;
+```

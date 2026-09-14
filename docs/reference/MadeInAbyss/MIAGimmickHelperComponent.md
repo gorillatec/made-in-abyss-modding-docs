@@ -1,0 +1,262 @@
+# UMIAGimmickHelperComponent
+
+[Docs home](../../README.md) · [Module index](README.md) · [Find a function](../functions/README.md)
+
+**Class · MadeInAbyss** · Source header
+
+This page records the SDK declarations and type connections. It does not recover the game’s internal call order or Blueprint graphs. Native SDK implementations are editor stubs. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
+
+```cpp
+class MADEINABYSS_API UMIAGimmickHelperComponent : public UActorComponent
+```
+
+## Inheritance and interfaces
+
+- `UActorComponent` (engine/external)
+
+Members below are declared in this header. Follow the parent links for inherited functions. Implementing an interface does not subscribe an object to another instance’s calls.
+
+## Functions
+
+| Function | Node kind |
+| --- | --- |
+| [OnStateStart](#fn-onstatestart) | callable |
+| [OnStateEnd](#fn-onstateend) | callable |
+| [OnClosedOptionMenu](#fn-onclosedoptionmenu) | callable |
+| [BP_SetActionHelp](#fn-bp_setactionhelp) | callable |
+| [BP_OnPlayerStateStart](#fn-bp_onplayerstatestart) | callable |
+| [BP_OnPlayerStateEnd](#fn-bp_onplayerstateend) | callable |
+| [BP_OnLeftCollision](#fn-bp_onleftcollision) | callable |
+| [BP_OnEnteredCollision](#fn-bp_onenteredcollision) | callable |
+| [BP_IsInteractableNow](#fn-bp_isinteractablenow) | callable |
+| [BP_Interact](#fn-bp_interact) | callable |
+
+<a id="fn-onstatestart"></a>
+### OnStateStart
+
+Header line 28 · C++ access: `protected` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void OnStateStart(FGameplayTagContainer inTags, FGameplayTagContainer inAddedTags);
+```
+
+**Target:** a live `UMIAGimmickHelperComponent` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `inTags` | Input | `FGameplayTagContainer` | — |
+| `inAddedTags` | Input | `FGameplayTagContainer` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-onstateend"></a>
+### OnStateEnd
+
+Header line 31 · C++ access: `protected` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void OnStateEnd(FGameplayTagContainer inTags, FGameplayTagContainer inRemovedTags);
+```
+
+**Target:** a live `UMIAGimmickHelperComponent` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `inTags` | Input | `FGameplayTagContainer` | — |
+| `inRemovedTags` | Input | `FGameplayTagContainer` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-onclosedoptionmenu"></a>
+### OnClosedOptionMenu
+
+Header line 34 · C++ access: `protected` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void OnClosedOptionMenu();
+```
+
+**Target:** a live `UMIAGimmickHelperComponent` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| — | No value parameters | `void` return | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-bp_setactionhelp"></a>
+### BP_SetActionHelp
+
+Header line 38 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void BP_SetActionHelp(EMIAGimmickActionHelpType helpType, UPrimitiveComponent* actionHelp, FVector2D renderOffset, bool bAttachPlayer, float attachPlayerOffsetHeight);
+```
+
+**Target:** a live `UMIAGimmickHelperComponent` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `helpType` | Input | `EMIAGimmickActionHelpType` | [EMIAGimmickActionHelpType](EMIAGimmickActionHelpType.md) |
+| `actionHelp` | Input | `UPrimitiveComponent*` | — |
+| `renderOffset` | Input | `FVector2D` | — |
+| `bAttachPlayer` | Input | `bool` | — |
+| `attachPlayerOffsetHeight` | Input | `float` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-bp_onplayerstatestart"></a>
+### BP_OnPlayerStateStart
+
+Header line 41 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void BP_OnPlayerStateStart(const FGameplayTag& Tag);
+```
+
+**Target:** a live `UMIAGimmickHelperComponent` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `Tag` | Input | `const FGameplayTag&` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-bp_onplayerstateend"></a>
+### BP_OnPlayerStateEnd
+
+Header line 44 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+void BP_OnPlayerStateEnd(const FGameplayTag& Tag, bool bInterrupted);
+```
+
+**Target:** a live `UMIAGimmickHelperComponent` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `Tag` | Input | `const FGameplayTag&` | — |
+| `bInterrupted` | Input | `bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-bp_onleftcollision"></a>
+### BP_OnLeftCollision
+
+Header line 47 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+bool BP_OnLeftCollision(AActor* OtherActor, UPrimitiveComponent* OtherComp, uint8 SlotNo);
+```
+
+**Target:** a live `UMIAGimmickHelperComponent` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `OtherActor` | Input | `AActor*` | — |
+| `OtherComp` | Input | `UPrimitiveComponent*` | — |
+| `SlotNo` | Input | `uint8` | — |
+| Return value | Output | `bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-bp_onenteredcollision"></a>
+### BP_OnEnteredCollision
+
+Header line 50 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+bool BP_OnEnteredCollision(AActor* OtherActor, UPrimitiveComponent* OtherComp, uint8 SlotNo);
+```
+
+**Target:** a live `UMIAGimmickHelperComponent` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `OtherActor` | Input | `AActor*` | — |
+| `OtherComp` | Input | `UPrimitiveComponent*` | — |
+| `SlotNo` | Input | `uint8` | — |
+| Return value | Output | `bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-bp_isinteractablenow"></a>
+### BP_IsInteractableNow
+
+Header line 53 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+bool BP_IsInteractableNow(AActor* Actor, EGimmickInput inInput);
+```
+
+**Target:** a live `UMIAGimmickHelperComponent` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `Actor` | Input | `AActor*` | — |
+| `inInput` | Input | `EGimmickInput` | [EGimmickInput](EGimmickInput.md) |
+| Return value | Output | `bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+<a id="fn-bp_interact"></a>
+### BP_Interact
+
+Header line 56 · C++ access: `public` · callable
+
+```cpp
+UFUNCTION(BlueprintCallable)
+bool BP_Interact(AActor* Actor, EGimmickInput gimmickInput);
+```
+
+**Target:** a live `UMIAGimmickHelperComponent` instance or a derived instance. Drag from that typed object reference to find the node.
+
+| Pin / value | Direction | Declared type | SDK type connections |
+| --- | --- | --- | --- |
+| `Actor` | Input | `AActor*` | — |
+| `gimmickInput` | Input | `EGimmickInput` | [EGimmickInput](EGimmickInput.md) |
+| Return value | Output | `bool` | — |
+
+Pin directions follow the declaration (`const` references are inputs; ordinary non-const references are outputs; `UPARAM(Ref)` preserves an input reference). Metadata can hide context pins or change presentation.
+
+## Reflected properties
+
+These are declared fields, not proof of live ownership or a guarantee that a referenced object has been initialized. A struct is data; an object reference identifies an instance.
+
+### RefChara
+
+Header line 19 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+ACharacter* RefChara;
+```
+
+### bDisableActionHelpCheck
+
+Header line 22 · C++ `public` · read/write in Blueprint
+
+```cpp
+UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
+bool bDisableActionHelpCheck;
+```
+
+## Where this type connects
+
+Reverse references from declared inheritance, fields, return types, and parameters. These are type edges, not runtime calls.
+
+| Referencing type | Connection | Member / parameter |
+| --- | --- | --- |
+| [UMIAChangeMapHelperComponent](MIAChangeMapHelperComponent.md) | inherits | parent / interface |
+| [UMIAFishingPointHelperComponent](MIAFishingPointHelperComponent.md) | inherits | parent / interface |
+| [UMIAHakenHelperComponent](MIAHakenHelperComponent.md) | inherits | parent / interface |
+| [UMIAKaginematsuHelperComponent](MIAKaginematsuHelperComponent.md) | inherits | parent / interface |
