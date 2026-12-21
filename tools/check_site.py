@@ -16,6 +16,16 @@ class Links(HTMLParser):
             if key in attrs and tag in ('a','link','script','img'):self.links.append(attrs[key])
 
 def main():
+    nav_asset=SITE/'site-nav.js'
+    if not nav_asset.is_file() or not (SITE/'site-nav.css').is_file():raise SystemExit('Shared Home/Back menu assets are missing.')
+    nav_source=nav_asset.read_text('utf-8-sig')
+    if "textContent = 'Home'" not in nav_source or "textContent = '← Back'" not in nav_source:raise SystemExit('Shared menu labels are missing.')
+    for page in SITE.rglob('*.html'):
+        body=page.read_text('utf-8-sig')
+        match=re.search(r'<script\s+src="([^"]+)"\s+data-mia-site-nav></script>',body)
+        if not match:raise SystemExit('Shared menu not installed on '+page.relative_to(SITE).as_posix())
+        target=(page.parent/unquote(match.group(1))).resolve()
+        if target!=nav_asset.resolve():raise SystemExit('Invalid shared menu path on '+page.relative_to(SITE).as_posix())
     raw=(SITE/'search-index.js').read_text('utf-8-sig')
     prefix='window.MIA_SEARCH='
     if not raw.startswith(prefix):raise SystemExit('Invalid search index header')
