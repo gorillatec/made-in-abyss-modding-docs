@@ -3,6 +3,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit, parse_qs, quote
 from collections import Counter
 import json, re, hashlib
+import csv
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'summary-data'
@@ -32,7 +33,11 @@ bundle=read('summaries.json')
 classes=bundle.get('types',{});native=bundle.get('methods',{})
 blueprints=bundle.get('blueprints',{}).get('packages',{});bpfns=bundle.get('blueprints',{}).get('functions',{})
 assets=bundle.get('assets',{});scripts=bundle.get('scripts',{});glossary=bundle.get('glossary',{})
+glossary.update(read('glossary-additions.json'))
 modules={};docs_sections={}
+_class_index_path=PUBLIC/'Documentation/RecoveredBindings/classes.js'
+_class_index_text=_class_index_path.read_text('utf-8-sig');_class_index_prefix='window.sdkClasses='
+_reflected_paths={row[0].casefold() for row in json.loads(_class_index_text[len(_class_index_prefix):].rstrip(';\r\n '))}
 for key,value in bundle.get('modules',{}).items():
     if key.startswith('/Script/'):modules[key.rsplit('/',1)[-1].split('.',1)[-1]]=value
     elif key.startswith('docs:'):docs_sections[key.split(':',1)[-1]]=value
@@ -54,6 +59,46 @@ def lookup(mapping,key,default=None):
     if ident not in _folded_maps:_folded_maps[ident]={str(name).casefold():value for name,value in mapping.items()}
     return _folded_maps[ident].get(str(key).casefold(),default)
 
+def brief_catalog_note(note):
+    note=' '.join(str(note or '').split())
+    if not note or re.search(r'\bRVA\s+0x[0-9a-f]+|0x[0-9a-f]{6,}',note,re.I):return ''
+    note=re.split(r'(?<=[.!?])\s+',note,1)[0]
+    words=note.split()
+    return note if len(words)<=20 else ' '.join(words[:19]).rstrip(' ,;:')+'…'
+
+def catalog_value(row,*names):
+    folded={str(key).casefold():value for key,value in row.items()}
+    for name in names:
+        value=folded.get(name.casefold())
+        if value:return value
+    return ''
+
+# Future recovery CSVs supply entries for newly documented methods without
+# requiring changes to the original static reflection survey.
+recovery_only=set()
+for catalog in ('Native522','GameplayNative','NativeBlueprints','MultiplayerNative','NativeEnemyCore'):
+    path=PUBLIC/'Documentation'/catalog/'methods.csv'
+    if not path.is_file():continue
+    with path.open(encoding='utf-8-sig',newline='') as f:
+        for row in csv.DictReader(f):
+            label=catalog_value(row,'method','name')
+            if ':' not in label:continue
+            symbol=catalog_value(row,'symbol')
+            if catalog=='MultiplayerNative' and symbol.count(':'):
+                owner,name=symbol.rsplit(':',1)
+            else:
+                short,name=label.rsplit(':',1)
+                owner='/Script/'+str(catalog_value(row,'module') or 'MadeInAbyss')+'.'+short
+            key=owner.split('.')[-1]+':'+name
+            if lookup(native,key,None):continue
+            description=brief_catalog_note(catalog_value(row,'annotation','note','caveat','Recovered behavior'))
+            if not description:description=infer('method',name)
+            native[key]={'summary':description,'evidence':catalog+' catalog summary'}
+            record=classes.setdefault(owner,{'summary':'Recovered class '+owner.split('.')[-1]+'; reflection survey entry unavailable.','evidence':'recovery catalog','fields':{},'methods':{}})
+            record.setdefault('methods',{}).setdefault(name,description)
+            if owner.casefold() not in _reflected_paths:
+                record.setdefault('displayName',owner.split('.')[-1]);recovery_only.add(owner)
+
 search_path=PUBLIC/'search-index.js';raw=search_path.read_text('utf-8-sig');prefix='window.MIA_SEARCH='
 assert raw.startswith(prefix),'Unexpected search-index format.'
 search=json.loads(raw[len(prefix):].rstrip(';\r\n '))
@@ -61,9 +106,7 @@ search=json.loads(raw[len(prefix):].rstrip(';\r\n '))
 # builds update descriptions without accumulating stale duplicate links.
 generated_kinds={'Scripts','Script types','Script functions','Script fields','Glossary','Modules','Guide sections'}
 search=[item for item in search if item.get('kind') not in generated_kinds]
-binding_index=(PUBLIC/'Documentation/RecoveredBindings/classes.js').read_text('utf-8-sig')
-binding_rows=json.loads(binding_index[len('window.sdkClasses='):].rstrip(';\r\n '))
-reflected={row[0].casefold() for row in binding_rows}
+reflected=_reflected_paths
 for file in (ROOT/'docs/reference').glob('*/*.md'):
     if 'Delegate' not in file.name:continue
     heading=re.search(r'^#\s+([A-Za-z_][A-Za-z0-9_:]*)\s*$',file.read_text('utf-8-sig'),re.M)
@@ -192,7 +235,7 @@ for item in search:
 
 def writejs(path,var,obj):
     body='window.'+var+'='+json.dumps(obj,ensure_ascii=True,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e')+';\n'
-    path.write_text(body,'utf8')
+    path.write_text(body,'utf8',newline='\n')
 writejs(search_path,'MIA_SEARCH',search)
 class_map={'classes':classes,'glossary':glossary}
 writejs(PUBLIC/'Documentation/RecoveredBindings/class-summaries.js','MIA_CLASS_SUMMARIES',class_map)
@@ -303,23 +346,34 @@ for mname,module in modules.items():
             pos=match.start() if match else s.find('\n',s.find('\n')+1)
             s=s[:pos]+summary_line+s[pos:]
         target.write_text(s,'utf8')
-if not (ROOT/'docs/glossary.md').exists():
-    lines=['# Terms and acronyms','','Short explanations for names used throughout the reference.','']
-    for term,value in sorted(glossary.items()):
-        if not isinstance(value,dict):continue
-        lines.append(f'## {term}');lines.append('');
-        if value.get('expansion'):lines.append('**'+value['expansion']+'**.')
-        desc=value.get('summary') or value.get('evidence') or ''
-        if desc:lines.extend(['',desc])
-        sources=value.get('sources') or value.get('evidence')
-        if isinstance(sources,list) and sources:lines.extend(['','Evidence: '+', '.join(str(x) for x in sources[:4])+'.'])
-        lines.append('')
-    (ROOT/'docs/glossary.md').write_text('\n'.join(lines),'utf8')
+glossary_path=ROOT/'docs/glossary.md'
+glossary_created=not glossary_path.exists()
+if glossary_created:
+    glossary_path.write_text('# Terms and acronyms\n\nShort explanations for names used throughout the reference.\n','utf8',newline='\n')
+glossary_text=glossary_path.read_text('utf-8-sig')
+start_marker='<!-- Generated technical glossary starts -->'
+end_marker='<!-- Generated technical glossary ends -->'
+lines=[start_marker,'','## Additional technical abbreviations','']
+for term,value in sorted(read('glossary-additions.json').items()):
+    if not isinstance(value,dict):continue
+    lines.append(f'### {term}');lines.append('')
+    if value.get('expansion'):lines.append('**'+value['expansion']+'**.')
+    desc=value.get('summary') or value.get('evidence') or ''
+    if desc:lines.extend(['',desc])
+    lines.append('')
+lines.append(end_marker)
+generated='\n'.join(lines)
+if start_marker in glossary_text and end_marker in glossary_text:
+    glossary_text=glossary_text[:glossary_text.index(start_marker)]+generated+glossary_text[glossary_text.index(end_marker)+len(end_marker):]
+else:
+    glossary_text=glossary_text.rstrip()+'\n\n'+generated+'\n'
+glossary_path.write_text(glossary_text,'utf8',newline='\n')
+if glossary_created:
     config=ROOT/'mkdocs.yml';s=config.read_text('utf-8-sig')
     if 'Terms and acronyms: glossary.md' not in s:
         needle='  - API Reference:\n'
         assert s.count(needle)==1
-        config.write_text(s.replace(needle,'  - Terms and acronyms: glossary.md\n'+needle),'utf8')
+        config.write_text(s.replace(needle,'  - Terms and acronyms: glossary.md\n'+needle),'utf8',newline='\n')
 
 evidence_counts=Counter()
 for record in classes.values():
@@ -327,5 +381,5 @@ for record in classes.values():
     for name in record.get('fields',{}):evidence_counts['fields · '+str(record.get('field_evidence',{}).get(name,'not specified'))]+=1
     for name in record.get('methods',{}):evidence_counts['methods · '+str(record.get('method_evidence',{}).get(name,'not specified'))]+=1
 report={'class_summaries':len(classes),'field_summaries':sum(len(v['fields'])for v in classes.values()),'declared_method_summaries':sum(len(v['methods'])for v in classes.values()),'native_catalog_summaries':sum(1 for v in search if v.get('summary')),'search_entries':len(search),'summary_coverage':counts,'summary_evidence':evidence_counts,'fallbacks':len(uncovered),'fallback_examples':uncovered[:80], 'glossary_terms':len(glossary)}
-(DATA/'summary-report.json').write_text(json.dumps(report,ensure_ascii=True,indent=2)+'\n','utf8')
+(DATA/'summary-report.json').write_text(json.dumps(report,ensure_ascii=True,indent=2)+'\n','utf8',newline='\n')
 print(json.dumps(report,ensure_ascii=True))

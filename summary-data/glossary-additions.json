@@ -1,0 +1,117 @@
+{
+  "ABI": {
+    "expansion": "Application Binary Interface",
+    "summary": "The binary calling and data-layout rules compiled modules must share.",
+    "source": "Native declarations and binary recovery references."
+  },
+  "API": {
+    "expansion": "Application Programming Interface",
+    "summary": "The functions, types, and properties that code exposes for other code to use.",
+    "source": "SDK reference terminology."
+  },
+  "BSP": {
+    "expansion": "Binary Space Partitioning",
+    "summary": "A way to divide 3D space into regions; Unreal also uses BSP for brush-built level geometry.",
+    "source": "Unreal Engine geometry terminology."
+  },
+  "BT": {
+    "expansion": "Behavior Tree",
+    "summary": "A branching graph that selects AI tasks and actions.",
+    "source": "AI and behavior-tree type names."
+  },
+  "EQS": {
+    "expansion": "Environment Query System",
+    "summary": "An Unreal AI system that evaluates candidate actors or locations using generators, contexts, and tests.",
+    "source": "UE 4.27 Environment Query System documentation."
+  },
+  "FFT": {
+    "expansion": "Fast Fourier Transform",
+    "summary": "An algorithm that converts a sampled signal into frequency components.",
+    "source": "Audio processing terminology."
+  },
+  "GPU": {
+    "expansion": "Graphics Processing Unit",
+    "summary": "The processor that performs graphics rendering and other parallel workloads.",
+    "source": "Graphics and rendering terminology."
+  },
+  "HDR": {
+    "expansion": "High Dynamic Range",
+    "summary": "Image or lighting data that represents a wider range of brightness than standard display values.",
+    "source": "Rendering and color terminology."
+  },
+  "HLOD": {
+    "expansion": "Hierarchical Level of Detail",
+    "summary": "A distant-scene optimization that groups actors into simpler proxy representations.",
+    "source": "UE 4.25 hierarchical level-of-detail terminology."
+  },
+  "HMD": {
+    "expansion": "Head-Mounted Display",
+    "summary": "A display worn on the head, commonly used for virtual-reality viewing.",
+    "source": "Unreal virtual-reality terminology."
+  },
+  "IK": {
+    "expansion": "Inverse Kinematics",
+    "summary": "A method for calculating a skeletal pose so a limb or joint reaches a target.",
+    "source": "Animation and skeletal-control terminology."
+  },
+  "LFO": {
+    "expansion": "Low-Frequency Oscillator",
+    "summary": "A slow repeating signal commonly used to modulate an audio parameter.",
+    "source": "Audio processing terminology."
+  },
+  "LOD": {
+    "expansion": "Level of Detail",
+    "summary": "A simpler representation selected as an object becomes smaller or farther from view.",
+    "source": "Unreal asset and rendering terminology."
+  },
+  "LPV": {
+    "expansion": "Light Propagation Volume",
+    "summary": "An Unreal Engine technique for approximating indirect diffuse lighting.",
+    "source": "UE 4.27 Light Propagation Volumes documentation."
+  },
+  "LUT": {
+    "expansion": "Look-Up Table",
+    "summary": "A table that maps input values to stored output values, often used for color grading.",
+    "source": "Rendering and color terminology."
+  },
+  "PIE": {
+    "expansion": "Play In Editor",
+    "summary": "An Unreal Editor mode that runs a game preview inside the editor.",
+    "source": "Unreal Editor terminology."
+  },
+  "PSC": {
+    "expansion": "Particle System Component",
+    "summary": "An Unreal component that owns and controls a particle-system effect.",
+    "source": "UE 4.25 component type names."
+  },
+  "RGB": {
+    "expansion": "Red, Green, Blue",
+    "summary": "The three color channels commonly used to represent a color value.",
+    "source": "Rendering and color terminology."
+  },
+  "RPC": {
+    "expansion": "Remote Procedure Call",
+    "summary": "A request to run a function on another process or machine, commonly over a network.",
+    "source": "Networking terminology."
+  },
+  "RVA": {
+    "expansion": "Relative Virtual Address",
+    "summary": "An address relative to a binary image base; its absolute runtime address also depends on where that image was loaded.",
+    "source": "Native method recovery catalogs."
+  },
+  "RVO": {
+    "expansion": "Reciprocal Velocity Obstacles",
+    "summary": "A local-avoidance method that adjusts movement to reduce predicted collisions between agents.",
+    "source": "Unreal AI movement terminology."
+  },
+  "SDK": {
+    "expansion": "Software Development Kit",
+    "summary": "The declarations, headers, documentation, and tools used to inspect or build integrations with the game.",
+    "source": "Project documentation terminology."
+  },
+  "VR": {
+    "expansion": "Virtual Reality",
+    "summary": "An immersive display and interaction mode, usually presented through a head-mounted display.",
+    "source": "Unreal rendering terminology."
+  }
+}

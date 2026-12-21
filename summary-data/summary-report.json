@@ -2,8 +2,8 @@
   "class_summaries": 7726,
   "field_summaries": 24151,
   "declared_method_summaries": 9942,
-  "native_catalog_summaries": 110400,
-  "search_entries": 110400,
+  "native_catalog_summaries": 110423,
+  "search_entries": 110423,
   "summary_coverage": {
     "Classes": 7726,
     "Fields": 24151,
@@ -16,7 +16,7 @@
     "Script types": 216,
     "Script functions": 1541,
     "Script fields": 261,
-    "Glossary": 17,
+    "Glossary": 40,
     "Modules": 6,
     "Guide sections": 6
   },
@@ -37,5 +37,5 @@
   },
   "fallbacks": 0,
   "fallback_examples": [],
-  "glossary_terms": 17
+  "glossary_terms": 40
 }
