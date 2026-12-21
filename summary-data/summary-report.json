@@ -20,6 +20,21 @@
     "Modules": 6,
     "Guide sections": 6
   },
+  "summary_evidence": {
+    "types \u00b7 SDK declaration and recovered method notes": 1076,
+    "fields \u00b7 reflected field declaration and type": 3398,
+    "methods \u00b7 reflected signature and SDK implementation or editor stub": 2838,
+    "types \u00b7 inferred from reflected type": 1484,
+    "fields \u00b7 inferred from reflected field declaration": 3046,
+    "types \u00b7 inferred from reflected type name and declared members": 4641,
+    "fields \u00b7 engine header comment": 5466,
+    "fields \u00b7 UE 4.25 Actor and ActorComponent tick implementation": 1,
+    "methods \u00b7 engine header comment": 2404,
+    "methods \u00b7 inferred from reflected method signature": 999,
+    "types \u00b7 engine header comment": 525,
+    "fields \u00b7 inferred from reflected field name and property type": 12240,
+    "methods \u00b7 inferred from reflected method name and signature": 3701
+  },
   "fallbacks": 0,
   "fallback_examples": [],
   "glossary_terms": 17

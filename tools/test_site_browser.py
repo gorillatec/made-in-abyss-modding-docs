@@ -17,6 +17,7 @@ HARNESS=r'''<script>
  ok(await until(()=>document.getElementById('results').textContent.includes('CustomTimeDilation')),'search actor field');
  let field=[...document.querySelectorAll('#results a')].find(a=>a.textContent.includes('Actor:CustomTimeDilation'));
  ok(!!field&&field.href.includes('Engine.Actor')&&field.href.includes('member=CustomTimeDilation'),'field target');
+ ok(document.getElementById('results').textContent.toLowerCase().includes('actor\'s tick')&&document.getElementById('results').textContent.includes('movement and animation'),'field description');
  search.value='BP_Sky_Sphere:UserConstructionScript';search.dispatchEvent(new Event('input'));
  ok(await until(()=>document.getElementById('results').textContent.includes('BP_Sky_Sphere:UserConstructionScript')),'blueprint function search');
  let bp=[...document.querySelectorAll('#results a')].find(a=>a.textContent.includes('BP_Sky_Sphere:UserConstructionScript'));
@@ -26,10 +27,17 @@ HARNESS=r'''<script>
  if(bp){frame.src=bp.href;ok(await until(()=>frame.contentDocument?.querySelector('#function')?.selectedOptions[0]?.textContent.includes('UserConstructionScript')),'blueprint page');}
  frame.src='Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAEnemyBase';
  ok(await until(()=>frame.contentDocument?.querySelector('#title')?.textContent==='AMIAEnemyBase'&&frame.contentDocument?.querySelector('#detail')?.getAttribute('aria-busy')==='false'),'enemy class');
+ if(frame.contentDocument?.querySelector('#title')?.textContent==='AMIAEnemyBase')ok(!!frame.contentDocument?.querySelector('#type-summary')?.textContent,'class summary');
  if(frame.contentDocument?.querySelector('#title')?.textContent==='AMIAEnemyBase'){
    const d=frame.contentDocument,q=d.querySelector('#filter');q.value='CustomTimeDilation';q.dispatchEvent(new Event('input',{bubbles:true}));
    ok(!![...d.querySelectorAll('#records a')].find(a=>a.textContent==='CustomTimeDilation'),'inherited field');
  }
+ frame.src='Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAEnemyBase?tab=methods&member=IsSignOfPlayer';
+ ok(await until(()=>frame.contentDocument?.querySelector('#title')?.textContent==='AMIAEnemyBase'&&frame.contentDocument?.querySelector('#filter')?.value==='IsSignOfPlayer'&&frame.contentDocument?.querySelector('#records')?.textContent.includes('IsSignOfPlayer')),'method summary page');
+ if(frame.contentDocument?.querySelector('#title')?.textContent==='AMIAEnemyBase'){
+  const methods=frame.contentDocument.querySelector('#records');ok(methods.textContent.includes('IsSignOfPlayer')&&methods.textContent.toLowerCase().includes('spawner'),'recovered method summary: '+methods.textContent.slice(0,240));
+ }
+ search.value='QTE';search.dispatchEvent(new Event('input'));ok(await until(()=>document.getElementById('results').textContent.includes('Quick Time Event')),'QTE glossary search');
  document.body.dataset.test=errors.length?'FAIL '+errors.join(', '):'PASS';
 })().catch(e=>document.body.dataset.test='ERROR '+e.stack);
 </script>'''

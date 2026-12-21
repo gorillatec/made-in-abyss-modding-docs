@@ -77,6 +77,7 @@ nav:
       - Recipes: catalog/recipes.md
       - Characters: catalog/characters.md
       - Skills: catalog/skills.md
+  - Terms and acronyms: glossary.md
   - API Reference:
       - Browse types: reference/README.md
       - Find a function: reference/functions/README.md

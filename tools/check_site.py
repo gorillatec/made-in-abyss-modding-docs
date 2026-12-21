@@ -21,6 +21,9 @@ def main():
     if not raw.startswith(prefix):raise SystemExit('Invalid search index header')
     entries=json.loads(raw[len(prefix):].rstrip(';\r\n '))
     if not entries:raise SystemExit('Empty search index')
+    if any(not str(e.get('summary','')).strip() for e in entries):raise SystemExit('One or more search entries have no summary.')
+    field=next((e for e in entries if e['kind']=='Fields' and 'CustomTimeDilation' in e['title']),None)
+    if not field or not {'tick','component'}.issubset(set(re.findall(r'[a-z]+',field['summary'].lower()))):raise SystemExit('Missing the CustomTimeDilation summary.')
     missing=[];invalid=[];checked=set()
     for item in entries:
         if not all(item.get(k) for k in ('title','kind','path')):invalid.append(str(item)[:120]);continue

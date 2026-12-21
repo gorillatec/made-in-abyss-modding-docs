@@ -34,7 +34,12 @@ def main():
             relative=md.relative_to(ROOT/'docs')
             path=relative.parent/'index.html' if md.name.lower()=='readme.md' else relative.with_suffix('.html')
             if not (SITE/path).is_file():raise SystemExit('Guide output missing: '+path.as_posix())
-            entries.append(dict(title=heading.group(1).strip(),kind='Guides',path=path.as_posix(),subtitle=category.title(),terms=body))
+            paragraphs=[p.strip() for p in re.split(r'\n\s*\n',body) if p.strip() and not p.lstrip().startswith('#')]
+            lead=paragraphs[0] if paragraphs else heading.group(1).strip()
+            lead=re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',lead)
+            lead=re.sub(r'[*_`>#|]',' ',lead);lead=' '.join(lead.split())
+            summary=' '.join(lead.split()[:24]);summary=summary+'…' if len(lead.split())>24 else summary
+            entries.append(dict(title=heading.group(1).strip(),kind='Guides',path=path.as_posix(),subtitle=category.title(),terms=body,summary=summary,summary_evidence='guide introduction'))
     search.write_text(prefix+json.dumps(entries,ensure_ascii=True,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e')+';\n',encoding='utf8')
     (SITE/'.nojekyll').write_text('',encoding='utf8')
     print('Assembled the searchable reference and existing guides.')
