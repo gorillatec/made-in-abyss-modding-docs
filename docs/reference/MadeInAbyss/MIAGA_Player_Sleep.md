@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines ga player sleep gameplay or editor data and behavior; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_Sleep">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-sleepingui_onfinishedinout"></a>
 ### SleepingUI_OnFinishedInOut
 
-Header line 40 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SleepingUI_OnFinishedInOut -->
+
+> **Summary.** Has no local gameplay work; the reviewed native body only releases its value arguments.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -53,7 +60,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 44 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Four 50-unit traces and the previous average on a miss.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagefailed"></a>
 ### OnPlayMontageFailed
 
-Header line 47 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnPlayMontageFailed -->
+
+> **Summary.** Failure fires once per ability.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 50 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** SleepHours supplies the native duration.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpiredresetweatherwait"></a>
 ### OnExpiredResetWeatherWait
 
-Header line 53 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnExpiredResetWeatherWait -->
+
+> **Summary.** Requests a weather reset on the player game instance.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -125,7 +144,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpiredfadeoutwait"></a>
 ### OnExpiredFadeOutWait
 
-Header line 56 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnExpiredFadeOutWait -->
+
+> **Summary.** Finishes the sleep timer.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -143,7 +165,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_sleepingui_animout"></a>
 ### BP_SleepingUI_AnimOut
 
-Header line 60 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_SleepingUI_AnimOut -->
+
+> **Summary.** Performs Blueprint sleeping user interface anim out using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -163,7 +188,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_sleepingui_animin"></a>
 ### BP_SleepingUI_AnimIn
 
-Header line 63 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_SleepingUI_AnimIn -->
+
+> **Summary.** Performs Blueprint sleeping user interface anim in using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -186,7 +214,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### NormalMontages
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NormalMontages -->
+
+> **Summary.** Stored normal montages value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -197,7 +228,10 @@ Connected types: [FMIAGA_Player_SleepMontageInfo](MIAGA_Player_SleepMontageInfo.
 
 ### RiskOfAttackScale
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RiskOfAttackScale -->
+
+> **Summary.** Rate or multiplier for risk of attack scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -206,7 +240,10 @@ float RiskOfAttackScale;
 
 ### SleepingWaitTimeBase
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SleepingWaitTimeBase -->
+
+> **Summary.** Numeric value for sleeping wait time base.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -215,7 +252,10 @@ float SleepingWaitTimeBase;
 
 ### SleepingWaitTimePerHour
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SleepingWaitTimePerHour -->
+
+> **Summary.** Numeric value for sleeping wait time per hour.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -224,7 +264,10 @@ float SleepingWaitTimePerHour;
 
 ### PlayingMontage
 
-Header line 28 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayingMontage -->
+
+> **Summary.** Reference to the playing montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -233,7 +276,10 @@ UAnimMontage* PlayingMontage;
 
 ### PlayMontageQueue
 
-Header line 31 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontageQueue -->
+
+> **Summary.** Collection of play montage queue values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -242,7 +288,10 @@ TArray<UAnimMontage*> PlayMontageQueue;
 
 ### CurrentTask
 
-Header line 34 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentTask -->
+
+> **Summary.** Reference to the current task object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

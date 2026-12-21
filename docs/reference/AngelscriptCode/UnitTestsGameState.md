@@ -4,6 +4,10 @@
 
 **Class · AngelscriptCode** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Game-state type used by the AngelScript automation-test workflow.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FAngelscriptCode.UnitTestsGameState">Open this type in the interactive class reference</a>

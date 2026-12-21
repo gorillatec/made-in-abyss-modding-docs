@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for player detrimental effect info set.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPlayerDetrimentalEffectInfoSet">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### FemaleInfo
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FemaleInfo -->
+
+> **Summary.** Stored female information value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [FMIAPlayerDetrimentalEffectInfo](MIAPlayerDetrimentalEffectInf
 
 ### MaleInfo
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaleInfo -->
+
+> **Summary.** Stored male information value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

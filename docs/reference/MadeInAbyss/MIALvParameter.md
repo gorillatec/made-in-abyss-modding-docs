@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups lv parameter fields including defensive, life into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIALvParameter">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Life
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Life -->
+
+> **Summary.** Numeric value for life.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ float Life;
 
 ### Offensive
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Offensive -->
+
+> **Summary.** Numeric value for offensive.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float Offensive;
 
 ### Defensive
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Defensive -->
+
+> **Summary.** Numeric value for defensive.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float Defensive;
 
 ### NextExpPoint
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NextExpPoint -->
+
+> **Summary.** Numeric value for next exp point.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ int32 NextExpPoint;
 
 ### SkillPoint
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SkillPoint -->
+
+> **Summary.** Numeric value for skill point.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

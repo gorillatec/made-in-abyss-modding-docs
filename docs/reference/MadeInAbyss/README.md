@@ -1,4 +1,8 @@
 # MadeInAbyss
+<!-- Generated module summary: MadeInAbyss -->
+
+> Main game module containing the player, enemies, UI, abilities, items, maps and gameplay systems.
+
 
 [Reference home](../README.md) · [Find a function](../functions/README.md)
 

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player aim offset bow.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_AimOffset_Bow">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onexpiredredrawwaittime"></a>
 ### OnExpiredRedrawWaitTime
 
-Header line 27 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnExpiredRedrawWaitTime -->
+
+> **Summary.** Handles the expired redraw wait time event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### LoopCount_Before
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LoopCount_Before -->
+
+> **Summary.** Numeric value for loop count before.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -57,7 +67,10 @@ int32 LoopCount_Before;
 
 ### LoopCount_After
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LoopCount_After -->
+
+> **Summary.** Numeric value for loop count after.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -66,7 +79,10 @@ int32 LoopCount_After;
 
 ### RedrawWaitTime
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RedrawWaitTime -->
+
+> **Summary.** Timing value for redraw wait time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -75,7 +91,10 @@ float RedrawWaitTime;
 
 ### IdleToAimMontage
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleToAimMontage -->
+
+> **Summary.** Reference to the idle to aim montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

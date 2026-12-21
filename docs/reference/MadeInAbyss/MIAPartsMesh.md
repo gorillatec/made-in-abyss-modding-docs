@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups parts mesh fields including condition bits, mesh component into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPartsMesh">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MeshComponent
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MeshComponent -->
+
+> **Summary.** Reference to the mesh component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ USkeletalMeshComponent* MeshComponent;
 
 ### RefMesh
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefMesh -->
+
+> **Summary.** Reference to the ref mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ TWeakObjectPtr<USkeletalMesh> RefMesh;
 
 ### RefManager
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefManager -->
+
+> **Summary.** Reference to the ref manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -49,7 +62,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### ConditionBits
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ConditionBits -->
+
+> **Summary.** Numeric value for condition bits.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -58,7 +74,10 @@ uint8 ConditionBits;
 
 ### SocketName
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SocketName -->
+
+> **Summary.** Stored socket name value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

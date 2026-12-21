@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured use item info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAUseItemInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### NormalMontage
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NormalMontage -->
+
+> **Summary.** Reference to the normal montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ UAnimMontage* NormalMontage;
 
 ### ClimbWallMontage
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClimbWallMontage -->
+
+> **Summary.** Reference to the climb wall montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ UAnimMontage* ClimbWallMontage;
 
 ### RopingMontage
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RopingMontage -->
+
+> **Summary.** Reference to the roping montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ UAnimMontage* RopingMontage;
 
 ### RopingAirMontage
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RopingAirMontage -->
+
+> **Summary.** Reference to the roping air montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines target camera actor gameplay or editor data and behavior; extends camera actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIATargetCameraActor">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-getcinecameracomponent"></a>
 ### GetCineCameraComponent
 
-Header line 43 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCineCameraComponent -->
+
+> **Summary.** Returns cine camera component data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -48,7 +55,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### TargetIcon
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetIcon -->
+
+> **Summary.** Reference to the target icon object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -57,7 +67,10 @@ UBillboardComponent* TargetIcon;
 
 ### ArmLength
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmLength -->
+
+> **Summary.** Number or size of arm length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -66,7 +79,10 @@ float ArmLength;
 
 ### InterpDestinationCamera
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InterpDestinationCamera -->
+
+> **Summary.** Reference to the interp destination camera object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -77,7 +93,10 @@ Connected types: [AMIATargetCameraActor](MIATargetCameraActor.md).
 
 ### LocInterpSpeed
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LocInterpSpeed -->
+
+> **Summary.** Rate or multiplier for loc interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -86,7 +105,10 @@ float LocInterpSpeed;
 
 ### RotInterpSpeed
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RotInterpSpeed -->
+
+> **Summary.** Rate or multiplier for rot interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -95,7 +117,10 @@ float RotInterpSpeed;
 
 ### FOVInterpSpeed
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FOVInterpSpeed -->
+
+> **Summary.** Rate or multiplier for field of view interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -104,7 +129,10 @@ float FOVInterpSpeed;
 
 ### ArmLengthInterpSpeed
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmLengthInterpSpeed -->
+
+> **Summary.** Rate or multiplier for arm length interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -113,7 +141,10 @@ float ArmLengthInterpSpeed;
 
 ### bDrawDebugArmLine
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDrawDebugArmLine -->
+
+> **Summary.** Boolean flag for draw debug arm line.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -122,7 +153,10 @@ bool bDrawDebugArmLine;
 
 ### bDrawDebugLinkLine
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDrawDebugLinkLine -->
+
+> **Summary.** Boolean flag for draw debug link line.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

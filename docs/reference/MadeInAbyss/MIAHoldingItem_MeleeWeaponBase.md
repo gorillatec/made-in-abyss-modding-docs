@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared holding item melee weapon behavior and data; extends holding item base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItem_MeleeWeaponBase">Open this type in the interactive class reference</a>
@@ -38,7 +42,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-oncombostart"></a>
 ### OnComboStart
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnComboStart -->
+
+> **Summary.** Handles the combo start event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -56,7 +63,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oncombomotionplaystart"></a>
 ### OnComboMotionPlayStart
 
-Header line 49 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnComboMotionPlayStart -->
+
+> **Summary.** Handles the combo motion play start event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -74,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oncombomotionplayend"></a>
 ### OnComboMotionPlayEnd
 
-Header line 52 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnComboMotionPlayEnd -->
+
+> **Summary.** Handles the combo motion play end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -92,7 +105,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oncomboend"></a>
 ### OnComboEnd
 
-Header line 55 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnComboEnd -->
+
+> **Summary.** Handles the combo end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -110,7 +126,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isinvincible"></a>
 ### IsInvincible
 
-Header line 58 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsInvincible -->
+
+> **Summary.** Checks whether it is invincible.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -129,7 +148,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onhit"></a>
 ### BP_OnHit
 
-Header line 61 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnHit -->
+
+> **Summary.** Performs Blueprint on hit using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -152,7 +174,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onendattack"></a>
 ### BP_OnEndAttack
 
-Header line 64 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnEndAttack -->
+
+> **Summary.** Performs Blueprint on end attack using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -172,7 +197,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_oncombostart"></a>
 ### BP_OnComboStart
 
-Header line 67 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnComboStart -->
+
+> **Summary.** Performs Blueprint on combo start using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -192,7 +220,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_oncombomotionplaystart"></a>
 ### BP_OnComboMotionPlayStart
 
-Header line 70 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnComboMotionPlayStart -->
+
+> **Summary.** Performs Blueprint on combo motion play start using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -212,7 +243,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_oncombomotionplayend"></a>
 ### BP_OnComboMotionPlayEnd
 
-Header line 73 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnComboMotionPlayEnd -->
+
+> **Summary.** Performs Blueprint on combo motion play end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -232,7 +266,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_oncomboend"></a>
 ### BP_OnComboEnd
 
-Header line 76 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnComboEnd -->
+
+> **Summary.** Performs Blueprint on combo end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -252,7 +289,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onbeginattack"></a>
 ### BP_OnBeginAttack
 
-Header line 79 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnBeginAttack -->
+
+> **Summary.** Performs Blueprint on begin attack using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -275,7 +315,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### HitParticleTemplate
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HitParticleTemplate -->
+
+> **Summary.** Reference to the hit particle template object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -284,7 +327,10 @@ UParticleSystem* HitParticleTemplate;
 
 ### CriticalHitParticleTemplate
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CriticalHitParticleTemplate -->
+
+> **Summary.** Reference to the critical hit particle template object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -293,7 +339,10 @@ UParticleSystem* CriticalHitParticleTemplate;
 
 ### BlockedParticleTemplate
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BlockedParticleTemplate -->
+
+> **Summary.** Reference to the blocked particle template object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -302,7 +351,10 @@ UParticleSystem* BlockedParticleTemplate;
 
 ### bIsAttacking
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsAttacking -->
+
+> **Summary.** Indicates whether the object is marked attacking.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -311,7 +363,10 @@ bool bIsAttacking;
 
 ### AttackTag
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackTag -->
+
+> **Summary.** Gameplay tag for attack tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -320,7 +375,10 @@ FGameplayTag AttackTag;
 
 ### AttackNotifyId
 
-Header line 33 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:AttackNotifyId -->
+
+> **Summary.** Identifier for attack notify.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -329,7 +387,10 @@ int64 AttackNotifyId;
 
 ### BoundingSphereComponent
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BoundingSphereComponent -->
+
+> **Summary.** Reference to the bounding sphere component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -338,7 +399,10 @@ USphereComponent* BoundingSphereComponent;
 
 ### HitActorHistory
 
-Header line 40 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:HitActorHistory -->
+
+> **Summary.** Lookup table for hit actor history.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups simple text table row fields including text into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.SimpleTextTableRow">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Text
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Text -->
+
+> **Summary.** Text used for text.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

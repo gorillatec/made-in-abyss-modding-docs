@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups quest information fields including b repeat flg, category into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAQuestInfo">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ID
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ID;
 
 ### SortId
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortId -->
+
+> **Summary.** Identifier for sort.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 SortId;
 
 ### Name
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Name -->
+
+> **Summary.** Text used for name.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ FText Name;
 
 ### ClearedId
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClearedId -->
+
+> **Summary.** Identifier for cleared.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ int32 ClearedId;
 
 ### Whistle
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Whistle -->
+
+> **Summary.** Category or mode used for whistle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -73,7 +92,10 @@ Connected types: [EWhistleRank](EWhistleRank.md).
 
 ### Kind
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Kind -->
+
+> **Summary.** Category or mode used for kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -84,7 +106,10 @@ Connected types: [EQuestKind](EQuestKind.md).
 
 ### Category
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Category -->
+
+> **Summary.** Category or mode used for category.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -95,7 +120,10 @@ Connected types: [EQuestCategory](EQuestCategory.md).
 
 ### Terms
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Terms -->
+
+> **Summary.** Category or mode used for terms.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -106,7 +134,10 @@ Connected types: [EQuestTerms](EQuestTerms.md).
 
 ### bRepeatFlg
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bRepeatFlg -->
+
+> **Summary.** Boolean flag for repeat flg.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -115,7 +146,10 @@ bool bRepeatFlg;
 
 ### KindIcon
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KindIcon -->
+
+> **Summary.** Category or mode used for kind icon.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -126,7 +160,10 @@ Connected types: [EQuestKindIcon](EQuestKindIcon.md).
 
 ### TargetItems
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetItems -->
+
+> **Summary.** Collection of target items values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -137,7 +174,10 @@ Connected types: [FMIAQuestTargetInfo](MIAQuestTargetInfo.md).
 
 ### TargetEnemies
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetEnemies -->
+
+> **Summary.** Collection of target enemies values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -148,7 +188,10 @@ Connected types: [FMIAQuestTargetInfo](MIAQuestTargetInfo.md).
 
 ### MapNo
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MapNo -->
+
+> **Summary.** Numeric value for map no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -157,7 +200,10 @@ int32 MapNo;
 
 ### SurveyCount
 
-Header line 56 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SurveyCount -->
+
+> **Summary.** Number of survey.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -166,7 +212,10 @@ int32 SurveyCount;
 
 ### ClearTermsText
 
-Header line 59 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClearTermsText -->
+
+> **Summary.** Text used for clear terms text.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -175,7 +224,10 @@ FText ClearTermsText;
 
 ### RewardMoney
 
-Header line 62 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RewardMoney -->
+
+> **Summary.** Numeric value for reward money.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -184,7 +236,10 @@ int32 RewardMoney;
 
 ### RewardExperiences
 
-Header line 65 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RewardExperiences -->
+
+> **Summary.** Numeric value for reward experiences.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -193,7 +248,10 @@ int32 RewardExperiences;
 
 ### RewardItems
 
-Header line 68 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RewardItems -->
+
+> **Summary.** Collection of reward items values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -204,7 +262,10 @@ Connected types: [FMIAItem](MIAItem.md).
 
 ### ClientId
 
-Header line 71 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClientId -->
+
+> **Summary.** Identifier for client.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -213,7 +274,10 @@ int32 ClientId;
 
 ### Explanation
 
-Header line 74 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Explanation -->
+
+> **Summary.** Text used for explanation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds fishing point helper behavior to its owning actor; extends gimmick helper component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAFishingPointHelperComponent">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-checkenteredcollision"></a>
 ### CheckEnteredCollision
 
-Header line 21 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CheckEnteredCollision -->
+
+> **Summary.** Checks entered collision against current state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -50,7 +57,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### HelpText_Fishing
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpText_Fishing -->
+
+> **Summary.** Text used for help text fishing.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -59,7 +69,10 @@ FText HelpText_Fishing;
 
 ### bChangedHoldingItem
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bChangedHoldingItem -->
+
+> **Summary.** Boolean flag for changed holding item.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

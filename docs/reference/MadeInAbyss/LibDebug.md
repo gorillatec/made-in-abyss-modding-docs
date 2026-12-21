@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable lib debug helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.LibDebug">Open this type in the interactive class reference</a>
@@ -48,7 +52,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-tarraysortbylabel"></a>
 ### TArraySortByLabel
 
-Header line 24 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:TArraySortByLabel -->
+
+> **Summary.** Has no local gameplay work; the reviewed native body only releases its value arguments.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -66,7 +73,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setvoicelanguagefordebug"></a>
 ### SetVoiceLanguageForDebug
 
-Header line 27 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetVoiceLanguageForDebug -->
+
+> **Summary.** Preserves the game option.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -84,7 +94,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setplayersubgauge"></a>
 ### SetPlayerSubGauge
 
-Header line 30 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetPlayerSubGauge -->
+
+> **Summary.** Sets a selected player status sub-gauge when the player status exists.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -104,7 +117,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setplayerskillflag"></a>
 ### SetPlayerSkillFlag
 
-Header line 33 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetPlayerSkillFlag -->
+
+> **Summary.** Only release broadcasts.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -125,7 +141,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setplayerhp"></a>
 ### SetPlayerHp
 
-Header line 36 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetPlayerHp -->
+
+> **Summary.** Upper clamp applies to status and its delegate.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -144,7 +163,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setplayerexplorerlevel"></a>
 ### SetPlayerExplorerLevel
 
-Header line 39 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetPlayerExplorerLevel -->
+
+> **Summary.** Both paths reset experience.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -164,7 +186,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-sethelpguidefordebug"></a>
 ### SetHelpGuideForDebug
 
-Header line 42 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetHelpGuideForDebug -->
+
+> **Summary.** Stores the option byte without normalization.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -182,7 +207,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setexplorationpreset"></a>
 ### SetExplorationPreset
 
-Header line 45 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetExplorationPreset -->
+
+> **Summary.** All 15 native rows are included.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -202,7 +230,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setdisplaylanguagefordebug"></a>
 ### SetDisplayLanguageForDebug
 
-Header line 48 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetDisplayLanguageForDebug -->
+
+> **Summary.** Sets the game display language and applies one of four supported cultures.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -220,7 +251,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-markpackagedirty"></a>
 ### MarkPackageDirty
 
-Header line 51 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:MarkPackageDirty -->
+
+> **Summary.** Has no local gameplay work; the reviewed native body only releases its value arguments.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -238,7 +272,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedplayerskill"></a>
 ### IsReleasedPlayerSkill
 
-Header line 54 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:IsReleasedPlayerSkill -->
+
+> **Summary.** Select the current or stored skill bitset.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -259,7 +296,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getviewportplayerpawn"></a>
 ### GetViewportPlayerPawn
 
-Header line 57 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetViewportPlayerPawn -->
+
+> **Summary.** Resolve the game viewport world.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -278,7 +318,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getviewportplayercontroller"></a>
 ### GetViewportPlayerController
 
-Header line 60 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetViewportPlayerController -->
+
+> **Summary.** Resolve the game viewport world.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -297,7 +340,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstringmiamenuitem"></a>
 ### GetStringMIAMenuItem
 
-Header line 63 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetStringMIAMenuItem -->
+
+> **Summary.** Formats menu item ID, quantity, work, equipment progress, and menu index for debugging.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -316,7 +362,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstringmiaitem"></a>
 ### GetStringMIAItem
 
-Header line 66 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetStringMIAItem -->
+
+> **Summary.** Formats an item ID, quantity, work value, and equipment progress for debugging.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -335,7 +384,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayersubgauge"></a>
 ### GetPlayerSubGauge
 
-Header line 69 · C++ access: `public` · pure; static; world context
+
+<!-- auto-summary:methods:GetPlayerSubGauge -->
+
+> **Summary.** Delegates to GetSubGaugeValue when player-zero status exists.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure, meta=(WorldContext="WorldContextObject"))
@@ -355,7 +407,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayerhp"></a>
 ### GetPlayerHp
 
-Header line 72 · C++ access: `public` · pure; static; world context
+
+<!-- auto-summary:methods:GetPlayerHp -->
+
+> **Summary.** The status life field is queried on the player-zero pawn.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure, meta=(WorldContext="WorldContextObject"))
@@ -374,7 +429,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayerexplorerlevel"></a>
 ### GetPlayerExplorerLevel
 
-Header line 75 · C++ access: `public` · pure; static; world context
+
+<!-- auto-summary:methods:GetPlayerExplorerLevel -->
+
+> **Summary.** Use player status in the Abyss, otherwise the game instance.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure, meta=(WorldContext="WorldContextObject"))
@@ -394,7 +452,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-drawdebugfan"></a>
 ### DrawDebugFan
 
-Header line 78 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:DrawDebugFan -->
+
+> **Summary.** Draws debug fan in the current view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -420,7 +481,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-debugdrawnavigationpath"></a>
 ### DebugDrawNavigationPath
 
-Header line 81 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:DebugDrawNavigationPath -->
+
+> **Summary.** Performs debug draw navigation path using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -440,7 +504,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-debugareacylinder"></a>
 ### DebugAreaCylinder
 
-Header line 84 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:DebugAreaCylinder -->
+
+> **Summary.** Performs debug area cylinder using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -462,7 +529,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addallitemstobox"></a>
 ### AddAllItemsToBox
 
-Header line 87 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:AddAllItemsToBox -->
+
+> **Summary.** Fills the debug item box from eligible database items.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

@@ -4,6 +4,10 @@
 
 **Struct · USoundPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Playback record containing bank, cue index, handle, priority and timing fields.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FUSoundPlugin.USoundInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Handle
 
-Header line 9 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Handle -->
+
+> **Summary.** Runtime identifier for active playback.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ int32 Handle;
 
 ### Index
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Index -->
+
+> **Summary.** Cue index in the bank.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ int32 Index;
 
 ### bank
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bank -->
+
+> **Summary.** Sound-effect bank identifier.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ int32 bank;
 
 ### pri
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:pri -->
+
+> **Summary.** Playback priority.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ int32 pri;
 
 ### Time
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Time -->
+
+> **Summary.** Time associated with this playback record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ int32 Time;
 
 ### play_time
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:play_time -->
+
+> **Summary.** Playback-time value stored in this record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups facial preset data fields including init weights, play datas into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAFacialPresetData">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Priority
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Priority -->
+
+> **Summary.** Category or mode used for priority.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [EMIAFacialPriority](EMIAFacialPriority.md).
 
 ### PlayMode
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMode -->
+
+> **Summary.** Category or mode used for play mode.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -42,7 +52,10 @@ Connected types: [EMIAFacialPlayMode](EMIAFacialPlayMode.md).
 
 ### InitWeights
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InitWeights -->
+
+> **Summary.** Collection of init weights values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ Connected types: [FMIAFacialMorphTargetWeight](MIAFacialMorphTargetWeight.md).
 
 ### PlayDatas
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayDatas -->
+
+> **Summary.** Collection of play datas values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

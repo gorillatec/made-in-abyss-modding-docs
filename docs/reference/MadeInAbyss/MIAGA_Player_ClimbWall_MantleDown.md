@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player climb wall mantle.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_ClimbWall_MantleDown">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onmovetofinished"></a>
 ### OnMoveToFinished
 
-Header line 12 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnMoveToFinished -->
+
+> **Summary.** Handles the move to finished event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmovetofailed"></a>
 ### OnMoveToFailed
 
-Header line 15 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnMoveToFailed -->
+
+> **Summary.** Handles the move to failed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -66,7 +76,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmontagefinished"></a>
 ### OnMontageFinished
 
-Header line 18 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnMontageFinished -->
+
+> **Summary.** Handles the montage finished event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -84,7 +97,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmontagefailed"></a>
 ### OnMontageFailed
 
-Header line 21 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnMontageFailed -->
+
+> **Summary.** Handles the montage failed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

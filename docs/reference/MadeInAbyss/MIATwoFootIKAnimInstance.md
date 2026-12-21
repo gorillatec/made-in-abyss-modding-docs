@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for two foot ikanim instance.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIATwoFootIKAnimInstance">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### FootEffectorPosL
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FootEffectorPosL -->
+
+> **Summary.** Numeric value for foot effector pos l.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ float FootEffectorPosL;
 
 ### FootEffectorPosR
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FootEffectorPosR -->
+
+> **Summary.** Numeric value for foot effector pos r.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float FootEffectorPosR;
 
 ### FootJointLocL
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FootJointLocL -->
+
+> **Summary.** Vector value for foot joint loc l.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ FVector FootJointLocL;
 
 ### FootJointLocR
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FootJointLocR -->
+
+> **Summary.** Vector value for foot joint loc r.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ FVector FootJointLocR;
 
 ### FootRotationL
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FootRotationL -->
+
+> **Summary.** Rotation value for foot rotation l.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ FRotator FootRotationL;
 
 ### FootRotationR
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FootRotationR -->
+
+> **Summary.** Rotation value for foot rotation r.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ FRotator FootRotationR;
 
 ### HipOffset
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HipOffset -->
+
+> **Summary.** Spatial value for hip offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +114,10 @@ float HipOffset;
 
 ### RefCharacter
 
-Header line 36 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefCharacter -->
+
+> **Summary.** Reference to the ref character object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -100,7 +128,10 @@ Connected types: [AMIACharacterBase](MIACharacterBase.md).
 
 ### Alpha
 
-Header line 39 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:Alpha -->
+
+> **Summary.** Numeric value for alpha.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

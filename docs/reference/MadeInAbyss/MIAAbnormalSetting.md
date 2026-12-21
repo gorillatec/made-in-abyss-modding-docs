@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups abnormal setting fields including effect time, life decrease interval into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAbnormalSetting">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Name
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Name -->
+
+> **Summary.** Text used for name.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FString Name;
 
 ### LifeDecreaseRatio
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LifeDecreaseRatio -->
+
+> **Summary.** Rate or multiplier for life decrease ratio.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float LifeDecreaseRatio;
 
 ### LifeDecreaseInterval
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LifeDecreaseInterval -->
+
+> **Summary.** Numeric value for life decrease interval.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float LifeDecreaseInterval;
 
 ### EffectTime
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectTime -->
+
+> **Summary.** Timing value for effect time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float EffectTime;
 
 ### SpeedReductionRate
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpeedReductionRate -->
+
+> **Summary.** Rate or multiplier for speed reduction rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ float SpeedReductionRate;
 
 ### SatietyDecreaseMag
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SatietyDecreaseMag -->
+
+> **Summary.** Numeric value for satiety decrease mag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

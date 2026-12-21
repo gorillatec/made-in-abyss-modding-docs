@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups ruby infomation fields including base width, message into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.RubyInfomation">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Message
 
-Header line 9 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Message -->
+
+> **Summary.** Text used for message.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ FString Message;
 
 ### Position
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Position -->
+
+> **Summary.** Spatial value for position.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ float Position;
 
 ### BaseWidth
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BaseWidth -->
+
+> **Summary.** Spatial limit or size for base width.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ float BaseWidth;
 
 ### RubyWidth
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RubyWidth -->
+
+> **Summary.** Spatial limit or size for ruby width.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

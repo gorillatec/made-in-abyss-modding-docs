@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player reg rope behavior and data.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_RegRopeBase">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-bp_onstopped"></a>
 ### BP_OnStopped
 
-Header line 45 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnStopped -->
+
+> **Summary.** Performs Blueprint on stopped using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onmoved"></a>
 ### BP_OnMoved
 
-Header line 48 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnMoved -->
+
+> **Summary.** Performs Blueprint on moved using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -71,7 +81,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### IdleMoveBS
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleMoveBS -->
+
+> **Summary.** Reference to the idle move bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +93,10 @@ UBlendSpace1D* IdleMoveBS;
 
 ### MoveSpeed
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoveSpeed -->
+
+> **Summary.** Rate or multiplier for move speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +105,10 @@ float MoveSpeed;
 
 ### MaxRegArmLength
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxRegArmLength -->
+
+> **Summary.** Number or size of max reg arm length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +117,10 @@ float MaxRegArmLength;
 
 ### StartDistanceTop
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartDistanceTop -->
+
+> **Summary.** Numeric value for start distance top.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -107,7 +129,10 @@ float StartDistanceTop;
 
 ### StartDistanceBottom
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartDistanceBottom -->
+
+> **Summary.** Numeric value for start distance bottom.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -116,7 +141,10 @@ float StartDistanceBottom;
 
 ### EndDistanceTop
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EndDistanceTop -->
+
+> **Summary.** Numeric value for end distance top.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -125,7 +153,10 @@ float EndDistanceTop;
 
 ### EndDistanceBottom
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EndDistanceBottom -->
+
+> **Summary.** Numeric value for end distance bottom.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -134,7 +165,10 @@ float EndDistanceBottom;
 
 ### RefReg
 
-Header line 36 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefReg -->
+
+> **Summary.** Reference to the ref reg object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -145,7 +179,10 @@ Connected types: [AMIAAISupporterBase](MIAAISupporterBase.md).
 
 ### RefRegRopeHelper
 
-Header line 39 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefRegRopeHelper -->
+
+> **Summary.** Reference to the ref reg rope helper object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))

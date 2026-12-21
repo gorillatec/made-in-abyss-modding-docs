@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured spline importer data data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASplineImporterData">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### XPos
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:XPos -->
+
+> **Summary.** Numeric value for x pos.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ float XPos;
 
 ### YPos
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:YPos -->
+
+> **Summary.** Numeric value for y pos.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float YPos;
 
 ### ZPos
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ZPos -->
+
+> **Summary.** Numeric value for z pos.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float ZPos;
 
 ### XInTangent
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:XInTangent -->
+
+> **Summary.** Numeric value for x in tangent.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float XInTangent;
 
 ### YInTangent
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:YInTangent -->
+
+> **Summary.** Numeric value for y in tangent.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ float YInTangent;
 
 ### ZInTangent
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ZInTangent -->
+
+> **Summary.** Numeric value for z in tangent.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ float ZInTangent;
 
 ### XOutTangent
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:XOutTangent -->
+
+> **Summary.** Numeric value for x out tangent.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +114,10 @@ float XOutTangent;
 
 ### YOutTangent
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:YOutTangent -->
+
+> **Summary.** Numeric value for y out tangent.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +126,10 @@ float YOutTangent;
 
 ### ZOutTangent
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ZOutTangent -->
+
+> **Summary.** Numeric value for z out tangent.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

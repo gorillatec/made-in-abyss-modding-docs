@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable user interface helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAUIFunctionLibrary">Open this type in the interactive class reference</a>
@@ -56,7 +60,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-showallwidgets"></a>
 ### ShowAllWidgets
 
-Header line 25 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:ShowAllWidgets -->
+
+> **Summary.** Enumerates top-level user widgets.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -75,7 +82,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-sethudoffsetdepth"></a>
 ### SetHUDOffsetDepth
 
-Header line 28 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetHUDOffsetDepth -->
+
+> **Summary.** Dispatches the offset event to the first local MIA player controller.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -94,7 +104,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-notequal_option"></a>
 ### NotEqual_Option
 
-Header line 31 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:NotEqual_Option -->
+
+> **Summary.** Compares option.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -114,7 +127,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iskeystaterepeated"></a>
 ### IsKeyStateRepeated
 
-Header line 34 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsKeyStateRepeated -->
+
+> **Summary.** The packed input array uses EKeyStateAssign as its zero-based index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -134,7 +150,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iskeystateenabled"></a>
 ### IsKeyStateEnabled
 
-Header line 37 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsKeyStateEnabled -->
+
+> **Summary.** The packed input array uses EKeyStateAssign as its zero-based index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -154,7 +173,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isdeciderr"></a>
 ### IsDecideRR
 
-Header line 40 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsDecideRR -->
+
+> **Summary.** Checks whether the right controller face button is the confirm button.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -172,7 +194,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getuihelptext"></a>
 ### GetUIHelpText
 
-Header line 43 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetUIHelpText -->
+
+> **Summary.** Returns user interface help text.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -191,7 +216,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettutorialpicturesoftobject"></a>
 ### GetTutorialPictureSoftObject
 
-Header line 46 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetTutorialPictureSoftObject -->
+
+> **Summary.** Returns tutorial picture soft object.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -210,7 +238,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsystemtext"></a>
 ### GetSystemText
 
-Header line 49 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSystemText -->
+
+> **Summary.** Looks up a system message by key and returns empty text when absent.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -229,7 +260,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsimpletexttable"></a>
 ### GetSimpleTextTable
 
-Header line 52 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSimpleTextTable -->
+
+> **Summary.** Returns simple text table.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -249,7 +283,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplatformtexturekind"></a>
 ### GetPlatformTextureKind
 
-Header line 55 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetPlatformTextureKind -->
+
+> **Summary.** Returns platform texture kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -267,7 +304,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpicturetexturesoftpath"></a>
 ### GetPictureTextureSoftPath
 
-Header line 58 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetPictureTextureSoftPath -->
+
+> **Summary.** Writes the kind, kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -287,7 +327,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpadiconid"></a>
 ### GetPadIconId
 
-Header line 61 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetPadIconId -->
+
+> **Summary.** Maps a gamepad key to its UI icon ID, with 0 for unknown keys.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -306,7 +349,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmouserotatecoefficient"></a>
 ### GetMouseRotateCoefficient
 
-Header line 64 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetMouseRotateCoefficient -->
+
+> **Summary.** Returns mouse rotate coefficient.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -324,7 +370,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getkeystatedowntime"></a>
 ### GetKeyStateDownTime
 
-Header line 67 · C++ access: `public` · pure; static; world context
+
+<!-- auto-summary:methods:GetKeyStateDownTime -->
+
+> **Summary.** Returns elapsed real time since a valid enabled key state began.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure, meta=(WorldContext="WorldContextObject"))
@@ -345,7 +394,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getkeyconfigiconid"></a>
 ### GetKeyConfigIconId
 
-Header line 70 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetKeyConfigIconId -->
+
+> **Summary.** Returns an icon ID for the configured button action and device.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -366,7 +418,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getkeyboardiconid"></a>
 ### GetKeyboardIconId
 
-Header line 73 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetKeyboardIconId -->
+
+> **Summary.** Maps a keyboard or mouse key to its UI icon ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -385,7 +440,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemtexturesoftpath"></a>
 ### GetItemTextureSoftPath
 
-Header line 76 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetItemTextureSoftPath -->
+
+> **Summary.** Aliases 4915 to 3001 and 4910 to 4370 before formatting both names.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -404,7 +462,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-geteventpicturewidgetclass"></a>
 ### GetEventPictureWidgetClass
 
-Header line 79 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetEventPictureWidgetClass -->
+
+> **Summary.** Returns event picture widget class.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -423,7 +484,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-geteventpicturesoftobject"></a>
 ### GetEventPictureSoftObject
 
-Header line 82 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetEventPictureSoftObject -->
+
+> **Summary.** Returns event picture soft object.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -442,7 +506,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcopyrightindex"></a>
 ### GetCopyrightIndex
 
-Header line 85 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetCopyrightIndex -->
+
+> **Summary.** Returns copyright index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -460,7 +527,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbuttontexturekindfromguide"></a>
 ### GetButtonTextureKindFromGuide
 
-Header line 88 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetButtonTextureKindFromGuide -->
+
+> **Summary.** Returns button texture kind from guide.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -479,7 +549,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbuttontexturekind"></a>
 ### GetButtonTextureKind
 
-Header line 91 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetButtonTextureKind -->
+
+> **Summary.** Returns button texture kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -497,7 +570,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-equalequal_option"></a>
 ### EqualEqual_Option
 
-Header line 94 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:EqualEqual_Option -->
+
+> **Summary.** Compares the option fields and both resolution coordinates individually.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -517,7 +593,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-deleterubystring"></a>
 ### DeleteRubyString
 
-Header line 97 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:DeleteRubyString -->
+
+> **Summary.** Removes ruby-reading annotations while preserving their visible base text.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -536,7 +615,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convertqtekeyboardid"></a>
 ### ConvertQTEKeyboardId
 
-Header line 100 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:ConvertQTEKeyboardId -->
+
+> **Summary.** Converts quick-time event keyboard id.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -555,7 +637,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convdefaultkeyboardid"></a>
 ### ConvDefaultKeyboardId
 
-Header line 103 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:ConvDefaultKeyboardId -->
+
+> **Summary.** Handles conv default keyboard id.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -575,7 +660,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcdepthmeter"></a>
 ### CalcDepthMeter
 
-Header line 106 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CalcDepthMeter -->
+
+> **Summary.** Uses the UE4 SSE floor transform and signed division with remainder.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -595,7 +683,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcdepthicon"></a>
 ### CalcDepthIcon
 
-Header line 109 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CalcDepthIcon -->
+
+> **Summary.** Calculates depth icon.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -618,7 +709,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addtoplayerscreen"></a>
 ### AddToPlayerScreen
 
-Header line 112 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:AddToPlayerScreen -->
+
+> **Summary.** Adds to player screen.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

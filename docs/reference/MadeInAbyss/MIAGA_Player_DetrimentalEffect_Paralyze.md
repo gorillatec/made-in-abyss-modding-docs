@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player detrimental effect paralyze.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_DetrimentalEffect_Paralyze">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 24 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** Handles the play montage completed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Montages
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Montages -->
+
+> **Summary.** Lookup table for montages.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -57,7 +67,10 @@ TMap<FGameplayTag, UAnimMontage*> Montages;
 
 ### PlayMontage
 
-Header line 17 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontage -->
+
+> **Summary.** Reference to the play montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))

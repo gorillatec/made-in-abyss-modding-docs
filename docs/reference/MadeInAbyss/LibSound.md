@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable lib sound helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.LibSound">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stopbgm"></a>
 ### StopBgm
 
-Header line 19 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:StopBgm -->
+
+> **Summary.** StopBgm controls bgm.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopactionvoice"></a>
 ### StopActionVoice
 
-Header line 22 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:StopActionVoice -->
+
+> **Summary.** Stops action voice.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -70,7 +80,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playsystemse"></a>
 ### PlaySystemSe
 
-Header line 25 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PlaySystemSe -->
+
+> **Summary.** Starts system se.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playreactionvoice"></a>
 ### PlayReactionVoice
 
-Header line 28 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:PlayReactionVoice -->
+
+> **Summary.** Requests a reaction voice; the game mode handles speaker selection and queue scheduling.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -109,7 +125,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playbgm"></a>
 ### PlayBgm
 
-Header line 31 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PlayBgm -->
+
+> **Summary.** Starts bgm.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -130,7 +149,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playactionvoice"></a>
 ### PlayActionVoice
 
-Header line 34 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:PlayActionVoice -->
+
+> **Summary.** Plays action voice.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -150,7 +172,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playactionse"></a>
 ### PlayActionSe
 
-Header line 37 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PlayActionSe -->
+
+> **Summary.** Forwards the original four parameters to the sound service.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds kaginematsu helper behavior to its owning actor; extends gimmick helper component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAKaginematsuHelperComponent">Open this type in the interactive class reference</a>
@@ -39,7 +43,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onstateendofplayer"></a>
 ### OnStateEndOfPlayer
 
-Header line 65 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnStateEndOfPlayer -->
+
+> **Summary.** The only operations free the two by-value tag containers.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -58,7 +65,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onsetonend"></a>
 ### OnSetOnEnd
 
-Header line 69 · C++ access: `protected` · reflection only; not declared Blueprint callable
+
+<!-- auto-summary:methods:OnSetOnEnd -->
+
+> **Summary.** Clears tick reason bit 0.
 
 ```cpp
 UFUNCTION()
@@ -77,7 +87,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkenteredtop"></a>
 ### CheckEnteredTop
 
-Header line 73 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CheckEnteredTop -->
+
+> **Summary.** Checks vine, Reg and installed-rope alternatives.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -97,7 +110,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkenteredcollisionforcatch"></a>
 ### CheckEnteredCollisionForCatch
 
-Header line 76 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CheckEnteredCollisionForCatch -->
+
+> **Summary.** An airborne catch requires an installed rope or vine and excludes fatal falls.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -117,7 +133,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkenteredbottom"></a>
 ### CheckEnteredBottom
 
-Header line 79 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CheckEnteredBottom -->
+
+> **Summary.** Rejects disabled, airborne and jumping approaches.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -137,7 +156,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_showdummyrope"></a>
 ### BP_ShowDummyRope
 
-Header line 82 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_ShowDummyRope -->
+
+> **Summary.** Handles Blueprint show dummy rope.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -156,7 +178,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_requestmeasuregrounddistance"></a>
 ### BP_RequestMeasureGroundDistance
 
-Header line 85 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_RequestMeasureGroundDistance -->
+
+> **Summary.** Handles Blueprint request measure ground distance.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -175,7 +200,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onreachedtop"></a>
 ### BP_OnReachedTop
 
-Header line 88 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_OnReachedTop -->
+
+> **Summary.** Handles Blueprint on reached top.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -194,7 +222,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onreachedbottom"></a>
 ### BP_OnReachedBottom
 
-Header line 91 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_OnReachedBottom -->
+
+> **Summary.** Handles Blueprint on reached bottom.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -213,7 +244,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onlefttop"></a>
 ### BP_OnLeftTop
 
-Header line 94 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_OnLeftTop -->
+
+> **Summary.** Handles Blueprint on left top.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -232,7 +266,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onleftbottom"></a>
 ### BP_OnLeftBottom
 
-Header line 97 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_OnLeftBottom -->
+
+> **Summary.** Handles Blueprint on left bottom.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -251,7 +288,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_initdummyrope"></a>
 ### BP_InitDummyRope
 
-Header line 100 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_InitDummyRope -->
+
+> **Summary.** Handles Blueprint init dummy rope.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -274,7 +314,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_hidedummyrope"></a>
 ### BP_HideDummyRope
 
-Header line 103 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_HideDummyRope -->
+
+> **Summary.** Handles Blueprint hide dummy rope.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -295,7 +338,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### HelpText_Set
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpText_Set -->
+
+> **Summary.** Text used for help text set.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -304,7 +350,10 @@ FText HelpText_Set;
 
 ### HelpText_ClimbDown
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpText_ClimbDown -->
+
+> **Summary.** Text used for help text climb down.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -313,7 +362,10 @@ FText HelpText_ClimbDown;
 
 ### HelpText_ClimbUp
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpText_ClimbUp -->
+
+> **Summary.** Text used for help text climb up.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -322,7 +374,10 @@ FText HelpText_ClimbUp;
 
 ### HelpText_Remove
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpText_Remove -->
+
+> **Summary.** Text used for help text remove.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -331,7 +386,10 @@ FText HelpText_Remove;
 
 ### HelpText_Catch
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpText_Catch -->
+
+> **Summary.** Text used for help text catch.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -340,7 +398,10 @@ FText HelpText_Catch;
 
 ### bIgnoreBottomApproach
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIgnoreBottomApproach -->
+
+> **Summary.** Boolean flag for ignore bottom approach.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -349,7 +410,10 @@ bool bIgnoreBottomApproach;
 
 ### MeasureGroundDistanceCompletedDelegate
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MeasureGroundDistanceCompletedDelegate -->
+
+> **Summary.** Callback for measure ground distance completed delegate.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -360,7 +424,10 @@ Connected types: [FKaginematsuMeasureDistDelegate](KaginematsuMeasureDistDelegat
 
 ### RefDummyRope
 
-Header line 43 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefDummyRope -->
+
+> **Summary.** Reference to the ref dummy rope object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -371,7 +438,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### RefSetOnDummyRope
 
-Header line 46 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefSetOnDummyRope -->
+
+> **Summary.** Reference to the ref set on dummy rope object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -382,7 +452,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### RefSetOnRopeMesh
 
-Header line 49 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefSetOnRopeMesh -->
+
+> **Summary.** Reference to the ref set on rope mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -391,7 +464,10 @@ USkeletalMeshComponent* RefSetOnRopeMesh;
 
 ### RefHookRopeMesh
 
-Header line 52 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefHookRopeMesh -->
+
+> **Summary.** Reference to the ref hook rope mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -400,7 +476,10 @@ UStaticMeshComponent* RefHookRopeMesh;
 
 ### RefHookPointArrow
 
-Header line 55 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefHookPointArrow -->
+
+> **Summary.** Reference to the ref hook point arrow object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -409,7 +488,10 @@ UArrowComponent* RefHookPointArrow;
 
 ### SocketNames
 
-Header line 58 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:SocketNames -->
+
+> **Summary.** Collection of socket names values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))

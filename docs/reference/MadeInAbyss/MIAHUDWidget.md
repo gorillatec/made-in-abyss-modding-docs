@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages hud interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHUDWidget">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-showplateomitanime"></a>
 ### ShowPlateOmitAnime
 
-Header line 32 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ShowPlateOmitAnime -->
+
+> **Summary.** Shows plate omit anime.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -55,7 +62,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-showplate"></a>
 ### ShowPlate
 
-Header line 35 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ShowPlate -->
+
+> **Summary.** Displays the widget plate and updates its content.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setrisingload"></a>
 ### SetRisingLoad
 
-Header line 38 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetRisingLoad -->
+
+> **Summary.** Sets rising load.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -96,7 +109,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setdisplaylimit"></a>
 ### SetDisplayLimit
 
-Header line 41 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetDisplayLimit -->
+
+> **Summary.** Sets display limit.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -117,7 +133,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isshowplate"></a>
 ### IsShowPlate
 
-Header line 44 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsShowPlate -->
+
+> **Summary.** Checks whether the HUD plate is currently visible.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -135,7 +154,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-forcehideprocess"></a>
 ### ForceHideProcess
 
-Header line 47 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ForceHideProcess -->
+
+> **Summary.** Always returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -155,7 +177,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-animeskipin"></a>
 ### AnimeSkipIn
 
-Header line 50 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:AnimeSkipIn -->
+
+> **Summary.** Handles anime skip in.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -175,7 +200,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-animeout"></a>
 ### AnimeOut
 
-Header line 53 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:AnimeOut -->
+
+> **Summary.** Handles anime out.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -195,7 +223,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-animein"></a>
 ### AnimeIn
 
-Header line 56 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:AnimeIn -->
+
+> **Summary.** Handles anime in.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -218,7 +249,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### InOutRef
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InOutRef -->
+
+> **Summary.** Reference to the in out ref object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -227,7 +261,10 @@ UWidgetAnimation* InOutRef;
 
 ### bIsEndedInOutAnime
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsEndedInOutAnime -->
+
+> **Summary.** Indicates whether the object is marked ended in out anime.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -236,7 +273,10 @@ bool bIsEndedInOutAnime;
 
 ### bIsPlayOut
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsPlayOut -->
+
+> **Summary.** Indicates whether the object is marked play out.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -245,7 +285,10 @@ bool bIsPlayOut;
 
 ### bHidedPlate
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bHidedPlate -->
+
+> **Summary.** Boolean flag for hided plate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -254,7 +297,10 @@ bool bHidedPlate;
 
 ### bDisplayLimit
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDisplayLimit -->
+
+> **Summary.** Boolean flag for display limit.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -263,7 +309,10 @@ bool bDisplayLimit;
 
 ### bRisingLoad
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bRisingLoad -->
+
+> **Summary.** Boolean flag for rising load.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player combo.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_Combo">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onweaponbroken"></a>
 ### OnWeaponBroken
 
-Header line 42 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnWeaponBroken -->
+
+> **Summary.** Handles the weapon broken event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 45 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -68,7 +78,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontageinterrupted"></a>
 ### OnPlayMontageInterrupted
 
-Header line 48 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnPlayMontageInterrupted -->
+
+> **Summary.** Handles the play montage interrupted event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagefailed"></a>
 ### OnPlayMontageFailed
 
-Header line 51 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnPlayMontageFailed -->
+
+> **Summary.** Handles the play montage failed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -104,7 +120,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 54 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** Handles the play montage completed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -122,7 +141,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontageblendout"></a>
 ### OnPlayMontageBlendOut
 
-Header line 57 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnPlayMontageBlendOut -->
+
+> **Summary.** Handles the play montage blend out event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -143,7 +165,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### AttackParam
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackParam -->
+
+> **Summary.** Stored attack param value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -154,7 +179,10 @@ Connected types: [FMIASeekerAttackParam](MIASeekerAttackParam.md).
 
 ### ChargeInfo
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ChargeInfo -->
+
+> **Summary.** Stored charge information value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -165,7 +193,10 @@ Connected types: [FMIAPlayerForwardChargeInfo](MIAPlayerForwardChargeInfo.md).
 
 ### TargetRotation
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetRotation -->
+
+> **Summary.** Spatial value for target rotation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -174,7 +205,10 @@ FRotator TargetRotation;
 
 ### PlayMontage
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontage -->
+
+> **Summary.** Reference to the play montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -183,7 +217,10 @@ UAnimMontage* PlayMontage;
 
 ### bEndForwardCharge
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEndForwardCharge -->
+
+> **Summary.** Boolean flag for end forward charge.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -192,7 +229,10 @@ bool bEndForwardCharge;
 
 ### StartSectionName
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartSectionName -->
+
+> **Summary.** Stored start section name value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -201,7 +241,10 @@ FName StartSectionName;
 
 ### bAcceptingCombo
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bAcceptingCombo -->
+
+> **Summary.** Boolean flag for accepting combo.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -210,7 +253,10 @@ bool bAcceptingCombo;
 
 ### ForwardChargeGoalTolerance
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForwardChargeGoalTolerance -->
+
+> **Summary.** Numeric value for forward charge goal tolerance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

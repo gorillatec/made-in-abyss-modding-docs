@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for parts material source data set.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPartsMaterialSourceDataSet">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-autogenerate_genericcharacter"></a>
 ### AutoGenerate_GenericCharacter
 
-Header line 45 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AutoGenerate_GenericCharacter -->
+
+> **Summary.** Performs auto generate generic character using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### EyeDatas
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EyeDatas -->
+
+> **Summary.** Collection of eye datas values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -59,7 +69,10 @@ Connected types: [FMIAPartsMaterialSourceData](MIAPartsMaterialSourceData.md).
 
 ### MaleFaceDatas
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaleFaceDatas -->
+
+> **Summary.** Collection of male face datas values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -70,7 +83,10 @@ Connected types: [FMIAPartsMaterialSourceData](MIAPartsMaterialSourceData.md).
 
 ### FemaleFaceDatas
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FemaleFaceDatas -->
+
+> **Summary.** Collection of female face datas values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -81,7 +97,10 @@ Connected types: [FMIAPartsMaterialSourceData](MIAPartsMaterialSourceData.md).
 
 ### MaleSkinDatas
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaleSkinDatas -->
+
+> **Summary.** Collection of male skin datas values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -92,7 +111,10 @@ Connected types: [FMIAPartsMaterialSourceData](MIAPartsMaterialSourceData.md).
 
 ### FemaleSkinDatas
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FemaleSkinDatas -->
+
+> **Summary.** Collection of female skin datas values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -103,7 +125,10 @@ Connected types: [FMIAPartsMaterialSourceData](MIAPartsMaterialSourceData.md).
 
 ### MaleSkinForRoomwearDatas
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaleSkinForRoomwearDatas -->
+
+> **Summary.** Collection of male skin for roomwear datas values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -114,7 +139,10 @@ Connected types: [FMIAPartsMaterialSourceData](MIAPartsMaterialSourceData.md).
 
 ### FemaleSkinForRoomwearDatas
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FemaleSkinForRoomwearDatas -->
+
+> **Summary.** Collection of female skin for roomwear datas values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -125,7 +153,10 @@ Connected types: [FMIAPartsMaterialSourceData](MIAPartsMaterialSourceData.md).
 
 ### HairDatas
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HairDatas -->
+
+> **Summary.** Collection of hair datas values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -136,7 +167,10 @@ Connected types: [FMIAPartsMaterialSourceData](MIAPartsMaterialSourceData.md).
 
 ### InnerDatas
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InnerDatas -->
+
+> **Summary.** Collection of inner datas values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -147,7 +181,10 @@ Connected types: [FMIAPartsMaterialSourceData](MIAPartsMaterialSourceData.md).
 
 ### PartsColorDataSet
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PartsColorDataSet -->
+
+> **Summary.** Reference to the parts color data set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

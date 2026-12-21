@@ -4,6 +4,10 @@
 
 **Class · USoundPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Declares HUD handlers for sound-test controls; SDK methods are stubs.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FUSoundPlugin.USoundTestHUD">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-menuup"></a>
 ### MenuUp
 
-Header line 12 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuUp -->
+
+> **Summary.** Forwards this menu action to the sound test controls.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menuright"></a>
 ### MenuRight
 
-Header line 15 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuRight -->
+
+> **Summary.** Forwards this menu action to the sound test controls.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menuon"></a>
 ### MenuOn
 
-Header line 18 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuOn -->
+
+> **Summary.** Forwards this menu action to the sound test controls.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +100,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menuok"></a>
 ### MenuOk
 
-Header line 21 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuOk -->
+
+> **Summary.** Forwards this menu action to the sound test controls.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -105,7 +121,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menuleft"></a>
 ### MenuLeft
 
-Header line 24 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuLeft -->
+
+> **Summary.** Forwards this menu action to the sound test controls.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -123,7 +142,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menudown"></a>
 ### MenuDown
 
-Header line 27 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuDown -->
+
+> **Summary.** Forwards this menu action to the sound test controls.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -141,7 +163,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menucancel"></a>
 ### MenuCancel
 
-Header line 30 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuCancel -->
+
+> **Summary.** Forwards this menu action to the sound test controls.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups bag base fields including add max weight, items into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABagBase">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Items
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Items -->
+
+> **Summary.** Collection of items values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [FMIAItem](MIAItem.md).
 
 ### AddMaxWeight
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AddMaxWeight -->
+
+> **Summary.** Numeric value for add max weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ float AddMaxWeight;
 
 ### WeightIncreaseRate
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeightIncreaseRate -->
+
+> **Summary.** Rate or multiplier for weight increase rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

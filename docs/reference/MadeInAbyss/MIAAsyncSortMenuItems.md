@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for async sort menu items.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAsyncSortMenuItems">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-asyncsortmenuitems"></a>
 ### AsyncSortMenuItems
 
-Header line 22 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:AsyncSortMenuItems -->
+
+> **Summary.** Sorts on activation on the game thread.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -52,7 +59,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Completed
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Completed -->
+
+> **Summary.** Callback for completed.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

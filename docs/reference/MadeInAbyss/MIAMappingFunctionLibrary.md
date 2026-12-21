@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable mapping helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAMappingFunctionLibrary">Open this type in the interactive class reference</a>
@@ -39,7 +43,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-removestamp"></a>
 ### RemoveStamp
 
-Header line 19 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:RemoveStamp -->
+
+> **Summary.** Removes stamp.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -57,7 +64,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removeeventmarkingpoint"></a>
 ### RemoveEventMarkingPoint
 
-Header line 22 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:RemoveEventMarkingPoint -->
+
+> **Summary.** Remove all matching pairs while preserving order.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -76,7 +86,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-markallgimmicksfordebug"></a>
 ### MarkAllGimmicksForDebug
 
-Header line 25 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:MarkAllGimmicksForDebug -->
+
+> **Summary.** Uses the Gimmick actor tag and the current map.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -94,7 +107,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isvisiblemarkingpoint"></a>
 ### IsVisibleMarkingPoint
 
-Header line 28 · C++ access: `public` · pure; static; world context
+
+<!-- auto-summary:methods:IsVisibleMarkingPoint -->
+
+> **Summary.** Marks the supplied point visible in the SDK preview.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure, meta=(WorldContext="WorldContextObject"))
@@ -114,7 +130,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ismarkedpoint2"></a>
 ### IsMarkedPoint2
 
-Header line 31 · C++ access: `public` · pure; static; world context
+
+<!-- auto-summary:methods:IsMarkedPoint2 -->
+
+> **Summary.** Determines marker visibility and writes its icon and location outputs.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure, meta=(WorldContext="WorldContextObject"))
@@ -136,7 +155,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iseventmarkingpoint"></a>
 ### IsEventMarkingPoint
 
-Header line 34 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsEventMarkingPoint -->
+
+> **Summary.** Tests membership by event and subindex.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -156,7 +178,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstampnum"></a>
 ### GetStampNum
 
-Header line 37 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetStampNum -->
+
+> **Summary.** Returns stamp num.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -176,7 +201,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmarkingpointtype"></a>
 ### GetMarkingPointType
 
-Header line 40 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMarkingPointType -->
+
+> **Summary.** Returns marking point type.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -195,7 +223,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmarkingpointsforminimap"></a>
 ### GetMarkingPointsForMiniMap
 
-Header line 43 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetMarkingPointsForMiniMap -->
+
+> **Summary.** Returns marking points for mini map.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -216,7 +247,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmarkingpointsfordetailmap"></a>
 ### GetMarkingPointsForDetailMap
 
-Header line 46 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetMarkingPointsForDetailMap -->
+
+> **Summary.** Returns marking points for detail map.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -236,7 +270,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmarkingpoints"></a>
 ### GetMarkingPoints
 
-Header line 49 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetMarkingPoints -->
+
+> **Summary.** Writes marking points output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -257,7 +294,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addstamp"></a>
 ### AddStamp
 
-Header line 52 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:AddStamp -->
+
+> **Summary.** Adds stamp.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -278,7 +318,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addeventmarkingpoint"></a>
 ### AddEventMarkingPoint
 
-Header line 55 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:AddEventMarkingPoint -->
+
+> **Summary.** Deduplicates by event and subindex across maps.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

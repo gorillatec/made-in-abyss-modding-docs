@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds bloody expression behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABloodyExpressionComponent">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stopblooddecalspawn"></a>
 ### StopBloodDecalSpawn
 
-Header line 33 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopBloodDecalSpawn -->
+
+> **Summary.** Stops blood decal spawn.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -53,7 +60,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-startblooddecalspawn"></a>
 ### StartBloodDecalSpawn
 
-Header line 36 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StartBloodDecalSpawn -->
+
+> **Summary.** Starts blood decal spawn.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmodcharacompleted"></a>
 ### OnModCharaCompleted
 
-Header line 40 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnModCharaCompleted -->
+
+> **Summary.** Rebuilds the four BloodAlpha faders with the native face names and blood slot patterns.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbleedingfromface"></a>
 ### IsBleedingFromFace
 
-Header line 44 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsBleedingFromFace -->
+
+> **Summary.** Reports whether bleeding from face is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bleedonoff"></a>
 ### BleedOnOff
 
-Header line 47 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BleedOnOff -->
+
+> **Summary.** Handles bleed on off.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -130,7 +149,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bleedfromleg"></a>
 ### BleedFromLeg
 
-Header line 50 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BleedFromLeg -->
+
+> **Summary.** Handles bleed from leg.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -149,7 +171,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bleedfromface"></a>
 ### BleedFromFace
 
-Header line 53 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BleedFromFace -->
+
+> **Summary.** Handles bleed from face.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -168,7 +193,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bleedfrombody"></a>
 ### BleedFromBody
 
-Header line 56 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BleedFromBody -->
+
+> **Summary.** Handles bleed from body.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -187,7 +215,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bleedfromarm"></a>
 ### BleedFromArm
 
-Header line 59 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BleedFromArm -->
+
+> **Summary.** Handles bleed from arm.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -209,7 +240,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### BloodDecalSpawnDelayRandomMin
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodDecalSpawnDelayRandomMin -->
+
+> **Summary.** Numeric value for blood decal spawn delay random min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -218,7 +252,10 @@ float BloodDecalSpawnDelayRandomMin;
 
 ### BloodDecalSpawnDelayRandomMax
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodDecalSpawnDelayRandomMax -->
+
+> **Summary.** Numeric value for blood decal spawn delay random max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -227,7 +264,10 @@ float BloodDecalSpawnDelayRandomMax;
 
 ### BloodDecalSize
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodDecalSize -->
+
+> **Summary.** Number or size of blood decal size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -236,7 +276,10 @@ FVector BloodDecalSize;
 
 ### BloodDecalMaterials
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodDecalMaterials -->
+
+> **Summary.** Collection of blood decal materials values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -245,7 +288,10 @@ TArray<UMaterialInstance*> BloodDecalMaterials;
 
 ### MaterialFaders
 
-Header line 27 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaterialFaders -->
+
+> **Summary.** Collection of material faders values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

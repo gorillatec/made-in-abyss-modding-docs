@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured seeker parts mesh holder data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerPartsMeshHolder">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MeshComponent
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MeshComponent -->
+
+> **Summary.** Reference to the mesh component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ USkeletalMeshComponent* MeshComponent;
 
 ### Type
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Type -->
+
+> **Summary.** Category or mode used for type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ Connected types: [EMIASeekerPartsMeshType](EMIASeekerPartsMeshType.md).
 
 ### ConditionBits
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ConditionBits -->
+
+> **Summary.** Numeric value for condition bits.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

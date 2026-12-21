@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured water surface effect data data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAWaterSurfaceEffectData">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SurfaceType
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SurfaceType -->
+
+> **Summary.** Stored surface type value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ TEnumAsByte<EPhysicalSurface> SurfaceType;
 
 ### ShallowFootStepParticle
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShallowFootStepParticle -->
+
+> **Summary.** Reference to the shallow foot step particle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ UParticleSystem* ShallowFootStepParticle;
 
 ### DeepFootStepParticle
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DeepFootStepParticle -->
+
+> **Summary.** Reference to the deep foot step particle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ UParticleSystem* DeepFootStepParticle;
 
 ### JumpParticle
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:JumpParticle -->
+
+> **Summary.** Reference to the jump particle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ UParticleSystem* JumpParticle;
 
 ### IdleParticle
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleParticle -->
+
+> **Summary.** Reference to the idle particle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds reg rope helper behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIARegRopeHelperComponent">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-startregrope"></a>
 ### StartRegRope
 
-Header line 67 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StartRegRope -->
+
+> **Summary.** Starts reg rope behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-endregrope"></a>
 ### EndRegRope
 
-Header line 70 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EndRegRope -->
+
+> **Summary.** Performs end reg rope using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### LoadObject
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LoadObject -->
+
+> **Summary.** Reference to the load object object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -78,7 +91,10 @@ Connected types: [UMIARegRopeSet](MIARegRopeSet.md).
 
 ### ArmMeshOffsetLoc
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmMeshOffsetLoc -->
+
+> **Summary.** Vector value for arm mesh offset loc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -87,7 +103,10 @@ FVector ArmMeshOffsetLoc;
 
 ### ArmMeshOffsetRot
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmMeshOffsetRot -->
+
+> **Summary.** Rotation value for arm mesh offset rot.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -96,7 +115,10 @@ FRotator ArmMeshOffsetRot;
 
 ### WireOffsetLoc
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WireOffsetLoc -->
+
+> **Summary.** Vector value for wire offset loc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -105,7 +127,10 @@ FVector WireOffsetLoc;
 
 ### WireWidth
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WireWidth -->
+
+> **Summary.** Spatial limit or size for wire width.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -114,7 +139,10 @@ float WireWidth;
 
 ### WireNumSides
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WireNumSides -->
+
+> **Summary.** Numeric value for wire num sides.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -123,7 +151,10 @@ int32 WireNumSides;
 
 ### WireSolverIterations
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WireSolverIterations -->
+
+> **Summary.** Numeric value for wire solver iterations.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -132,7 +163,10 @@ int32 WireSolverIterations;
 
 ### ArmSetOffsetLoc
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmSetOffsetLoc -->
+
+> **Summary.** Vector value for arm set offset loc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -141,7 +175,10 @@ FVector ArmSetOffsetLoc;
 
 ### ArmSetOffsetRot
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmSetOffsetRot -->
+
+> **Summary.** Rotation value for arm set offset rot.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -150,7 +187,10 @@ FRotator ArmSetOffsetRot;
 
 ### PerWireMaterialLength
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PerWireMaterialLength -->
+
+> **Summary.** Number or size of per wire material length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -159,7 +199,10 @@ float PerWireMaterialLength;
 
 ### InteractingGimmick
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InteractingGimmick -->
+
+> **Summary.** Reference to the interacting gimmick object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -168,7 +211,10 @@ TWeakObjectPtr<AActor> InteractingGimmick;
 
 ### LoadedRegRopeSet
 
-Header line 52 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:LoadedRegRopeSet -->
+
+> **Summary.** Reference to the loaded reg rope set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -179,7 +225,10 @@ Connected types: [UMIARegRopeSet](MIARegRopeSet.md).
 
 ### SpawnedArmMesh
 
-Header line 55 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedArmMesh -->
+
+> **Summary.** Reference to the spawned arm mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -188,7 +237,10 @@ USkeletalMeshComponent* SpawnedArmMesh;
 
 ### SpawnedWire
 
-Header line 58 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedWire -->
+
+> **Summary.** Reference to the spawned wire object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -199,7 +251,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### BackupBlendSpace
 
-Header line 61 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:BackupBlendSpace -->
+
+> **Summary.** Reference to the backup blend space object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))

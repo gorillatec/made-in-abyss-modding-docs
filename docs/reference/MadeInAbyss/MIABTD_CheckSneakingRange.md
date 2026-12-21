@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines btd check sneaking range gameplay or editor data and behavior; extends bt decorator.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABTD_CheckSneakingRange">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### TargetKey
 
-Header line 12 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetKey -->
+
+> **Summary.** Stored target key value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FBlackboardKeySelector TargetKey;
 
 ### AcceptableDistance
 
-Header line 15 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:AcceptableDistance -->
+
+> **Summary.** Spatial limit or size for acceptable distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float AcceptableDistance;
 
 ### bDistance2D
 
-Header line 18 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDistance2D -->
+
+> **Summary.** Boolean flag for distance2 d.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ bool bDistance2D;
 
 ### bIncludeCapsuleRadius
 
-Header line 21 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIncludeCapsuleRadius -->
+
+> **Summary.** Boolean flag for include capsule radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

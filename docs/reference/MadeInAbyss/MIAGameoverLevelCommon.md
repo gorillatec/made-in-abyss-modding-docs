@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines gameover level common gameplay or editor data and behavior; extends level script actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGameoverLevelCommon">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-unknowndeath"></a>
 ### UnknownDeath
 
-Header line 12 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:UnknownDeath -->
+
+> **Summary.** Performs unknown death using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-physiologydeath"></a>
 ### PhysiologyDeath
 
-Header line 15 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:PhysiologyDeath -->
+
+> **Summary.** Performs physiology death using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -70,7 +80,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-fallingdeath"></a>
 ### FallingDeath
 
-Header line 18 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:FallingDeath -->
+
+> **Summary.** Performs falling death using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -90,7 +103,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cursedeath"></a>
 ### CurseDeath
 
-Header line 21 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:CurseDeath -->
+
+> **Summary.** Performs curse death using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)

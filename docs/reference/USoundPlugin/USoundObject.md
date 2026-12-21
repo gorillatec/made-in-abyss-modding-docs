@@ -4,6 +4,10 @@
 
 **Class · USoundPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Declares handle-based music, sound-effect, voice and vowel APIs; SDK methods are stubs.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FUSoundPlugin.USoundObject">Open this type in the interactive class reference</a>
@@ -99,7 +103,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stopvowel"></a>
 ### StopVowel
 
-Header line 17 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:StopVowel -->
+
+> **Summary.** Stops the selected playback handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -117,7 +124,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopvoice"></a>
 ### StopVoice
 
-Header line 20 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:StopVoice -->
+
+> **Summary.** Stops the selected playback handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -135,7 +145,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopse"></a>
 ### StopSe
 
-Header line 23 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:StopSe -->
+
+> **Summary.** Stops the selected playback handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -154,7 +167,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopmusic"></a>
 ### StopMusic
 
-Header line 26 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:StopMusic -->
+
+> **Summary.** Stops the selected playback handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -173,7 +189,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopall"></a>
 ### StopAll
 
-Header line 29 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:StopAll -->
+
+> **Summary.** Stops all sound output.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -191,7 +210,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-startplayvowel"></a>
 ### StartPlayVowel
 
-Header line 32 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:StartPlayVowel -->
+
+> **Summary.** Starts or resumes the selected paused playback handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -210,7 +232,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-startplayvoice"></a>
 ### StartPlayVoice
 
-Header line 35 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:StartPlayVoice -->
+
+> **Summary.** Starts or resumes the selected paused playback handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -229,7 +254,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setvoicevolume"></a>
 ### SetVoiceVolume
 
-Header line 38 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetVoiceVolume -->
+
+> **Summary.** Sets the volume of the voice handle, optionally over a fade.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -249,7 +277,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setvoicepos3d"></a>
 ### SetVoicePos3D
 
-Header line 41 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetVoicePos3D -->
+
+> **Summary.** Sets the world position of the voice handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -268,7 +299,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setvoicepitch"></a>
 ### SetVoicePitch
 
-Header line 44 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetVoicePitch -->
+
+> **Summary.** Sets the pitch multiplier of the voice handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -287,7 +321,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setvoicepan"></a>
 ### SetVoicePan
 
-Header line 47 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetVoicePan -->
+
+> **Summary.** Sets stereo panning of the voice handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -306,7 +343,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setvoicebasevolume"></a>
 ### SetVoiceBaseVolume
 
-Header line 50 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetVoiceBaseVolume -->
+
+> **Summary.** Sets the base volume applied to voice output.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -324,7 +364,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setusevowel"></a>
 ### SetUseVowel
 
-Header line 53 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetUseVowel -->
+
+> **Summary.** Enables or disables vowel playback.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -342,7 +385,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-settotalvolume"></a>
 ### SetTotalVolume
 
-Header line 56 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetTotalVolume -->
+
+> **Summary.** Sets the combined sound-plugin output volume.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -360,7 +406,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsevolume"></a>
 ### SetSeVolume
 
-Header line 59 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetSeVolume -->
+
+> **Summary.** Sets the volume of the sound-effect handle, optionally over a fade.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -380,7 +429,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsepos3d"></a>
 ### SetSePos3D
 
-Header line 62 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetSePos3D -->
+
+> **Summary.** Sets the world position of the sound-effect handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -399,7 +451,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsepitch"></a>
 ### SetSePitch
 
-Header line 65 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetSePitch -->
+
+> **Summary.** Sets the pitch multiplier of the sound-effect handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -418,7 +473,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsepan"></a>
 ### SetSePan
 
-Header line 68 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetSePan -->
+
+> **Summary.** Sets stereo panning of the sound-effect handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -437,7 +495,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsebasevolume"></a>
 ### SetSeBaseVolume
 
-Header line 71 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetSeBaseVolume -->
+
+> **Summary.** Sets the base volume applied to sound-effect output.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -455,7 +516,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmusicvolume"></a>
 ### SetMusicVolume
 
-Header line 74 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetMusicVolume -->
+
+> **Summary.** Sets the volume of the music handle, optionally over a fade.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -475,7 +539,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmusicpos3d"></a>
 ### SetMusicPos3D
 
-Header line 77 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetMusicPos3D -->
+
+> **Summary.** Sets the world position of the music handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -494,7 +561,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmusicpitch"></a>
 ### SetMusicPitch
 
-Header line 80 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetMusicPitch -->
+
+> **Summary.** Sets the pitch multiplier of the music handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -513,7 +583,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmusicpan"></a>
 ### SetMusicPan
 
-Header line 83 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetMusicPan -->
+
+> **Summary.** Sets stereo panning of the music handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -532,7 +605,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmusicbasevolume"></a>
 ### SetMusicBaseVolume
 
-Header line 86 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetMusicBaseVolume -->
+
+> **Summary.** Sets the base volume applied to music output.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -550,7 +626,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-restartoutput"></a>
 ### RestartOutput
 
-Header line 89 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:RestartOutput -->
+
+> **Summary.** Restarts paused sound output and can stop paused sounds.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -569,7 +648,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-receivetick"></a>
 ### ReceiveTick
 
-Header line 92 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ReceiveTick -->
+
+> **Summary.** Updates sound-plugin playback state each frame; SDK body is empty.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -589,7 +671,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playvowel"></a>
 ### PlayVowel
 
-Header line 95 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PlayVowel -->
+
+> **Summary.** Starts indexed vowel playback; SDK body is empty.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -608,7 +693,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playvoice"></a>
 ### PlayVoice
 
-Header line 98 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PlayVoice -->
+
+> **Summary.** Starts indexed voice playback; SDK body is empty.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -627,7 +715,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playse"></a>
 ### PlaySe
 
-Header line 101 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PlaySe -->
+
+> **Summary.** Starts a sound effect from a bank and cue index; SDK body is empty.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -650,7 +741,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playmusic"></a>
 ### PlayMusic
 
-Header line 104 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PlayMusic -->
+
+> **Summary.** Starts indexed music with volume and fade, returning a handle; SDK body is empty.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -671,7 +765,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playaudiocomponentwavebyname"></a>
 ### PlayAudioComponentWaveByName
 
-Header line 107 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PlayAudioComponentWaveByName -->
+
+> **Summary.** Plays a named wave on the supplied audio component.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -695,7 +792,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-pauseoutput"></a>
 ### PauseOutput
 
-Header line 110 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PauseOutput -->
+
+> **Summary.** Changes pause state for selected sound-output groups.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -713,7 +813,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-loadsebank"></a>
 ### LoadSeBank
 
-Header line 113 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:LoadSeBank -->
+
+> **Summary.** Loads the requested sound-effect bank.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -732,7 +835,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isplaysebank"></a>
 ### IsPlaySeBank
 
-Header line 116 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsPlaySeBank -->
+
+> **Summary.** Checks whether any cue in a sound-effect bank is playing.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -751,7 +857,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isplayse"></a>
 ### IsPlaySe
 
-Header line 119 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsPlaySe -->
+
+> **Summary.** Checks whether the sound-effect handle is playing.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -770,7 +879,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isloadedsebank"></a>
 ### IsLoadedSeBank
 
-Header line 122 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsLoadedSeBank -->
+
+> **Summary.** Checks whether a sound-effect bank is loaded.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -789,7 +901,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvowelvowel"></a>
 ### GetVowelVowel
 
-Header line 125 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetVowelVowel -->
+
+> **Summary.** Returns the vowel index associated with the playback handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -809,7 +924,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvowelinfo"></a>
 ### GetVowelInfo
 
-Header line 128 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetVowelInfo -->
+
+> **Summary.** Copies playback metadata for the vowel handle into the output record.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -829,7 +947,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvoicevowel"></a>
 ### GetVoiceVowel
 
-Header line 131 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetVoiceVowel -->
+
+> **Summary.** Returns the vowel index associated with the playback handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -849,7 +970,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvoicevolume"></a>
 ### GetVoiceVolume
 
-Header line 134 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetVoiceVolume -->
+
+> **Summary.** Returns the volume of the voice handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -868,7 +992,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvoicepos3d"></a>
 ### GetVoicePos3D
 
-Header line 137 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetVoicePos3D -->
+
+> **Summary.** Returns the world position of the voice handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -888,7 +1015,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvoicepitch"></a>
 ### GetVoicePitch
 
-Header line 140 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetVoicePitch -->
+
+> **Summary.** Returns the pitch multiplier of the voice handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -907,7 +1037,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvoicepan"></a>
 ### GetVoicePan
 
-Header line 143 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetVoicePan -->
+
+> **Summary.** Returns stereo panning of the voice handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -926,7 +1059,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvoiceinfo"></a>
 ### GetVoiceInfo
 
-Header line 146 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetVoiceInfo -->
+
+> **Summary.** Copies playback metadata for the voice handle into the output record.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -946,7 +1082,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvoicebasevolume"></a>
 ### GetVoiceBaseVolume
 
-Header line 149 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetVoiceBaseVolume -->
+
+> **Summary.** Returns the base volume applied to voice output.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -964,7 +1103,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettotalvolume"></a>
 ### GetTotalVolume
 
-Header line 152 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetTotalVolume -->
+
+> **Summary.** Returns the combined output volume setting.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -982,7 +1124,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsevolume"></a>
 ### GetSeVolume
 
-Header line 155 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSeVolume -->
+
+> **Summary.** Returns the volume of the sound-effect handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1001,7 +1146,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsepos3d"></a>
 ### GetSePos3D
 
-Header line 158 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSePos3D -->
+
+> **Summary.** Returns the world position of the sound-effect handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1021,7 +1169,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsepitch"></a>
 ### GetSePitch
 
-Header line 161 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSePitch -->
+
+> **Summary.** Returns the pitch multiplier of the sound-effect handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1040,7 +1191,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsepan"></a>
 ### GetSePan
 
-Header line 164 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSePan -->
+
+> **Summary.** Returns stereo panning of the sound-effect handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1059,7 +1213,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getseinfo"></a>
 ### GetSeInfo
 
-Header line 167 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSeInfo -->
+
+> **Summary.** Copies playback metadata for the sound-effect handle into the output record.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1079,7 +1236,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsebasevolume"></a>
 ### GetSeBaseVolume
 
-Header line 170 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSeBaseVolume -->
+
+> **Summary.** Returns the base volume applied to sound-effect output.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1097,7 +1257,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayvowellist"></a>
 ### GetPlayVowelList
 
-Header line 173 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetPlayVowelList -->
+
+> **Summary.** Copies active vowel playback records into an output list.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1116,7 +1279,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayvoicelist"></a>
 ### GetPlayVoiceList
 
-Header line 176 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetPlayVoiceList -->
+
+> **Summary.** Copies active voice playback records into an output list.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1135,7 +1301,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayselist"></a>
 ### GetPlaySeList
 
-Header line 179 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetPlaySeList -->
+
+> **Summary.** Copies active se playback records into an output list.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1154,7 +1323,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplaymusiclist"></a>
 ### GetPlayMusicList
 
-Header line 182 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetPlayMusicList -->
+
+> **Summary.** Copies active music playback records into an output list.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1173,7 +1345,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmusicvolume"></a>
 ### GetMusicVolume
 
-Header line 185 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMusicVolume -->
+
+> **Summary.** Returns the volume of the music handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1192,7 +1367,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmusicpos3d"></a>
 ### GetMusicPos3D
 
-Header line 188 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMusicPos3D -->
+
+> **Summary.** Returns the world position of the music handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1212,7 +1390,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmusicpitch"></a>
 ### GetMusicPitch
 
-Header line 191 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMusicPitch -->
+
+> **Summary.** Returns the pitch multiplier of the music handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1231,7 +1412,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmusicpan"></a>
 ### GetMusicPan
 
-Header line 194 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMusicPan -->
+
+> **Summary.** Returns stereo panning of the music handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1250,7 +1434,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmusicinfo"></a>
 ### GetMusicInfo
 
-Header line 197 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMusicInfo -->
+
+> **Summary.** Copies playback metadata for the music handle into the output record.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1270,7 +1457,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmusicbasevolume"></a>
 ### GetMusicBaseVolume
 
-Header line 200 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMusicBaseVolume -->
+
+> **Summary.** Returns the base volume applied to music output.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1288,7 +1478,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getloadedsebanknum"></a>
 ### GetLoadedSeBankNum
 
-Header line 203 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetLoadedSeBankNum -->
+
+> **Summary.** Returns the count of loaded sound-effect banks.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1306,7 +1499,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getloadedsebanklist"></a>
 ### GetLoadedSeBankList
 
-Header line 206 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetLoadedSeBankList -->
+
+> **Summary.** Copies loaded sound-effect bank IDs into the output list.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1325,7 +1521,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-freesebank"></a>
 ### FreeSeBank
 
-Header line 209 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:FreeSeBank -->
+
+> **Summary.** Releases a loaded sound-effect bank.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1344,7 +1543,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkvowelplay"></a>
 ### CheckVowelPlay
 
-Header line 212 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CheckVowelPlay -->
+
+> **Summary.** Checks whether the vowel handle is active.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1363,7 +1565,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkvowelempty"></a>
 ### CheckVowelEmpty
 
-Header line 215 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CheckVowelEmpty -->
+
+> **Summary.** Checks whether the vowel output channel is empty.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1382,7 +1587,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkvoiceplay"></a>
 ### CheckVoicePlay
 
-Header line 218 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CheckVoicePlay -->
+
+> **Summary.** Checks whether the voice handle is active.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1401,7 +1609,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkvoiceempty"></a>
 ### CheckVoiceEmpty
 
-Header line 221 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CheckVoiceEmpty -->
+
+> **Summary.** Checks whether the voice output channel is empty.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1420,7 +1631,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkresumevowel"></a>
 ### CheckResumeVowel
 
-Header line 224 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CheckResumeVowel -->
+
+> **Summary.** Checks whether a paused vowel handle can resume.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1439,7 +1653,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkresumevoice"></a>
 ### CheckResumeVoice
 
-Header line 227 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CheckResumeVoice -->
+
+> **Summary.** Checks whether a paused voice handle can resume.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1458,7 +1675,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkmusicplay"></a>
 ### CheckMusicPlay
 
-Header line 230 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CheckMusicPlay -->
+
+> **Summary.** Checks whether the given music handle is active.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1477,7 +1697,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canplayvowel"></a>
 ### CanPlayVowel
 
-Header line 233 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CanPlayVowel -->
+
+> **Summary.** Checks whether the requested vowel cue can play.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

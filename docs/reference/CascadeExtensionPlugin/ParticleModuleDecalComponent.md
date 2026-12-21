@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Creates particle decals with configured material, rotation, scale and sort order.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleModuleDecalComponent">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### DecalMaterials
 
-Header line 14 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:DecalMaterials -->
+
+> **Summary.** Materials available to spawned decals.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ TArray<UMaterialInterface*> DecalMaterials;
 
 ### DecalScale
 
-Header line 17 · C++ `private` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:DecalScale -->
+
+> **Summary.** Distribution of decal scales.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ FRawDistributionVector DecalScale;
 
 ### ScaleWithParticleSize
 
-Header line 20 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ScaleWithParticleSize -->
+
+> **Summary.** Scales the decal from particle size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ bool ScaleWithParticleSize;
 
 ### DecalRotation
 
-Header line 23 · C++ `private` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:DecalRotation -->
+
+> **Summary.** Distribution of decal rotations.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ FRawDistributionVector DecalRotation;
 
 ### RotateToParticleVelocity
 
-Header line 26 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RotateToParticleVelocity -->
+
+> **Summary.** Aligns decal rotation to particle travel.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ bool RotateToParticleVelocity;
 
 ### SortOrder
 
-Header line 29 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortOrder -->
+
+> **Summary.** Draw order assigned to spawned decals.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ int32 SortOrder;
 
 ### OptimizeDecalComponentUsage
 
-Header line 32 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:OptimizeDecalComponentUsage -->
+
+> **Summary.** Enables decal-component reuse optimization.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +114,10 @@ bool OptimizeDecalComponentUsage;
 
 ### MaterialColorParameter
 
-Header line 35 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaterialColorParameter -->
+
+> **Summary.** Material parameter name receiving particle color.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

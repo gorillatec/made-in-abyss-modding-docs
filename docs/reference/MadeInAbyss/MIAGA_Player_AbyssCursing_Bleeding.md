@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player abyss cursing bleeding.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_AbyssCursing_Bleeding">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 41 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### BloodDecalSpawnDelayRandomMin
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodDecalSpawnDelayRandomMin -->
+
+> **Summary.** Numeric value for blood decal spawn delay random min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -57,7 +67,10 @@ float BloodDecalSpawnDelayRandomMin;
 
 ### BloodDecalSpawnDelayRandomMax
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodDecalSpawnDelayRandomMax -->
+
+> **Summary.** Numeric value for blood decal spawn delay random max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -66,7 +79,10 @@ float BloodDecalSpawnDelayRandomMax;
 
 ### BloodDecalSize
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodDecalSize -->
+
+> **Summary.** Number or size of blood decal size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -75,7 +91,10 @@ FVector BloodDecalSize;
 
 ### StartScale
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartScale -->
+
+> **Summary.** Rate or multiplier for start scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -84,7 +103,10 @@ float StartScale;
 
 ### SpreadTime
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpreadTime -->
+
+> **Summary.** Timing value for spread time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -93,7 +115,10 @@ float SpreadTime;
 
 ### EasingFunc
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EasingFunc -->
+
+> **Summary.** Stored easing func value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -104,7 +129,10 @@ Connected types: [Type](../CascadeExtensionPlugin/ESpaceAxis.md).
 
 ### Level5BloodDecalMaterials
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Level5BloodDecalMaterials -->
+
+> **Summary.** Collection of level5 blood decal materials values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -113,7 +141,10 @@ TArray<UMaterialInstance*> Level5BloodDecalMaterials;
 
 ### Level4BloodDecalMaterials
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Level4BloodDecalMaterials -->
+
+> **Summary.** Collection of level4 blood decal materials values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

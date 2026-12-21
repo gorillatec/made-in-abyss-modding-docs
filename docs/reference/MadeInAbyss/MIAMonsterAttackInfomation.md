@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups monster attack infomation fields including abnormal state, attack power into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAMonsterAttackInfomation">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### AttackPower
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackPower -->
+
+> **Summary.** Numeric value for attack power.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ float AttackPower;
 
 ### FractureSite
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FractureSite -->
+
+> **Summary.** Category or mode used for fracture site.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ Connected types: [EMonsFractureSite](EMonsFractureSite.md).
 
 ### FractureProbability
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FractureProbability -->
+
+> **Summary.** Numeric value for fracture probability.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -49,7 +62,10 @@ float FractureProbability;
 
 ### AbnormalState
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AbnormalState -->
+
+> **Summary.** Category or mode used for abnormal state.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -60,7 +76,10 @@ Connected types: [EMonsAbnormalState](EMonsAbnormalState.md).
 
 ### OccurAbnormal
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OccurAbnormal -->
+
+> **Summary.** Numeric value for occur abnormal.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

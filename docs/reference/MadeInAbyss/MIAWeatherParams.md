@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups weather params fields including b room, humidity into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAWeatherParams">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### WeatherDuration
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeatherDuration -->
+
+> **Summary.** Timing value for weather duration.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ float WeatherDuration;
 
 ### TransitionDuration
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TransitionDuration -->
+
+> **Summary.** Timing value for transition duration.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ float TransitionDuration;
 
 ### Temperature
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Temperature -->
+
+> **Summary.** Numeric value for temperature.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ float Temperature;
 
 ### Humidity
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Humidity -->
+
+> **Summary.** Numeric value for humidity.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ float Humidity;
 
 ### WindPower
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WindPower -->
+
+> **Summary.** Numeric value for wind power.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ float WindPower;
 
 ### WindDirection
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WindDirection -->
+
+> **Summary.** Spatial value for wind direction.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ FRotator WindDirection;
 
 ### WeatherType
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeatherType -->
+
+> **Summary.** Category or mode used for weather type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -85,7 +110,10 @@ Connected types: [EWeatherType](EWeatherType.md).
 
 ### Priority
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Priority -->
+
+> **Summary.** Numeric value for priority.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -94,7 +122,10 @@ int32 Priority;
 
 ### bRoom
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bRoom -->
+
+> **Summary.** Boolean flag for room.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

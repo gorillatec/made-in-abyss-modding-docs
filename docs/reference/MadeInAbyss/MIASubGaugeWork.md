@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups sub gauge work fields including gauge rate, gauge value into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASubGaugeWork">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### GaugeRate
 
-Header line 9 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GaugeRate -->
+
+> **Summary.** Rate or multiplier for gauge rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ float GaugeRate;
 
 ### GaugeValue
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GaugeValue -->
+
+> **Summary.** Numeric value for gauge value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

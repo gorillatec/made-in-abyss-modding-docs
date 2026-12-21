@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player gun aim behavior and data; extends ga player aim base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_GunAimBase">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 31 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Dispatches eight ballistic substeps, aim adjustment, prediction and spread.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 34 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** Removes the attacked tag once.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -65,7 +75,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getaimspeed"></a>
 ### GetAimSpeed
 
-Header line 38 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAimSpeed -->
+
+> **Summary.** Returns aim speed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -86,7 +99,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### FireMontage
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FireMontage -->
+
+> **Summary.** Reference to the fire montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -95,7 +111,10 @@ UAnimMontage* FireMontage;
 
 ### AimStartTag
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimStartTag -->
+
+> **Summary.** Gameplay tag for aim start tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -104,7 +123,10 @@ FGameplayTag AimStartTag;
 
 ### AimEndTag
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimEndTag -->
+
+> **Summary.** Gameplay tag for aim end tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -113,7 +135,10 @@ FGameplayTag AimEndTag;
 
 ### ReloadTag
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReloadTag -->
+
+> **Summary.** Gameplay tag for reload tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -122,7 +147,10 @@ FGameplayTag ReloadTag;
 
 ### PlayMontage
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontage -->
+
+> **Summary.** Reference to the play montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups item ring menu information fields including arrows, baits into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAItemRingMenuInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### FirstIndex
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FirstIndex -->
+
+> **Summary.** Position of first in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ int32 FirstIndex;
 
 ### WeaponIndex
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeaponIndex -->
+
+> **Summary.** Position of weapon in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ int32 WeaponIndex;
 
 ### OthersIndex
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OthersIndex -->
+
+> **Summary.** Position of others in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ int32 OthersIndex;
 
 ### RingItems
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RingItems -->
+
+> **Summary.** Collection of ring items values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -58,7 +74,10 @@ Connected types: [FMIARingItemInfo](MIARingItemInfo.md).
 
 ### Bullets
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Bullets -->
+
+> **Summary.** Collection of bullets values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -69,7 +88,10 @@ Connected types: [FMIAItem](MIAItem.md).
 
 ### Arrows
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Arrows -->
+
+> **Summary.** Collection of arrows values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ Connected types: [FMIAItem](MIAItem.md).
 
 ### Baits
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Baits -->
+
+> **Summary.** Collection of baits values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

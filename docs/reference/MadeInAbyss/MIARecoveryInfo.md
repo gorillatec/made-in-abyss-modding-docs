@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups recovery information fields including detoxification, life into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIARecoveryInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Life
 
-Header line 9 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Life -->
+
+> **Summary.** Numeric value for life.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ float Life;
 
 ### Satiety
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Satiety -->
+
+> **Summary.** Numeric value for satiety.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ float Satiety;
 
 ### Stamina
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Stamina -->
+
+> **Summary.** Numeric value for stamina.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ float Stamina;
 
 ### Detoxification
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Detoxification -->
+
+> **Summary.** Numeric value for detoxification.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

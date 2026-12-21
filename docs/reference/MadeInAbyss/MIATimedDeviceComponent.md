@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds timed device behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIATimedDeviceComponent">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-start"></a>
 ### Start
 
-Header line 52 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Start -->
+
+> **Summary.** Starts start.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -55,7 +62,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-reset"></a>
 ### Reset
 
-Header line 55 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Reset -->
+
+> **Summary.** Resets time, transfer and tick state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -73,7 +83,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isexpired"></a>
 ### IsExpired
 
-Header line 58 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsExpired -->
+
+> **Summary.** Checks whether it is expired.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -91,7 +104,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isactivated"></a>
 ### IsActivated
 
-Header line 61 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsActivated -->
+
+> **Summary.** Checks whether it is activated.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -109,7 +125,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-forceexpired"></a>
 ### ForceExpired
 
-Header line 64 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ForceExpired -->
+
+> **Summary.** Handles force expired.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -127,7 +146,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canuse"></a>
 ### CanUse
 
-Header line 67 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanUse -->
+
+> **Summary.** Checks whether use is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -148,7 +170,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### DurationTime
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DurationTime -->
+
+> **Summary.** Timing value for duration time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -157,7 +182,10 @@ float DurationTime;
 
 ### RemainTime
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RemainTime -->
+
+> **Summary.** Timing value for remain time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -166,7 +194,10 @@ float RemainTime;
 
 ### OnStartedDelegate
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnStartedDelegate -->
+
+> **Summary.** Callback invoked when started delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -177,7 +208,10 @@ Connected types: [FMIATimedDeviceOnStartedDelegate](MIATimedDeviceOnStartedDeleg
 
 ### OnExpiredDelegate
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnExpiredDelegate -->
+
+> **Summary.** Callback invoked when expired delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -188,7 +222,10 @@ Connected types: [FMIATimedDeviceVoidDelegate](MIATimedDeviceVoidDelegateDelegat
 
 ### ActivatedParticleTemplate
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ActivatedParticleTemplate -->
+
+> **Summary.** Reference to the activated particle template object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -197,7 +234,10 @@ UParticleSystem* ActivatedParticleTemplate;
 
 ### SEActorClass
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SEActorClass -->
+
+> **Summary.** Stored se actor class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -208,7 +248,10 @@ Connected types: [AMIASmokeCandleTorchSEActor](MIASmokeCandleTorchSEActor.md).
 
 ### PlaySEId
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlaySEId -->
+
+> **Summary.** Identifier for play se.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -217,7 +260,10 @@ int32 PlaySEId;
 
 ### bTransferred
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bTransferred -->
+
+> **Summary.** Boolean flag for transferred.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -226,7 +272,10 @@ bool bTransferred;
 
 ### ActivatedParticleComp
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ActivatedParticleComp -->
+
+> **Summary.** Reference to the activated particle comp object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -235,7 +284,10 @@ UParticleSystemComponent* ActivatedParticleComp;
 
 ### SpawnedSEActor
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedSEActor -->
+
+> **Summary.** Reference to the spawned se actor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

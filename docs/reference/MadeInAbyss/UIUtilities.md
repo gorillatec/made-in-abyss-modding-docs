@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines user interface utilities gameplay or editor data and behavior; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.UIUtilities">Open this type in the interactive class reference</a>
@@ -43,7 +47,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-selectdpadassignwithmask"></a>
 ### SelectDPadAssignWithMask
 
-Header line 24 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SelectDPadAssignWithMask -->
+
+> **Summary.** Selects a D-pad binding that matches the specified input mask.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -63,7 +70,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-selectdpadassignwithlstickflag"></a>
 ### SelectDPadAssignWithLStickFlag
 
-Header line 27 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SelectDPadAssignWithLStickFlag -->
+
+> **Summary.** Selects d pad assign with l stick flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -84,7 +94,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-selectdpadassign"></a>
 ### SelectDPadAssign
 
-Header line 30 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SelectDPadAssign -->
+
+> **Summary.** Selects d pad assign.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -103,7 +116,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-selectdanalogassignwithmask"></a>
 ### SelectDAnalogAssignWithMask
 
-Header line 33 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SelectDAnalogAssignWithMask -->
+
+> **Summary.** Selects d analog assign with mask.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -123,7 +139,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-selectdanalogassign"></a>
 ### SelectDAnalogAssign
 
-Header line 36 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SelectDAnalogAssign -->
+
+> **Summary.** Chooses a D-pad analog assignment using all sixteen allowed mask bits.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -142,7 +161,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-selectbuttonassignwithmask"></a>
 ### SelectButtonAssignWithMask
 
-Header line 39 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SelectButtonAssignWithMask -->
+
+> **Summary.** Selects a key binding that matches the specified input mask.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -162,7 +184,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-selectbuttonassign"></a>
 ### SelectButtonAssign
 
-Header line 42 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SelectButtonAssign -->
+
+> **Summary.** Chooses a button assignment using all sixteen allowed mask bits.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -181,7 +206,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-pressedbuttonassign"></a>
 ### PressedButtonAssign
 
-Header line 45 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PressedButtonAssign -->
+
+> **Summary.** The selected button maps to the input index by adding three before rejecting repeats.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -202,7 +230,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-measurestring"></a>
 ### MeasureString
 
-Header line 48 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:MeasureString -->
+
+> **Summary.** The renderer measures the entire FString at scale 1.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -222,7 +253,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ispressedkey"></a>
 ### IsPressedKey
 
-Header line 51 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsPressedKey -->
+
+> **Summary.** Requires a key match and rejects repeated input.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -242,7 +276,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfocuscausedbywindowactivate"></a>
 ### IsFocusCausedByWindowActivate
 
-Header line 54 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsFocusCausedByWindowActivate -->
+
+> **Summary.** Compares FFocusEvent cause against the corresponding UE4 enum value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -261,7 +298,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfocuscausedbyotherwidgetlostfocus"></a>
 ### IsFocusCausedByOtherWidgetLostFocus
 
-Header line 57 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsFocusCausedByOtherWidgetLostFocus -->
+
+> **Summary.** Compares FFocusEvent cause against the corresponding UE4 enum value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -280,7 +320,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfocuscausedbynavigation"></a>
 ### IsFocusCausedByNavigation
 
-Header line 60 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsFocusCausedByNavigation -->
+
+> **Summary.** Compares FFocusEvent cause against the corresponding UE4 enum value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -299,7 +342,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfocuscausedbymouse"></a>
 ### IsFocusCausedByMouse
 
-Header line 63 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsFocusCausedByMouse -->
+
+> **Summary.** Checks whether mouse input caused the focus change.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -318,7 +364,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfocuscausedbydirect"></a>
 ### IsFocusCausedByDirect
 
-Header line 66 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsFocusCausedByDirect -->
+
+> **Summary.** Compares FFocusEvent cause against the corresponding UE4 enum value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -337,7 +386,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfocuscausedbyclear"></a>
 ### IsFocusCausedByClear
 
-Header line 69 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsFocusCausedByClear -->
+
+> **Summary.** Compares FFocusEvent cause against the corresponding UE4 enum value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -356,7 +408,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsorteddisplayedlistviewwidgets"></a>
 ### GetSortedDisplayedListViewWidgets
 
-Header line 72 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSortedDisplayedListViewWidgets -->
+
+> **Summary.** Returns displayed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

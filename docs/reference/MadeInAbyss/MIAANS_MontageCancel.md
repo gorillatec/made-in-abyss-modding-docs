@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines ans montage cancel gameplay or editor data and behavior; extends anim notify state.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAANS_MontageCancel">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### BlendOutTime
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BlendOutTime -->
+
+> **Summary.** Timing value for blend out time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ float BlendOutTime;
 
 ### bCancelByInAir
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCancelByInAir -->
+
+> **Summary.** Indicates whether cel by in air is allowed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ bool bCancelByInAir;
 
 ### bCancelByMoving
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCancelByMoving -->
+
+> **Summary.** Indicates whether cel by moving is allowed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ bool bCancelByMoving;
 
 ### bCancelByJump
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCancelByJump -->
+
+> **Summary.** Indicates whether cel by jump is allowed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ bool bCancelByJump;
 
 ### bCancelByAttack
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCancelByAttack -->
+
+> **Summary.** Indicates whether cel by attack is allowed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ bool bCancelByAttack;
 
 ### bCancelByLever
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCancelByLever -->
+
+> **Summary.** Indicates whether cel by lever is allowed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ bool bCancelByLever;
 
 ### bCancelByCombo
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCancelByCombo -->
+
+> **Summary.** Indicates whether cel by combo is allowed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines angel script level gameplay or editor data and behavior; extends level script actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAngelScriptLevel">Open this type in the interactive class reference</a>
@@ -59,7 +63,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-unsetreturnpoint"></a>
 ### UnsetReturnPoint
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UnsetReturnPoint -->
+
+> **Summary.** Handles unset return point.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -77,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-unloadsublevel"></a>
 ### UnloadSubLevel
 
-Header line 49 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UnloadSubLevel -->
+
+> **Summary.** Unloads a named streamed level using its saved latent-action identifier.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -95,7 +105,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-talkevent"></a>
 ### TalkEvent
 
-Header line 52 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:TalkEvent -->
+
+> **Summary.** Performs talk event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -116,7 +129,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-shopreactionevent"></a>
 ### ShopReactionEvent
 
-Header line 55 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ShopReactionEvent -->
+
+> **Summary.** Performs shop reaction event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -137,7 +153,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setreturnpoint"></a>
 ### SetReturnPoint
 
-Header line 58 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetReturnPoint -->
+
+> **Summary.** Sets return point.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -157,7 +176,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setpause"></a>
 ### SetPause
 
-Header line 61 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetPause -->
+
+> **Summary.** Sets or updates pause.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -177,7 +199,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setcursevolume"></a>
 ### SetCurseVolume
 
-Header line 64 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetCurseVolume -->
+
+> **Summary.** Sets curse volume.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -195,7 +220,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-overlapevent"></a>
 ### OverlapEvent
 
-Header line 67 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OverlapEvent -->
+
+> **Summary.** Performs overlap event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -216,7 +244,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-orthevent"></a>
 ### OrthEvent
 
-Header line 70 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OrthEvent -->
+
+> **Summary.** Performs orth event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -237,7 +268,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpostinitializecomponents"></a>
 ### OnPostInitializeComponents
 
-Header line 73 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnPostInitializeComponents -->
+
+> **Summary.** Handles the post initialize components event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -257,7 +291,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-miningevent"></a>
 ### MiningEvent
 
-Header line 76 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:MiningEvent -->
+
+> **Summary.** Performs mining event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -279,7 +316,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-loadsublevelcompleted"></a>
 ### LoadSubLevelCompleted
 
-Header line 80 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:LoadSubLevelCompleted -->
+
+> **Summary.** Unconditional decrement of the shared pending counter.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -297,7 +337,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-leaveterritoryevent"></a>
 ### LeaveTerritoryEvent
 
-Header line 84 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:LeaveTerritoryEvent -->
+
+> **Summary.** Performs leave territory event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -317,7 +360,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-issublevelloaded"></a>
 ### IsSubLevelLoaded
 
-Header line 87 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:IsSubLevelLoaded -->
+
+> **Summary.** Strict zero test on the unreflected pending counter.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -335,7 +381,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isshowedtutorial"></a>
 ### IsShowedTutorial
 
-Header line 90 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:IsShowedTutorial -->
+
+> **Summary.** Reports whether showed tutorial is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -357,7 +406,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ismappointactive"></a>
 ### IsMapPointActive
 
-Header line 93 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:IsMapPointActive -->
+
+> **Summary.** Reports whether map point active is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -379,7 +431,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hidealltalkactor"></a>
 ### HideAllTalkActor
 
-Header line 96 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:HideAllTalkActor -->
+
+> **Summary.** Hides all talk actor from view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -399,7 +454,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrandommaplotno"></a>
 ### GetRandomMapLotNo
 
-Header line 99 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:GetRandomMapLotNo -->
+
+> **Summary.** Returns random map lot no data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -420,7 +478,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlightcolor"></a>
 ### GetLightColor
 
-Header line 102 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetLightColor -->
+
+> **Summary.** Returns light color.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -438,7 +499,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-fallingdeathevent"></a>
 ### FallingDeathEvent
 
-Header line 105 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:FallingDeathEvent -->
+
+> **Summary.** Performs falling death event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -458,7 +522,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-extraevent"></a>
 ### ExtraEvent
 
-Header line 108 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ExtraEvent -->
+
+> **Summary.** Performs extra event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -480,7 +547,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enterterritoryevent"></a>
 ### EnterTerritoryEvent
 
-Header line 111 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EnterTerritoryEvent -->
+
+> **Summary.** Performs enter territory event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -500,7 +570,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enemydeathevent"></a>
 ### EnemyDeathEvent
 
-Header line 114 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EnemyDeathEvent -->
+
+> **Summary.** Performs enemy death event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -521,7 +594,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-drawtutorial"></a>
 ### DrawTutorial
 
-Header line 117 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:DrawTutorial -->
+
+> **Summary.** Draws tutorial in the current view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -542,7 +618,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-debugcameraadjustment"></a>
 ### DebugCameraAdjustment
 
-Header line 120 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:DebugCameraAdjustment -->
+
+> **Summary.** Performs debug camera adjustment using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -568,7 +647,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-deathevent"></a>
 ### DeathEvent
 
-Header line 123 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:DeathEvent -->
+
+> **Summary.** Performs death event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -588,7 +670,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changemap"></a>
 ### ChangeMap
 
-Header line 126 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ChangeMap -->
+
+> **Summary.** Changes map from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -609,7 +694,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changefloor"></a>
 ### ChangeFloor
 
-Header line 129 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ChangeFloor -->
+
+> **Summary.** Changes floor from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -629,7 +717,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canusebulletinship"></a>
 ### CanUseBulletinShip
 
-Header line 132 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CanUseBulletinShip -->
+
+> **Summary.** Requires the save gates and both tag exclusions.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -647,7 +738,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canfasttravel"></a>
 ### CanFastTravel
 
-Header line 135 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CanFastTravel -->
+
+> **Summary.** Checks whether fast travel is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -665,7 +759,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-asyncloadsublevel"></a>
 ### AsyncLoadSubLevel
 
-Header line 138 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AsyncLoadSubLevel -->
+
+> **Summary.** Starts a unique asynchronous sublevel load and tracks it by latent request ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -683,7 +780,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-asremoteevent"></a>
 ### ASRemoteEvent
 
-Header line 141 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ASRemoteEvent -->
+
+> **Summary.** Handles as remote event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -701,7 +801,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-applysequencebacklogs"></a>
 ### ApplySequenceBacklogs
 
-Header line 144 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ApplySequenceBacklogs -->
+
+> **Summary.** Applies sequence backlogs to the target object.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -724,7 +827,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bIsPlayEvent
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsPlayEvent -->
+
+> **Summary.** Indicates whether the object is marked play event.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -733,7 +839,10 @@ bool bIsPlayEvent;
 
 ### bStopRandomSpawn
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bStopRandomSpawn -->
+
+> **Summary.** Boolean flag for stop random spawn.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -742,7 +851,10 @@ bool bStopRandomSpawn;
 
 ### bCanSaved
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCanSaved -->
+
+> **Summary.** Indicates whether saved is allowed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -751,7 +863,10 @@ bool bCanSaved;
 
 ### bNotSaveInEvent
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bNotSaveInEvent -->
+
+> **Summary.** Boolean flag for not save in event.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -760,7 +875,10 @@ bool bNotSaveInEvent;
 
 ### bNotFastTravel
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bNotFastTravel -->
+
+> **Summary.** Boolean flag for not fast travel.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -769,7 +887,10 @@ bool bNotFastTravel;
 
 ### bUseReturnPoint
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseReturnPoint -->
+
+> **Summary.** Controls whether return point is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -778,7 +899,10 @@ bool bUseReturnPoint;
 
 ### ReturnPointList
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReturnPointList -->
+
+> **Summary.** Lookup table for return point list.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -789,7 +913,10 @@ Connected types: [FMIAReturnPointInfo](MIAReturnPointInfo.md).
 
 ### SubLevelMap
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SubLevelMap -->
+
+> **Summary.** Lookup table for sub level map.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -798,7 +925,10 @@ TMap<FName, int32> SubLevelMap;
 
 ### CurseVolume
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurseVolume -->
+
+> **Summary.** Numeric value for curse volume.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

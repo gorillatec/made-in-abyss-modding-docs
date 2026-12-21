@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared holding item smoke candle torch behavior and data.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItem_SmokeCandleTorchBase">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onpreselectringpoint"></a>
 ### OnPreSelectRingPoint
 
-Header line 30 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnPreSelectRingPoint -->
+
+> **Summary.** Handles the pre select ring point event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpired"></a>
 ### OnExpired
 
-Header line 33 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnExpired -->
+
+> **Summary.** Handles the expired event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -66,7 +76,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_starteffectparticle"></a>
 ### BP_StartEffectParticle
 
-Header line 36 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_StartEffectParticle -->
+
+> **Summary.** Performs Blueprint start effect particle using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -89,7 +102,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### EffectParticle
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectParticle -->
+
+> **Summary.** Reference to the effect particle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -98,7 +114,10 @@ UParticleSystemComponent* EffectParticle;
 
 ### EffectParticlePoint
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectParticlePoint -->
+
+> **Summary.** Reference to the effect particle point object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -107,7 +126,10 @@ UArrowComponent* EffectParticlePoint;
 
 ### EffectCollision
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectCollision -->
+
+> **Summary.** Reference to the effect collision object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -116,7 +138,10 @@ USphereComponent* EffectCollision;
 
 ### EffectParticleEmitterName
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectParticleEmitterName -->
+
+> **Summary.** Stored effect particle emitter name value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

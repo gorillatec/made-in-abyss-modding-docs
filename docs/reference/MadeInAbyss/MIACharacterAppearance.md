@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups character appearance fields including face, gender into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACharacterAppearance">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Gender
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Gender -->
+
+> **Summary.** Category or mode used for gender.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [EGender](EGender.md).
 
 ### Hair
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Hair -->
+
+> **Summary.** Numeric value for hair.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ int32 Hair;
 
 ### Face
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Face -->
+
+> **Summary.** Numeric value for face.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -49,7 +62,10 @@ int32 Face;
 
 ### HairColor
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HairColor -->
+
+> **Summary.** Numeric value for hair color.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -58,7 +74,10 @@ int32 HairColor;
 
 ### SkinColor
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SkinColor -->
+
+> **Summary.** Numeric value for skin color.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -67,7 +86,10 @@ int32 SkinColor;
 
 ### RightEyeColor
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RightEyeColor -->
+
+> **Summary.** Numeric value for right eye color.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -76,7 +98,10 @@ int32 RightEyeColor;
 
 ### LeftEyeColor
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LeftEyeColor -->
+
+> **Summary.** Numeric value for left eye color.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -85,7 +110,10 @@ int32 LeftEyeColor;
 
 ### Inner
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Inner -->
+
+> **Summary.** Numeric value for inner.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

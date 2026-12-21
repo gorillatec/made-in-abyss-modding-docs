@@ -4,6 +4,10 @@
 
 **Struct · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Triangle indices and vertex positions returned by a mesh provider.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.MeshTriangleData">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Vertices
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Vertices -->
+
+> **Summary.** Vertex positions referenced by the triangle indices.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ TArray<FVector> Vertices;
 
 ### Indices
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Indices -->
+
+> **Summary.** Vertex-index triplets defining mesh triangles.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

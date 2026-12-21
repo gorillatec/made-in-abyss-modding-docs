@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured seeker jump behavior info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerJumpBehaviorInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### VerticalJump
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VerticalJump -->
+
+> **Summary.** Stored vertical jump value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [FMIASeekerJumpIndividualInfo](MIASeekerJumpIndividualInfo.md).
 
 ### LongJump
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LongJump -->
+
+> **Summary.** Stored long jump value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -42,7 +52,10 @@ Connected types: [FMIASeekerJumpIndividualInfo](MIASeekerJumpIndividualInfo.md).
 
 ### LockOnForwardJump
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LockOnForwardJump -->
+
+> **Summary.** Stored lock on forward jump value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ Connected types: [FMIASeekerJumpIndividualInfo](MIASeekerJumpIndividualInfo.md).
 
 ### LockOnBackJump
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LockOnBackJump -->
+
+> **Summary.** Stored lock on back jump value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ Connected types: [FMIASeekerJumpIndividualInfo](MIASeekerJumpIndividualInfo.md).
 
 ### LockOnLeftJump
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LockOnLeftJump -->
+
+> **Summary.** Stored lock on left jump value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -75,7 +94,10 @@ Connected types: [FMIASeekerJumpIndividualInfo](MIASeekerJumpIndividualInfo.md).
 
 ### LockOnRightJump
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LockOnRightJump -->
+
+> **Summary.** Stored lock on right jump value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

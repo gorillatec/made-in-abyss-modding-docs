@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines fishing point interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAFishingPointInterface">Open this type in the interactive class reference</a>
@@ -39,7 +43,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-startfishonground"></a>
 ### StartFishOnGround
 
-Header line 21 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:StartFishOnGround -->
+
+> **Summary.** Starts fish on ground behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -59,7 +66,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-showfishinghelp"></a>
 ### ShowFishingHelp
 
-Header line 24 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ShowFishingHelp -->
+
+> **Summary.** Shows fishing help in the current view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -79,7 +89,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstatestart"></a>
 ### OnStateStart
 
-Header line 27 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnStateStart -->
+
+> **Summary.** Handles the state start event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -99,7 +112,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateend"></a>
 ### OnStateEnd
 
-Header line 30 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnStateEnd -->
+
+> **Summary.** Handles the state end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -120,7 +136,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initfishonground"></a>
 ### InitFishOnGround
 
-Header line 33 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:InitFishOnGround -->
+
+> **Summary.** Initializes fish on ground data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -141,7 +160,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfishspawner"></a>
 ### GetFishSpawner
 
-Header line 36 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetFishSpawner -->
+
+> **Summary.** Returns fish spawner data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -161,7 +183,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfishingpointhelpercomponent"></a>
 ### GetFishingPointHelperComponent
 
-Header line 39 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetFishingPointHelperComponent -->
+
+> **Summary.** Returns fishing point helper component data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -181,7 +206,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfishinghelpok"></a>
 ### GetFishingHelpOK
 
-Header line 42 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetFishingHelpOK -->
+
+> **Summary.** Returns fishing help ok data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -201,7 +229,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfilletpointlocation"></a>
 ### GetFilletPointLocation
 
-Header line 45 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetFilletPointLocation -->
+
+> **Summary.** Returns fillet point location data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -221,7 +252,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdodgedirection"></a>
 ### GetDodgeDirection
 
-Header line 48 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetDodgeDirection -->
+
+> **Summary.** Returns dodge direction data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -241,7 +275,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcastlocation"></a>
 ### GetCastLocation
 
-Header line 51 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCastLocation -->
+
+> **Summary.** Returns cast location data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

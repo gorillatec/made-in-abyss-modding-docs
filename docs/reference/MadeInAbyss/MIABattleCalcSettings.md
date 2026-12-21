@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores battle calc settings configuration values; extends data asset.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABattleCalcSettings">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### EnemyBindModification
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnemyBindModification -->
+
+> **Summary.** Numeric value for enemy bind modification.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 EnemyBindModification;
 
 ### EnemyInattentionModification
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnemyInattentionModification -->
+
+> **Summary.** Numeric value for enemy inattention modification.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 EnemyInattentionModification;
 
 ### EnemyRankModification
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnemyRankModification -->
+
+> **Summary.** Stored enemy rank modification value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -55,7 +68,10 @@ Connected types: [FMIAEnemyRankModification](MIAEnemyRankModification.md).
 
 ### CriticalHitRatioTable1
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CriticalHitRatioTable1 -->
+
+> **Summary.** Collection of critical hit ratio table1 values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -66,7 +82,10 @@ Connected types: [FMIACriticalHitRatioParameter](MIACriticalHitRatioParameter.md
 
 ### CriticalHitRatioTable2
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CriticalHitRatioTable2 -->
+
+> **Summary.** Collection of critical hit ratio table2 values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -77,7 +96,10 @@ Connected types: [FMIACriticalHitRatioParameter](MIACriticalHitRatioParameter.md
 
 ### CriticalHitRatioTable3
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CriticalHitRatioTable3 -->
+
+> **Summary.** Collection of critical hit ratio table3 values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -88,7 +110,10 @@ Connected types: [FMIACriticalHitRatioParameter](MIACriticalHitRatioParameter.md
 
 ### CriticalHitRatioTable4
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CriticalHitRatioTable4 -->
+
+> **Summary.** Collection of critical hit ratio table4 values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -99,7 +124,10 @@ Connected types: [FMIACriticalHitRatioParameter](MIACriticalHitRatioParameter.md
 
 ### CriticalHitRatioTable5
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CriticalHitRatioTable5 -->
+
+> **Summary.** Collection of critical hit ratio table5 values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

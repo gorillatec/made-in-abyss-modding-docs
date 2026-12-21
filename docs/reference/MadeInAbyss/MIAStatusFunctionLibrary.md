@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable status helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAStatusFunctionLibrary">Open this type in the interactive class reference</a>
@@ -56,7 +60,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setplayerskillrank"></a>
 ### SetPlayerSkillRank
 
-Header line 24 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetPlayerSkillRank -->
+
+> **Summary.** Sets or updates player skill rank.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -77,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setappearancevalue"></a>
 ### SetAppearanceValue
 
-Header line 27 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetAppearanceValue -->
+
+> **Summary.** Sets one appearance customization value using the selected making-item field.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -97,7 +107,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playerhasitemnum"></a>
 ### PlayerHasItemNum
 
-Header line 30 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:PlayerHasItemNum -->
+
+> **Summary.** Starts er has item num playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -120,7 +133,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playerhasitemkind"></a>
 ### PlayerHasItemKind
 
-Header line 33 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:PlayerHasItemKind -->
+
+> **Summary.** Starts er has item kind playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -143,7 +159,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playerhasitem"></a>
 ### PlayerHasItem
 
-Header line 36 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:PlayerHasItem -->
+
+> **Summary.** Starts er has item playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -166,7 +185,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playerdecitem"></a>
 ### PlayerDecItem
 
-Header line 39 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:PlayerDecItem -->
+
+> **Summary.** Returns dispatch success.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -188,7 +210,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playeradditem"></a>
 ### PlayerAddItem
 
-Header line 42 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:PlayerAddItem -->
+
+> **Summary.** Routes important, local player and town additions.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -210,7 +235,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-notequal_equipcostume"></a>
 ### NotEqual_EquipCostume
 
-Header line 45 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:NotEqual_EquipCostume -->
+
+> **Summary.** Compares equip costume.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -230,7 +258,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-notequal_characterappearance"></a>
 ### NotEqual_CharacterAppearance
 
-Header line 48 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:NotEqual_CharacterAppearance -->
+
+> **Summary.** Compares character appearance.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -250,7 +281,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getringmenuinfo"></a>
 ### GetRingMenuInfo
 
-Header line 51 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetRingMenuInfo -->
+
+> **Summary.** Returns ring menu info.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -270,7 +304,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayerstatusvalue"></a>
 ### GetPlayerStatusValue
 
-Header line 54 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetPlayerStatusValue -->
+
+> **Summary.** Returns player status value data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -292,7 +329,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayerstatusinfo"></a>
 ### GetPlayerStatusInfo
 
-Header line 57 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetPlayerStatusInfo -->
+
+> **Summary.** Writes the kind, value, rate.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -315,7 +355,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayerskillrank"></a>
 ### GetPlayerSkillRank
 
-Header line 60 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetPlayerSkillRank -->
+
+> **Summary.** Returns player skill rank data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -336,7 +379,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayerparamaterinfo"></a>
 ### GetPlayerParamaterInfo
 
-Header line 63 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetPlayerParamaterInfo -->
+
+> **Summary.** Returns player paramater info.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -359,7 +405,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayerexplorerinfo"></a>
 ### GetPlayerExplorerInfo
 
-Header line 66 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetPlayerExplorerInfo -->
+
+> **Summary.** Returns player explorer info.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -382,7 +431,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmaximummoney"></a>
 ### GetMaximumMoney
 
-Header line 69 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetMaximumMoney -->
+
+> **Summary.** Returns maximum money.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -400,7 +452,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmaximumlevel"></a>
 ### GetMaximumLevel
 
-Header line 72 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetMaximumLevel -->
+
+> **Summary.** Returns maximum level.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -418,7 +473,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfuncoffbit"></a>
 ### GetFuncOffBit
 
-Header line 75 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetFuncOffBit -->
+
+> **Summary.** Returns func off bit data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -438,7 +496,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipcostumefromattribute"></a>
 ### GetEquipCostumeFromAttribute
 
-Header line 78 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetEquipCostumeFromAttribute -->
+
+> **Summary.** Returns equip costume from attribute.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -457,7 +518,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getappearancevalue"></a>
 ### GetAppearanceValue
 
-Header line 81 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetAppearanceValue -->
+
+> **Summary.** Returns appearance value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -477,7 +541,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getappearanceeyeid2cursor"></a>
 ### GetAppearanceEyeId2Cursor
 
-Header line 84 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetAppearanceEyeId2Cursor -->
+
+> **Summary.** Returns appearance eye id 2 cursor.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -496,7 +563,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getappearanceeyecursor2id"></a>
 ### GetAppearanceEyeCursor2Id
 
-Header line 87 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetAppearanceEyeCursor2Id -->
+
+> **Summary.** Returns appearance eye cursor 2 id.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -515,7 +585,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-expandplayerhasitemkind"></a>
 ### ExpandPlayerHasItemKind
 
-Header line 90 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:ExpandPlayerHasItemKind -->
+
+> **Summary.** Performs expand player has item kind using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -539,7 +612,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-equalequal_equipcostume"></a>
 ### EqualEqual_EquipCostume
 
-Header line 93 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:EqualEqual_EquipCostume -->
+
+> **Summary.** Compares two equip costume values for equality.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -559,7 +635,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-equalequal_characterappearance"></a>
 ### EqualEqual_CharacterAppearance
 
-Header line 96 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:EqualEqual_CharacterAppearance -->
+
+> **Summary.** Compares two character appearance values for equality.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -579,7 +658,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convmakingiteminfo"></a>
 ### ConvMakingItemInfo
 
-Header line 99 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ConvMakingItemInfo -->
+
+> **Summary.** Handles conv making item info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -600,7 +682,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convdisplayvalueofgauge"></a>
 ### ConvDisplayValueOfGauge
 
-Header line 102 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ConvDisplayValueOfGauge -->
+
+> **Summary.** Handles conv display value of gauge.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -619,7 +704,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calchealthrate"></a>
 ### CalcHealthRate
 
-Header line 105 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CalcHealthRate -->
+
+> **Summary.** Fractional positive health counts as at least one.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -639,7 +727,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcexplorerlv"></a>
 ### CalcExplorerLv
 
-Header line 108 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CalcExplorerLv -->
+
+> **Summary.** Calculates explorer lv.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -661,7 +752,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-adjustmentname"></a>
 ### AdjustmentName
 
-Header line 111 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:AdjustmentName -->
+
+> **Summary.** Returns a player name formatted for the selected display language.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

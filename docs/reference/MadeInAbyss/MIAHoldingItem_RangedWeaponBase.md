@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared holding item ranged weapon behavior and data.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItem_RangedWeaponBase">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-getbulletclass"></a>
 ### GetBulletClass
 
-Header line 37 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBulletClass -->
+
+> **Summary.** Returns bullet class.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -50,7 +57,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MaxRange
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxRange -->
+
+> **Summary.** Spatial limit or size for max range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -59,7 +69,10 @@ float MaxRange;
 
 ### Crosshair_MinSpreadDegree
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Crosshair_MinSpreadDegree -->
+
+> **Summary.** Numeric value for crosshair min spread degree.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -68,7 +81,10 @@ float Crosshair_MinSpreadDegree;
 
 ### Crosshair_MaxSpreadDegree
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Crosshair_MaxSpreadDegree -->
+
+> **Summary.** Numeric value for crosshair max spread degree.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -77,7 +93,10 @@ float Crosshair_MaxSpreadDegree;
 
 ### BulletClasses
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BulletClasses -->
+
+> **Summary.** Lookup table for bullet classes.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -88,7 +107,10 @@ Connected types: [AMIAProjectileBase](MIAProjectileBase.md).
 
 ### RefCharaStatus
 
-Header line 28 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefCharaStatus -->
+
+> **Summary.** Reference to the ref chara status object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -99,7 +121,10 @@ Connected types: [UMIACharacterStatus](MIACharacterStatus.md).
 
 ### LoadedBulletNum
 
-Header line 31 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:LoadedBulletNum -->
+
+> **Summary.** Number or size of loaded bullet num.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

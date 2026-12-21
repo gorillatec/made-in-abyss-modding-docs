@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Copies selected color, transform, size and velocity values from a named provider.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleModuleCustomData">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### DataProviderParameterName
 
-Header line 11 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:DataProviderParameterName -->
+
+> **Summary.** Named parameter on the custom particle-data provider.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FName DataProviderParameterName;
 
 ### UpdatedSpawnedParticles
 
-Header line 14 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UpdatedSpawnedParticles -->
+
+> **Summary.** Copies provider values to newly spawned particles.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ bool UpdatedSpawnedParticles;
 
 ### UpdatedTickedParticles
 
-Header line 17 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UpdatedTickedParticles -->
+
+> **Summary.** Refreshes existing particle values from the provider.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ bool UpdatedTickedParticles;
 
 ### UseLocationFromProvider
 
-Header line 20 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseLocationFromProvider -->
+
+> **Summary.** Copies particle position from the provider.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ bool UseLocationFromProvider;
 
 ### UseVelocityFromProvider
 
-Header line 23 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseVelocityFromProvider -->
+
+> **Summary.** Copies particle velocity from the provider.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ bool UseVelocityFromProvider;
 
 ### UseSizeFromProvider
 
-Header line 26 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseSizeFromProvider -->
+
+> **Summary.** Copies particle size from the provider.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ bool UseSizeFromProvider;
 
 ### UseColorFromProvider
 
-Header line 29 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseColorFromProvider -->
+
+> **Summary.** Copies particle color from the provider.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +114,10 @@ bool UseColorFromProvider;
 
 ### UseRotationFromProvider
 
-Header line 32 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseRotationFromProvider -->
+
+> **Summary.** Copies particle rotation from the provider.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +126,10 @@ bool UseRotationFromProvider;
 
 ### UseRotationRateFromProvider
 
-Header line 35 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseRotationRateFromProvider -->
+
+> **Summary.** Copies particle rotation speed from the provider.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

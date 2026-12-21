@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared anim seeker behavior and data; extends anim human base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAnimSeekerBase">Open this type in the interactive class reference</a>
@@ -37,7 +41,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setoverridelayeredblendtargetweight"></a>
 ### SetOverrideLayeredBlendTargetWeight
 
-Header line 162 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetOverrideLayeredBlendTargetWeight -->
+
+> **Summary.** Sets or updates override layered blend target weight.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -56,7 +63,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onupdatedmaxwalkspeed"></a>
 ### OnUpdatedMaxWalkSpeed
 
-Header line 165 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnUpdatedMaxWalkSpeed -->
+
+> **Summary.** Handles the updated max walk speed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -74,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstatestart"></a>
 ### OnStateStart
 
-Header line 168 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateStart -->
+
+> **Summary.** Handles the state start event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -93,7 +106,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateend"></a>
 ### OnStateEnd
 
-Header line 171 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateEnd -->
+
+> **Summary.** Handles the state end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -112,7 +128,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onskillstatechanged"></a>
 ### OnSkillStateChanged
 
-Header line 174 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnSkillStateChanged -->
+
+> **Summary.** Handles the skill state changed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -131,7 +150,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpostbeginplay"></a>
 ### OnPostBeginPlay
 
-Header line 177 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnPostBeginPlay -->
+
+> **Summary.** Handles the post begin play event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -149,7 +171,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ondetrimentaleffectchangestate"></a>
 ### OnDetrimentalEffectChangeState
 
-Header line 180 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnDetrimentalEffectChangeState -->
+
+> **Summary.** Handles the detrimental effect change state event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -167,7 +192,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onchangeequippingbackpack"></a>
 ### OnChangeEquippingBackpack
 
-Header line 183 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnChangeEquippingBackpack -->
+
+> **Summary.** Handles the change equipping backpack event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -185,7 +213,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onattachedholdingitem"></a>
 ### OnAttachedHoldingItem
 
-Header line 186 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnAttachedHoldingItem -->
+
+> **Summary.** Handles the attached holding item event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -204,7 +235,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onailmentchangestate"></a>
 ### OnAilmentChangeState
 
-Header line 189 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnAilmentChangeState -->
+
+> **Summary.** Handles the ailment change state event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -225,7 +259,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Normal_IdleWalk_A
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Normal_IdleWalk_A -->
+
+> **Summary.** Reference to the normal idle walk a object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -234,7 +271,10 @@ UBlendSpace1D* Normal_IdleWalk_A;
 
 ### Normal_IdleWalk_B
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Normal_IdleWalk_B -->
+
+> **Summary.** Reference to the normal idle walk b object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -243,7 +283,10 @@ UBlendSpace1D* Normal_IdleWalk_B;
 
 ### Dash_IdleRun
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Dash_IdleRun -->
+
+> **Summary.** Reference to the dash idle run object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -252,7 +295,10 @@ UBlendSpace1D* Dash_IdleRun;
 
 ### Overweight_IdleWalk
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Overweight_IdleWalk -->
+
+> **Summary.** Reference to the overweight idle walk object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -261,7 +307,10 @@ UBlendSpace1D* Overweight_IdleWalk;
 
 ### DetrimentalEffect_IdleWalkRun
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DetrimentalEffect_IdleWalkRun -->
+
+> **Summary.** Reference to the detrimental effect idle walk run object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -270,7 +319,10 @@ UBlendSpace1D* DetrimentalEffect_IdleWalkRun;
 
 ### AbyssCursing_IdleWalkRun
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AbyssCursing_IdleWalkRun -->
+
+> **Summary.** Reference to the abyss cursing idle walk run object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -279,7 +331,10 @@ UBlendSpace* AbyssCursing_IdleWalkRun;
 
 ### LockOnBlendSpace
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LockOnBlendSpace -->
+
+> **Summary.** Reference to the lock on blend space object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -288,7 +343,10 @@ UBlendSpace* LockOnBlendSpace;
 
 ### LockOnBlendSpace_ChargeA
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LockOnBlendSpace_ChargeA -->
+
+> **Summary.** Reference to the lock on blend space charge a object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -297,7 +355,10 @@ UBlendSpace* LockOnBlendSpace_ChargeA;
 
 ### LockOnBlendSpace_ChargeB
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LockOnBlendSpace_ChargeB -->
+
+> **Summary.** Reference to the lock on blend space charge b object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -306,7 +367,10 @@ UBlendSpace* LockOnBlendSpace_ChargeB;
 
 ### MiddleWaist_IdleWalk
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MiddleWaist_IdleWalk -->
+
+> **Summary.** Reference to the middle waist idle walk object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -315,7 +379,10 @@ UBlendSpace* MiddleWaist_IdleWalk;
 
 ### RegRope_IdleMove
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RegRope_IdleMove -->
+
+> **Summary.** Reference to the reg rope idle move object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -324,7 +391,10 @@ UBlendSpace1D* RegRope_IdleMove;
 
 ### GameplayTags
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GameplayTags -->
+
+> **Summary.** Gameplay tag for gameplay tags.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -333,7 +403,10 @@ FGameplayTagContainer GameplayTags;
 
 ### MoveVector
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoveVector -->
+
+> **Summary.** Vector value for move vector.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -342,7 +415,10 @@ FVector MoveVector;
 
 ### CrouchMoveAxis
 
-Header line 61 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CrouchMoveAxis -->
+
+> **Summary.** Vector value for crouch move axis.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -351,7 +427,10 @@ FVector CrouchMoveAxis;
 
 ### InputMoveAxis
 
-Header line 64 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InputMoveAxis -->
+
+> **Summary.** Vector value for input move axis.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -360,7 +439,10 @@ FVector2D InputMoveAxis;
 
 ### GenericPurposVector
 
-Header line 67 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GenericPurposVector -->
+
+> **Summary.** Vector value for generic purpos vector.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -369,7 +451,10 @@ FVector GenericPurposVector;
 
 ### UpperBodyLayeredBlendWeight
 
-Header line 70 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UpperBodyLayeredBlendWeight -->
+
+> **Summary.** Numeric value for upper body layered blend weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -378,7 +463,10 @@ float UpperBodyLayeredBlendWeight;
 
 ### PostUpperBodyLayeredBlendWeight
 
-Header line 73 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PostUpperBodyLayeredBlendWeight -->
+
+> **Summary.** Numeric value for post upper body layered blend weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -387,7 +475,10 @@ float PostUpperBodyLayeredBlendWeight;
 
 ### LowerBodyLayeredBlendWeight
 
-Header line 76 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LowerBodyLayeredBlendWeight -->
+
+> **Summary.** Numeric value for lower body layered blend weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -396,7 +487,10 @@ float LowerBodyLayeredBlendWeight;
 
 ### LeftArmLayeredBlendWeight
 
-Header line 79 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LeftArmLayeredBlendWeight -->
+
+> **Summary.** Numeric value for left arm layered blend weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -405,7 +499,10 @@ float LeftArmLayeredBlendWeight;
 
 ### RightArmLayeredBlendWeight
 
-Header line 82 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RightArmLayeredBlendWeight -->
+
+> **Summary.** Numeric value for right arm layered blend weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -414,7 +511,10 @@ float RightArmLayeredBlendWeight;
 
 ### LowerBodyBlendWeightAB
 
-Header line 85 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LowerBodyBlendWeightAB -->
+
+> **Summary.** Numeric value for lower body blend weight ab.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -423,7 +523,10 @@ float LowerBodyBlendWeightAB;
 
 ### IsEquippingRangedWeapon
 
-Header line 88 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IsEquippingRangedWeapon -->
+
+> **Summary.** Boolean value for is equipping ranged weapon.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -432,7 +535,10 @@ bool IsEquippingRangedWeapon;
 
 ### AimBlendSpace
 
-Header line 91 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimBlendSpace -->
+
+> **Summary.** Reference to the aim blend space object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -441,7 +547,10 @@ UBlendSpace* AimBlendSpace;
 
 ### AimBaseAnim
 
-Header line 94 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimBaseAnim -->
+
+> **Summary.** Reference to the aim base anim object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -450,7 +559,10 @@ UAnimSequence* AimBaseAnim;
 
 ### bUseAimOffset
 
-Header line 97 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseAimOffset -->
+
+> **Summary.** Controls whether aim offset is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -459,7 +571,10 @@ bool bUseAimOffset;
 
 ### AimYaw
 
-Header line 100 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimYaw -->
+
+> **Summary.** Numeric value for aim yaw.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -468,7 +583,10 @@ float AimYaw;
 
 ### AimPitch
 
-Header line 103 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimPitch -->
+
+> **Summary.** Numeric value for aim pitch.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -477,7 +595,10 @@ float AimPitch;
 
 ### AnimPlayRate
 
-Header line 106 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnimPlayRate -->
+
+> **Summary.** Rate or multiplier for anim play rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -486,7 +607,10 @@ float AnimPlayRate;
 
 ### AnimPlayRateRoping
 
-Header line 109 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnimPlayRateRoping -->
+
+> **Summary.** Numeric value for anim play rate roping.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -495,7 +619,10 @@ float AnimPlayRateRoping;
 
 ### AnimPlayRateWallClimbing
 
-Header line 112 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnimPlayRateWallClimbing -->
+
+> **Summary.** Numeric value for anim play rate wall climbing.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -504,7 +631,10 @@ float AnimPlayRateWallClimbing;
 
 ### MoveVectorScale_LockOn
 
-Header line 115 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoveVectorScale_LockOn -->
+
+> **Summary.** Numeric value for move vector scale lock on.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -513,7 +643,10 @@ float MoveVectorScale_LockOn;
 
 ### MoveVectorScale_RopingLR
 
-Header line 118 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoveVectorScale_RopingLR -->
+
+> **Summary.** Numeric value for move vector scale roping lr.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -522,7 +655,10 @@ float MoveVectorScale_RopingLR;
 
 ### MoveVectorScale_Other
 
-Header line 121 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoveVectorScale_Other -->
+
+> **Summary.** Numeric value for move vector scale other.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -531,7 +667,10 @@ float MoveVectorScale_Other;
 
 ### WeightRate
 
-Header line 124 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeightRate -->
+
+> **Summary.** Rate or multiplier for weight rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -540,7 +679,10 @@ float WeightRate;
 
 ### DetrimentalEffect_IdleWalkRunWeight
 
-Header line 127 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DetrimentalEffect_IdleWalkRunWeight -->
+
+> **Summary.** Numeric value for detrimental effect idle walk run weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -549,7 +691,10 @@ float DetrimentalEffect_IdleWalkRunWeight;
 
 ### AbyssCursing_IdleWalkRunWeight
 
-Header line 130 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AbyssCursing_IdleWalkRunWeight -->
+
+> **Summary.** Numeric value for abyss cursing idle walk run weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -558,7 +703,10 @@ float AbyssCursing_IdleWalkRunWeight;
 
 ### Normal_IdleWalkRunWeight
 
-Header line 133 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Normal_IdleWalkRunWeight -->
+
+> **Summary.** Numeric value for normal idle walk run weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -567,7 +715,10 @@ float Normal_IdleWalkRunWeight;
 
 ### FullChargeWeight
 
-Header line 136 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FullChargeWeight -->
+
+> **Summary.** Numeric value for full charge weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -576,7 +727,10 @@ float FullChargeWeight;
 
 ### bDisableLockOnTransition
 
-Header line 139 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDisableLockOnTransition -->
+
+> **Summary.** Boolean flag for disable lock on transition.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -585,7 +739,10 @@ bool bDisableLockOnTransition;
 
 ### AimingOffsetYaws
 
-Header line 142 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimingOffsetYaws -->
+
+> **Summary.** Lookup table for aiming offset yaws.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -594,7 +751,10 @@ TMap<FGameplayTag, float> AimingOffsetYaws;
 
 ### Climb_Wall_MoveBS
 
-Header line 145 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Climb_Wall_MoveBS -->
+
+> **Summary.** Reference to the climb wall move bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -603,7 +763,10 @@ UBlendSpaceBase* Climb_Wall_MoveBS;
 
 ### Climb_Roping_MoveBS
 
-Header line 148 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Climb_Roping_MoveBS -->
+
+> **Summary.** Reference to the climb roping move bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -612,7 +775,10 @@ UBlendSpaceBase* Climb_Roping_MoveBS;
 
 ### Climb_Roping_AirBS
 
-Header line 151 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Climb_Roping_AirBS -->
+
+> **Summary.** Reference to the climb roping air bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -621,7 +787,10 @@ UBlendSpaceBase* Climb_Roping_AirBS;
 
 ### SlidingRoll
 
-Header line 154 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SlidingRoll -->
+
+> **Summary.** Numeric value for sliding roll.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -630,7 +799,10 @@ float SlidingRoll;
 
 ### RopeAirRatio
 
-Header line 157 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RopeAirRatio -->
+
+> **Summary.** Rate or multiplier for rope air ratio.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

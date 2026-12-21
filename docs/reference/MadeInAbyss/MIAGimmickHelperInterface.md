@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines gimmick helper interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGimmickHelperInterface">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onstatestart"></a>
 ### OnStateStart
 
-Header line 18 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnStateStart -->
+
+> **Summary.** Handles the state start event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateend"></a>
 ### OnStateEnd
 
-Header line 21 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnStateEnd -->
+
+> **Summary.** Handles the state end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -73,7 +83,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isoverlapgimmickandplayer"></a>
 ### IsOverlapGimmickAndPlayer
 
-Header line 24 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsOverlapGimmickAndPlayer -->
+
+> **Summary.** Reports whether overlap gimmick and player is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -95,7 +108,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-caninteraction"></a>
 ### CanInteraction
 
-Header line 27 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:CanInteraction -->
+
+> **Summary.** Checks whether interaction is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

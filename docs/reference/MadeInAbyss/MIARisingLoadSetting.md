@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured rising load setting data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIARisingLoadSetting">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RisingLoadValue
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RisingLoadValue -->
+
+> **Summary.** Numeric value for rising load value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ float RisingLoadValue;
 
 ### RisingLoadGaugeMax
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RisingLoadGaugeMax -->
+
+> **Summary.** Numeric value for rising load gauge max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float RisingLoadGaugeMax;
 
 ### RisingLoadResistanceFctor
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RisingLoadResistanceFctor -->
+
+> **Summary.** Numeric value for rising load resistance fctor.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float RisingLoadResistanceFctor;
 
 ### LifeSubtraction
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LifeSubtraction -->
+
+> **Summary.** Numeric value for life subtraction.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float LifeSubtraction;
 
 ### SatietySubtraction
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SatietySubtraction -->
+
+> **Summary.** Numeric value for satiety subtraction.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ float SatietySubtraction;
 
 ### LifeReductionLimiter
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LifeReductionLimiter -->
+
+> **Summary.** Numeric value for life reduction limiter.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured apply curve param data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAApplyCurveParam">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### VariableName
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VariableName -->
+
+> **Summary.** Stored variable name value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ FName VariableName;
 
 ### bUseCurveAsset
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseCurveAsset -->
+
+> **Summary.** Controls whether curve asset is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ bool bUseCurveAsset;
 
 ### CurveName
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurveName -->
+
+> **Summary.** Stored curve name value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ FName CurveName;
 
 ### CurveAsset
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurveAsset -->
+
+> **Summary.** Reference to the curve asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

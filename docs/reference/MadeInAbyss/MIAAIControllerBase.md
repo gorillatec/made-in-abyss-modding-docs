@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared artificial intelligence controller behavior and data; extends artificial intelligence blackboard.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAIControllerBase">Open this type in the interactive class reference</a>
@@ -39,7 +43,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-settickinterval"></a>
 ### SetTickInterval
 
-Header line 19 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTickInterval -->
+
+> **Summary.** Sets or updates tick interval.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -57,7 +64,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-navsmoothmove"></a>
 ### NavSmoothMove
 
-Header line 22 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NavSmoothMove -->
+
+> **Summary.** Handles nav smooth move.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-navsetup"></a>
 ### NavSetup
 
-Header line 25 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NavSetup -->
+
+> **Summary.** Handles nav setup.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -98,7 +111,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-navisgoal"></a>
 ### NavIsGoal
 
-Header line 28 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:NavIsGoal -->
+
+> **Summary.** Checks whether the AI route has reached its goal.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -116,7 +132,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-navfindpath"></a>
 ### NavFindPath
 
-Header line 31 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NavFindPath -->
+
+> **Summary.** Handles nav find path.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -134,7 +153,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-flymoveto"></a>
 ### FlyMoveTo
 
-Header line 34 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FlyMoveTo -->
+
+> **Summary.** Moves the controlled AI character toward a flying destination.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -155,7 +177,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-findevacuationlocation"></a>
 ### FindEvacuationLocation
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FindEvacuationLocation -->
+
+> **Summary.** Finds evacuation location.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -176,7 +201,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-findconelocation"></a>
 ### FindConeLocation
 
-Header line 40 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FindConeLocation -->
+
+> **Summary.** Redirects out-of-territory enemy goals toward center.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -199,7 +227,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-findcircledlocation"></a>
 ### FindCircledLocation
 
-Header line 43 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FindCircledLocation -->
+
+> **Summary.** Path originates at CenterKey.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -221,7 +252,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-circlemovesetup"></a>
 ### CircleMoveSetup
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CircleMoveSetup -->
+
+> **Summary.** Handles circle move setup.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -241,7 +275,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-circlemove"></a>
 ### CircleMove
 
-Header line 49 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CircleMove -->
+
+> **Summary.** Handles circle move.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -260,7 +297,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkisonnavmesh"></a>
 ### CheckIsOnNavMesh
 
-Header line 52 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CheckIsOnNavMesh -->
+
+> **Summary.** Uses the movement component navigation properties and an explicit zero projection extent.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -280,7 +320,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkavoidwall"></a>
 ### CheckAvoidWall
 
-Header line 55 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CheckAvoidWall -->
+
+> **Summary.** Probe order 0, +45, -45, +100, -100, 180.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -303,7 +346,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OwnerPawn
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OwnerPawn -->
+
+> **Summary.** Reference to the owner pawn object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

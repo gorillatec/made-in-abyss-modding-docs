@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for aihuman bare hands set.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAIHumanBareHandsSet">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### IdleWalkRun
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleWalkRun -->
+
+> **Summary.** Reference to the idle walk run object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ UBlendSpaceBase* IdleWalkRun;
 
 ### EvadeMontage
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EvadeMontage -->
+
+> **Summary.** Reference to the evade montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ UAnimMontage* EvadeMontage;
 
 ### DamageMontages
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageMontages -->
+
+> **Summary.** Stored damage montages value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -55,7 +68,10 @@ Connected types: [FMIAAIHumanDamageMontages](MIAAIHumanDamageMontages.md).
 
 ### FallMontages
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FallMontages -->
+
+> **Summary.** Reference to the fall montages object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ UAnimMontage* FallMontages;
 
 ### LandMontages
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LandMontages -->
+
+> **Summary.** Reference to the land montages object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

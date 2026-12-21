@@ -4,6 +4,10 @@
 
 **Class · AngelscriptCode** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Helpers for reading controller input and pushing or popping input components.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FAngelscriptCode.PlayerControllerInputScriptMixinLibrary">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-pushinputcomponent"></a>
 ### PushInputComponent
 
-Header line 16 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PushInputComponent -->
+
+> **Summary.** Adds an input component to the controller stack.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-popinputcomponent"></a>
 ### PopInputComponent
 
-Header line 19 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PopInputComponent -->
+
+> **Summary.** Removes an input component from the controller stack.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplayerinput"></a>
 ### GetPlayerInput
 
-Header line 22 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetPlayerInput -->
+
+> **Summary.** Returns the input object owned by a player controller.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

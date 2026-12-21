@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Coordinates facial objects and lifecycle; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAFacialManagerComponent">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stoppresetforcinema"></a>
 ### StopPresetForCinema
 
-Header line 32 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopPresetForCinema -->
+
+> **Summary.** Stops preset for cinema.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stoppreset"></a>
 ### StopPreset
 
-Header line 35 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopPreset -->
+
+> **Summary.** Stops preset.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -68,7 +78,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playpresetforcinema"></a>
 ### PlayPresetForCinema
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayPresetForCinema -->
+
+> **Summary.** Plays preset for cinema.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-debugprint"></a>
 ### DebugPrint
 
-Header line 41 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DebugPrint -->
+
+> **Summary.** Performs debug print using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -104,7 +120,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playpreset"></a>
 ### BP_PlayPreset
 
-Header line 44 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_PlayPreset -->
+
+> **Summary.** Handles Blueprint play preset.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -125,7 +144,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### FacialPresetDataSet
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FacialPresetDataSet -->
+
+> **Summary.** Reference to the facial preset data set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -136,7 +158,10 @@ Connected types: [UMIAFacialPresetDataSet](MIAFacialPresetDataSet.md).
 
 ### OverridePresets
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OverridePresets -->
+
+> **Summary.** Lookup table for override presets.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -147,7 +172,10 @@ Connected types: [FMIAFacialPresetData](MIAFacialPresetData.md).
 
 ### PresetTagStringForCinema
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PresetTagStringForCinema -->
+
+> **Summary.** Text used for preset tag string for cinema.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -156,7 +184,10 @@ FString PresetTagStringForCinema;
 
 ### ActiveInstances
 
-Header line 26 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:ActiveInstances -->
+
+> **Summary.** Collection of active instances values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

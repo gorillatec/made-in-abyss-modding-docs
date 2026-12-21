@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages tick anime interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIATickAnimeWidget">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-settickanimation"></a>
 ### SetTickAnimation
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTickAnimation -->
+
+> **Summary.** Sets tick animation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setanimewidget"></a>
 ### SetAnimeWidget
 
-Header line 40 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetAnimeWidget -->
+
+> **Summary.** Sets or updates anime widget.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -73,7 +83,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setanimationtime"></a>
 ### SetAnimationTime
 
-Header line 43 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAnimationTime -->
+
+> **Summary.** Sets animation time.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -91,7 +104,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resettickanimation"></a>
 ### ResetTickAnimation
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetTickAnimation -->
+
+> **Summary.** Resets tick animation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -109,7 +125,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-endtickanimation"></a>
 ### EndTickAnimation
 
-Header line 49 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:EndTickAnimation -->
+
+> **Summary.** Handles end tick animation.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -129,7 +148,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calccurrentvalue"></a>
 ### CalcCurrentValue
 
-Header line 52 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CalcCurrentValue -->
+
+> **Summary.** Calculates current value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -150,7 +172,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnEndedTickAnime
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnEndedTickAnime -->
+
+> **Summary.** Callback invoked when ended tick anime occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -161,7 +186,10 @@ Connected types: [FEndedTickAnimeDelegate](EndedTickAnimeDelegateDelegate.md).
 
 ### CurrentValue
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentValue -->
+
+> **Summary.** Numeric value for current value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -170,7 +198,10 @@ float CurrentValue;
 
 ### TargetValue
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetValue -->
+
+> **Summary.** Numeric value for target value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -179,7 +210,10 @@ float TargetValue;
 
 ### DifferenceValue
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DifferenceValue -->
+
+> **Summary.** Numeric value for difference value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -188,7 +222,10 @@ float DifferenceValue;
 
 ### Time
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Time -->
+
+> **Summary.** Timing value for time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -197,7 +234,10 @@ float Time;
 
 ### EndTime
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EndTime -->
+
+> **Summary.** Timing value for end time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -206,7 +246,10 @@ float EndTime;
 
 ### bIsAnimation
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsAnimation -->
+
+> **Summary.** Indicates whether the object is marked animation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -215,7 +258,10 @@ bool bIsAnimation;
 
 ### AnimationTime
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnimationTime -->
+
+> **Summary.** Timing value for animation time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

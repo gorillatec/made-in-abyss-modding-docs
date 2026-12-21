@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for btd player is inside territory.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABTD_PlayerIsInsideTerritory">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bPlayerOnly
 
-Header line 11 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPlayerOnly -->
+
+> **Summary.** Boolean flag for player only.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ bool bPlayerOnly;
 
 ### RadiusOffset
 
-Header line 14 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RadiusOffset -->
+
+> **Summary.** Spatial value for radius offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float RadiusOffset;
 
 ### bSkipSneakingCheck
 
-Header line 17 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bSkipSneakingCheck -->
+
+> **Summary.** Boolean flag for skip sneaking check.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

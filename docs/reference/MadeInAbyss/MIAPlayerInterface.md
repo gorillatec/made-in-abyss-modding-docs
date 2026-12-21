@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines player interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPlayerInterface">Open this type in the interactive class reference</a>
@@ -77,7 +81,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-takebackpack"></a>
 ### TakeBackpack
 
-Header line 28 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:TakeBackpack -->
+
+> **Summary.** Performs take backpack using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -97,7 +104,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopforcefeedback"></a>
 ### StopForceFeedback
 
-Header line 31 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:StopForceFeedback -->
+
+> **Summary.** Stops force feedback playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -118,7 +128,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlaststandinglocation"></a>
 ### SetLastStandingLocation
 
-Header line 34 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetLastStandingLocation -->
+
+> **Summary.** Sets or updates last standing location.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -138,7 +151,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetlocationinfo"></a>
 ### ResetLocationInfo
 
-Header line 37 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ResetLocationInfo -->
+
+> **Summary.** Resets location information to its default state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -158,7 +174,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removeskill"></a>
 ### RemoveSkill
 
-Header line 40 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:RemoveSkill -->
+
+> **Summary.** Removes skill from the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -178,7 +197,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-releaseskill"></a>
 ### ReleaseSkill
 
-Header line 43 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ReleaseSkill -->
+
+> **Summary.** Releases skill data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -198,7 +220,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-putbackpack"></a>
 ### PutBackpack
 
-Header line 46 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:PutBackpack -->
+
+> **Summary.** Performs put backpack using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -218,7 +243,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playvibration"></a>
 ### PlayVibration
 
-Header line 49 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:PlayVibration -->
+
+> **Summary.** Starts vibration playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -238,7 +266,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playforcefeedback"></a>
 ### PlayForceFeedback
 
-Header line 52 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:PlayForceFeedback -->
+
+> **Summary.** Starts force feedback playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -260,7 +291,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ontakebackpack"></a>
 ### OnTakeBackpack
 
-Header line 55 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnTakeBackpack -->
+
+> **Summary.** Handles the take backpack event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -281,7 +315,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onsequencestart"></a>
 ### OnSequenceStart
 
-Header line 58 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnSequenceStart -->
+
+> **Summary.** Handles the sequence start event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -301,7 +338,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onsequenceend"></a>
 ### OnSequenceEnd
 
-Header line 61 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnSequenceEnd -->
+
+> **Summary.** Handles the sequence end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -321,7 +361,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onputbackpack"></a>
 ### OnPutBackpack
 
-Header line 64 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPutBackpack -->
+
+> **Summary.** Handles the put backpack event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -341,7 +384,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onopenedsysmenu"></a>
 ### OnOpenedSysMenu
 
-Header line 67 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnOpenedSysMenu -->
+
+> **Summary.** Handles the opened sys menu event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -361,7 +407,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onopenedpausemenu"></a>
 ### OnOpenedPauseMenu
 
-Header line 70 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnOpenedPauseMenu -->
+
+> **Summary.** Handles the opened pause menu event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -381,7 +430,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ondrawnwater"></a>
 ### OnDrawnWater
 
-Header line 73 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnDrawnWater -->
+
+> **Summary.** Handles the drawn water event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -401,7 +453,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onclosedsysmenu"></a>
 ### OnClosedSysMenu
 
-Header line 76 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnClosedSysMenu -->
+
+> **Summary.** Handles the closed sys menu event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -421,7 +476,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onclosedpausemenu"></a>
 ### OnClosedPauseMenu
 
-Header line 79 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnClosedPauseMenu -->
+
+> **Summary.** Handles the closed pause menu event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -441,7 +499,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onclosedoptionmenu"></a>
 ### OnClosedOptionMenu
 
-Header line 82 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnClosedOptionMenu -->
+
+> **Summary.** Handles the closed option menu event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -461,7 +522,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onclosedequipmenu"></a>
 ### OnClosedEquipMenu
 
-Header line 85 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnClosedEquipMenu -->
+
+> **Summary.** Handles the closed equip menu event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -481,7 +545,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-lighton"></a>
 ### LightOn
 
-Header line 88 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:LightOn -->
+
+> **Summary.** Performs light on using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -501,7 +568,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-lightoff"></a>
 ### LightOff
 
-Header line 91 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:LightOff -->
+
+> **Summary.** Performs light off using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -521,7 +591,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-itemswitchon"></a>
 ### ItemSwitchOn
 
-Header line 94 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ItemSwitchOn -->
+
+> **Summary.** Performs item switch on using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -541,7 +614,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-itemswitchoff"></a>
 ### ItemSwitchOff
 
-Header line 97 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ItemSwitchOff -->
+
+> **Summary.** Performs item switch off using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -561,7 +637,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleaseskill"></a>
 ### IsReleaseSkill
 
-Header line 100 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsReleaseSkill -->
+
+> **Summary.** Reports whether release skill is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -582,7 +661,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isoverweight"></a>
 ### IsOverWeight
 
-Header line 103 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsOverWeight -->
+
+> **Summary.** Reports whether over weight is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -602,7 +684,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-islighton"></a>
 ### IsLightOn
 
-Header line 106 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsLightOn -->
+
+> **Summary.** Reports whether light on is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -622,7 +707,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isitemswitchon"></a>
 ### IsItemSwitchOn
 
-Header line 109 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsItemSwitchOn -->
+
+> **Summary.** Reports whether item switch on is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -642,7 +730,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isholdingitem"></a>
 ### IsHoldingItem
 
-Header line 112 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsHoldingItem -->
+
+> **Summary.** Reports whether holding item is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -663,7 +754,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isequippingbackpack"></a>
 ### IsEquippingBackpack
 
-Header line 115 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsEquippingBackpack -->
+
+> **Summary.** Reports whether equipping backpack is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -683,7 +777,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isenablenotifystatetick"></a>
 ### IsEnableNotifyStateTick
 
-Header line 118 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsEnableNotifyStateTick -->
+
+> **Summary.** Reports whether enable notify state tick is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -705,7 +802,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isenablenotifystate"></a>
 ### IsEnableNotifyState
 
-Header line 121 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsEnableNotifyState -->
+
+> **Summary.** Reports whether enable notify state is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -727,7 +827,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskillrank"></a>
 ### GetSkillRank
 
-Header line 124 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetSkillRank -->
+
+> **Summary.** Returns skill rank data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -748,7 +851,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskillneweffectvalue"></a>
 ### GetSkillNewEffectValue
 
-Header line 127 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetSkillNewEffectValue -->
+
+> **Summary.** Returns skill new effect value data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -770,7 +876,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskilleffectvalue"></a>
 ### GetSkillEffectValue
 
-Header line 130 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetSkillEffectValue -->
+
+> **Summary.** Returns skill effect value data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -792,7 +901,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsetuptentstaticmesh"></a>
 ### GetSetupTentStaticMesh
 
-Header line 133 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetSetupTentStaticMesh -->
+
+> **Summary.** Returns setup tent static mesh data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -812,7 +924,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsetuptentitemid"></a>
 ### GetSetupTentItemId
 
-Header line 136 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetSetupTentItemId -->
+
+> **Summary.** Returns setup tent item identifier data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -832,7 +947,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getselectothers"></a>
 ### GetSelectOthers
 
-Header line 139 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetSelectOthers -->
+
+> **Summary.** Returns select others data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -852,7 +970,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getselectitemid"></a>
 ### GetSelectItemId
 
-Header line 142 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetSelectItemId -->
+
+> **Summary.** Returns select item identifier data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -872,7 +993,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getselectitem"></a>
 ### GetSelectItem
 
-Header line 145 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetSelectItem -->
+
+> **Summary.** Writes out item, out setting output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -893,7 +1017,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemidbytag"></a>
 ### GetItemIdByTag
 
-Header line 148 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetItemIdByTag -->
+
+> **Summary.** Returns item identifier by tag data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -914,7 +1041,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getgimmickinteractioncomponent"></a>
 ### GetGimmickInteractionComponent
 
-Header line 151 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetGimmickInteractionComponent -->
+
+> **Summary.** Returns gimmick interaction component data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -934,7 +1064,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentinteractinggimmick"></a>
 ### GetCurrentInteractingGimmick
 
-Header line 154 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCurrentInteractingGimmick -->
+
+> **Summary.** Returns current interacting gimmick data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -954,7 +1087,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getclimbwallcomponent"></a>
 ### GetClimbWallComponent
 
-Header line 157 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetClimbWallComponent -->
+
+> **Summary.** Returns climb wall component data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -974,7 +1110,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbackpackitemid"></a>
 ### GetBackpackItemId
 
-Header line 160 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetBackpackItemId -->
+
+> **Summary.** Returns backpack item identifier data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -994,7 +1133,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-forceoverweight"></a>
 ### ForceOverWeight
 
-Header line 163 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ForceOverWeight -->
+
+> **Summary.** Performs force over weight using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -1014,7 +1156,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-consumecurrentitem"></a>
 ### ConsumeCurrentItem
 
-Header line 166 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ConsumeCurrentItem -->
+
+> **Summary.** Performs consume current item using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -1035,7 +1180,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canselectstatusmenu"></a>
 ### CanSelectStatusMenu
 
-Header line 169 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:CanSelectStatusMenu -->
+
+> **Summary.** Checks whether select status menu is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -1056,7 +1204,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcfalldamage"></a>
 ### CalcFallDamage
 
-Header line 172 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:CalcFallDamage -->
+
+> **Summary.** Calculates fall damage from supplied values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

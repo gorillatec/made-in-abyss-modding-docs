@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Spawns particles across a static or provider-supplied mesh surface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleModuleLocationMesh">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-oncachedactordestroyed"></a>
 ### OnCachedActorDestroyed
 
-Header line 35 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnCachedActorDestroyed -->
+
+> **Summary.** Clears cached provider data when its actor is destroyed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SurfaceMesh
 
-Header line 16 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SurfaceMesh -->
+
+> **Summary.** Static mesh surface used as the spawn source.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -57,7 +67,10 @@ UStaticMesh* SurfaceMesh;
 
 ### DynamicMeshParameterName
 
-Header line 19 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:DynamicMeshParameterName -->
+
+> **Summary.** Named runtime mesh parameter used for spawn locations.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -66,7 +79,10 @@ FName DynamicMeshParameterName;
 
 ### MeshTransform
 
-Header line 22 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MeshTransform -->
+
+> **Summary.** Transform applied to mesh-based positions.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -75,7 +91,10 @@ FTransform MeshTransform;
 
 ### EqualTriangeWeight
 
-Header line 25 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:EqualTriangeWeight -->
+
+> **Summary.** Weights each triangle equally when sampling the mesh.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -84,7 +103,10 @@ bool EqualTriangeWeight;
 
 ### VelocityScale
 
-Header line 28 · C++ `private` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:VelocityScale -->
+
+> **Summary.** Distribution scaling velocity from the mesh surface.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))

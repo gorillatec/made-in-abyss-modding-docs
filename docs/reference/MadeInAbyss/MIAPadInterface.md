@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines pad interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPadInterface">Open this type in the interactive class reference</a>
@@ -74,7 +78,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onreleasedru"></a>
 ### OnReleasedRU
 
-Header line 14 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedRU -->
+
+> **Summary.** Handles the released ru event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -94,7 +101,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedrr"></a>
 ### OnReleasedRR
 
-Header line 17 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedRR -->
+
+> **Summary.** Handles the released rr event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -114,7 +124,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedrl"></a>
 ### OnReleasedRL
 
-Header line 20 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedRL -->
+
+> **Summary.** Handles the released rl event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -134,7 +147,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedrd"></a>
 ### OnReleasedRD
 
-Header line 23 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedRD -->
+
+> **Summary.** Handles the released rd event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -154,7 +170,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedr3"></a>
 ### OnReleasedR3
 
-Header line 26 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedR3 -->
+
+> **Summary.** Handles the released r3 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -174,7 +193,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedr2"></a>
 ### OnReleasedR2
 
-Header line 29 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedR2 -->
+
+> **Summary.** Handles the released r2 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -194,7 +216,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedr1"></a>
 ### OnReleasedR1
 
-Header line 32 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedR1 -->
+
+> **Summary.** Handles the released r1 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -214,7 +239,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedok"></a>
 ### OnReleasedOK
 
-Header line 35 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedOK -->
+
+> **Summary.** Handles the released ok event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -234,7 +262,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedlu_digitalonly"></a>
 ### OnReleasedLU_DigitalOnly
 
-Header line 38 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedLU_DigitalOnly -->
+
+> **Summary.** Handles the released lu digital only event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -254,7 +285,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedlu"></a>
 ### OnReleasedLU
 
-Header line 41 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedLU -->
+
+> **Summary.** Handles the released lu event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -274,7 +308,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedlr_digitalonly"></a>
 ### OnReleasedLR_DigitalOnly
 
-Header line 44 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedLR_DigitalOnly -->
+
+> **Summary.** Handles the released lr digital only event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -294,7 +331,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedlr"></a>
 ### OnReleasedLR
 
-Header line 47 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedLR -->
+
+> **Summary.** Handles the released lr event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -314,7 +354,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedll_digitalonly"></a>
 ### OnReleasedLL_DigitalOnly
 
-Header line 50 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedLL_DigitalOnly -->
+
+> **Summary.** Handles the released ll digital only event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -334,7 +377,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedll"></a>
 ### OnReleasedLL
 
-Header line 53 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedLL -->
+
+> **Summary.** Handles the released ll event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -354,7 +400,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedld_digitalonly"></a>
 ### OnReleasedLD_DigitalOnly
 
-Header line 56 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedLD_DigitalOnly -->
+
+> **Summary.** Handles the released ld digital only event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -374,7 +423,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedld"></a>
 ### OnReleasedLD
 
-Header line 59 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedLD -->
+
+> **Summary.** Handles the released ld event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -394,7 +446,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedl3"></a>
 ### OnReleasedL3
 
-Header line 62 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedL3 -->
+
+> **Summary.** Handles the released l3 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -414,7 +469,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedl2"></a>
 ### OnReleasedL2
 
-Header line 65 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedL2 -->
+
+> **Summary.** Handles the released l2 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -434,7 +492,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedl1"></a>
 ### OnReleasedL1
 
-Header line 68 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedL1 -->
+
+> **Summary.** Handles the released l1 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -454,7 +515,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasedcancel"></a>
 ### OnReleasedCancel
 
-Header line 71 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleasedCancel -->
+
+> **Summary.** Handles the released cancel event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -474,7 +538,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedru"></a>
 ### OnPressedRU
 
-Header line 74 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedRU -->
+
+> **Summary.** Handles the pressed ru event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -494,7 +561,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedrr"></a>
 ### OnPressedRR
 
-Header line 77 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedRR -->
+
+> **Summary.** Handles the pressed rr event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -514,7 +584,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedrl"></a>
 ### OnPressedRL
 
-Header line 80 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedRL -->
+
+> **Summary.** Handles the pressed rl event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -534,7 +607,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedrd"></a>
 ### OnPressedRD
 
-Header line 83 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedRD -->
+
+> **Summary.** Handles the pressed rd event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -554,7 +630,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedr3"></a>
 ### OnPressedR3
 
-Header line 86 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedR3 -->
+
+> **Summary.** Handles the pressed r3 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -574,7 +653,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedr2"></a>
 ### OnPressedR2
 
-Header line 89 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedR2 -->
+
+> **Summary.** Handles the pressed r2 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -594,7 +676,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedr1"></a>
 ### OnPressedR1
 
-Header line 92 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedR1 -->
+
+> **Summary.** Handles the pressed r1 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -614,7 +699,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedok"></a>
 ### OnPressedOK
 
-Header line 95 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedOK -->
+
+> **Summary.** Handles the pressed ok event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -634,7 +722,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedlu_digitalonly"></a>
 ### OnPressedLU_DigitalOnly
 
-Header line 98 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedLU_DigitalOnly -->
+
+> **Summary.** Handles the pressed lu digital only event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -654,7 +745,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedlu"></a>
 ### OnPressedLU
 
-Header line 101 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedLU -->
+
+> **Summary.** Handles the pressed lu event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -674,7 +768,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedlr_digitalonly"></a>
 ### OnPressedLR_DigitalOnly
 
-Header line 104 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedLR_DigitalOnly -->
+
+> **Summary.** Handles the pressed lr digital only event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -694,7 +791,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedlr"></a>
 ### OnPressedLR
 
-Header line 107 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedLR -->
+
+> **Summary.** Handles the pressed lr event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -714,7 +814,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedll_digitalonly"></a>
 ### OnPressedLL_DigitalOnly
 
-Header line 110 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedLL_DigitalOnly -->
+
+> **Summary.** Handles the pressed ll digital only event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -734,7 +837,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedll"></a>
 ### OnPressedLL
 
-Header line 113 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedLL -->
+
+> **Summary.** Handles the pressed ll event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -754,7 +860,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedld_digitalonly"></a>
 ### OnPressedLD_DigitalOnly
 
-Header line 116 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedLD_DigitalOnly -->
+
+> **Summary.** Handles the pressed ld digital only event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -774,7 +883,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedld"></a>
 ### OnPressedLD
 
-Header line 119 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedLD -->
+
+> **Summary.** Handles the pressed ld event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -794,7 +906,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedl3"></a>
 ### OnPressedL3
 
-Header line 122 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedL3 -->
+
+> **Summary.** Handles the pressed l3 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -814,7 +929,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedl2"></a>
 ### OnPressedL2
 
-Header line 125 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedL2 -->
+
+> **Summary.** Handles the pressed l2 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -834,7 +952,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedl1"></a>
 ### OnPressedL1
 
-Header line 128 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedL1 -->
+
+> **Summary.** Handles the pressed l1 event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -854,7 +975,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedcancel"></a>
 ### OnPressedCancel
 
-Header line 131 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPressedCancel -->
+
+> **Summary.** Handles the pressed cancel event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -874,7 +998,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oninputrightleverud"></a>
 ### OnInputRightLeverUD
 
-Header line 134 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnInputRightLeverUD -->
+
+> **Summary.** Handles the input right lever ud event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -895,7 +1022,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oninputrightleverlr"></a>
 ### OnInputRightLeverLR
 
-Header line 137 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnInputRightLeverLR -->
+
+> **Summary.** Handles the input right lever lr event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -916,7 +1046,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oninputmouseud"></a>
 ### OnInputMouseUD
 
-Header line 140 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnInputMouseUD -->
+
+> **Summary.** Handles the input mouse ud event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -937,7 +1070,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oninputmouselr"></a>
 ### OnInputMouseLR
 
-Header line 143 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnInputMouseLR -->
+
+> **Summary.** Handles the input mouse lr event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -958,7 +1094,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oninputleftleverud"></a>
 ### OnInputLeftLeverUD
 
-Header line 146 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnInputLeftLeverUD -->
+
+> **Summary.** Handles the input left lever ud event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -979,7 +1118,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oninputleftleverlr"></a>
 ### OnInputLeftLeverLR
 
-Header line 149 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnInputLeftLeverLR -->
+
+> **Summary.** Handles the input left lever lr event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

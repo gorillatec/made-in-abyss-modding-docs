@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured parts material individual source data data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPartsMaterialIndividualSourceData">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### BloodTexture
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodTexture -->
+
+> **Summary.** Reference to the blood texture object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ TSoftObjectPtr<UTexture2D> BloodTexture;
 
 ### BaseTexture
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BaseTexture -->
+
+> **Summary.** Reference to the base texture object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ TSoftObjectPtr<UTexture2D> BaseTexture;
 
 ### IntensityTexture
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IntensityTexture -->
+
+> **Summary.** Reference to the intensity texture object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ TSoftObjectPtr<UTexture2D> IntensityTexture;
 
 ### NormalTexture
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NormalTexture -->
+
+> **Summary.** Reference to the normal texture object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

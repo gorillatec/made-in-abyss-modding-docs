@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines bts check wall territory gameplay or editor data and behavior; extends bt service.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABTS_CheckWallTerritory">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### IsOutOfMyTerritory
 
-Header line 12 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:IsOutOfMyTerritory -->
+
+> **Summary.** Stored is out of my territory value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FBlackboardKeySelector IsOutOfMyTerritory;
 
 ### IsPlayerInside
 
-Header line 15 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:IsPlayerInside -->
+
+> **Summary.** Stored is player inside value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

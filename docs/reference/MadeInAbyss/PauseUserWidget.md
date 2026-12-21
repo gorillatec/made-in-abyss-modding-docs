@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages pause user interface elements; extends user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.PauseUserWidget">Open this type in the interactive class reference</a>
@@ -62,7 +66,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-widgetselectbuttonassignwithmask"></a>
 ### WidgetSelectButtonAssignWithMask
 
-Header line 69 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:WidgetSelectButtonAssignWithMask -->
+
+> **Summary.** Handles widget select button assign with mask.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -82,7 +89,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-widgetpressedbuttonassign"></a>
 ### WidgetPressedButtonAssign
 
-Header line 72 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:WidgetPressedButtonAssign -->
+
+> **Summary.** Stores the button state assigned to the pause widget.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -103,7 +113,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-widgetpadenabled"></a>
 ### WidgetPadEnabled
 
-Header line 75 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:WidgetPadEnabled -->
+
+> **Summary.** Handles widget pad enabled.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -123,7 +136,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setwidgetstartwithtickenabled"></a>
 ### SetWidgetStartWithTickEnabled
 
-Header line 78 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetWidgetStartWithTickEnabled -->
+
+> **Summary.** Sets widget start with tick enabled.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -141,7 +157,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setwidgetregisterkeystate"></a>
 ### SetWidgetRegisterKeyState
 
-Header line 81 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetWidgetRegisterKeyState -->
+
+> **Summary.** Visits every matching judged key.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -160,7 +179,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setwidgetmouseenabled"></a>
 ### SetWidgetMouseEnabled
 
-Header line 84 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetWidgetMouseEnabled -->
+
+> **Summary.** Sets widget mouse enabled.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -178,7 +200,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setwidgetanalogenabled"></a>
 ### SetWidgetAnalogEnabled
 
-Header line 87 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetWidgetAnalogEnabled -->
+
+> **Summary.** Sets widget analog enabled.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -196,7 +221,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-settickablewhenpaused"></a>
 ### SetTickableWhenPaused
 
-Header line 90 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTickableWhenPaused -->
+
+> **Summary.** Sets tickable when paused.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -214,7 +242,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setregisterkeyjudgeflag"></a>
 ### SetRegisterKeyJudgeFlag
 
-Header line 93 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRegisterKeyJudgeFlag -->
+
+> **Summary.** Sets register key judge flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -233,7 +264,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-registerlongpressebutton"></a>
 ### RegisterLongPresseButton
 
-Header line 96 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RegisterLongPresseButton -->
+
+> **Summary.** Stores the duration and button.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -252,7 +286,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onrightanalogplayeraxischanged"></a>
 ### OnRightAnalogPlayerAxisChanged
 
-Header line 99 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnRightAnalogPlayerAxisChanged -->
+
+> **Summary.** Handles the right analog player axis changed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -274,7 +311,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onrightanalogaxischanged"></a>
 ### OnRightAnalogAxisChanged
 
-Header line 102 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnRightAnalogAxisChanged -->
+
+> **Summary.** Handles the right analog axis changed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -296,7 +336,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpressedmousebutton"></a>
 ### OnPressedMouseButton
 
-Header line 105 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnPressedMouseButton -->
+
+> **Summary.** Handles the pressed mouse button event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -317,7 +360,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmousewheelchanged"></a>
 ### OnMouseWheelChanged
 
-Header line 108 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnMouseWheelChanged -->
+
+> **Summary.** Handles the mouse wheel changed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -339,7 +385,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmouseplayeraxischanged"></a>
 ### OnMousePlayerAxisChanged
 
-Header line 111 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnMousePlayerAxisChanged -->
+
+> **Summary.** Handles the mouse player axis changed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -361,7 +410,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmouseaxischanged"></a>
 ### OnMouseAxisChanged
 
-Header line 114 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnMouseAxisChanged -->
+
+> **Summary.** Handles the mouse axis changed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -383,7 +435,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onlongpresseprocess"></a>
 ### OnLongPresseProcess
 
-Header line 117 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnLongPresseProcess -->
+
+> **Summary.** Handles the long presse process event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -404,7 +459,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onleftanalogplayeraxischanged"></a>
 ### OnLeftAnalogPlayerAxisChanged
 
-Header line 120 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnLeftAnalogPlayerAxisChanged -->
+
+> **Summary.** Handles the left analog player axis changed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -426,7 +484,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onleftanalogaxischanged"></a>
 ### OnLeftAnalogAxisChanged
 
-Header line 123 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnLeftAnalogAxisChanged -->
+
+> **Summary.** Handles the left analog axis changed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -448,7 +509,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onendedlongpresse"></a>
 ### OnEndedLongPresse
 
-Header line 126 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnEndedLongPresse -->
+
+> **Summary.** Handles the ended long presse event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -470,7 +534,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isregisterkeybuttonrepeated"></a>
 ### IsRegisterKeyButtonRepeated
 
-Header line 129 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsRegisterKeyButtonRepeated -->
+
+> **Summary.** Checks only judge-enabled bindings on widgets with input state enabled.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -489,7 +556,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isregisterkeybuttonenabled"></a>
 ### IsRegisterKeyButtonEnabled
 
-Header line 132 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsRegisterKeyButtonEnabled -->
+
+> **Summary.** Checks only judge-enabled bindings on widgets with input state enabled.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -508,7 +578,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isregisterkey"></a>
 ### IsRegisterKey
 
-Header line 135 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsRegisterKey -->
+
+> **Summary.** Checks whether the key is registered for this widget.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -527,7 +600,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-islongpressingbutton"></a>
 ### IsLongPressingButton
 
-Header line 138 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsLongPressingButton -->
+
+> **Summary.** Tests the stored assignment without testing elapsed time.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -545,7 +621,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isdpadrepeated"></a>
 ### IsDPadRepeated
 
-Header line 141 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsDPadRepeated -->
+
+> **Summary.** Checks whether the D-pad key state is repeating.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -565,7 +644,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isdpadenabled"></a>
 ### IsDPadEnabled
 
-Header line 144 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsDPadEnabled -->
+
+> **Summary.** Checks whether D-pad input is enabled for this widget.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -585,7 +667,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbuttonrepeated"></a>
 ### IsButtonRepeated
 
-Header line 147 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsButtonRepeated -->
+
+> **Summary.** Decision remapping occurs after the visibility gate.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -605,7 +690,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbuttonenabled"></a>
 ### IsButtonEnabled
 
-Header line 150 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsButtonEnabled -->
+
+> **Summary.** Checks whether the requested controller button is enabled.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -625,7 +713,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getwidgetstartwithtickenabled"></a>
 ### GetWidgetStartWithTickEnabled
 
-Header line 153 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetWidgetStartWithTickEnabled -->
+
+> **Summary.** Returns b widget start with tick enabled.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -643,7 +734,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getwidgetpadenabled"></a>
 ### GetWidgetPadEnabled
 
-Header line 156 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetWidgetPadEnabled -->
+
+> **Summary.** Returns the pause widgetâ€™s gamepad-input setting.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -661,7 +755,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getwidgetkeystateenabled"></a>
 ### GetWidgetKeyStateEnabled
 
-Header line 159 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetWidgetKeyStateEnabled -->
+
+> **Summary.** Reads the widget input-state bit.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -679,7 +776,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettickablewhenpaused"></a>
 ### GetTickableWhenPaused
 
-Header line 162 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTickableWhenPaused -->
+
+> **Summary.** Returns b tick even when paused.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -697,7 +797,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getkeystates"></a>
 ### GetKeyStates
 
-Header line 165 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetKeyStates -->
+
+> **Summary.** Concatenates 4 D-pad and 12 button samples, skipping each sentinel.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -715,7 +818,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdpadrepeatecount"></a>
 ### GetDPadRepeateCount
 
-Header line 168 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetDPadRepeateCount -->
+
+> **Summary.** Returns d pad repeate count.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -735,7 +841,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentanimframe"></a>
 ### GetCurrentAnimFrame
 
-Header line 171 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCurrentAnimFrame -->
+
+> **Summary.** Returns current anim frame.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -754,7 +863,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbuttonrepeatecount"></a>
 ### GetButtonRepeateCount
 
-Header line 174 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetButtonRepeateCount -->
+
+> **Summary.** Button counters follow four D-pad entries in the SDK preview snapshot.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -777,7 +889,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bWidgetStartWithTickEnabled
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWidgetStartWithTickEnabled -->
+
+> **Summary.** Boolean flag for widget start with tick enabled.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -786,7 +901,10 @@ bool bWidgetStartWithTickEnabled;
 
 ### bTickEvenWhenPaused
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bTickEvenWhenPaused -->
+
+> **Summary.** Boolean flag for tick even when paused.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -795,7 +913,10 @@ bool bTickEvenWhenPaused;
 
 ### TickDeltaTime
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TickDeltaTime -->
+
+> **Summary.** Timing value for tick delta time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -804,7 +925,10 @@ float TickDeltaTime;
 
 ### bWidgetKeyStateEnabled
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWidgetKeyStateEnabled -->
+
+> **Summary.** Boolean flag for widget key state enabled.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -813,7 +937,10 @@ uint8 bWidgetKeyStateEnabled: 1;
 
 ### bConvertSpecialButton
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bConvertSpecialButton -->
+
+> **Summary.** Boolean flag for convert special button.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -822,7 +949,10 @@ bool bConvertSpecialButton;
 
 ### bWidgetAnalogEnabled
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWidgetAnalogEnabled -->
+
+> **Summary.** Boolean flag for widget analog enabled.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -831,7 +961,10 @@ uint8 bWidgetAnalogEnabled: 1;
 
 ### IsReturnAnalogChanged
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IsReturnAnalogChanged -->
+
+> **Summary.** Boolean value for is return analog changed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -840,7 +973,10 @@ bool IsReturnAnalogChanged;
 
 ### LeftDeadZone
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LeftDeadZone -->
+
+> **Summary.** Numeric value for left dead zone.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -849,7 +985,10 @@ float LeftDeadZone;
 
 ### RightDeadZone
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RightDeadZone -->
+
+> **Summary.** Numeric value for right dead zone.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -858,7 +997,10 @@ float RightDeadZone;
 
 ### bWidgetMouseEnabled
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWidgetMouseEnabled -->
+
+> **Summary.** Boolean flag for widget mouse enabled.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -867,7 +1009,10 @@ uint8 bWidgetMouseEnabled: 1;
 
 ### IsReturnMouseChanged
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IsReturnMouseChanged -->
+
+> **Summary.** Boolean value for is return mouse changed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -876,7 +1021,10 @@ bool IsReturnMouseChanged;
 
 ### bWidgetMouseWheelEnabled
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWidgetMouseWheelEnabled -->
+
+> **Summary.** Boolean flag for widget mouse wheel enabled.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -885,7 +1033,10 @@ uint8 bWidgetMouseWheelEnabled: 1;
 
 ### bInputMouseButtonEnabled
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInputMouseButtonEnabled -->
+
+> **Summary.** Boolean flag for input mouse button enabled.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -894,7 +1045,10 @@ uint8 bInputMouseButtonEnabled: 1;
 
 ### bCallKeyDownByInputMouseButton
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCallKeyDownByInputMouseButton -->
+
+> **Summary.** Boolean flag for call key down by input mouse button.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -903,7 +1057,10 @@ uint8 bCallKeyDownByInputMouseButton: 1;
 
 ### bMouseDownButtonEnabled
 
-Header line 61 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bMouseDownButtonEnabled -->
+
+> **Summary.** Boolean flag for mouse down button enabled.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -912,7 +1069,10 @@ uint8 bMouseDownButtonEnabled: 1;
 
 ### RegisterKeyStates
 
-Header line 64 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RegisterKeyStates -->
+
+> **Summary.** Collection of register key states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

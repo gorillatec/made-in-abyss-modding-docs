@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player crouch behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_CrouchBase">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 15 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Tests the standing capsule against current world collision.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_crouchtoidle"></a>
 ### BP_CrouchToIdle
 
-Header line 19 · C++ access: `protected` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_CrouchToIdle -->
+
+> **Summary.** Performs Blueprint crouch to idle using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -69,7 +79,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### CanStandUp
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CanStandUp -->
+
+> **Summary.** Boolean value for can stand up.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

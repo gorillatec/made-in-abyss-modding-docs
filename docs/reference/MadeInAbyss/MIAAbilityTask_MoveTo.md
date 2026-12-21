@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines ability task move to gameplay or editor data and behavior; extends ability task.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAbilityTask_MoveTo">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onmovetointerrupted"></a>
 ### OnMoveToInterrupted
 
-Header line 31 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnMoveToInterrupted -->
+
+> **Summary.** Broadcasts move interruption, records requested movement correction, and ends the task.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-moveto_rotationonly"></a>
 ### MoveTo_RotationOnly
 
-Header line 35 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:MoveTo_RotationOnly -->
+
+> **Summary.** Performs the move to rotation only operation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -70,7 +80,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-moveto"></a>
 ### MoveTo
 
-Header line 38 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:MoveTo -->
+
+> **Summary.** Moves to.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -100,7 +113,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnFinished
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnFinished -->
+
+> **Summary.** Callback invoked when finished occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -111,7 +127,10 @@ Connected types: [FMoveToDelegate](MoveToDelegateDelegate.md).
 
 ### OnAlmostArrived
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnAlmostArrived -->
+
+> **Summary.** Callback invoked when almost arrived occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -122,7 +141,10 @@ Connected types: [FMoveToDelegate](MoveToDelegateDelegate.md).
 
 ### OnFailed
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnFailed -->
+
+> **Summary.** Callback invoked when failed occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -133,7 +155,10 @@ Connected types: [FMoveToDelegate](MoveToDelegateDelegate.md).
 
 ### OnInterrupted
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnInterrupted -->
+
+> **Summary.** Callback invoked when interrupted occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

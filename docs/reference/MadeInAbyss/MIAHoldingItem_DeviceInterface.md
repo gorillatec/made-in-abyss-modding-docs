@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines holding item device interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItem_DeviceInterface">Open this type in the interactive class reference</a>
@@ -34,7 +38,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-switchon"></a>
 ### SwitchOn
 
-Header line 14 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SwitchOn -->
+
+> **Summary.** Performs switch on using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -54,7 +61,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-switchoff"></a>
 ### SwitchOff
 
-Header line 17 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SwitchOff -->
+
+> **Summary.** Performs switch off using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -74,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onput"></a>
 ### OnPut
 
-Header line 20 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPut -->
+
+> **Summary.** Handles the put event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -94,7 +107,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isswitchon"></a>
 ### IsSwitchOn
 
-Header line 23 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsSwitchOn -->
+
+> **Summary.** Reports whether switch on is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -114,7 +130,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isexpired"></a>
 ### IsExpired
 
-Header line 26 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsExpired -->
+
+> **Summary.** Reports whether expired is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -134,7 +153,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canuse"></a>
 ### CanUse
 
-Header line 29 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:CanUse -->
+
+> **Summary.** Checks whether use is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

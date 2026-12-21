@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups cooking recipe information fields including detoxification, identifier into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACookingRecipeInfo">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ID
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ID;
 
 ### Index
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Index -->
+
+> **Summary.** Position of the selected entry in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 Index;
 
 ### SortId
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortId -->
+
+> **Summary.** Identifier for sort.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ int32 SortId;
 
 ### skillId
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:skillId -->
+
+> **Summary.** Identifier for skill.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ int32 skillId;
 
 ### Materials
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Materials -->
+
+> **Summary.** Collection of materials values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -73,7 +92,10 @@ Connected types: [FMIANumItem](MIANumItem.md).
 
 ### RecoveryLife
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RecoveryLife -->
+
+> **Summary.** Numeric value for recovery life.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -82,7 +104,10 @@ float RecoveryLife;
 
 ### RecoverySatiety
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RecoverySatiety -->
+
+> **Summary.** Numeric value for recovery satiety.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -91,7 +116,10 @@ float RecoverySatiety;
 
 ### RecoveryStamina
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RecoveryStamina -->
+
+> **Summary.** Numeric value for recovery stamina.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -100,7 +128,10 @@ float RecoveryStamina;
 
 ### Detoxification
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Detoxification -->
+
+> **Summary.** Numeric value for detoxification.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -109,7 +140,10 @@ int32 Detoxification;
 
 ### MakeSeNo
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MakeSeNo -->
+
+> **Summary.** Numeric value for make se no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -118,7 +152,10 @@ int32 MakeSeNo;
 
 ### ScentComment
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ScentComment -->
+
+> **Summary.** Text used for scent comment.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -127,7 +164,10 @@ FText ScentComment;
 
 ### MioEvaluation
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MioEvaluation -->
+
+> **Summary.** Numeric value for mio evaluation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -136,7 +176,10 @@ int32 MioEvaluation;
 
 ### MioEvaluateText
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MioEvaluateText -->
+
+> **Summary.** Text used for mio evaluate text.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -145,7 +188,10 @@ FText MioEvaluateText;
 
 ### MioEvaluateVoice
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MioEvaluateVoice -->
+
+> **Summary.** Numeric value for mio evaluate voice.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -154,7 +200,10 @@ int32 MioEvaluateVoice;
 
 ### NanachiEvaluation
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NanachiEvaluation -->
+
+> **Summary.** Numeric value for nanachi evaluation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -163,7 +212,10 @@ int32 NanachiEvaluation;
 
 ### NanachiEvaluateText
 
-Header line 56 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NanachiEvaluateText -->
+
+> **Summary.** Text used for nanachi evaluate text.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -172,7 +224,10 @@ FText NanachiEvaluateText;
 
 ### NanachiEvaluateVoice
 
-Header line 59 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NanachiEvaluateVoice -->
+
+> **Summary.** Numeric value for nanachi evaluate voice.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -181,7 +236,10 @@ int32 NanachiEvaluateVoice;
 
 ### PopupID
 
-Header line 62 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PopupID -->
+
+> **Summary.** Identifier for popup.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

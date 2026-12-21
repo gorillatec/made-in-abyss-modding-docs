@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines target marker interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIATargetMarkerInterface">Open this type in the interactive class reference</a>
@@ -37,7 +41,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setscale"></a>
 ### SetScale
 
-Header line 15 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetScale -->
+
+> **Summary.** Sets or updates scale.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -57,7 +64,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setoutrangemarkeralpha"></a>
 ### SetOutRangeMarkerAlpha
 
-Header line 18 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetOutRangeMarkerAlpha -->
+
+> **Summary.** Sets or updates out range marker alpha.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -77,7 +87,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlocation3d"></a>
 ### SetLocation3D
 
-Header line 21 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetLocation3D -->
+
+> **Summary.** Sets or updates location3 d.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -97,7 +110,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setinrangemarkeralpha"></a>
 ### SetInRangeMarkerAlpha
 
-Header line 24 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetInRangeMarkerAlpha -->
+
+> **Summary.** Sets or updates in range marker alpha.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -117,7 +133,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-outrangemarkerout"></a>
 ### OutRangeMarkerOut
 
-Header line 27 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OutRangeMarkerOut -->
+
+> **Summary.** Performs out range marker out using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -137,7 +156,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-outrangemarkerin"></a>
 ### OutRangeMarkerIn
 
-Header line 30 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OutRangeMarkerIn -->
+
+> **Summary.** Performs out range marker in using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -157,7 +179,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-inrangemarkerout"></a>
 ### InRangeMarkerOut
 
-Header line 33 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:InRangeMarkerOut -->
+
+> **Summary.** Performs in range marker out using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -177,7 +202,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-inrangemarkerin"></a>
 ### InRangeMarkerIn
 
-Header line 36 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:InRangeMarkerIn -->
+
+> **Summary.** Performs in range marker in using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -197,7 +225,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-endprocess"></a>
 ### EndProcess
 
-Header line 39 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:EndProcess -->
+
+> **Summary.** Performs end process using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

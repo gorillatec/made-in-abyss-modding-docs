@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines gameplay ability gameplay or editor data and behavior; extends gameplay ability.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGameplayAbility">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-makeeffectcontainerspecfromcontainer"></a>
 ### MakeEffectContainerSpecFromContainer
 
-Header line 28 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MakeEffectContainerSpecFromContainer -->
+
+> **Summary.** Builds effect container spec from container from supplied values.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -54,7 +61,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-makeeffectcontainerspec"></a>
 ### MakeEffectContainerSpec
 
-Header line 31 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MakeEffectContainerSpec -->
+
+> **Summary.** Builds effect container spec from supplied values.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getactivationownedtags"></a>
 ### GetActivationOwnedTags
 
-Header line 34 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetActivationOwnedTags -->
+
+> **Summary.** Returns activation owned tags data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -93,7 +106,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getactivationownedtag"></a>
 ### GetActivationOwnedTag
 
-Header line 37 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetActivationOwnedTag -->
+
+> **Summary.** Returns activation owned tag data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -111,7 +127,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-applyeffectcontainerspec"></a>
 ### ApplyEffectContainerSpec
 
-Header line 40 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ApplyEffectContainerSpec -->
+
+> **Summary.** Applies effect container spec to the target object.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -130,7 +149,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-applyeffectcontainer"></a>
 ### ApplyEffectContainer
 
-Header line 43 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ApplyEffectContainer -->
+
+> **Summary.** Applies effect container to the target object.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -154,7 +176,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### EffectContainerMap
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectContainerMap -->
+
+> **Summary.** Lookup table for effect container map.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -165,7 +190,10 @@ Connected types: [FMIAGameplayEffectContainer](MIAGameplayEffectContainer.md).
 
 ### bInheritExcludeBlock
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInheritExcludeBlock -->
+
+> **Summary.** Boolean flag for inherit exclude block.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -174,7 +202,10 @@ bool bInheritExcludeBlock;
 
 ### ExcludeBlockAbilitiesWithTag
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ExcludeBlockAbilitiesWithTag -->
+
+> **Summary.** Gameplay tag for exclude block abilities with tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

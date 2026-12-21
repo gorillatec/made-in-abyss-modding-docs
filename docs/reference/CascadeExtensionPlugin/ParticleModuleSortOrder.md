@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Assigns a sort priority to particle decals.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleModuleSortOrder">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SortOrder
 
-Header line 11 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortOrder -->
+
+> **Summary.** Draw-order value assigned to the particle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

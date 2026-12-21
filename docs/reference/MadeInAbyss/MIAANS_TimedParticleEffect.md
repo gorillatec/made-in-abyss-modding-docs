@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ans timed particle effect.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAANS_TimedParticleEffect">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### HideByDistance
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HideByDistance -->
+
+> **Summary.** Spatial limit or size for hide by distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ float HideByDistance;
 
 ### HideByMaps
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HideByMaps -->
+
+> **Summary.** Collection of hide by maps values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

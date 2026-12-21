@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores and updates abnormal runtime state.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAbnormalState">Open this type in the interactive class reference</a>
@@ -42,7 +46,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-statetick"></a>
 ### StateTick
 
-Header line 31 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StateTick -->
+
+> **Summary.** Ticks six abnormal-state timers, clears expired effects, and broadcasts one state-change notification per tick.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -60,7 +67,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setfracturesites"></a>
 ### SetFractureSites
 
-Header line 34 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetFractureSites -->
+
+> **Summary.** The signed loop decrements until wrap.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -78,7 +88,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setfracturesite"></a>
 ### SetFractureSite
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetFractureSite -->
+
+> **Summary.** Sets or updates fracture site.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -96,7 +109,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setabnormalstates"></a>
 ### SetAbnormalStates
 
-Header line 40 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAbnormalStates -->
+
+> **Summary.** Selects the highest poison bit.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -114,7 +130,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setabnormalstate"></a>
 ### SetAbnormalState
 
-Header line 43 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAbnormalState -->
+
+> **Summary.** Sets abnormal state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -133,7 +152,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-recoveryabnormalstates"></a>
 ### RecoveryAbnormalStates
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RecoveryAbnormalStates -->
+
+> **Summary.** Performs recovery abnormal states using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -151,7 +173,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-recoveryabnormalstate"></a>
 ### RecoveryAbnormalState
 
-Header line 49 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RecoveryAbnormalState -->
+
+> **Summary.** Clears one state and timer.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -169,7 +194,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-issiteinjury"></a>
 ### IsSiteInjury
 
-Header line 52 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsSiteInjury -->
+
+> **Summary.** Reports whether site injury is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -187,7 +215,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ispoisoning"></a>
 ### IsPoisoning
 
-Header line 55 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsPoisoning -->
+
+> **Summary.** Checks whether any poison state is active.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -205,7 +236,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isabnormalstates"></a>
 ### IsAbnormalStates
 
-Header line 58 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsAbnormalStates -->
+
+> **Summary.** Reports whether abnormal states is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -223,7 +257,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isabnormalstate"></a>
 ### IsAbnormalState
 
-Header line 61 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsAbnormalState -->
+
+> **Summary.** Checks whether the requested abnormal effect is active.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -242,7 +279,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initparamater"></a>
 ### InitParamater
 
-Header line 64 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitParamater -->
+
+> **Summary.** Initializes paramater data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -260,7 +300,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsatietymagnification"></a>
 ### GetSatietyMagnification
 
-Header line 67 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSatietyMagnification -->
+
+> **Summary.** Only values above one contribute.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -278,7 +321,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmovementspeedreductionrate"></a>
 ### GetMovementSpeedReductionRate
 
-Header line 70 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMovementSpeedReductionRate -->
+
+> **Summary.** Returns movement speed reduction rate data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -296,7 +342,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlifedecreasevalue"></a>
 ### GetLifeDecreaseValue
 
-Header line 73 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetLifeDecreaseValue -->
+
+> **Summary.** Re-evaluates the configuration mask from the rows.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -315,7 +364,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getabnormalstatebitmask"></a>
 ### GetAbnormalStateBitMask
 
-Header line 76 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAbnormalStateBitMask -->
+
+> **Summary.** Returns the bitmask of active abnormal states.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -336,7 +388,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnChangeStateDelegate
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnChangeStateDelegate -->
+
+> **Summary.** Callback invoked when change state delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -347,7 +402,10 @@ Connected types: [FMIAAbnormalStateDelegate](MIAAbnormalStateDelegateDelegate.md
 
 ### AbnormalInfo
 
-Header line 19 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:AbnormalInfo -->
+
+> **Summary.** Reference to the abnormal information object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -358,7 +416,10 @@ Connected types: [UMIAAbnormalInfomation](MIAAbnormalInfomation.md).
 
 ### Timer
 
-Header line 22 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Timer -->
+
+> **Summary.** Collection of timer values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -367,7 +428,10 @@ TArray<float> Timer;
 
 ### ResistanceRates
 
-Header line 25 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ResistanceRates -->
+
+> **Summary.** Collection of resistance rates values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

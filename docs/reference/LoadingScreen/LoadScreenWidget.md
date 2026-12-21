@@ -4,6 +4,10 @@
 
 **Class · LoadingScreen** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Loading widget with explicit start and end hooks.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FLoadingScreen.LoadScreenWidget">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-startloadscreen"></a>
 ### StartLoadScreen
 
-Header line 15 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:StartLoadScreen -->
+
+> **Summary.** Starts the loading-screen widget.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-endloadscreen"></a>
 ### EndLoadScreen
 
-Header line 18 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EndLoadScreen -->
+
+> **Summary.** Ends and hides the loading-screen widget.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -71,7 +81,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bWidgetStartWithTickEnabled
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWidgetStartWithTickEnabled -->
+
+> **Summary.** Whether the widget starts with ticking enabled.
 
 ```cpp
 UPROPERTY(AdvancedDisplay, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

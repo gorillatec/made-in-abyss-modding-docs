@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Places particles using texture heights across configured bounds.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleModuleLocationHeightmap">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### HeightmapTexture
 
-Header line 14 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:HeightmapTexture -->
+
+> **Summary.** Texture whose samples determine spawn height.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ UTexture2D* HeightmapTexture;
 
 ### UpdateWithTick
 
-Header line 17 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UpdateWithTick -->
+
+> **Summary.** Refreshes positions from the heightmap each tick.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ bool UpdateWithTick;
 
 ### SmoothUpdate
 
-Header line 20 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SmoothUpdate -->
+
+> **Summary.** Smooths changes in heightmap-driven positions.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ bool SmoothUpdate;
 
 ### MapBounds
 
-Header line 23 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MapBounds -->
+
+> **Summary.** World-space area covered by the heightmap.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ FBox MapBounds;
 
 ### Intensity
 
-Header line 26 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Intensity -->
+
+> **Summary.** Scale applied to sampled height.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

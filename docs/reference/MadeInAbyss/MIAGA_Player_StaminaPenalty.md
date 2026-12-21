@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player stamina penalty.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_StaminaPenalty">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 35 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpiredwaittime"></a>
 ### OnExpiredWaitTime
 
-Header line 38 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnExpiredWaitTime -->
+
+> **Summary.** Handles the expired wait time event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ParticleTemplate
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParticleTemplate -->
+
+> **Summary.** Reference to the particle template object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -76,7 +89,10 @@ UParticleSystem* ParticleTemplate;
 
 ### PenaltyWaitTime
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PenaltyWaitTime -->
+
+> **Summary.** Timing value for penalty wait time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -85,7 +101,10 @@ float PenaltyWaitTime;
 
 ### SpawnedParticle
 
-Header line 22 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedParticle -->
+
+> **Summary.** Reference to the spawned particle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -94,7 +113,10 @@ UParticleSystemComponent* SpawnedParticle;
 
 ### SpawnedParticleSystemActor
 
-Header line 25 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedParticleSystemActor -->
+
+> **Summary.** Reference to the spawned particle system actor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -105,7 +127,10 @@ Connected types: [AMIAParticleSystemActor](MIAParticleSystemActor.md).
 
 ### PenaltyWaitTask
 
-Header line 28 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:PenaltyWaitTask -->
+
+> **Summary.** Reference to the penalty wait task object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))

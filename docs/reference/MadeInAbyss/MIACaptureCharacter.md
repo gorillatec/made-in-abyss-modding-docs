@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines capture character gameplay or editor data and behavior; extends character.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACaptureCharacter">Open this type in the interactive class reference</a>
@@ -46,7 +50,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-showparts"></a>
 ### ShowParts
 
-Header line 106 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ShowParts -->
+
+> **Summary.** Shows parts in the current view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -67,7 +74,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setruckid"></a>
 ### SetRuckId
 
-Header line 109 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRuckId -->
+
+> **Summary.** Sets ruck id.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +97,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setrequesttogeneratedinfo"></a>
 ### SetRequestToGeneratedInfo
 
-Header line 112 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRequestToGeneratedInfo -->
+
+> **Summary.** Sets request to generated info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -105,7 +118,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setrequestinfo"></a>
 ### SetRequestInfo
 
-Header line 115 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRequestInfo -->
+
+> **Summary.** Sets request info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -131,7 +147,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setidlewalkrun"></a>
 ### SetIdleWalkRun
 
-Header line 118 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetIdleWalkRun -->
+
+> **Summary.** Sets idle walk run.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -149,7 +168,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setgeneratedinfo"></a>
 ### SetGeneratedInfo
 
-Header line 121 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetGeneratedInfo -->
+
+> **Summary.** Sets generated info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -175,7 +197,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setfixedflag"></a>
 ### SetFixedFlag
 
-Header line 124 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetFixedFlag -->
+
+> **Summary.** Sets fixed flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -193,7 +218,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setbleedingflag"></a>
 ### SetBleedingFlag
 
-Header line 127 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBleedingFlag -->
+
+> **Summary.** Sets bleeding flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -212,7 +240,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setbleeding"></a>
 ### SetBleeding
 
-Header line 130 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBleeding -->
+
+> **Summary.** Sets bleeding.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -230,7 +261,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-requestnamedchara"></a>
 ### RequestNamedChara
 
-Header line 133 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:RequestNamedChara -->
+
+> **Summary.** Performs request named chara using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -252,7 +286,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-requesthelloplayer"></a>
 ### RequestHelloPlayer
 
-Header line 136 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:RequestHelloPlayer -->
+
+> **Summary.** Performs request hello player using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -274,7 +311,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-requestgenericchara"></a>
 ### RequestGenericChara
 
-Header line 139 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:RequestGenericChara -->
+
+> **Summary.** Performs request generic chara using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -300,7 +340,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ondetachedholdingitem"></a>
 ### OnDetachedHoldingItem
 
-Header line 143 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnDetachedHoldingItem -->
+
+> **Summary.** The Item.Accessory.HeadLight tag gates the current headlight actor in the scene capture.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -318,7 +361,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oncompletedmodularcharacter"></a>
 ### OnCompletedModularCharacter
 
-Header line 146 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnCompletedModularCharacter -->
+
+> **Summary.** Adds the currently held whistle actor to the scene capture allowlist.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -336,7 +382,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onattachedholdingitem"></a>
 ### OnAttachedHoldingItem
 
-Header line 149 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnAttachedHoldingItem -->
+
+> **Summary.** The Item.Accessory.HeadLight tag gates the current headlight actor in the scene capture.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -355,7 +404,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-loadcharacter"></a>
 ### LoadCharacter
 
-Header line 153 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:LoadCharacter -->
+
+> **Summary.** Performs load character using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -383,7 +435,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-issamerequest"></a>
 ### IsSameRequest
 
-Header line 156 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsSameRequest -->
+
+> **Summary.** Checks whether both requests refer to the same capture action.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -401,7 +456,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initnamedchara"></a>
 ### InitNamedChara
 
-Header line 159 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:InitNamedChara -->
+
+> **Summary.** Initializes named chara data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -424,7 +482,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-inithelloplayer"></a>
 ### InitHelloPlayer
 
-Header line 162 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:InitHelloPlayer -->
+
+> **Summary.** Initializes hello player data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -447,7 +508,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initgenericchara"></a>
 ### InitGenericChara
 
-Header line 165 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:InitGenericChara -->
+
+> **Summary.** Initializes generic chara data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -477,7 +541,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnLoadedCharacter
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnLoadedCharacter -->
+
+> **Summary.** Callback invoked when loaded character occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintCallable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -488,7 +555,10 @@ Connected types: [FMIACaptureCharacterDelegate](MIACaptureCharacterDelegateDeleg
 
 ### ModCharaComponent
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ModCharaComponent -->
+
+> **Summary.** Reference to the mod chara component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -499,7 +569,10 @@ Connected types: [UMIAModularCharacterComponent](MIAModularCharacterComponent.md
 
 ### HoldingItemManagerComponent
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HoldingItemManagerComponent -->
+
+> **Summary.** Reference to the holding item manager component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -510,7 +583,10 @@ Connected types: [UMIAHoldingItemManagerComponent](MIAHoldingItemManagerComponen
 
 ### BloodyExpressionComponent
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodyExpressionComponent -->
+
+> **Summary.** Reference to the bloody expression component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -521,7 +597,10 @@ Connected types: [UMIABloodyExpressionComponent](MIABloodyExpressionComponent.md
 
 ### bIsLoading
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsLoading -->
+
+> **Summary.** Indicates whether the object is marked loading.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -530,7 +609,10 @@ bool bIsLoading;
 
 ### bFixed
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bFixed -->
+
+> **Summary.** Boolean flag for fixed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -539,7 +621,10 @@ bool bFixed;
 
 ### bBleeding
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bBleeding -->
+
+> **Summary.** Boolean flag for bleeding.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -548,7 +633,10 @@ bool bBleeding;
 
 ### GeneratedCharaId
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GeneratedCharaId -->
+
+> **Summary.** Identifier for generated chara.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -557,7 +645,10 @@ int32 GeneratedCharaId;
 
 ### GeneratedAppearance
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GeneratedAppearance -->
+
+> **Summary.** Stored generated appearance value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -568,7 +659,10 @@ Connected types: [FMIACharacterAppearance](MIACharacterAppearance.md).
 
 ### GeneratedCostume
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GeneratedCostume -->
+
+> **Summary.** Stored generated costume value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -579,7 +673,10 @@ Connected types: [FMIAEquipCostume](MIAEquipCostume.md).
 
 ### GeneratedAdditionalParts
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GeneratedAdditionalParts -->
+
+> **Summary.** Collection of generated additional parts values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -588,7 +685,10 @@ TArray<int32> GeneratedAdditionalParts;
 
 ### bGeneratedNamed
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bGeneratedNamed -->
+
+> **Summary.** Boolean flag for generated named.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -597,7 +697,10 @@ bool bGeneratedNamed;
 
 ### bGeneratedPlayer
 
-Header line 56 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bGeneratedPlayer -->
+
+> **Summary.** Boolean flag for generated player.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -606,7 +709,10 @@ bool bGeneratedPlayer;
 
 ### GeneratedWhistleRank
 
-Header line 59 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GeneratedWhistleRank -->
+
+> **Summary.** Category or mode used for generated whistle rank.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -617,7 +723,10 @@ Connected types: [EWhistleRank](EWhistleRank.md).
 
 ### bGeneratedSecondWhistle
 
-Header line 62 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bGeneratedSecondWhistle -->
+
+> **Summary.** Boolean flag for generated second whistle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -626,7 +735,10 @@ bool bGeneratedSecondWhistle;
 
 ### bGeneratedRoomWear
 
-Header line 65 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bGeneratedRoomWear -->
+
+> **Summary.** Boolean flag for generated room wear.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -635,7 +747,10 @@ bool bGeneratedRoomWear;
 
 ### ReqCharaId
 
-Header line 68 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReqCharaId -->
+
+> **Summary.** Identifier for req chara.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -644,7 +759,10 @@ int32 ReqCharaId;
 
 ### ReqAppearance
 
-Header line 71 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReqAppearance -->
+
+> **Summary.** Stored req appearance value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -655,7 +773,10 @@ Connected types: [FMIACharacterAppearance](MIACharacterAppearance.md).
 
 ### ReqCostume
 
-Header line 74 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReqCostume -->
+
+> **Summary.** Stored req costume value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -666,7 +787,10 @@ Connected types: [FMIAEquipCostume](MIAEquipCostume.md).
 
 ### ReqAdditionalParts
 
-Header line 77 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReqAdditionalParts -->
+
+> **Summary.** Collection of req additional parts values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -675,7 +799,10 @@ TArray<int32> ReqAdditionalParts;
 
 ### bReqNamed
 
-Header line 80 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bReqNamed -->
+
+> **Summary.** Boolean flag for req named.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -684,7 +811,10 @@ bool bReqNamed;
 
 ### bReqPlayer
 
-Header line 83 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bReqPlayer -->
+
+> **Summary.** Boolean flag for req player.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -693,7 +823,10 @@ bool bReqPlayer;
 
 ### ReqWhistleRank
 
-Header line 86 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReqWhistleRank -->
+
+> **Summary.** Category or mode used for req whistle rank.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -704,7 +837,10 @@ Connected types: [EWhistleRank](EWhistleRank.md).
 
 ### bReqSecondWhistle
 
-Header line 89 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bReqSecondWhistle -->
+
+> **Summary.** Boolean flag for req second whistle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -713,7 +849,10 @@ bool bReqSecondWhistle;
 
 ### bReqRoomWear
 
-Header line 92 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bReqRoomWear -->
+
+> **Summary.** Boolean flag for req room wear.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -722,7 +861,10 @@ bool bReqRoomWear;
 
 ### SeekerIdleWalkRun
 
-Header line 95 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SeekerIdleWalkRun -->
+
+> **Summary.** Reference to the seeker idle walk run object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -731,7 +873,10 @@ UBlendSpaceBase* SeekerIdleWalkRun;
 
 ### SeekerIdleWalkRun_Bkpk
 
-Header line 98 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SeekerIdleWalkRun_Bkpk -->
+
+> **Summary.** Reference to the seeker idle walk run bkpk object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -740,7 +885,10 @@ UBlendSpaceBase* SeekerIdleWalkRun_Bkpk;
 
 ### IdleWalkRun
 
-Header line 101 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleWalkRun -->
+
+> **Summary.** Reference to the idle walk run object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

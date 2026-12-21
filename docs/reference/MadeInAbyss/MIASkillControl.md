@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines skill control gameplay or editor data and behavior.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASkillControl">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-isreleasedskill"></a>
 ### IsReleasedSkill
 
-Header line 21 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedSkill -->
+
+> **Summary.** Checks whether the record has been released skill.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 24 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Stores progression in the supplied status or Orth player attribute.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskillstate"></a>
 ### GetSkillState
 
-Header line 27 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetSkillState -->
+
+> **Summary.** Returns skill state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -91,7 +104,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskillmanagerinfo"></a>
 ### GetSkillManagerInfo
 
-Header line 30 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSkillManagerInfo -->
+
+> **Summary.** Stores progression in the supplied status or Orth player attribute.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -110,7 +126,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbackpackid"></a>
 ### GetBackpackId
 
-Header line 33 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBackpackId -->
+
+> **Summary.** Stores progression in the supplied status or Orth player attribute.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -128,7 +147,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canreleaseskill"></a>
 ### CanReleaseSkill
 
-Header line 36 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanReleaseSkill -->
+
+> **Summary.** Checks whether release skill is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -147,7 +169,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-acquireskill"></a>
 ### AcquireSkill
 
-Header line 39 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AcquireSkill -->
+
+> **Summary.** Stores progression in the supplied status or Orth player attribute.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -169,7 +194,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### CanReleasedFlags
 
-Header line 15 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:CanReleasedFlags -->
+
+> **Summary.** Collection of can released flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines trigger volume interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIATriggerVolumeInterface">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontriggervolumeendoverlap"></a>
 ### OnTriggerVolumeEndOverlap
 
-Header line 16 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnTriggerVolumeEndOverlap -->
+
+> **Summary.** Handles the trigger volume end overlap event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ontriggervolumebeginoverlap"></a>
 ### OnTriggerVolumeBeginOverlap
 
-Header line 19 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnTriggerVolumeBeginOverlap -->
+
+> **Summary.** Handles the trigger volume begin overlap event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

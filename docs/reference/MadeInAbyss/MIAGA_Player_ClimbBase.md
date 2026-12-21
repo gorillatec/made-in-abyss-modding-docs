@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player climb behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_ClimbBase">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 18 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -53,7 +60,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpiredwaittime"></a>
 ### OnExpiredWaitTime
 
-Header line 22 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnExpiredWaitTime -->
+
+> **Summary.** Handles the expired wait time event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-climbmovestart"></a>
 ### ClimbMoveStart
 
-Header line 26 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClimbMoveStart -->
+
+> **Summary.** Performs climb move start using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changemovemotion"></a>
 ### ChangeMoveMotion
 
-Header line 29 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangeMoveMotion -->
+
+> **Summary.** Changes move motion from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_startmoveto"></a>
 ### BP_StartMoveTo
 
-Header line 32 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_StartMoveTo -->
+
+> **Summary.** Performs Blueprint start move to using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -127,7 +146,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_startinterpto"></a>
 ### BP_StartInterpTo
 
-Header line 35 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_StartInterpTo -->
+
+> **Summary.** Performs Blueprint start interp to using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -147,7 +169,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onclimbslipping_start"></a>
 ### BP_OnClimbSlipping_Start
 
-Header line 38 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnClimbSlipping_Start -->
+
+> **Summary.** Performs Blueprint on climb slipping start using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -167,7 +192,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onclimbslipping_end"></a>
 ### BP_OnClimbSlipping_End
 
-Header line 41 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnClimbSlipping_End -->
+
+> **Summary.** Performs Blueprint on climb slipping end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -187,7 +215,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onclimbmovestarted"></a>
 ### BP_OnClimbMoveStarted
 
-Header line 44 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnClimbMoveStarted -->
+
+> **Summary.** Performs Blueprint on climb move started using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -210,7 +241,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefClimbWallComponent
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefClimbWallComponent -->
+
+> **Summary.** Reference to the ref climb wall component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

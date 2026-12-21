@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared holding item behavior and data; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItemBase">Open this type in the interactive class reference</a>
@@ -51,7 +55,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setgenericpurposeinteger"></a>
 ### SetGenericPurposeInteger
 
-Header line 53 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetGenericPurposeInteger -->
+
+> **Summary.** Sets or updates generic purpose integer.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -70,7 +77,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setcapacity"></a>
 ### SetCapacity
 
-Header line 56 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetCapacity -->
+
+> **Summary.** Only the upper bound is clamped.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -88,7 +98,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-reload"></a>
 ### Reload
 
-Header line 59 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Reload -->
+
+> **Summary.** Performs reload using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -106,7 +119,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playse"></a>
 ### PlaySe
 
-Header line 62 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlaySe -->
+
+> **Summary.** Starts se playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -126,7 +142,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isloadedbullet"></a>
 ### IsLoadedBullet
 
-Header line 65 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsLoadedBullet -->
+
+> **Summary.** Reports whether loaded bullet is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -144,7 +163,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isempty"></a>
 ### IsEmpty
 
-Header line 68 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsEmpty -->
+
+> **Summary.** Reports whether empty is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -162,7 +184,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-invalidate"></a>
 ### Invalidate
 
-Header line 71 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Invalidate -->
+
+> **Summary.** Handles invalidate.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -180,7 +205,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hide"></a>
 ### Hide
 
-Header line 74 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Hide -->
+
+> **Summary.** Hides or shows the held item and its attached components.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -198,7 +226,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmaxcapacity"></a>
 ### GetMaxCapacity
 
-Header line 77 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMaxCapacity -->
+
+> **Summary.** Returns max capacity data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -216,7 +247,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemtag"></a>
 ### GetItemTag
 
-Header line 80 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetItemTag -->
+
+> **Summary.** Returns held item tag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -234,7 +268,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemid"></a>
 ### GetItemId
 
-Header line 83 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetItemId -->
+
+> **Summary.** Returns held item id.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -252,7 +289,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getgenericpurposeinteger"></a>
 ### GetGenericPurposeInteger
 
-Header line 86 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetGenericPurposeInteger -->
+
+> **Summary.** Returns generic purpose integer.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -271,7 +311,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcapacity"></a>
 ### GetCapacity
 
-Header line 89 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCapacity -->
+
+> **Summary.** Returns capacity data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -289,7 +332,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-consumebullet"></a>
 ### ConsumeBullet
 
-Header line 92 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ConsumeBullet -->
+
+> **Summary.** Performs consume bullet using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -307,7 +353,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canreload"></a>
 ### CanReload
 
-Header line 95 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanReload -->
+
+> **Summary.** Checks whether reload is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -325,7 +374,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onthrew"></a>
 ### BP_OnThrew
 
-Header line 98 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnThrew -->
+
+> **Summary.** Performs Blueprint on threw using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -345,7 +397,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onspawned"></a>
 ### BP_OnSpawned
 
-Header line 101 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnSpawned -->
+
+> **Summary.** Performs Blueprint on spawned using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -365,7 +420,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onsequencestart"></a>
 ### BP_OnSequenceStart
 
-Header line 104 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnSequenceStart -->
+
+> **Summary.** Performs Blueprint on sequence start using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -385,7 +443,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onsequenceend"></a>
 ### BP_OnSequenceEnd
 
-Header line 107 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnSequenceEnd -->
+
+> **Summary.** Performs Blueprint on sequence end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -405,7 +466,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onpreattach"></a>
 ### BP_OnPreAttach
 
-Header line 110 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnPreAttach -->
+
+> **Summary.** Performs Blueprint on pre attach using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -430,7 +494,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_ongot"></a>
 ### BP_OnGot
 
-Header line 113 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnGot -->
+
+> **Summary.** Performs Blueprint on got using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -450,7 +517,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_ondetached"></a>
 ### BP_OnDetached
 
-Header line 116 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnDetached -->
+
+> **Summary.** Performs Blueprint on detached using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -470,7 +540,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onattached"></a>
 ### BP_OnAttached
 
-Header line 119 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnAttached -->
+
+> **Summary.** Performs Blueprint on attached using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -493,7 +566,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ArrowComponent
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArrowComponent -->
+
+> **Summary.** Reference to the arrow component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -502,7 +578,10 @@ UArrowComponent* ArrowComponent;
 
 ### SkeletalMeshComponent
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SkeletalMeshComponent -->
+
+> **Summary.** Reference to the skeletal mesh component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -511,7 +590,10 @@ USkeletalMeshComponent* SkeletalMeshComponent;
 
 ### StaticMeshComponent
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StaticMeshComponent -->
+
+> **Summary.** Reference to the static mesh component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -520,7 +602,10 @@ UStaticMeshComponent* StaticMeshComponent;
 
 ### UCelCharaComponent
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UCelCharaComponent -->
+
+> **Summary.** Reference to the u cel chara component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -531,7 +616,10 @@ Connected types: [UUCelCharaComponent](UCelCharaComponent.md).
 
 ### Capacity
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Capacity -->
+
+> **Summary.** Numeric value for capacity.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -540,7 +628,10 @@ float Capacity;
 
 ### MaxCapacity
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxCapacity -->
+
+> **Summary.** Numeric value for max capacity.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -549,7 +640,10 @@ float MaxCapacity;
 
 ### bInvalid
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInvalid -->
+
+> **Summary.** Boolean flag for invalid.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -558,7 +652,10 @@ bool bInvalid;
 
 ### bHide
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bHide -->
+
+> **Summary.** Boolean flag for hide.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -567,7 +664,10 @@ bool bHide;
 
 ### SoundAsset
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SoundAsset -->
+
+> **Summary.** Reference to the sound asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

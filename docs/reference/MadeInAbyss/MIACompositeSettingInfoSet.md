@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines composite setting information set gameplay or editor data and behavior; extends data asset.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACompositeSettingInfoSet">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MeleeAttackInfoSet
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MeleeAttackInfoSet -->
+
+> **Summary.** Reference to the melee attack information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [UMIASeekerMeleeAttackInfoSet](MIASeekerMeleeAttackInfoSet.md).
 
 ### MeleeAttackMontageInfoSet
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MeleeAttackMontageInfoSet -->
+
+> **Summary.** Reference to the melee attack montage information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -48,7 +58,10 @@ Connected types: [UMIASeekerMeleeAttackMontageInfoSet](MIASeekerMeleeAttackMonta
 
 ### RangedAttackInfoSet
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RangedAttackInfoSet -->
+
+> **Summary.** Reference to the ranged attack information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -59,7 +72,10 @@ Connected types: [UMIASeekerRangedAttackInfoSet](MIASeekerRangedAttackInfoSet.md
 
 ### ComboInfoSet
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ComboInfoSet -->
+
+> **Summary.** Reference to the combo information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -70,7 +86,10 @@ Connected types: [UMIASeekerComboInfoSet](MIASeekerComboInfoSet.md).
 
 ### DamageReactInfoSet
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageReactInfoSet -->
+
+> **Summary.** Reference to the damage react information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -81,7 +100,10 @@ Connected types: [UMIASeekerDamageReactInfoSet](MIASeekerDamageReactInfoSet.md).
 
 ### DyingAndDeathInfoSet
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DyingAndDeathInfoSet -->
+
+> **Summary.** Reference to the dying and death information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -92,7 +114,10 @@ Connected types: [UMIASeekerDyingAndDeathInfoSet](MIASeekerDyingAndDeathInfoSet.
 
 ### EvadeInfoSet
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EvadeInfoSet -->
+
+> **Summary.** Reference to the evade information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -103,7 +128,10 @@ Connected types: [UMIASeekerEvadeInfoSet](MIASeekerEvadeInfoSet.md).
 
 ### LayeredBlendInfoSet
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LayeredBlendInfoSet -->
+
+> **Summary.** Reference to the layered blend information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -114,7 +142,10 @@ Connected types: [UMIASeekerLayeredBlendInfoSet](MIASeekerLayeredBlendInfoSet.md
 
 ### JumpInfoSet
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:JumpInfoSet -->
+
+> **Summary.** Reference to the jump information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -125,7 +156,10 @@ Connected types: [UMIASeekerJumpInfoSet](MIASeekerJumpInfoSet.md).
 
 ### LockOnInfoSet
 
-Header line 56 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LockOnInfoSet -->
+
+> **Summary.** Reference to the lock on information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -136,7 +170,10 @@ Connected types: [UMIASeekerLockOnInfoSet](MIASeekerLockOnInfoSet.md).
 
 ### MiddleWaistInfoSet
 
-Header line 59 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MiddleWaistInfoSet -->
+
+> **Summary.** Reference to the middle waist information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -147,7 +184,10 @@ Connected types: [UMIASeekerMiddleWaistInfoSet](MIASeekerMiddleWaistInfoSet.md).
 
 ### ClimbInfoSet
 
-Header line 62 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClimbInfoSet -->
+
+> **Summary.** Reference to the climb information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -158,7 +198,10 @@ Connected types: [UMIAPlayerClimbInfoSet](MIAPlayerClimbInfoSet.md).
 
 ### RopeInfoSet
 
-Header line 65 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RopeInfoSet -->
+
+> **Summary.** Reference to the rope information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -169,7 +212,10 @@ Connected types: [UMIAPlayerRopeInfoSet](MIAPlayerRopeInfoSet.md).
 
 ### CliffStaggerBackInfoSet
 
-Header line 68 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CliffStaggerBackInfoSet -->
+
+> **Summary.** Reference to the cliff stagger back information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -180,7 +226,10 @@ Connected types: [UMIAPlayerCliffStaggerBackInfoSet](MIAPlayerCliffStaggerBackIn
 
 ### StumbleInfoSet
 
-Header line 71 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StumbleInfoSet -->
+
+> **Summary.** Reference to the stumble information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -191,7 +240,10 @@ Connected types: [UMIAPlayerStumbleInfoSet](MIAPlayerStumbleInfoSet.md).
 
 ### AbyssCursingMontageInfoSet
 
-Header line 74 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AbyssCursingMontageInfoSet -->
+
+> **Summary.** Reference to the abyss cursing montage information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -202,7 +254,10 @@ Connected types: [UMIAPlayerAbyssCursingMontageInfoSet](MIAPlayerAbyssCursingMon
 
 ### MiscMontageInfoSet
 
-Header line 77 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MiscMontageInfoSet -->
+
+> **Summary.** Reference to the misc montage information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -213,7 +268,10 @@ Connected types: [UMIAPlayerMiscMontageInfoSet](MIAPlayerMiscMontageInfoSet.md).
 
 ### DetrimentalEffectInfoSet
 
-Header line 80 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DetrimentalEffectInfoSet -->
+
+> **Summary.** Reference to the detrimental effect information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

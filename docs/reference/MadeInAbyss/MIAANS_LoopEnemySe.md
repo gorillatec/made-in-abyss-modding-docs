@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ans loop enemy se.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAANS_LoopEnemySe">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Kind
 
-Header line 12 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:Kind -->
+
+> **Summary.** Category or mode used for kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [EEnemySeKind](EEnemySeKind.md).
 
 ### ID
 
-Header line 15 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -46,7 +56,10 @@ int32 ID;
 
 ### FadeInTime
 
-Header line 18 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:FadeInTime -->
+
+> **Summary.** Timing value for fade in time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -55,7 +68,10 @@ float FadeInTime;
 
 ### FadeOutTime
 
-Header line 21 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:FadeOutTime -->
+
+> **Summary.** Timing value for fade out time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

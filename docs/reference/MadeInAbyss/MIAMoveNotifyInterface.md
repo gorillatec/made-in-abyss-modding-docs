@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines move notify interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAMoveNotifyInterface">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-movenotifyend"></a>
 ### MoveNotifyEnd
 
-Header line 16 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:MoveNotifyEnd -->
+
+> **Summary.** Performs move notify end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-movenotifybegin"></a>
 ### MoveNotifyBegin
 
-Header line 19 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:MoveNotifyBegin -->
+
+> **Summary.** Performs move notify begin using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -72,7 +82,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmovenotifytarget"></a>
 ### GetMoveNotifyTarget
 
-Header line 22 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetMoveNotifyTarget -->
+
+> **Summary.** Returns move notify target data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

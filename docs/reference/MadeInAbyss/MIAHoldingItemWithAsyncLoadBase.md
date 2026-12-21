@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared holding item with async load behavior and data; extends holding item base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItemWithAsyncLoadBase">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### WantSpawnGimmickClass
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WantSpawnGimmickClass -->
+
+> **Summary.** Stored want spawn gimmick class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md).
 
 ### WantLoadObjectPath
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WantLoadObjectPath -->
+
+> **Summary.** Stored want load object path value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

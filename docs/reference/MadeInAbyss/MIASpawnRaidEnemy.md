@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Schedules raid arrivals, places raid enemies, and checks player activity and territory.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASpawnRaidEnemy">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-isground"></a>
 ### IsGround
 
-Header line 21 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsGround -->
+
+> **Summary.** Checks the player-zero traversal tags used by the raid condition.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -48,7 +55,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SpawnStartTimes
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnStartTimes -->
+
+> **Summary.** Collection of spawn start times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -57,7 +67,10 @@ TArray<float> SpawnStartTimes;
 
 ### TerritoryOffset
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TerritoryOffset -->
+
+> **Summary.** Spatial value for territory offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -66,7 +79,10 @@ float TerritoryOffset;
 
 ### FlyHeight
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FlyHeight -->
+
+> **Summary.** Spatial limit or size for fly height.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

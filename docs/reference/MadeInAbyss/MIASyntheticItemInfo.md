@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups synthetic item information fields including category, identifier into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASyntheticItemInfo">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ID
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ID;
 
 ### SortId
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortId -->
+
+> **Summary.** Identifier for sort.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 SortId;
 
 ### Index
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Index -->
+
+> **Summary.** Position of the selected entry in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ int32 Index;
 
 ### Category
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Category -->
+
+> **Summary.** Category or mode used for category.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ Connected types: [ESyntheticCategory](ESyntheticCategory.md).
 
 ### Synthesis
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Synthesis -->
+
+> **Summary.** Numeric value for synthesis.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -73,7 +92,10 @@ int32 Synthesis;
 
 ### Materials
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Materials -->
+
+> **Summary.** Collection of materials values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -84,7 +106,10 @@ Connected types: [FMIANumItem](MIANumItem.md).
 
 ### skillId
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:skillId -->
+
+> **Summary.** Identifier for skill.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups parts material fields including base color, base texture into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPartsMaterial">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### TargetType
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetType -->
+
+> **Summary.** Category or mode used for target type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [EMIAPartsMaterialTargetType](EMIAPartsMaterialTargetType.md).
 
 ### RefManager
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefManager -->
+
+> **Summary.** Reference to the ref manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -42,7 +52,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### BloodTexture
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodTexture -->
+
+> **Summary.** Reference to the blood texture object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -51,7 +64,10 @@ TSoftObjectPtr<UTexture2D> BloodTexture;
 
 ### BaseTexture
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BaseTexture -->
+
+> **Summary.** Reference to the base texture object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -60,7 +76,10 @@ TSoftObjectPtr<UTexture2D> BaseTexture;
 
 ### IntensityTexture
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IntensityTexture -->
+
+> **Summary.** Reference to the intensity texture object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -69,7 +88,10 @@ TSoftObjectPtr<UTexture2D> IntensityTexture;
 
 ### NormalTexture
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NormalTexture -->
+
+> **Summary.** Reference to the normal texture object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -78,7 +100,10 @@ TSoftObjectPtr<UTexture2D> NormalTexture;
 
 ### BaseColor
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BaseColor -->
+
+> **Summary.** Stored base color value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -87,7 +112,10 @@ FLinearColor BaseColor;
 
 ### ShadowColor
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShadowColor -->
+
+> **Summary.** Stored shadow color value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -96,7 +124,10 @@ FLinearColor ShadowColor;
 
 ### RimLightColor
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RimLightColor -->
+
+> **Summary.** Stored rim light color value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

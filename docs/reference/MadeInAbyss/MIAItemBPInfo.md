@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups item Blueprint information fields including Blueprint, far fluctuation into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAItemBPInfo">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ID
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ID;
 
 ### OptimalDistance
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OptimalDistance -->
+
+> **Summary.** Spatial limit or size for optimal distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float OptimalDistance;
 
 ### NearFluctuation
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NearFluctuation -->
+
+> **Summary.** Numeric value for near fluctuation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float NearFluctuation;
 
 ### FarFluctuation
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FarFluctuation -->
+
+> **Summary.** Numeric value for far fluctuation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float FarFluctuation;
 
 ### BP
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BP -->
+
+> **Summary.** Stored Blueprint value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

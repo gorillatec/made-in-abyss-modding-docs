@@ -4,6 +4,10 @@
 
 **Class · AngelscriptCode** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Editor options for running AngelScript tests after hot reload and choosing an integration map.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FAngelscriptCode.AngelscriptTestSettings">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### IntegrationTestMapRoot
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IntegrationTestMapRoot -->
+
+> **Summary.** Root map path used by integration tests.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, Config, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FString IntegrationTestMapRoot;
 
 ### bRunUnitTestsOnHotReload
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bRunUnitTestsOnHotReload -->
+
+> **Summary.** Enables AngelScript unit tests after hot reload.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, Config, EditAnywhere, meta=(AllowPrivateAccess=true))

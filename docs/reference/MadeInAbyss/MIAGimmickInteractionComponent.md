@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds gimmick interaction behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGimmickInteractionComponent">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stopinteraction"></a>
 ### StopInteraction
 
-Header line 30 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopInteraction -->
+
+> **Summary.** Runs the event only for a valid busy object.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -53,7 +60,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setinteractioncollision"></a>
 ### SetInteractionCollision
 
-Header line 33 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetInteractionCollision -->
+
+> **Summary.** Sets interaction collision.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbusy"></a>
 ### IsBusy
 
-Header line 36 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsBusy -->
+
+> **Summary.** A stale or missing current object never counts as busy.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-interact"></a>
 ### Interact
 
-Header line 39 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Interact -->
+
+> **Summary.** Finds an eligible nearby gimmick, dispatches its interaction, and reports whether it is busy.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -108,7 +124,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getinteractioncollision"></a>
 ### GetInteractionCollision
 
-Header line 42 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetInteractionCollision -->
+
+> **Summary.** Returns interaction collision component.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -126,7 +145,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentgimmick"></a>
 ### GetCurrentGimmick
 
-Header line 45 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCurrentGimmick -->
+
+> **Summary.** Returns current gimmick data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -144,7 +166,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cancelhold"></a>
 ### CancelHold
 
-Header line 48 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CancelHold -->
+
+> **Summary.** Runs the event only for a valid busy object.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -163,7 +188,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addgimmick"></a>
 ### AddGimmick
 
-Header line 51 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddGimmick -->
+
+> **Summary.** Adds gimmick to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -185,7 +213,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### InteractableGimmicks
 
-Header line 15 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:InteractableGimmicks -->
+
+> **Summary.** Collection of interactable gimmicks values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -196,7 +227,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md).
 
 ### AdditionalGimmicks
 
-Header line 18 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:AdditionalGimmicks -->
+
+> **Summary.** Collection of additional gimmicks values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -207,7 +241,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md).
 
 ### CurrentGimmick
 
-Header line 21 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentGimmick -->
+
+> **Summary.** Reference to the current gimmick object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -218,7 +255,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md).
 
 ### InteractionCollisionComponent
 
-Header line 24 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:InteractionCollisionComponent -->
+
+> **Summary.** Reference to the interaction collision component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

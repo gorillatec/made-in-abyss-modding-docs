@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable lib movement helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.LibMovement">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-turnyourbutt2d"></a>
 ### TurnYourButt2D
 
-Header line 21 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:TurnYourButt2D -->
+
+> **Summary.** Handles turn your butt 2 d.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -57,7 +64,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-targetiscircleinside"></a>
 ### TargetIsCircleInside
 
-Header line 24 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:TargetIsCircleInside -->
+
+> **Summary.** Checks whether the target lies inside a circular area.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -80,7 +90,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-rinterptovector2d"></a>
 ### RInterpToVector2D
 
-Header line 27 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:RInterpToVector2D -->
+
+> **Summary.** Handles r interp to vector 2 d.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -103,7 +116,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-rinterptoactor2d"></a>
 ### RInterpToActor2D
 
-Header line 30 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:RInterpToActor2D -->
+
+> **Summary.** Handles r interp to actor 2 d.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -126,7 +142,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getnavmeshlocation"></a>
 ### GetNavMeshLocation
 
-Header line 33 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetNavMeshLocation -->
+
+> **Summary.** Writes the result pin, result pin.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -148,7 +167,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlookattransform"></a>
 ### GetLookAtTransform
 
-Header line 36 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetLookAtTransform -->
+
+> **Summary.** Writes the out transform.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -168,7 +190,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlookattarget"></a>
 ### GetLookAtTarget
 
-Header line 39 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetLookAtTarget -->
+
+> **Summary.** Clamp the reported distance only for positive limits.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -192,7 +217,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdistancetotarget"></a>
 ### GetDistanceToTarget
 
-Header line 42 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetDistanceToTarget -->
+
+> **Summary.** Returns distance to target.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -215,7 +243,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkconeanddistance"></a>
 ### CheckConeAndDistance
 
-Header line 45 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CheckConeAndDistance -->
+
+> **Summary.** Checks cone and distance.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

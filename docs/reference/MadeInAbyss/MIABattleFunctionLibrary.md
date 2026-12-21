@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable battle helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABattleFunctionLibrary">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-getownercauserfromdamagecauser"></a>
 ### GetOwnerCauserFromDamageCauser
 
-Header line 21 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetOwnerCauserFromDamageCauser -->
+
+> **Summary.** Returns nullptr.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdamagetypefromattackresult"></a>
 ### GetDamageTypeFromAttackResult
 
-Header line 24 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetDamageTypeFromAttackResult -->
+
+> **Summary.** Returns damage type from attack result.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdamagetypeclassfromattackresult"></a>
 ### GetDamageTypeClassFromAttackResult
 
-Header line 27 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetDamageTypeClassFromAttackResult -->
+
+> **Summary.** The two flags select one of four class getters.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -90,7 +103,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcdamagefromenemy"></a>
 ### CalcDamageFromEnemy
 
-Header line 30 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:CalcDamageFromEnemy -->
+
+> **Summary.** Calculates damage from enemy.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -110,7 +126,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcattackresultfromprojectile"></a>
 ### CalcAttackResultFromProjectile
 
-Header line 33 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:CalcAttackResultFromProjectile -->
+
+> **Summary.** Calculates attack result from projectile.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -132,7 +151,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcattackresultfrommeleeweapon"></a>
 ### CalcAttackResultFromMeleeWeapon
 
-Header line 36 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:CalcAttackResultFromMeleeWeapon -->
+
+> **Summary.** Calculates melee attack outcome from the attack and defender data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)

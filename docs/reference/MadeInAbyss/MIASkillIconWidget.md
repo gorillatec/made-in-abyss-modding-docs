@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages skill icon interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASkillIconWidget">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setplatestate"></a>
 ### SetPlateState
 
-Header line 32 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetPlateState -->
+
+> **Summary.** Sets or updates plate state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setplatefocus"></a>
 ### SetPlateFocus
 
-Header line 35 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetPlateFocus -->
+
+> **Summary.** Sets or updates plate focus.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cursorcontrol"></a>
 ### CursorControl
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CursorControl -->
+
+> **Summary.** Handles cursor control.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -94,7 +107,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### skillId
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:skillId -->
+
+> **Summary.** Identifier for skill.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -103,7 +119,10 @@ int32 skillId;
 
 ### LeftId
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LeftId -->
+
+> **Summary.** Identifier for left.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -112,7 +131,10 @@ int32 LeftId;
 
 ### RightId
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RightId -->
+
+> **Summary.** Identifier for right.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -121,7 +143,10 @@ int32 RightId;
 
 ### UpId
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UpId -->
+
+> **Summary.** Identifier for up.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -130,7 +155,10 @@ int32 UpId;
 
 ### DownId
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DownId -->
+
+> **Summary.** Identifier for down.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -139,7 +167,10 @@ int32 DownId;
 
 ### RepeatedlyStop
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RepeatedlyStop -->
+
+> **Summary.** Numeric value for repeatedly stop.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

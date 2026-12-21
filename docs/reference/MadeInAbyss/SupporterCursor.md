@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages supporter cursor interface elements; extends box cursor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.SupporterCursor">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setflag"></a>
 ### SetFlag
 
-Header line 17 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetFlag -->
+
+> **Summary.** Sets flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isselect"></a>
 ### IsSelect
 
-Header line 20 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsSelect -->
+
+> **Summary.** Checks whether the indexed supporter is selected.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -68,7 +78,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpagemax"></a>
 ### GetPageMax
 
-Header line 23 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPageMax -->
+
+> **Summary.** Returns number of pages.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -86,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getnowpage"></a>
 ### GetNowPage
 
-Header line 26 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetNowPage -->
+
+> **Summary.** Returns current page.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -107,7 +123,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Flags
 
-Header line 11 · C++ `private` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:Flags -->
+
+> **Summary.** Collection of flags values.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))

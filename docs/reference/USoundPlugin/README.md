@@ -1,4 +1,8 @@
 # USoundPlugin
+<!-- Generated module summary: USoundPlugin -->
+
+> Sound objects and actors for music, sound effects, voiced lines, vowels, animation notifies and sound tests.
+
 
 [Reference home](../README.md) · [Find a function](../functions/README.md)
 

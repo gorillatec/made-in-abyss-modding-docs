@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared anim artificial intelligence behavior and data; extends anim instance base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAnimAIBase">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-weaponequip"></a>
 ### WeaponEquip
 
-Header line 97 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:WeaponEquip -->
+
+> **Summary.** Two private float slots flank the upper body blend state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setzwalk"></a>
 ### SetZWalk
 
-Header line 100 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetZWalk -->
+
+> **Summary.** Sets z walk.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -70,7 +80,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setwalkaim"></a>
 ### SetWalkAim
 
-Header line 103 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetWalkAim -->
+
+> **Summary.** Sets walk aim.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setaimingmode"></a>
 ### SetAimingMode
 
-Header line 106 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAimingMode -->
+
+> **Summary.** Sets aiming mode.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -108,7 +124,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetaimingmode"></a>
 ### ResetAimingMode
 
-Header line 109 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetAimingMode -->
+
+> **Summary.** Resets aiming mode.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -126,7 +145,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getaimoffsetmax"></a>
 ### GetAimOffsetMax
 
-Header line 112 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetAimOffsetMax -->
+
+> **Summary.** Returns aim offset max.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -147,7 +169,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-aimingtotarget"></a>
 ### AimingToTarget
 
-Header line 115 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AimingToTarget -->
+
+> **Summary.** Handles aiming to target.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -170,7 +195,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OwningCharacter
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OwningCharacter -->
+
+> **Summary.** Reference to the owning character object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -181,7 +209,10 @@ Connected types: [AMIAAICharacterBase](MIAAICharacterBase.md).
 
 ### IdleWalkRun
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleWalkRun -->
+
+> **Summary.** Reference to the idle walk run object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -190,7 +221,10 @@ UBlendSpaceBase* IdleWalkRun;
 
 ### IdleDash
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleDash -->
+
+> **Summary.** Reference to the idle dash object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -199,7 +233,10 @@ UBlendSpaceBase* IdleDash;
 
 ### IdleWalkRunWeapon
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleWalkRunWeapon -->
+
+> **Summary.** Reference to the idle walk run weapon object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -208,7 +245,10 @@ UBlendSpaceBase* IdleWalkRunWeapon;
 
 ### IdleWalkRunAiming
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleWalkRunAiming -->
+
+> **Summary.** Reference to the idle walk run aiming object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -217,7 +257,10 @@ UBlendSpaceBase* IdleWalkRunAiming;
 
 ### NumbnessAsset
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NumbnessAsset -->
+
+> **Summary.** Reference to the numbness asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -226,7 +269,10 @@ UAnimSequence* NumbnessAsset;
 
 ### BindAsset
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BindAsset -->
+
+> **Summary.** Reference to the bind asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -235,7 +281,10 @@ UAnimSequence* BindAsset;
 
 ### IdleStartPosition
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleStartPosition -->
+
+> **Summary.** Spatial value for idle start position.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -244,7 +293,10 @@ float IdleStartPosition;
 
 ### WalkSpeed
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WalkSpeed -->
+
+> **Summary.** Rate or multiplier for walk speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -253,7 +305,10 @@ float WalkSpeed;
 
 ### ForwardSpeed
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForwardSpeed -->
+
+> **Summary.** Rate or multiplier for forward speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -262,7 +317,10 @@ float ForwardSpeed;
 
 ### RightSpeed
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RightSpeed -->
+
+> **Summary.** Rate or multiplier for right speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -271,7 +329,10 @@ float RightSpeed;
 
 ### WalkAimAngle
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WalkAimAngle -->
+
+> **Summary.** Numeric value for walk aim angle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -280,7 +341,10 @@ float WalkAimAngle;
 
 ### FlySpeed
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FlySpeed -->
+
+> **Summary.** Rate or multiplier for fly speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -289,7 +353,10 @@ float FlySpeed;
 
 ### AimType
 
-Header line 56 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimType -->
+
+> **Summary.** Numeric value for aim type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -298,7 +365,10 @@ int32 AimType;
 
 ### AimOffsetAsset
 
-Header line 59 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetAsset -->
+
+> **Summary.** Reference to the aim offset asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -307,7 +377,10 @@ UBlendSpaceBase* AimOffsetAsset;
 
 ### AimOffset
 
-Header line 62 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffset -->
+
+> **Summary.** Spatial value for aim offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -316,7 +389,10 @@ FVector2D AimOffset;
 
 ### BlendSpaceAsset
 
-Header line 65 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BlendSpaceAsset -->
+
+> **Summary.** Reference to the blend space asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -325,7 +401,10 @@ UBlendSpaceBase* BlendSpaceAsset;
 
 ### bIsDash
 
-Header line 68 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsDash -->
+
+> **Summary.** Indicates whether the object is marked dash.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -334,7 +413,10 @@ bool bIsDash;
 
 ### bIsNumbness
 
-Header line 71 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsNumbness -->
+
+> **Summary.** Indicates whether the object is marked numbness.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -343,7 +425,10 @@ bool bIsNumbness;
 
 ### bIsBind
 
-Header line 74 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsBind -->
+
+> **Summary.** Indicates whether the object is marked bind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -352,7 +437,10 @@ bool bIsBind;
 
 ### bIsBack
 
-Header line 77 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsBack -->
+
+> **Summary.** Indicates whether the object is marked back.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -361,7 +449,10 @@ bool bIsBack;
 
 ### MoveBlendWeight
 
-Header line 80 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoveBlendWeight -->
+
+> **Summary.** Numeric value for move blend weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -370,7 +461,10 @@ float MoveBlendWeight;
 
 ### ZAimBlendWeight
 
-Header line 83 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ZAimBlendWeight -->
+
+> **Summary.** Numeric value for z aim blend weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -379,7 +473,10 @@ float ZAimBlendWeight;
 
 ### UpperBlendWeight
 
-Header line 86 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UpperBlendWeight -->
+
+> **Summary.** Numeric value for upper blend weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -388,7 +485,10 @@ float UpperBlendWeight;
 
 ### bZWalk
 
-Header line 89 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bZWalk -->
+
+> **Summary.** Boolean flag for z walk.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -397,7 +497,10 @@ bool bZWalk;
 
 ### SnapshotAlpha
 
-Header line 92 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SnapshotAlpha -->
+
+> **Summary.** Numeric value for snapshot alpha.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

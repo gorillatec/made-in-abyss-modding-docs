@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups camera param fields including field of view, location into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACameraParam">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Location
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Location -->
+
+> **Summary.** Spatial value for location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ FVector Location;
 
 ### FOV
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FOV -->
+
+> **Summary.** Numeric value for field of view.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ float FOV;
 
 ### ViewPitchMin
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ViewPitchMin -->
+
+> **Summary.** Numeric value for view pitch min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ float ViewPitchMin;
 
 ### ViewPitchMax
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ViewPitchMax -->
+
+> **Summary.** Numeric value for view pitch max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

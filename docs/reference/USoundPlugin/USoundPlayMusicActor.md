@@ -4,6 +4,10 @@
 
 **Class · USoundPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Actor API for playing and adjusting music; SDK methods are stubs.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FUSoundPlugin.USoundPlayMusicActor">Open this type in the interactive class reference</a>
@@ -34,7 +38,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stopmusic"></a>
 ### StopMusic
 
-Header line 24 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopMusic -->
+
+> **Summary.** Stops its active music playback.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmusicvol"></a>
 ### SetMusicVol
 
-Header line 27 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetMusicVol -->
+
+> **Summary.** Sets volume for its music.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -70,7 +80,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmusicpitch"></a>
 ### SetMusicPitch
 
-Header line 30 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetMusicPitch -->
+
+> **Summary.** Sets pitch for its music.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -88,7 +101,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmusicpan"></a>
 ### SetMusicPan
 
-Header line 33 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetMusicPan -->
+
+> **Summary.** Sets stereo panning for its music.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -106,7 +122,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetmusicvol"></a>
 ### ResetMusicVol
 
-Header line 36 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetMusicVol -->
+
+> **Summary.** Resets music volume.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -124,7 +143,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetmusicpitch"></a>
 ### ResetMusicPitch
 
-Header line 39 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetMusicPitch -->
+
+> **Summary.** Resets music pitch.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -142,7 +164,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetmusicpan"></a>
 ### ResetMusicPan
 
-Header line 42 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetMusicPan -->
+
+> **Summary.** Resets music panning.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -160,7 +185,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playmusic"></a>
 ### PlayMusic
 
-Header line 45 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayMusic -->
+
+> **Summary.** Starts the configured music entry.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -181,7 +209,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MusicId
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MusicId -->
+
+> **Summary.** Music entry played by this actor.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -190,7 +221,10 @@ int32 MusicId;
 
 ### Volume
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Volume -->
+
+> **Summary.** Music volume.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -199,7 +233,10 @@ float Volume;
 
 ### Pitch
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Pitch -->
+
+> **Summary.** Playback pitch multiplier.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -208,7 +245,10 @@ float Pitch;
 
 ### Pan
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Pan -->
+
+> **Summary.** Stereo position of the actor’s music.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

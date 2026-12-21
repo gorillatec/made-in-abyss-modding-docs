@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player use item behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_UseItemBase">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onstateended"></a>
 ### OnStateEnded
 
-Header line 44 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateEnded -->
+
+> **Summary.** Handles the state ended event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagefailed"></a>
 ### OnPlayMontageFailed
 
-Header line 48 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnPlayMontageFailed -->
+
+> **Summary.** Handles the play montage failed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -66,7 +76,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 51 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** Handles the play montage completed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +100,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### InfoSet
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InfoSet -->
+
+> **Summary.** Reference to the information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +114,10 @@ Connected types: [UMIAUseItemInfoSet](MIAUseItemInfoSet.md).
 
 ### EffectInfoLife
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectInfoLife -->
+
+> **Summary.** Stored effect information life value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -109,7 +128,10 @@ Connected types: [FMIAUseItemEffectInfo](MIAUseItemEffectInfo.md).
 
 ### EffectInfoStamina
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectInfoStamina -->
+
+> **Summary.** Stored effect information stamina value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -120,7 +142,10 @@ Connected types: [FMIAUseItemEffectInfo](MIAUseItemEffectInfo.md).
 
 ### EffectInfoSatiety
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectInfoSatiety -->
+
+> **Summary.** Stored effect information satiety value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -131,7 +156,10 @@ Connected types: [FMIAUseItemEffectInfo](MIAUseItemEffectInfo.md).
 
 ### EffectInfoDetrimentalEffect
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectInfoDetrimentalEffect -->
+
+> **Summary.** Stored effect information detrimental effect value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -142,7 +170,10 @@ Connected types: [FMIAUseItemEffectInfo](MIAUseItemEffectInfo.md).
 
 ### PostEffectDelayTime
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PostEffectDelayTime -->
+
+> **Summary.** Timing value for post effect delay time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -151,7 +182,10 @@ float PostEffectDelayTime;
 
 ### PlayMontage
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontage -->
+
+> **Summary.** Reference to the play montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -160,7 +194,10 @@ UAnimMontage* PlayMontage;
 
 ### PostEffectComps
 
-Header line 38 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:PostEffectComps -->
+
+> **Summary.** Collection of post effect comps values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))

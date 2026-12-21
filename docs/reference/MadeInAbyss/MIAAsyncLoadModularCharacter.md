@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for async load modular character.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAsyncLoadModularCharacter">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-asyncchangewhistle"></a>
 ### AsyncChangeWhistle
 
-Header line 24 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:AsyncChangeWhistle -->
+
+> **Summary.** Creates an asynchronous change whistle action.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-asyncchangepartsmesh"></a>
 ### AsyncChangePartsMesh
 
-Header line 27 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:AsyncChangePartsMesh -->
+
+> **Summary.** Creates an asynchronous change parts mesh action.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -78,7 +88,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-asyncchangecostumebyid"></a>
 ### AsyncChangeCostumeById
 
-Header line 30 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:AsyncChangeCostumeById -->
+
+> **Summary.** Creates an asynchronous change costume by id action.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -103,7 +116,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Completed
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Completed -->
+
+> **Summary.** Callback for completed.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

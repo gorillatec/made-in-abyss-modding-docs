@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines spawn reinforce gameplay or editor data and behavior; extends spawn base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASpawnReinforce">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### StartInhabitNum
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartInhabitNum -->
+
+> **Summary.** Number or size of start inhabit num.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 StartInhabitNum;
 
 ### SpawnMax
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnMax -->
+
+> **Summary.** Numeric value for spawn max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 SpawnMax;
 
 ### RefillConditions
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefillConditions -->
+
+> **Summary.** Numeric value for refill conditions.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ int32 RefillConditions;
 
 ### RefillNum
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefillNum -->
+
+> **Summary.** Number or size of refill num.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ int32 RefillNum;
 
 ### RareEnemy
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RareEnemy -->
+
+> **Summary.** Stored rare enemy value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -73,7 +92,10 @@ Connected types: [AMIAEnemyBase](MIAEnemyBase.md).
 
 ### RareEnemyRate
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RareEnemyRate -->
+
+> **Summary.** Rate or multiplier for rare enemy rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

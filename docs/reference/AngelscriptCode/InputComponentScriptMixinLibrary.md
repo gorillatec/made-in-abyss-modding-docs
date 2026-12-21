@@ -4,6 +4,10 @@
 
 **Class · AngelscriptCode** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** AngelScript helpers for binding actions, axes, keys, chords and vector input.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FAngelscriptCode.InputComponentScriptMixinLibrary">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-bindvectoraxis"></a>
 ### BindVectorAxis
 
-Header line 20 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:BindVectorAxis -->
+
+> **Summary.** Binds a vector input axis to a script delegate.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bindkey"></a>
 ### BindKey
 
-Header line 23 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:BindKey -->
+
+> **Summary.** Binds a key event and optionally consumes input.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -74,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bindchord"></a>
 ### BindChord
 
-Header line 26 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:BindChord -->
+
+> **Summary.** Binds a key chord and event to a script delegate.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -95,7 +108,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bindaxiskey"></a>
 ### BindAxisKey
 
-Header line 29 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:BindAxisKey -->
+
+> **Summary.** Binds a key-backed axis to a script delegate.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -115,7 +131,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bindaxis"></a>
 ### BindAxis
 
-Header line 32 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:BindAxis -->
+
+> **Summary.** Binds a named input axis to a script delegate.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -135,7 +154,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bindaction"></a>
 ### BindAction
 
-Header line 35 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:BindAction -->
+
+> **Summary.** Binds a named action and key event to a script delegate.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

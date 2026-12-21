@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages centering interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.CenteringWidget">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setnumberofdisplaywidgets"></a>
 ### SetNumberOfDisplayWidgets
 
-Header line 28 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetNumberOfDisplayWidgets -->
+
+> **Summary.** Sets number of display widgets.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### PartsWidgets
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PartsWidgets -->
+
+> **Summary.** Collection of parts widgets values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -58,7 +68,10 @@ TArray<UWidget*> PartsWidgets;
 
 ### SpacerWidgets
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpacerWidgets -->
+
+> **Summary.** Collection of spacer widgets values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -67,7 +80,10 @@ TArray<USpacer*> SpacerWidgets;
 
 ### DisplayNum
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DisplayNum -->
+
+> **Summary.** Number or size of display num.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -76,7 +92,10 @@ int32 DisplayNum;
 
 ### SpacerSizes
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpacerSizes -->
+
+> **Summary.** Collection of spacer sizes values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

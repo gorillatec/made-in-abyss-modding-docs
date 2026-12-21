@@ -4,6 +4,10 @@
 
 **Interface · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Interface for reading mesh revisions and triangle geometry.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.MeshDataProvider">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-getmeshtriangledata"></a>
 ### GetMeshTriangleData
 
-Header line 15 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetMeshTriangleData -->
+
+> **Summary.** Returns triangle indices and vertex positions for a mesh.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdatarevision"></a>
 ### GetDataRevision
 
-Header line 18 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetDataRevision -->
+
+> **Summary.** Returns the revision for supplied mesh data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

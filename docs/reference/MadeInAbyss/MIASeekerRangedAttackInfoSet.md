@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for seeker ranged attack info set.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerRangedAttackInfoSet">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### BowRange
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BowRange -->
+
+> **Summary.** Spatial limit or size for bow range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [FMIASeekerSkillParamFloat](MIASeekerSkillParamFloat.md).
 
 ### BowReloadPlayRate
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BowReloadPlayRate -->
+
+> **Summary.** Rate or multiplier for bow reload play rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -48,7 +58,10 @@ Connected types: [FMIASeekerSkillParamFloat](MIASeekerSkillParamFloat.md).
 
 ### GunAimSpeed
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GunAimSpeed -->
+
+> **Summary.** Rate or multiplier for gun aim speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -59,7 +72,10 @@ Connected types: [FMIASeekerSkillParamFloat](MIASeekerSkillParamFloat.md).
 
 ### GunRange
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GunRange -->
+
+> **Summary.** Spatial limit or size for gun range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -68,7 +84,10 @@ float GunRange;
 
 ### Gun3102Range
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Gun3102Range -->
+
+> **Summary.** Spatial limit or size for gun3102 range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

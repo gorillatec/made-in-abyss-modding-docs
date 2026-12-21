@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable lib level helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.LibLevel">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setsublevelvisible"></a>
 ### SetSubLevelVisible
 
-Header line 16 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetSubLevelVisible -->
+
+> **Summary.** Sets sub level visible.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-levelinitialize"></a>
 ### LevelInitialize
 
-Header line 19 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:LevelInitialize -->
+
+> **Summary.** Sets the world KillZ and switches the first player controller to game-only input.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmapidbyname"></a>
 ### GetMapIdByName
 
-Header line 22 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetMapIdByName -->
+
+> **Summary.** Looks for Map followed by two characters.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -88,7 +101,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlevelnmae"></a>
 ### GetLevelNmae
 
-Header line 25 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetLevelNmae -->
+
+> **Summary.** Returns level nmae.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getangelscriptlevel"></a>
 ### GetAngelScriptLevel
 
-Header line 28 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetAngelScriptLevel -->
+
+> **Summary.** Returns the current AngelScript level actor through the game singleton.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

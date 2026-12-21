@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines bag interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABagInterface">Open this type in the interactive class reference</a>
@@ -61,7 +65,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatebackpackweight"></a>
 ### UpdateBackpackWeight
 
-Header line 17 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:UpdateBackpackWeight -->
+
+> **Summary.** Recomputes backpack weight through the implementing inventory component.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -81,7 +88,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setweightincreaserate"></a>
 ### SetWeightIncreaseRate
 
-Header line 20 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetWeightIncreaseRate -->
+
+> **Summary.** Sets or updates weight increase rate.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -101,7 +111,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-operateadditems"></a>
 ### OperateAddItems
 
-Header line 23 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OperateAddItems -->
+
+> **Summary.** Performs operate add items using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -123,7 +136,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ishaveitemkind"></a>
 ### IsHaveItemKind
 
-Header line 26 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsHaveItemKind -->
+
+> **Summary.** Reports whether have item kind is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -144,7 +160,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ishaveitem"></a>
 ### IsHaveItem
 
-Header line 29 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsHaveItem -->
+
+> **Summary.** Reports whether have item is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -165,7 +184,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isexpandhaveitemkind"></a>
 ### IsExpandHaveItemKind
 
-Header line 32 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsExpandHaveItemKind -->
+
+> **Summary.** Reports whether expand have item kind is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -187,7 +209,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getweight"></a>
 ### GetWeight
 
-Header line 35 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetWeight -->
+
+> **Summary.** Returns weight data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -207,7 +232,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmaxweight"></a>
 ### GetMaxWeight
 
-Header line 38 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetMaxWeight -->
+
+> **Summary.** Returns max weight data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -227,7 +255,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmaxcapacity"></a>
 ### GetMaxCapacity
 
-Header line 41 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetMaxCapacity -->
+
+> **Summary.** Returns max capacity data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -247,7 +278,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitems"></a>
 ### GetItems
 
-Header line 44 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetItems -->
+
+> **Summary.** Returns items data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -267,7 +301,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemlistofkind"></a>
 ### GetItemListOfKind
 
-Header line 47 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetItemListOfKind -->
+
+> **Summary.** Returns item list of kind data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -288,7 +325,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemidlist"></a>
 ### GetItemIdList
 
-Header line 50 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetItemIdList -->
+
+> **Summary.** Returns item identifier list data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -309,7 +349,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitembyindex"></a>
 ### GetItemByIndex
 
-Header line 53 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetItemByIndex -->
+
+> **Summary.** Returns item by index data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -330,7 +373,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gethaveitemnumexceqwork"></a>
 ### GetHaveItemNumExcEqWork
 
-Header line 56 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetHaveItemNumExcEqWork -->
+
+> **Summary.** Returns have item num exc eq work data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -351,7 +397,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gethaveitemnum"></a>
 ### GetHaveItemNum
 
-Header line 59 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetHaveItemNum -->
+
+> **Summary.** Returns have item num data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -372,7 +421,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdurableitemindex"></a>
 ### GetDurableItemIndex
 
-Header line 62 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetDurableItemIndex -->
+
+> **Summary.** Returns durable item index data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -393,7 +445,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcapacity"></a>
 ### GetCapacity
 
-Header line 65 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCapacity -->
+
+> **Summary.** Returns capacity data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -413,7 +468,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbagid"></a>
 ### GetBagId
 
-Header line 68 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetBagId -->
+
+> **Summary.** Returns bag identifier data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -433,7 +491,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-forcedadditems"></a>
 ### ForcedAddItems
 
-Header line 71 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ForcedAddItems -->
+
+> **Summary.** Performs forced add items using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -454,7 +515,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-forcedadditem"></a>
 ### ForcedAddItem
 
-Header line 74 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ForcedAddItem -->
+
+> **Summary.** Performs forced add item using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -475,7 +539,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-dumpitems"></a>
 ### DumpItems
 
-Header line 77 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:DumpItems -->
+
+> **Summary.** Performs dump items using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -495,7 +562,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-deleteitem"></a>
 ### DeleteItem
 
-Header line 80 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:DeleteItem -->
+
+> **Summary.** Deletes item from the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -517,7 +587,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-decitembyidexceqwork"></a>
 ### DecItemByIdExcEqWork
 
-Header line 83 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:DecItemByIdExcEqWork -->
+
+> **Summary.** Performs dec item by identifier exc eq work using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -539,7 +612,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-decitembyid"></a>
 ### DecItemById
 
-Header line 86 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:DecItemById -->
+
+> **Summary.** Performs dec item by identifier using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -561,7 +637,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-decdurablevalue"></a>
 ### DecDurableValue
 
-Header line 89 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:DecDurableValue -->
+
+> **Summary.** Performs dec durable value using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -583,7 +662,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canstorageitem"></a>
 ### CanStorageItem
 
-Header line 92 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:CanStorageItem -->
+
+> **Summary.** Checks whether storage item is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -605,7 +687,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canadditems"></a>
 ### CanAddItems
 
-Header line 95 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:CanAddItems -->
+
+> **Summary.** Checks whether add items is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -626,7 +711,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canadditem"></a>
 ### CanAddItem
 
-Header line 98 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:CanAddItem -->
+
+> **Summary.** Checks whether add item is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -648,7 +736,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canaddevenoneitem"></a>
 ### CanAddEvenOneItem
 
-Header line 101 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:CanAddEvenOneItem -->
+
+> **Summary.** Checks whether add even one item is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -669,7 +760,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-alldeleteitem"></a>
 ### AllDeleteItem
 
-Header line 104 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:AllDeleteItem -->
+
+> **Summary.** Performs all delete item using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -689,7 +783,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addmiaitem"></a>
 ### AddMIAItem
 
-Header line 107 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:AddMIAItem -->
+
+> **Summary.** Adds item to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -710,7 +807,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-additems"></a>
 ### AddItems
 
-Header line 110 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:AddItems -->
+
+> **Summary.** Adds items to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -731,7 +831,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-additem"></a>
 ### AddItem
 
-Header line 113 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:AddItem -->
+
+> **Summary.** Adds item to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

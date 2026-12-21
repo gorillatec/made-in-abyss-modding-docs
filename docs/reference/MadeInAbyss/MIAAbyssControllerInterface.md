@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines abyss controller interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAbyssControllerInterface">Open this type in the interactive class reference</a>
@@ -53,7 +57,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatesupporterlifebar"></a>
 ### UpdateSupporterLifeBar
 
-Header line 14 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:UpdateSupporterLifeBar -->
+
+> **Summary.** Updates supporter life bar from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -76,7 +83,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsystemlog"></a>
 ### SetSystemLog
 
-Header line 17 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetSystemLog -->
+
+> **Summary.** Sets or updates system log.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -99,7 +109,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsupporterrevival"></a>
 ### SetSupporterRevival
 
-Header line 20 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetSupporterRevival -->
+
+> **Summary.** Sets or updates supporter revival.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -121,7 +134,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsupporterlifebar"></a>
 ### SetSupporterLifeBar
 
-Header line 23 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetSupporterLifeBar -->
+
+> **Summary.** Sets or updates supporter life bar.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -144,7 +160,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsequencerplayerpause"></a>
 ### SetSequencerPlayerPause
 
-Header line 26 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetSequencerPlayerPause -->
+
+> **Summary.** Sets or updates sequencer player pause.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -165,7 +184,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setregbattlehud"></a>
 ### SetRegBattleHUD
 
-Header line 29 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetRegBattleHUD -->
+
+> **Summary.** Sets or updates reg battle hud.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -186,7 +208,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setobtainrelic"></a>
 ### SetObtainRelic
 
-Header line 32 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetObtainRelic -->
+
+> **Summary.** Sets or updates obtain relic.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -207,7 +232,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmonoclemagnification"></a>
 ### SetMonocleMagnification
 
-Header line 35 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetMonocleMagnification -->
+
+> **Summary.** Sets or updates monocle magnification.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -228,7 +256,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmonocleenemyid"></a>
 ### SetMonocleEnemyId
 
-Header line 38 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetMonocleEnemyId -->
+
+> **Summary.** Sets or updates monocle enemy identifier.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -249,7 +280,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmonocleanalysisgaugerate"></a>
 ### SetMonocleAnalysisGaugeRate
 
-Header line 41 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetMonocleAnalysisGaugeRate -->
+
+> **Summary.** Sets or updates monocle analysis gauge rate.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -270,7 +304,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmenuopenbanflag"></a>
 ### SetMenuOpenBanFlag
 
-Header line 44 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetMenuOpenBanFlag -->
+
+> **Summary.** Sets or updates menu open ban flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -291,7 +328,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlifebar"></a>
 ### SetLifeBar
 
-Header line 47 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetLifeBar -->
+
+> **Summary.** Sets or updates life bar.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -313,7 +353,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setholdingkindflag"></a>
 ### SetHoldingKindFlag
 
-Header line 50 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetHoldingKindFlag -->
+
+> **Summary.** Sets or updates holding kind flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -335,7 +378,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setholdingitemflag"></a>
 ### SetHoldingItemFlag
 
-Header line 53 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetHoldingItemFlag -->
+
+> **Summary.** Sets or updates holding item flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -356,7 +402,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setgetitemlog"></a>
 ### SetGetItemLog
 
-Header line 56 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetGetItemLog -->
+
+> **Summary.** Updates the requested value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -377,7 +426,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setattentionhelp"></a>
 ### SetAttentionHelp
 
-Header line 59 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetAttentionHelp -->
+
+> **Summary.** Sets or updates attention help.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -398,7 +450,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-releasesupporterlifebar"></a>
 ### ReleaseSupporterLifeBar
 
-Header line 62 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ReleaseSupporterLifeBar -->
+
+> **Summary.** Releases supporter life bar data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -419,7 +474,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-optionreflection"></a>
 ### OptionReflection
 
-Header line 65 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OptionReflection -->
+
+> **Summary.** Performs option reflection using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -439,7 +497,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-issequencerplayerpause"></a>
 ### IsSequencerPlayerPause
 
-Header line 68 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsSequencerPlayerPause -->
+
+> **Summary.** Reports whether sequencer player pause is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -459,7 +520,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initmonoclewidget"></a>
 ### InitMonocleWidget
 
-Header line 71 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:InitMonocleWidget -->
+
+> **Summary.** Initializes monocle widget data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -480,7 +544,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializesupporterlifebar"></a>
 ### InitializeSupporterLifeBar
 
-Header line 74 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:InitializeSupporterLifeBar -->
+
+> **Summary.** Initializes supporter life bar data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -504,7 +571,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializelifebar"></a>
 ### InitializeLifeBar
 
-Header line 77 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:InitializeLifeBar -->
+
+> **Summary.** Initializes life bar data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -525,7 +595,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-forcecloseringmenu"></a>
 ### ForceCloseRingMenu
 
-Header line 80 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ForceCloseRingMenu -->
+
+> **Summary.** Performs force close ring menu using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -545,7 +618,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-displayringmenu"></a>
 ### DisplayRingMenu
 
-Header line 83 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:DisplayRingMenu -->
+
+> **Summary.** Performs display ring menu using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -566,7 +642,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-closemonoclewidget"></a>
 ### CloseMonocleWidget
 
-Header line 86 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:CloseMonocleWidget -->
+
+> **Summary.** Performs close monocle widget using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

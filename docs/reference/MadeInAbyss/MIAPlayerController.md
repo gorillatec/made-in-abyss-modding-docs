@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Controls player input or AI behavior; extends player controller.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPlayerController">Open this type in the interactive class reference</a>
@@ -65,7 +69,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatemapmenueventtypes"></a>
 ### UpdateMapMenuEventTypes
 
-Header line 68 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:UpdateMapMenuEventTypes -->
+
+> **Summary.** Updates map menu event types from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -85,7 +92,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-showhud"></a>
 ### ShowHUD
 
-Header line 71 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ShowHUD -->
+
+> **Summary.** Shows hud in the current view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -105,7 +115,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setopenedsystemmenu"></a>
 ### SetOpenedSystemMenu
 
-Header line 74 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetOpenedSystemMenu -->
+
+> **Summary.** Sets opened system menu.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -124,7 +137,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setoffsetdepth"></a>
 ### SetOffsetDepth
 
-Header line 77 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetOffsetDepth -->
+
+> **Summary.** Sets or updates offset depth.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -144,7 +160,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmenuopenban"></a>
 ### SetMenuOpenBan
 
-Header line 80 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetMenuOpenBan -->
+
+> **Summary.** Sets menu open ban.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -163,7 +182,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-sethudcontrol"></a>
 ### SetHUDControl
 
-Header line 83 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetHUDControl -->
+
+> **Summary.** Sets or updates hud control.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -184,7 +206,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setfasttraveldecparamater"></a>
 ### SetFastTravelDecParamater
 
-Header line 86 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetFastTravelDecParamater -->
+
+> **Summary.** Sets or updates fast travel dec paramater.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -204,7 +229,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-seteventwidgetpause"></a>
 ### SetEventWidgetPause
 
-Header line 89 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetEventWidgetPause -->
+
+> **Summary.** Sets or updates event widget pause.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -225,7 +253,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setdisableskipconfirm"></a>
 ### SetDisableSkipConfirm
 
-Header line 92 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetDisableSkipConfirm -->
+
+> **Summary.** Sets or updates disable skip confirm.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -243,7 +274,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-releasesupporterpanel"></a>
 ### ReleaseSupporterPanel
 
-Header line 95 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReleaseSupporterPanel -->
+
+> **Summary.** Dispatch to the stock controller interface.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -261,7 +295,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-recreatequestmarkwidget"></a>
 ### ReCreateQuestMarkWidget
 
-Header line 98 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ReCreateQuestMarkWidget -->
+
+> **Summary.** Performs re create quest mark widget using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -282,7 +319,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-recreateeventwidget"></a>
 ### ReCreateEventWidget
 
-Header line 101 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ReCreateEventWidget -->
+
+> **Summary.** Performs re create event widget using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -303,7 +343,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-openselectmapmenu"></a>
 ### OpenSelectMapMenu
 
-Header line 104 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OpenSelectMapMenu -->
+
+> **Summary.** Performs open select map menu using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -326,7 +369,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-openmapnameplate"></a>
 ### OpenMapNamePlate
 
-Header line 107 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OpenMapNamePlate -->
+
+> **Summary.** Performs open map name plate using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -347,7 +393,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-openchgmapmenu"></a>
 ### OpenChgMapMenu
 
-Header line 110 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OpenChgMapMenu -->
+
+> **Summary.** Performs open chg map menu using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -367,7 +416,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isregdbuttonreleased"></a>
 ### IsRegdButtonReleased
 
-Header line 113 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsRegdButtonReleased -->
+
+> **Summary.** SetControllerSample provides the private registered masks, axes and press timestamps.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -386,7 +438,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isregdbuttonpressed"></a>
 ### IsRegdButtonPressed
 
-Header line 116 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsRegdButtonPressed -->
+
+> **Summary.** SetControllerSample provides the private registered masks, axes and press timestamps.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -405,7 +460,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isregdbuttonenabled"></a>
 ### IsRegdButtonEnabled
 
-Header line 119 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsRegdButtonEnabled -->
+
+> **Summary.** SetControllerSample provides the private registered masks, axes and press timestamps.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -424,7 +482,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isopenedmenu"></a>
 ### IsOpenedMenu
 
-Header line 122 · C++ access: `public` · overridable native event; pure
+
+<!-- auto-summary:methods:IsOpenedMenu -->
+
+> **Summary.** Checks whether the normal menu or system menu is open.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent, BlueprintPure)
@@ -444,7 +505,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isinorthmap"></a>
 ### IsInOrthMap
 
-Header line 125 · C++ access: `public` · Blueprint implementation event; pure
+
+<!-- auto-summary:methods:IsInOrthMap -->
+
+> **Summary.** Reports whether in orth map is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent, BlueprintPure)
@@ -464,7 +528,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isdecparamaterbusy"></a>
 ### IsDecParamaterBusy
 
-Header line 128 · C++ access: `public` · Blueprint implementation event; pure
+
+<!-- auto-summary:methods:IsDecParamaterBusy -->
+
+> **Summary.** Reports whether dec paramater busy is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent, BlueprintPure)
@@ -484,7 +551,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ischgmapmenubusy"></a>
 ### IsChgMapMenuBusy
 
-Header line 131 · C++ access: `public` · Blueprint implementation event; pure
+
+<!-- auto-summary:methods:IsChgMapMenuBusy -->
+
+> **Summary.** Reports whether chg map menu busy is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent, BlueprintPure)
@@ -504,7 +574,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbuttonrepeated"></a>
 ### IsButtonRepeated
 
-Header line 134 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsButtonRepeated -->
+
+> **Summary.** Reports whether button repeated is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -523,7 +596,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbuttonreleased"></a>
 ### IsButtonReleased
 
-Header line 137 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsButtonReleased -->
+
+> **Summary.** Reports whether button released is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -542,7 +618,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbuttonpressed"></a>
 ### IsButtonPressed
 
-Header line 140 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsButtonPressed -->
+
+> **Summary.** Reports whether button pressed is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -561,7 +640,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbuttonenabled"></a>
 ### IsButtonEnabled
 
-Header line 143 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsButtonEnabled -->
+
+> **Summary.** Checks whether the assigned button bit is enabled.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -580,7 +662,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hideinsequence"></a>
 ### HideInSequence
 
-Header line 146 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:HideInSequence -->
+
+> **Summary.** Hides in sequence.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -598,7 +683,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hidehud"></a>
 ### HideHUD
 
-Header line 149 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:HideHUD -->
+
+> **Summary.** Hides hud from view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -618,7 +706,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrightinputaxis"></a>
 ### GetRightInputAxis
 
-Header line 152 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetRightInputAxis -->
+
+> **Summary.** SetControllerSample provides the private registered masks, axes and press timestamps.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -636,7 +727,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getregdbuttonenabledbit"></a>
 ### GetRegdButtonEnabledBit
 
-Header line 155 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetRegdButtonEnabledBit -->
+
+> **Summary.** SetControllerSample provides the private registered masks, axes and press timestamps.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -654,7 +748,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getleftinputaxis"></a>
 ### GetLeftInputAxis
 
-Header line 158 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetLeftInputAxis -->
+
+> **Summary.** SetControllerSample provides the private registered masks, axes and press timestamps.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -672,7 +769,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getkeystatedowntime"></a>
 ### GetKeyStateDownTime
 
-Header line 161 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetKeyStateDownTime -->
+
+> **Summary.** SetControllerSample provides the private registered masks, axes and press timestamps.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -691,7 +791,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getchgmapmenuresult"></a>
 ### GetChgMapMenuResult
 
-Header line 164 · C++ access: `public` · Blueprint implementation event; pure
+
+<!-- auto-summary:methods:GetChgMapMenuResult -->
+
+> **Summary.** Returns chg map menu result data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent, BlueprintPure)
@@ -711,7 +814,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbuttonenabledbit"></a>
 ### GetButtonEnabledBit
 
-Header line 167 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetButtonEnabledBit -->
+
+> **Summary.** Uses the pre-existing SetWidgetInputState preview of the ordinary enabled mask.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -729,7 +835,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canopensystemmenu"></a>
 ### CanOpenSystemMenu
 
-Header line 170 · C++ access: `public` · overridable native event; pure
+
+<!-- auto-summary:methods:CanOpenSystemMenu -->
+
+> **Summary.** Checks whether the current game state allows the system menu to open.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent, BlueprintPure)
@@ -749,7 +858,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canopenmenu"></a>
 ### CanOpenMenu
 
-Header line 173 · C++ access: `public` · overridable native event; pure
+
+<!-- auto-summary:methods:CanOpenMenu -->
+
+> **Summary.** Checks whether the current game state allows a menu to open.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent, BlueprintPure)
@@ -772,7 +884,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnEndedASEvent
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnEndedASEvent -->
+
+> **Summary.** Callback invoked when ended as event occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -783,7 +898,10 @@ Connected types: [FMIAEndedASEventDelegate](MIAEndedASEventDelegateDelegate.md).
 
 ### EventPartsWidget
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EventPartsWidget -->
+
+> **Summary.** Reference to the event parts widget object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -794,7 +912,10 @@ Connected types: [UMIAEventWidget](MIAEventWidget.md).
 
 ### EventPartsWidgetZOrder
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EventPartsWidgetZOrder -->
+
+> **Summary.** Numeric value for event parts widget z order.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -803,7 +924,10 @@ int32 EventPartsWidgetZOrder;
 
 ### bCanOpenMenu
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCanOpenMenu -->
+
+> **Summary.** Indicates whether open menu is allowed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -812,7 +936,10 @@ bool bCanOpenMenu;
 
 ### bCanOpenSystemMenu
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCanOpenSystemMenu -->
+
+> **Summary.** Indicates whether open system menu is allowed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -821,7 +948,10 @@ bool bCanOpenSystemMenu;
 
 ### bMenuOpenBan
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bMenuOpenBan -->
+
+> **Summary.** Boolean flag for menu open ban.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -830,7 +960,10 @@ bool bMenuOpenBan;
 
 ### bOpenedSystemMenu
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bOpenedSystemMenu -->
+
+> **Summary.** Boolean flag for opened system menu.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -839,7 +972,10 @@ bool bOpenedSystemMenu;
 
 ### bIsEventPlay
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsEventPlay -->
+
+> **Summary.** Indicates whether the object is marked event play.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -848,7 +984,10 @@ bool bIsEventPlay;
 
 ### bDisableSkipConfirm
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDisableSkipConfirm -->
+
+> **Summary.** Boolean flag for disable skip confirm.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -857,7 +996,10 @@ bool bDisableSkipConfirm;
 
 ### bHUDControlFlag
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bHUDControlFlag -->
+
+> **Summary.** Boolean flag for hud control flag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -866,7 +1008,10 @@ bool bHUDControlFlag;
 
 ### bShowedMenu
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bShowedMenu -->
+
+> **Summary.** Boolean flag for showed menu.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -875,7 +1020,10 @@ bool bShowedMenu;
 
 ### OnPossessedDelegate
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnPossessedDelegate -->
+
+> **Summary.** Callback invoked when possessed delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -886,7 +1034,10 @@ Connected types: [FMIAOnPossessedDelegate](MIAOnPossessedDelegateDelegate.md).
 
 ### OnUnPossessedDelegate
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnUnPossessedDelegate -->
+
+> **Summary.** Callback invoked when un possessed delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -897,7 +1048,10 @@ Connected types: [FMIAOnUnPossessedDelegate](MIAOnUnPossessedDelegateDelegate.md
 
 ### BackupHideFlags
 
-Header line 62 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:BackupHideFlags -->
+
+> **Summary.** Lookup table for backup hide flags.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

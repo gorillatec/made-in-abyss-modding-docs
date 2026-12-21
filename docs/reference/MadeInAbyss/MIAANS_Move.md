@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines ans move gameplay or editor data and behavior; extends anim notify state.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAANS_Move">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MoveAxis
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoveAxis -->
+
+> **Summary.** Vector value for move axis.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FVector MoveAxis;
 
 ### MoveDistance
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoveDistance -->
+
+> **Summary.** Spatial limit or size for move distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float MoveDistance;
 
 ### EasingFunc
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EasingFunc -->
+
+> **Summary.** Stored easing func value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -55,7 +68,10 @@ Connected types: [Type](../CascadeExtensionPlugin/ESpaceAxis.md).
 
 ### bInAir
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInAir -->
+
+> **Summary.** Boolean flag for in air.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ bool bInAir;
 
 ### MaxWalkSpeed
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxWalkSpeed -->
+
+> **Summary.** Rate or multiplier for max walk speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -73,7 +92,10 @@ float MaxWalkSpeed;
 
 ### MaxWalkAcceleration
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxWalkAcceleration -->
+
+> **Summary.** Numeric value for max walk acceleration.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -82,7 +104,10 @@ float MaxWalkAcceleration;
 
 ### SpaceConvertType
 
-Header line 32 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:SpaceConvertType -->
+
+> **Summary.** Category or mode used for space convert type.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -93,7 +118,10 @@ Connected types: [EMIAMoveNotifySpaceConvertType](EMIAMoveNotifySpaceConvertType
 
 ### IDTag
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IDTag -->
+
+> **Summary.** Gameplay tag for identifier tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

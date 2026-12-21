@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines ch button gameplay or editor data and behavior; extends button.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.CHButton">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-settouchmethodch"></a>
 ### SetTouchMethodCH
 
-Header line 17 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTouchMethodCH -->
+
+> **Summary.** Sets or updates touch method ch.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setstylech"></a>
 ### SetStyleCH
 
-Header line 20 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetStyleCH -->
+
+> **Summary.** Sets or updates style ch.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setpressmethodch"></a>
 ### SetPressMethodCH
 
-Header line 23 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetPressMethodCH -->
+
+> **Summary.** Sets or updates press method ch.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +100,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setcolorandopacitych"></a>
 ### SetColorAndOpacityCH
 
-Header line 26 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetColorAndOpacityCH -->
+
+> **Summary.** Sets or updates color and opacity ch.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -105,7 +121,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setclickmethodch"></a>
 ### SetClickMethodCH
 
-Header line 29 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetClickMethodCH -->
+
+> **Summary.** Sets or updates click method ch.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -123,7 +142,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setbackgroundcolorch"></a>
 ### SetBackgroundColorCH
 
-Header line 32 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBackgroundColorCH -->
+
+> **Summary.** Sets or updates background color ch.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -141,7 +163,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ispressedch"></a>
 ### IsPressedCH
 
-Header line 35 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsPressedCH -->
+
+> **Summary.** Reports whether pressed ch is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)

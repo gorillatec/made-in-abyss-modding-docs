@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds widget behavior to its owning actor; extends widget component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAWidgetComponent">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setrenderoffset"></a>
 ### SetRenderOffset
 
-Header line 13 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRenderOffset -->
+
+> **Summary.** Sets or updates render offset.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isinscreen"></a>
 ### IsInScreen
 
-Header line 16 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:IsInScreen -->
+
+> **Summary.** Checks whether the widget is visible in the current view.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -68,7 +78,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrenderoffset"></a>
 ### GetRenderOffset
 
-Header line 19 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetRenderOffset -->
+
+> **Summary.** Returns render offset data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)

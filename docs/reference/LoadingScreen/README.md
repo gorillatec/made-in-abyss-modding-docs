@@ -1,4 +1,8 @@
 # LoadingScreen
+<!-- Generated module summary: LoadingScreen -->
+
+> Blueprint-callable loading-screen controls and the UMG widget that displays the screen.
+
 
 [Reference home](../README.md) · [Find a function](../functions/README.md)
 

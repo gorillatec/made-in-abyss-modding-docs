@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared anim human behavior and data; extends anim instance base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAnimHumanBase">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### IsInAir
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IsInAir -->
+
+> **Summary.** Boolean value for is in air.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ bool IsInAir;
 
 ### IsMoving
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IsMoving -->
+
+> **Summary.** Boolean value for is moving.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ bool IsMoving;
 
 ### Speed
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Speed -->
+
+> **Summary.** Rate or multiplier for speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float Speed;
 
 ### SpeedInterpSpeed
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpeedInterpSpeed -->
+
+> **Summary.** Rate or multiplier for speed interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float SpeedInterpSpeed;
 
 ### OwningCharacter
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OwningCharacter -->
+
+> **Summary.** Reference to the owning character object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

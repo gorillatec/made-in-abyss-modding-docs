@@ -4,6 +4,10 @@
 
 **Struct · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Three vertex indices defining one triangle.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.TriangleIndices">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### v0
 
-Header line 9 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:v0 -->
+
+> **Summary.** Index of the first triangle vertex.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ int32 v0;
 
 ### v1
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:v1 -->
+
+> **Summary.** Index of the second triangle vertex.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ int32 v1;
 
 ### v2
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:v2 -->
+
+> **Summary.** Index of the third triangle vertex.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

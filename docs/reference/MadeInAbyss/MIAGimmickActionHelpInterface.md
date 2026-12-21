@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines gimmick action help interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGimmickActionHelpInterface">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-show"></a>
 ### Show
 
-Header line 15 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:Show -->
+
+> **Summary.** Performs the show operation.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -54,7 +61,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isopenedhelp"></a>
 ### IsOpenedHelp
 
-Header line 18 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:IsOpenedHelp -->
+
+> **Summary.** Reports whether the requested condition is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -74,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isgrayouthelp"></a>
 ### IsGrayoutHelp
 
-Header line 21 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsGrayoutHelp -->
+
+> **Summary.** Reports whether grayout help is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -94,7 +107,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hide"></a>
 ### Hide
 
-Header line 24 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:Hide -->
+
+> **Summary.** Performs the hide operation.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -114,7 +130,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-grayouthelp"></a>
 ### GrayoutHelp
 
-Header line 27 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GrayoutHelp -->
+
+> **Summary.** Performs grayout help using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

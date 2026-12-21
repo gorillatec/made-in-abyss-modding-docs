@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared projectile ao e behavior and data; extends projectile base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAProjectileAoEBase">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-spawnparticle"></a>
 ### SpawnParticle
 
-Header line 39 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SpawnParticle -->
+
+> **Summary.** Spawns particle into the world.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playse"></a>
 ### PlaySe
 
-Header line 42 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlaySe -->
+
+> **Summary.** Starts se playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -72,7 +82,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oncomponentbeginoverlap"></a>
 ### OnComponentBeginOverlap
 
-Header line 46 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnComponentBeginOverlap -->
+
+> **Summary.** Handles the component begin overlap event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -95,7 +108,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enabled"></a>
 ### Enabled
 
-Header line 50 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Enabled -->
+
+> **Summary.** Enables d behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -113,7 +129,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disabled"></a>
 ### Disabled
 
-Header line 53 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Disabled -->
+
+> **Summary.** Disables d behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -134,7 +153,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SphereComponent
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SphereComponent -->
+
+> **Summary.** Reference to the sphere component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -143,7 +165,10 @@ USphereComponent* SphereComponent;
 
 ### particle
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:particle -->
+
+> **Summary.** Reference to the particle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -152,7 +177,10 @@ UParticleSystem* particle;
 
 ### StartRadius
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartRadius -->
+
+> **Summary.** Spatial limit or size for start radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -161,7 +189,10 @@ float StartRadius;
 
 ### EndRadius
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EndRadius -->
+
+> **Summary.** Spatial limit or size for end radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -170,7 +201,10 @@ float EndRadius;
 
 ### DurationTime
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DurationTime -->
+
+> **Summary.** Timing value for duration time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -179,7 +213,10 @@ float DurationTime;
 
 ### SoundAsset
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SoundAsset -->
+
+> **Summary.** Reference to the sound asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

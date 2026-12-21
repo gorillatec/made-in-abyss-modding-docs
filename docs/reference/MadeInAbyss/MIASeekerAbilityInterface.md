@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines seeker ability interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerAbilityInterface">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onposttakedamage"></a>
 ### OnPostTakeDamage
 
-Header line 20 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnPostTakeDamage -->
+
+> **Summary.** Handles the post take damage event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -55,7 +62,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ondied"></a>
 ### OnDied
 
-Header line 23 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnDied -->
+
+> **Summary.** Handles the died event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

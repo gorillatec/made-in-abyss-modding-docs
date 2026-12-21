@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Maps particle color or alpha from a texture within configured bounds.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleModuleColorTexture">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ColorIndexTexture
 
-Header line 15 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ColorIndexTexture -->
+
+> **Summary.** Texture sampled to choose particle color or alpha.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ UTexture2D* ColorIndexTexture;
 
 ### UpdateWithTick
 
-Header line 18 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UpdateWithTick -->
+
+> **Summary.** Refreshes texture mapping each tick.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ bool UpdateWithTick;
 
 ### MapBounds
 
-Header line 21 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MapBounds -->
+
+> **Summary.** World-space area mapped to the texture.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ FBox MapBounds;
 
 ### ParticleAxisToTextureX
 
-Header line 24 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParticleAxisToTextureX -->
+
+> **Summary.** Axis mapped to texture X.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ Connected types: [Type](ESpaceAxis.md).
 
 ### ParticleAxisToTextureY
 
-Header line 27 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParticleAxisToTextureY -->
+
+> **Summary.** Axis mapped to texture Y.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -75,7 +94,10 @@ Connected types: [Type](ESpaceAxis.md).
 
 ### Intensity
 
-Header line 30 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Intensity -->
+
+> **Summary.** Strength of the texture effect.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -84,7 +106,10 @@ float Intensity;
 
 ### UseTextureAlpha
 
-Header line 33 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseTextureAlpha -->
+
+> **Summary.** Applies sampled texture alpha to particles.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

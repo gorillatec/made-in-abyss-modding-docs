@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages event interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAEventWidget">Open this type in the interactive class reference</a>
@@ -73,7 +77,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-yesnowindow"></a>
 ### YesNoWindow
 
-Header line 57 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:YesNoWindow -->
+
+> **Summary.** Performs yes no window using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -96,7 +103,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-skipmessagefade"></a>
 ### SkipMessageFade
 
-Header line 60 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SkipMessageFade -->
+
+> **Summary.** Performs skip message fade using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -116,7 +126,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-showpushicon"></a>
 ### ShowPushIcon
 
-Header line 63 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ShowPushIcon -->
+
+> **Summary.** Shows push icon in the current view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -137,7 +150,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setwidgetpause"></a>
 ### SetWidgetPause
 
-Header line 66 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetWidgetPause -->
+
+> **Summary.** Sets or updates widget pause.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -158,7 +174,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setshopaction"></a>
 ### SetShopAction
 
-Header line 69 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetShopAction -->
+
+> **Summary.** Sets or updates shop action.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -178,7 +197,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setselectfocus"></a>
 ### SetSelectFocus
 
-Header line 72 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetSelectFocus -->
+
+> **Summary.** Sets or updates select focus.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -198,7 +220,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setkeyicon"></a>
 ### SetKeyIcon
 
-Header line 75 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetKeyIcon -->
+
+> **Summary.** Sets or updates key icon.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -219,7 +244,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setcuhchoice"></a>
 ### SetCUHChoice
 
-Header line 78 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetCUHChoice -->
+
+> **Summary.** Sets or updates cuh choice.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -239,7 +267,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setbacklog"></a>
 ### SetBacklog
 
-Header line 81 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBacklog -->
+
+> **Summary.** Only releases the two by-value FText arguments.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -259,7 +290,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-selectpresentid"></a>
 ### SelectPresentId
 
-Header line 84 · C++ access: `public` · Blueprint implementation event; pure
+
+<!-- auto-summary:methods:SelectPresentId -->
+
+> **Summary.** Selects present identifier from available choices.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent, BlueprintPure)
@@ -279,7 +313,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-selectpresent"></a>
 ### SelectPresent
 
-Header line 87 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SelectPresent -->
+
+> **Summary.** Selects present from available choices.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -303,7 +340,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-questwindow"></a>
 ### QuestWindow
 
-Header line 90 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:QuestWindow -->
+
+> **Summary.** Performs quest window using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -327,7 +367,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-openselect"></a>
 ### OpenSelect
 
-Header line 93 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OpenSelect -->
+
+> **Summary.** Performs open select using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -348,7 +391,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-openmessage"></a>
 ### OpenMessage
 
-Header line 96 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OpenMessage -->
+
+> **Summary.** Performs open message using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -370,7 +416,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-linemessage"></a>
 ### LineMessage
 
-Header line 99 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:LineMessage -->
+
+> **Summary.** Performs line message using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -390,7 +439,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isshopbought"></a>
 ### IsShopBought
 
-Header line 102 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsShopBought -->
+
+> **Summary.** Reports whether shop bought is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -408,7 +460,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isselectbusy"></a>
 ### IsSelectBusy
 
-Header line 105 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:IsSelectBusy -->
+
+> **Summary.** Reports whether select busy is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -428,7 +483,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isscreenbusy"></a>
 ### IsScreenBusy
 
-Header line 108 · C++ access: `public` · Blueprint implementation event; pure
+
+<!-- auto-summary:methods:IsScreenBusy -->
+
+> **Summary.** Reports whether screen busy is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent, BlueprintPure)
@@ -448,7 +506,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ismessagebusy"></a>
 ### IsMessageBusy
 
-Header line 111 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:IsMessageBusy -->
+
+> **Summary.** Reports whether message busy is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -468,7 +529,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ishelpbusy"></a>
 ### IsHelpBusy
 
-Header line 114 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsHelpBusy -->
+
+> **Summary.** Reports whether help busy is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -486,7 +550,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbeltbusy"></a>
 ### IsBeltBusy
 
-Header line 117 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsBeltBusy -->
+
+> **Summary.** Reports whether belt busy is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -504,7 +571,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initshop"></a>
 ### InitShop
 
-Header line 120 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:InitShop -->
+
+> **Summary.** Initializes shop data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -524,7 +594,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initcaveunionheadquarters"></a>
 ### InitCaveUnionHeadquarters
 
-Header line 123 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:InitCaveUnionHeadquarters -->
+
+> **Summary.** Initializes cave union headquarters data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -544,7 +617,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hidemessagewindow"></a>
 ### HideMessageWindow
 
-Header line 126 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:HideMessageWindow -->
+
+> **Summary.** Hides message window from view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -564,7 +640,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getyesnoresult"></a>
 ### GetYesNoResult
 
-Header line 129 · C++ access: `public` · Blueprint implementation event; pure
+
+<!-- auto-summary:methods:GetYesNoResult -->
+
+> **Summary.** Returns yes no result data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent, BlueprintPure)
@@ -584,7 +663,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getkeyicon"></a>
 ### GetKeyIcon
 
-Header line 132 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetKeyIcon -->
+
+> **Summary.** Returns key icon data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -602,7 +684,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbacklognum"></a>
 ### GetBacklogNum
 
-Header line 135 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBacklogNum -->
+
+> **Summary.** Returns backlog num data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -620,7 +705,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-eventhelpout"></a>
 ### EventHelpOut
 
-Header line 138 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EventHelpOut -->
+
+> **Summary.** Handles the help out event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -640,7 +728,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-eventhelpin"></a>
 ### EventHelpIn
 
-Header line 141 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EventHelpIn -->
+
+> **Summary.** Handles the help in event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -660,7 +751,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-eventbeltout"></a>
 ### EventBeltOut
 
-Header line 144 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EventBeltOut -->
+
+> **Summary.** Handles the belt out event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -680,7 +774,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-eventbeltin"></a>
 ### EventBeltIn
 
-Header line 147 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EventBeltIn -->
+
+> **Summary.** Handles the belt in event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -700,7 +797,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-endshop"></a>
 ### EndShop
 
-Header line 150 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EndShop -->
+
+> **Summary.** Performs end shop using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -720,7 +820,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-endedfacilityinit"></a>
 ### EndedFacilityInit
 
-Header line 153 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EndedFacilityInit -->
+
+> **Summary.** Performs ended facility init using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -740,7 +843,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-endcaveunionheadquarters"></a>
 ### EndCaveUnionHeadquarters
 
-Header line 156 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EndCaveUnionHeadquarters -->
+
+> **Summary.** Performs end cave union headquarters using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -760,7 +866,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-decidedshoptrade"></a>
 ### DecidedShopTrade
 
-Header line 159 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:DecidedShopTrade -->
+
+> **Summary.** Performs decided shop trade using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -781,7 +890,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-decidedorderquest"></a>
 ### DecidedOrderQuest
 
-Header line 162 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:DecidedOrderQuest -->
+
+> **Summary.** Performs decided order quest using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -801,7 +913,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-closeselect"></a>
 ### CloseSelect
 
-Header line 165 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:CloseSelect -->
+
+> **Summary.** Performs close select using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -821,7 +936,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-closemessage"></a>
 ### CloseMessage
 
-Header line 168 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:CloseMessage -->
+
+> **Summary.** Performs close message using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -841,7 +959,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-closedshopwidget"></a>
 ### ClosedShopWidget
 
-Header line 171 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ClosedShopWidget -->
+
+> **Summary.** Performs closed shop widget using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -861,7 +982,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-closedmakingwidget"></a>
 ### ClosedMakingWidget
 
-Header line 174 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ClosedMakingWidget -->
+
+> **Summary.** Performs closed making widget using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -881,7 +1005,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-closedcuhwidget"></a>
 ### ClosedCUHWidget
 
-Header line 177 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ClosedCUHWidget -->
+
+> **Summary.** Performs closed cuh widget using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -901,7 +1028,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearmessage"></a>
 ### ClearMessage
 
-Header line 180 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ClearMessage -->
+
+> **Summary.** Clears message data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -921,7 +1051,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearbacklog"></a>
 ### ClearBacklog
 
-Header line 183 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearBacklog -->
+
+> **Summary.** Clears backlog data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -939,7 +1072,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-charactermaking"></a>
 ### CharacterMaking
 
-Header line 186 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:CharacterMaking -->
+
+> **Summary.** Performs character making using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -959,7 +1095,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cansetpushicon"></a>
 ### CanSetPushIcon
 
-Header line 189 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanSetPushIcon -->
+
+> **Summary.** Checks whether set push icon is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -977,7 +1116,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-callbacklog"></a>
 ### CallBacklog
 
-Header line 192 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:CallBacklog -->
+
+> **Summary.** Performs call backlog using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -997,7 +1139,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-animeselectdecide"></a>
 ### AnimeSelectDecide
 
-Header line 195 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:AnimeSelectDecide -->
+
+> **Summary.** Performs anime select decide using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -1020,7 +1165,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnCheckClosedMenu
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnCheckClosedMenu -->
+
+> **Summary.** Callback invoked when check closed menu occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintCallable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1031,7 +1179,10 @@ Connected types: [FMIACheckClosedMenuDelegate](MIACheckClosedMenuDelegateDelegat
 
 ### BacklogWidget
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BacklogWidget -->
+
+> **Summary.** Stored backlog widget value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1042,7 +1193,10 @@ Connected types: [UPauseUserWidget](PauseUserWidget.md).
 
 ### HelpMode
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpMode -->
+
+> **Summary.** Category or mode used for help mode.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1053,7 +1207,10 @@ Connected types: [EMsgWinMode](EMsgWinMode.md).
 
 ### bIsHelpBusy
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsHelpBusy -->
+
+> **Summary.** Indicates whether the object is marked help busy.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1062,7 +1219,10 @@ bool bIsHelpBusy;
 
 ### bPlayHelpOut
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPlayHelpOut -->
+
+> **Summary.** Boolean flag for play help out.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1071,7 +1231,10 @@ bool bPlayHelpOut;
 
 ### BeltMode
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BeltMode -->
+
+> **Summary.** Category or mode used for belt mode.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1082,7 +1245,10 @@ Connected types: [EMsgWinMode](EMsgWinMode.md).
 
 ### bIsBeltBusy
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsBeltBusy -->
+
+> **Summary.** Indicates whether the object is marked belt busy.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1091,7 +1257,10 @@ bool bIsBeltBusy;
 
 ### bPlayBeltOut
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPlayBeltOut -->
+
+> **Summary.** Boolean flag for play belt out.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1100,7 +1269,10 @@ bool bPlayBeltOut;
 
 ### KeyIcon
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KeyIcon -->
+
+> **Summary.** Category or mode used for key icon.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1111,7 +1283,10 @@ Connected types: [EKeyIconKind](EKeyIconKind.md).
 
 ### CallKind
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CallKind -->
+
+> **Summary.** Category or mode used for call kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1122,7 +1297,10 @@ Connected types: [EShopKind](EShopKind.md).
 
 ### CallAction
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CallAction -->
+
+> **Summary.** Category or mode used for call action.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1133,7 +1311,10 @@ Connected types: [EShopActionKind](EShopActionKind.md).
 
 ### bIsBought
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsBought -->
+
+> **Summary.** Indicates whether the object is marked bought.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

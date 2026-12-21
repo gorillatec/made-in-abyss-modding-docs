@@ -1,4 +1,8 @@
 # AngelscriptCode
+<!-- Generated module summary: AngelscriptCode -->
+
+> AngelScript support types, script-facing input and asset-manager helpers, and script test classes.
+
 
 [Reference home](../README.md) · [Find a function](../functions/README.md)
 

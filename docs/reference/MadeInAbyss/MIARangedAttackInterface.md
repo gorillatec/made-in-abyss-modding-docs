@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines ranged attack interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIARangedAttackInterface">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onfire"></a>
 ### OnFire
 
-Header line 18 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnFire -->
+
+> **Summary.** Handles the fire event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -53,7 +60,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isoverridegetlaunchlocation"></a>
 ### IsOverrideGetLaunchLocation
 
-Header line 21 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsOverrideGetLaunchLocation -->
+
+> **Summary.** Reports whether override get launch location is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -73,7 +83,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlaunchlocation"></a>
 ### GetLaunchLocation
 
-Header line 24 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GetLaunchLocation -->
+
+> **Summary.** Returns launch location data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

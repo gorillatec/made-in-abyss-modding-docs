@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups select item information fields including index, item into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASelectItemInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Kind
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Kind -->
+
+> **Summary.** Category or mode used for kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [ESelectItemKind](ESelectItemKind.md).
 
 ### Item
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Item -->
+
+> **Summary.** Stored item value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -42,7 +52,10 @@ Connected types: [FMIAItem](MIAItem.md).
 
 ### Index
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Index -->
+
+> **Summary.** Position of the selected entry in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -51,7 +64,10 @@ int32 Index;
 
 ### Work
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Work -->
+
+> **Summary.** Numeric value for work.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

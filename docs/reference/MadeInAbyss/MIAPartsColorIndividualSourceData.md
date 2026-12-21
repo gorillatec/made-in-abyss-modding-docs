@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured parts color individual source data data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPartsColorIndividualSourceData">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### BaseColor
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BaseColor -->
+
+> **Summary.** Stored base color value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ FLinearColor BaseColor;
 
 ### ShadowColor
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShadowColor -->
+
+> **Summary.** Stored shadow color value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ FLinearColor ShadowColor;
 
 ### RimLightColor
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RimLightColor -->
+
+> **Summary.** Stored rim light color value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

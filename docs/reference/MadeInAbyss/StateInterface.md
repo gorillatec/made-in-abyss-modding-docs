@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines state interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.StateInterface">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onstatetick"></a>
 ### OnStateTick
 
-Header line 15 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnStateTick -->
+
+> **Summary.** Handles the state tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateend"></a>
 ### OnStateEnd
 
-Header line 18 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnStateEnd -->
+
+> **Summary.** Handles the state end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -72,7 +82,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstatebegin"></a>
 ### OnStateBegin
 
-Header line 21 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnStateBegin -->
+
+> **Summary.** Handles the state begin event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -92,7 +105,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getresult"></a>
 ### GetResult
 
-Header line 24 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetResult -->
+
+> **Summary.** Returns result data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

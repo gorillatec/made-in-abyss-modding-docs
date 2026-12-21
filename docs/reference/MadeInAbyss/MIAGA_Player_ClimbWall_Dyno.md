@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player climb wall dyno.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_ClimbWall_Dyno">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 49 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 52 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** Handles the play montage completed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### DynoUpMontage
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DynoUpMontage -->
+
+> **Summary.** Reference to the dyno up montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -76,7 +89,10 @@ UAnimMontage* DynoUpMontage;
 
 ### DynoDownMontage
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DynoDownMontage -->
+
+> **Summary.** Reference to the dyno down montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -85,7 +101,10 @@ UAnimMontage* DynoDownMontage;
 
 ### DynoLeftMontage
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DynoLeftMontage -->
+
+> **Summary.** Reference to the dyno left montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -94,7 +113,10 @@ UAnimMontage* DynoLeftMontage;
 
 ### DynoRightMontage
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DynoRightMontage -->
+
+> **Summary.** Reference to the dyno right montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -103,7 +125,10 @@ UAnimMontage* DynoRightMontage;
 
 ### RootMotionVelocityScale_Up
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RootMotionVelocityScale_Up -->
+
+> **Summary.** Numeric value for root motion velocity scale up.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -112,7 +137,10 @@ float RootMotionVelocityScale_Up;
 
 ### RootMotionVelocityScale_Down
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RootMotionVelocityScale_Down -->
+
+> **Summary.** Numeric value for root motion velocity scale down.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -121,7 +149,10 @@ float RootMotionVelocityScale_Down;
 
 ### RootMotionVelocityScale_LR
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RootMotionVelocityScale_LR -->
+
+> **Summary.** Numeric value for root motion velocity scale lr.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -130,7 +161,10 @@ float RootMotionVelocityScale_LR;
 
 ### RefClimbWallComponent
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefClimbWallComponent -->
+
+> **Summary.** Reference to the ref climb wall component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -141,7 +175,10 @@ Connected types: [UMIAClimbWallComponent](MIAClimbWallComponent.md).
 
 ### PlayMontage
 
-Header line 39 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontage -->
+
+> **Summary.** Reference to the play montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -150,7 +187,10 @@ UAnimMontage* PlayMontage;
 
 ### InputDirType
 
-Header line 42 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:InputDirType -->
+
+> **Summary.** Category or mode used for input dir type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

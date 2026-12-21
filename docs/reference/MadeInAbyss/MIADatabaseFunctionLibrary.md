@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable database helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIADatabaseFunctionLibrary">Open this type in the interactive class reference</a>
@@ -124,7 +128,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-notequal_miaitem"></a>
 ### NotEqual_MIAItem
 
-Header line 44 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:NotEqual_MIAItem -->
+
+> **Summary.** The four comparisons are the inverse of EqualEqual_MIAItem.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -144,7 +151,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-makemiaitem"></a>
 ### MakeMIAItem
 
-Header line 47 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:MakeMIAItem -->
+
+> **Summary.** Creates an inventory item with ID, quantity and work value, then fills supported metadata.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -165,7 +175,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isweaponslot"></a>
 ### IsWeaponSlot
 
-Header line 50 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsWeaponSlot -->
+
+> **Summary.** Zero or missing ID returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -184,7 +197,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-istutorialgid"></a>
 ### IsTutorialGid
 
-Header line 53 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsTutorialGid -->
+
+> **Summary.** Checks whether the tutorial ID is a valid tutorial record.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -203,7 +219,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-issynthesizeitem"></a>
 ### IsSynthesizeItem
 
-Header line 56 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsSynthesizeItem -->
+
+> **Summary.** Returns the matching skill ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -222,7 +241,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isshowweight"></a>
 ### IsShowWeight
 
-Header line 59 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsShowWeight -->
+
+> **Summary.** Checks whether the item weight should be displayed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -241,7 +263,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isshowgetrareeffect"></a>
 ### IsShowGetRareEffect
 
-Header line 62 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsShowGetRareEffect -->
+
+> **Summary.** Checks whether the item should show the rare-acquisition effect.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -260,7 +285,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isshowbulletmark"></a>
 ### IsShowBulletMark
 
-Header line 65 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsShowBulletMark -->
+
+> **Summary.** Zero or missing ID returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -279,7 +307,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isshopdisplaywhistle"></a>
 ### IsShopDisplayWhistle
 
-Header line 68 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsShopDisplayWhistle -->
+
+> **Summary.** This check uses an exact release condition, including zero.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -299,7 +330,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-issettingitem"></a>
 ### IsSettingItem
 
-Header line 71 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsSettingItem -->
+
+> **Summary.** Zero or missing ID returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -318,7 +352,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isrelicitem"></a>
 ### IsRelicItem
 
-Header line 74 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsRelicItem -->
+
+> **Summary.** Checks whether the item is a relic.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -337,7 +374,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ispicturebookprotist"></a>
 ### IsPictureBookProtist
 
-Header line 77 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsPictureBookProtist -->
+
+> **Summary.** Checks whether the protist appears in the picture book.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -356,7 +396,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isitemthrownaway"></a>
 ### IsItemThrownAway
 
-Header line 80 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsItemThrownAway -->
+
+> **Summary.** Zero or missing ID returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -375,7 +418,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isitemshownumber"></a>
 ### IsItemShowNumber
 
-Header line 83 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsItemShowNumber -->
+
+> **Summary.** Checks whether the item displays a stack count.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -394,7 +440,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isinsubpack"></a>
 ### IsInSubpack
 
-Header line 86 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsInSubpack -->
+
+> **Summary.** Reports whether in subpack is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -413,7 +462,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isimportantitem"></a>
 ### IsImportantItem
 
-Header line 89 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IsImportantItem -->
+
+> **Summary.** Checks whether the item row is marked as an important item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -432,7 +484,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isexplorationunionwhistle"></a>
 ### IsExplorationUnionWhistle
 
-Header line 92 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsExplorationUnionWhistle -->
+
+> **Summary.** Checks whether a quest row matches the exploration-union term and requested whistle rank.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -451,7 +506,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isexistcostumedata"></a>
 ### IsExistCostumeData
 
-Header line 95 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsExistCostumeData -->
+
+> **Summary.** Both item kinds are checked for values 8 through 12.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -470,7 +528,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isdurablevalue"></a>
 ### IsDurableValue
 
-Header line 98 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsDurableValue -->
+
+> **Summary.** Checks whether the item uses durability.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -489,7 +550,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iscuisineitem"></a>
 ### IsCuisineItem
 
-Header line 101 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsCuisineItem -->
+
+> **Summary.** Checks whether the item is a cuisine item.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -508,7 +572,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isacceeffectmultiply"></a>
 ### IsAcceEffectMultiply
 
-Header line 104 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsAcceEffectMultiply -->
+
+> **Summary.** Identifies stamina and satiety accessory effects as multiplicative bonuses.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -527,7 +594,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-interpreticonmessage"></a>
 ### InterpretIconMessage
 
-Header line 107 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:InterpretIconMessage -->
+
+> **Summary.** Parses @ plus two hex digits.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -546,7 +616,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getweaponoffensive"></a>
 ### GetWeaponOffensive
 
-Header line 110 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetWeaponOffensive -->
+
+> **Summary.** Returns weapon offense.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -566,7 +639,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getweapongidebuttonids"></a>
 ### GetWeaponGideButtonIds
 
-Header line 113 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetWeaponGideButtonIds -->
+
+> **Summary.** Returns weapon gide button ids.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -586,7 +662,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettutoriallistofflagno"></a>
 ### GetTutorialListOfFlagNo
 
-Header line 116 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetTutorialListOfFlagNo -->
+
+> **Summary.** Returns ids.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -605,7 +684,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettutoriallist"></a>
 ### GetTutorialList
 
-Header line 119 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetTutorialList -->
+
+> **Summary.** Returns tutorial list.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -623,7 +705,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettutorialinfo"></a>
 ### GetTutorialInfo
 
-Header line 122 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetTutorialInfo -->
+
+> **Summary.** Returns tutorial info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -642,7 +727,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettradeprice"></a>
 ### GetTradePrice
 
-Header line 125 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetTradePrice -->
+
+> **Summary.** Returns trade price.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -662,7 +750,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsyntheticidlistbycategory"></a>
 ### GetSyntheticIdListByCategory
 
-Header line 128 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSyntheticIdListByCategory -->
+
+> **Summary.** Cuisine delegates to cooking recipes.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -681,7 +772,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsyntheticidlist"></a>
 ### GetSyntheticIdList
 
-Header line 131 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSyntheticIdList -->
+
+> **Summary.** DT_SyntheticItem in row order, projecting ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -699,7 +793,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsynthesizeitemindex"></a>
 ### GetSynthesizeItemIndex
 
-Header line 134 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSynthesizeItemIndex -->
+
+> **Summary.** ID zero and missing rows both yield -1.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -718,7 +815,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsupportervoicetable"></a>
 ### GetSupporterVoiceTable
 
-Header line 137 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSupporterVoiceTable -->
+
+> **Summary.** Rebuilds 23 voice buckets by character, game mode and kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -737,7 +837,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsupportername"></a>
 ### GetSupporterName
 
-Header line 140 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSupporterName -->
+
+> **Summary.** Returns supporter name.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -756,7 +859,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsupporterlvparameter"></a>
 ### GetSupporterLvParameter
 
-Header line 143 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSupporterLvParameter -->
+
+> **Summary.** Returns supporter lv parameter.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -776,7 +882,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskillidlist"></a>
 ### GetSkillIdList
 
-Header line 146 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSkillIdList -->
+
+> **Summary.** Returns ids.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -794,7 +903,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsamemonsterlist"></a>
 ### GetSameMonsterList
 
-Header line 149 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSameMonsterList -->
+
+> **Summary.** Returns the paired alias IDs for monsters 1370 and 1371.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -813,7 +925,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsamefishlist"></a>
 ### GetSameFishList
 
-Header line 152 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSameFishList -->
+
+> **Summary.** Returns database-group fish aliases, or the requested ID when no group exists.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -832,7 +947,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrelicidlist"></a>
 ### GetRelicIdList
 
-Header line 155 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetRelicIdList -->
+
+> **Summary.** DT_ItemInfomation in row order, projecting ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -850,7 +968,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrelicgradeiconid"></a>
 ### GetRelicGradeIconId
 
-Header line 158 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetRelicGradeIconId -->
+
+> **Summary.** Maps a relic grade to its interface icon identifier.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -869,7 +990,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getquestlist"></a>
 ### GetQuestList
 
-Header line 161 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetQuestList -->
+
+> **Summary.** DT_QuestInfomation in row order, projecting ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -887,7 +1011,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getprotistname"></a>
 ### GetProtistName
 
-Header line 164 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetProtistName -->
+
+> **Summary.** Monster lookup falls back to character 560.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -906,7 +1033,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpicturebooklist"></a>
 ### GetPictureBookList
 
-Header line 167 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetPictureBookList -->
+
+> **Summary.** Categories 0 and 1 enumerate protist and character rows.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -925,7 +1055,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpicturebookitemlist"></a>
 ### GetPictureBookItemList
 
-Header line 170 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetPictureBookItemList -->
+
+> **Summary.** DT_ItemInfomation in row order, projecting ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -944,7 +1077,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getnextlvneedexp"></a>
 ### GetNextLvNeedExp
 
-Header line 173 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetNextLvNeedExp -->
+
+> **Summary.** Returns next lv need exp.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -963,7 +1099,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmonstername"></a>
 ### GetMonsterName
 
-Header line 176 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetMonsterName -->
+
+> **Summary.** Returns monster name.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -982,7 +1121,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmonsterlist"></a>
 ### GetMonsterList
 
-Header line 179 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMonsterList -->
+
+> **Summary.** DT_MonsterInfomation in row order, projecting ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1000,7 +1142,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiathrowingeffect"></a>
 ### GetMIAThrowingEffect
 
-Header line 182 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIAThrowingEffect -->
+
+> **Summary.** Returns the throwing-effect row for an item ID, or a default row.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1019,7 +1164,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiasyntheticiteminfo"></a>
 ### GetMIASyntheticItemInfo
 
-Header line 185 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIASyntheticItemInfo -->
+
+> **Summary.** Returns mia synthetic item info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1038,7 +1186,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiasupporterinfo"></a>
 ### GetMIASupporterInfo
 
-Header line 188 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIASupporterInfo -->
+
+> **Summary.** Returns mia supporter info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1057,7 +1208,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiaskillinfo"></a>
 ### GetMIASkillInfo
 
-Header line 191 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIASkillInfo -->
+
+> **Summary.** Returns mia skill info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1076,7 +1230,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiaquestinfo"></a>
 ### GetMIAQuestInfo
 
-Header line 194 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIAQuestInfo -->
+
+> **Summary.** Returns mia quest info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1095,7 +1252,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiapicturebookinfo"></a>
 ### GetMIAPictureBookInfo
 
-Header line 197 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIAPictureBookInfo -->
+
+> **Summary.** ID 1000 switches to the protist table.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1114,7 +1274,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiamonsterinfomation"></a>
 ### GetMIAMonsterInfomation
 
-Header line 200 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIAMonsterInfomation -->
+
+> **Summary.** Returns mia monster infomation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1133,7 +1296,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiamodularcharainfo"></a>
 ### GetMIAModularCharaInfo
 
-Header line 203 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIAModularCharaInfo -->
+
+> **Summary.** Returns mia modular chara info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1152,7 +1318,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiamapname"></a>
 ### GetMIAMapName
 
-Header line 206 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetMIAMapName -->
+
+> **Summary.** Returns mia map name.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1172,7 +1341,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiamapinfomation"></a>
 ### GetMIAMapInfomation
 
-Header line 209 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIAMapInfomation -->
+
+> **Summary.** Returns mia map infomation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1192,7 +1364,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmialocationdescription"></a>
 ### GetMIALocationDescription
 
-Header line 212 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIALocationDescription -->
+
+> **Summary.** Returns mia location description.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1211,7 +1386,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiaiteminfomation"></a>
 ### GetMIAItemInfomation
 
-Header line 215 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIAItemInfomation -->
+
+> **Summary.** Returns mia item infomation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1230,7 +1408,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiaitembpinfo"></a>
 ### GetMIAItemBPInfo
 
-Header line 218 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIAItemBPInfo -->
+
+> **Summary.** Copies the full item Blueprint row including the soft class reference, or its defaults.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1249,7 +1430,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiafishinfomation"></a>
 ### GetMIAFishInfomation
 
-Header line 221 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIAFishInfomation -->
+
+> **Summary.** Returns mia fish infomation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1268,7 +1452,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiacookingrecipeinfo"></a>
 ### GetMIACookingRecipeInfo
 
-Header line 224 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIACookingRecipeInfo -->
+
+> **Summary.** Returns mia cooking recipe info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1287,7 +1474,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiacharactername"></a>
 ### GetMIACharacterName
 
-Header line 227 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIACharacterName -->
+
+> **Summary.** Returns mia character name.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1306,7 +1496,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiacharacterinfomation"></a>
 ### GetMIACharacterInfomation
 
-Header line 230 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIACharacterInfomation -->
+
+> **Summary.** Returns mia character infomation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1325,7 +1518,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiaaccessoryeffect"></a>
 ### GetMIAAccessoryEffect
 
-Header line 233 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMIAAccessoryEffect -->
+
+> **Summary.** Returns mia accessory effect.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1344,7 +1540,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmappointdepth"></a>
 ### GetMapPointDepth
 
-Header line 236 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetMapPointDepth -->
+
+> **Summary.** Returns map point depth.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1365,7 +1564,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmappingareainfo"></a>
 ### GetMappingAreaInfo
 
-Header line 239 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMappingAreaInfo -->
+
+> **Summary.** Returns mapping area info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1384,7 +1586,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmapidlistinthefloor"></a>
 ### GetMapIdListInTheFloor
 
-Header line 242 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetMapIdListInTheFloor -->
+
+> **Summary.** Returns map id list in the floor.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1403,7 +1608,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmapchangecost"></a>
 ### GetMapChangeCost
 
-Header line 245 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetMapChangeCost -->
+
+> **Summary.** Returns cost.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1424,7 +1632,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlvparameter"></a>
 ### GetLvParameter
 
-Header line 248 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetLvParameter -->
+
+> **Summary.** Returns level parameters for the requested level, or default values when unavailable.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1443,7 +1654,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemweaponkind"></a>
 ### GetItemWeaponKind
 
-Header line 251 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetItemWeaponKind -->
+
+> **Summary.** Returns item weapon kind data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1462,7 +1676,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemrelicexp"></a>
 ### GetItemRelicExp
 
-Header line 254 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetItemRelicExp -->
+
+> **Summary.** Returns item relic exp.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1481,7 +1698,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemrecoveryinfo"></a>
 ### GetItemRecoveryInfo
 
-Header line 257 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetItemRecoveryInfo -->
+
+> **Summary.** Cuisine or property bit 5 permits copying the four recipe recovery fields.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1500,7 +1720,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemname"></a>
 ### GetItemName
 
-Header line 260 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetItemName -->
+
+> **Summary.** Returns item name.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1519,7 +1742,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemindex"></a>
 ### GetItemIndex
 
-Header line 263 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetItemIndex -->
+
+> **Summary.** Returns item index data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1538,7 +1764,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemidlist"></a>
 ### GetItemIdList
 
-Header line 266 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetItemIdList -->
+
+> **Summary.** DT_ItemInfomation in row order, projecting ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1556,7 +1785,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemiconid"></a>
 ### GetItemIconId
 
-Header line 269 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetItemIconId -->
+
+> **Summary.** Returns item icon id.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1575,7 +1807,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getinterdevicedefeatrewardlist"></a>
 ### GetInterDeviceDefeatRewardList
 
-Header line 272 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetInterDeviceDefeatRewardList -->
+
+> **Summary.** Rolls use the sum of all probabilities and local mutable row limits.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1594,7 +1829,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfishlist"></a>
 ### GetFishList
 
-Header line 275 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetFishList -->
+
+> **Summary.** Returns fish IDs in data-table row order.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1612,7 +1850,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfasttravelcost"></a>
 ### GetFastTravelCost
 
-Header line 278 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetFastTravelCost -->
+
+> **Summary.** Returns fast travel cost.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1631,7 +1872,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-geteventmessage"></a>
 ### GetEventMessage
 
-Header line 281 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetEventMessage -->
+
+> **Summary.** Returns event message.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1650,7 +1894,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipaccessorymax"></a>
 ### GetEquipAccessoryMax
 
-Header line 284 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetEquipAccessoryMax -->
+
+> **Summary.** Whistle values 2 through 6 map to the five explicit capacity constants.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1669,7 +1916,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getenemybitingtime"></a>
 ### GetEnemyBitingTime
 
-Header line 287 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetEnemyBitingTime -->
+
+> **Summary.** Bait row format and -1 missing-row return confirmed in native code.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1688,7 +1938,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdurablerate"></a>
 ### GetDurableRate
 
-Header line 290 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetDurableRate -->
+
+> **Summary.** Writes the information.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1707,7 +1960,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdisplayitemlist"></a>
 ### GetDisplayItemList
 
-Header line 293 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetDisplayItemList -->
+
+> **Summary.** DT_ItemInfomation in row order, projecting ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1727,7 +1983,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdetailiconitemkind"></a>
 ### GetDetailIconItemKind
 
-Header line 296 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetDetailIconItemKind -->
+
+> **Summary.** Returns the requested value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1746,7 +2005,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdefeatrewardlist"></a>
 ### GetDefeatRewardList
 
-Header line 299 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetDefeatRewardList -->
+
+> **Summary.** Samples with replacement, merging matching IDs into the first stack in draw order.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1766,7 +2028,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdefeatrewarditemlist"></a>
 ### GetDefeatRewardItemList
 
-Header line 302 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetDefeatRewardItemList -->
+
+> **Summary.** Returns defeat reward item list.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1787,7 +2052,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdefeatrewardidlist"></a>
 ### GetDefeatRewardIdList
 
-Header line 305 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetDefeatRewardIdList -->
+
+> **Summary.** DT_DefeatReward in row order, projecting ItemId.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1806,7 +2074,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcookingrecipetlist"></a>
 ### GetCookingRecipetList
 
-Header line 308 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetCookingRecipetList -->
+
+> **Summary.** DT_CookingRecipe in row order, projecting ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1824,7 +2095,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcookingrecipeindex"></a>
 ### GetCookingRecipeIndex
 
-Header line 311 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetCookingRecipeIndex -->
+
+> **Summary.** Returns cooking recipe index data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1843,7 +2117,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcookingmakeseno"></a>
 ### GetCookingMakeSeNo
 
-Header line 314 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetCookingMakeSeNo -->
+
+> **Summary.** Returns cooking make se no.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1862,7 +2139,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getconvquestexplanation"></a>
 ### GetConvQuestExplanation
 
-Header line 317 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetConvQuestExplanation -->
+
+> **Summary.** Returns conv quest explanation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1881,7 +2161,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcharacterlist"></a>
 ### GetCharacterList
 
-Header line 320 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetCharacterList -->
+
+> **Summary.** DT_CharaInfomation in row order, projecting ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1899,7 +2182,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcharacterindex"></a>
 ### GetCharacterIndex
 
-Header line 323 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetCharacterIndex -->
+
+> **Summary.** ID zero and missing rows both yield -1.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1918,7 +2204,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-equalequal_miaitem"></a>
 ### EqualEqual_MIAItem
 
-Header line 326 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:EqualEqual_MIAItem -->
+
+> **Summary.** Compares four 32-bit fields including the unreflected equipment reservation.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1938,7 +2227,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convertitemkindfromweaponkind"></a>
 ### ConvertItemKindFromWeaponKind
 
-Header line 329 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ConvertItemKindFromWeaponKind -->
+
+> **Summary.** Maps weapon-kind enum values to inventory item kinds; unsupported values return IK_Not.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1957,7 +2249,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canuseitem"></a>
 ### CanUseItem
 
-Header line 332 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:CanUseItem -->
+
+> **Summary.** Checks whether use item is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1976,7 +2271,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cancancelquest"></a>
 ### CanCancelQuest
 
-Header line 335 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:CanCancelQuest -->
+
+> **Summary.** Checks whether cancel quest is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)

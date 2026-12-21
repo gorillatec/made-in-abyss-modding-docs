@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores map progress, unlock flags, picture-book discoveries, and collection state.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAFlagManagerSubsystem">Open this type in the interactive class reference</a>
@@ -95,7 +99,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatenewdisplay"></a>
 ### UpdateNewDisplay
 
-Header line 108 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateNewDisplay -->
+
+> **Summary.** Updates new display.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -113,7 +120,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatecaveunionrank"></a>
 ### UpdateCaveUnionRank
 
-Header line 111 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateCaveUnionRank -->
+
+> **Summary.** Updates cave union rank.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -131,7 +141,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-unmarkpoint"></a>
 ### UnmarkPoint
 
-Header line 114 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UnmarkPoint -->
+
+> **Summary.** Handles unmark point.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -151,7 +164,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-triggerrisingload"></a>
 ### TriggerRisingLoad
 
-Header line 117 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:TriggerRisingLoad -->
+
+> **Summary.** Performs trigger rising load using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -169,7 +185,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-syntheticflagon"></a>
 ### SyntheticFlagOn
 
-Header line 120 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SyntheticFlagOn -->
+
+> **Summary.** Byte-indexed SyntheticItemFlags with low three bits selecting the flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -187,7 +206,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stageflagon"></a>
 ### StageFlagOn
 
-Header line 123 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StageFlagOn -->
+
+> **Summary.** Performs stage flag on using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -205,7 +227,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setshopdisplaywhistle"></a>
 ### SetShopDisplayWhistle
 
-Header line 126 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetShopDisplayWhistle -->
+
+> **Summary.** Sets or updates shop display whistle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -225,7 +250,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setreleasemonsterweakness"></a>
 ### SetReleaseMonsterWeakness
 
-Header line 129 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetReleaseMonsterWeakness -->
+
+> **Summary.** Uses CollectIndex and the separate info, weakness and feature bytes.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -244,7 +272,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setorthplacerelease"></a>
 ### SetOrthPlaceRelease
 
-Header line 132 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetOrthPlaceRelease -->
+
+> **Summary.** Sets or updates orth place release.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -263,7 +294,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setorthplaceeventmark"></a>
 ### SetOrthPlaceEventMark
 
-Header line 135 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetOrthPlaceEventMark -->
+
+> **Summary.** Sets or updates orth place event mark.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -282,7 +316,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmappinglink"></a>
 ### SetMappingLink
 
-Header line 138 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetMappingLink -->
+
+> **Summary.** Sets mapping link.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -302,7 +339,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setencountemonster"></a>
 ### SetEncounteMonster
 
-Header line 141 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetEncounteMonster -->
+
+> **Summary.** Sets or updates encounte monster.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -320,7 +360,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setcaveunionwhistle"></a>
 ### SetCaveUnionWhistle
 
-Header line 144 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetCaveUnionWhistle -->
+
+> **Summary.** Sets or updates cave union whistle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -339,7 +382,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-returnorth"></a>
 ### ReturnOrth
 
-Header line 147 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReturnOrth -->
+
+> **Summary.** Performs return orth using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -357,7 +403,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-releaserecipe"></a>
 ### ReleaseRecipe
 
-Header line 150 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReleaseRecipe -->
+
+> **Summary.** Byte-indexed RecipeReleaseFlags with low three bits selecting the flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -375,7 +424,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-releaseprotistallinfo"></a>
 ### ReleaseProtistAllInfo
 
-Header line 153 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReleaseProtistAllInfo -->
+
+> **Summary.** Releases protist all info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -393,7 +445,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-releasefish"></a>
 ### ReleaseFish
 
-Header line 156 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReleaseFish -->
+
+> **Summary.** Releases fish data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -411,7 +466,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-releasedallpicturebook"></a>
 ### ReleasedAllPictureBook
 
-Header line 159 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReleasedAllPictureBook -->
+
+> **Summary.** Uses separate paths for fish, other monsters, characters and the two item lists.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -429,7 +487,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-releasecollectmonsterinfo"></a>
 ### ReleaseCollectMonsterInfo
 
-Header line 162 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReleaseCollectMonsterInfo -->
+
+> **Summary.** Names unlock with other info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -450,7 +511,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-releasecharacter"></a>
 ### ReleaseCharacter
 
-Header line 165 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReleaseCharacter -->
+
+> **Summary.** Releases character data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -469,7 +533,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-obtainitemflagon"></a>
 ### ObtainItemFlagOn
 
-Header line 168 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ObtainItemFlagOn -->
+
+> **Summary.** Marks the database item as obtained in the item flag bitset.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -487,7 +554,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-newsynthesizeditemflagoff"></a>
 ### NewSynthesizedItemFlagOff
 
-Header line 171 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NewSynthesizedItemFlagOff -->
+
+> **Summary.** Byte-indexed SyntheticItemNewFlags with low three bits selecting the flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -505,7 +575,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-newrecipeflagoff"></a>
 ### NewRecipeFlagOff
 
-Header line 174 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NewRecipeFlagOff -->
+
+> **Summary.** Handles new recipe flag off.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -523,7 +596,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-newquestflagoff"></a>
 ### NewQuestFlagOff
 
-Header line 177 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NewQuestFlagOff -->
+
+> **Summary.** Handles new quest flag off.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -541,7 +617,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-newpicturebookflagoff"></a>
 ### NewPictureBookFlagOff
 
-Header line 180 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NewPictureBookFlagOff -->
+
+> **Summary.** Enemy IDs from 2000 use the fish bitset.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -560,7 +639,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-newitemflagoff"></a>
 ### NewItemFlagOff
 
-Header line 183 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NewItemFlagOff -->
+
+> **Summary.** Handles new item flag off.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -578,7 +660,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-markpoint"></a>
 ### MarkPoint
 
-Header line 186 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MarkPoint -->
+
+> **Summary.** Handles mark point.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -605,7 +690,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-istriggeredrisingload"></a>
 ### IsTriggeredRisingLoad
 
-Header line 189 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsTriggeredRisingLoad -->
+
+> **Summary.** Reports whether triggered rising load is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -624,7 +712,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-issynthesizeditem"></a>
 ### IsSynthesizedItem
 
-Header line 192 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsSynthesizedItem -->
+
+> **Summary.** Byte-indexed SyntheticItemFlags with low three bits selecting the flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -643,7 +734,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedrecipe"></a>
 ### IsReleasedRecipe
 
-Header line 195 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedRecipe -->
+
+> **Summary.** Byte-indexed RecipeReleaseFlags with low three bits selecting the flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -662,7 +756,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedprotistinfo"></a>
 ### IsReleasedProtistInfo
 
-Header line 198 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedProtistInfo -->
+
+> **Summary.** Checks whether the record has been released protist info.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -681,7 +778,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedpicturebook"></a>
 ### IsReleasedPictureBook
 
-Header line 201 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedPictureBook -->
+
+> **Summary.** Reports whether released picture book is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -701,7 +801,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedorthplace"></a>
 ### IsReleasedOrthPlace
 
-Header line 204 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedOrthPlace -->
+
+> **Summary.** Checks whether the selected Orth location has been unlocked.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -720,7 +823,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedmonsterweakness"></a>
 ### IsReleasedMonsterWeakness
 
-Header line 207 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedMonsterWeakness -->
+
+> **Summary.** Uses CollectIndex and the separate info, weakness and feature bytes.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -740,7 +846,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedfish"></a>
 ### IsReleasedFish
 
-Header line 210 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedFish -->
+
+> **Summary.** Reports whether released fish is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -759,7 +868,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedcollectmonsterkind"></a>
 ### IsReleasedCollectMonsterKind
 
-Header line 213 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedCollectMonsterKind -->
+
+> **Summary.** Uses CollectIndex and the separate info, weakness and feature bytes.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -779,7 +891,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedcollectmonsterinfo"></a>
 ### IsReleasedCollectMonsterInfo
 
-Header line 216 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedCollectMonsterInfo -->
+
+> **Summary.** Uses CollectIndex and the separate info, weakness and feature bytes.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -798,7 +913,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedcharacter"></a>
 ### IsReleasedCharacter
 
-Header line 219 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedCharacter -->
+
+> **Summary.** Reports whether released character is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -817,7 +935,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedallfeatures"></a>
 ### IsReleasedAllFeatures
 
-Header line 222 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedAllFeatures -->
+
+> **Summary.** Uses CollectIndex and the separate info, weakness and feature bytes.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -836,7 +957,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isobtaineditem"></a>
 ### IsObtainedItem
 
-Header line 225 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsObtainedItem -->
+
+> **Summary.** Checks whether the item acquisition flag is set.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -855,7 +979,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewedsynthesizeditem"></a>
 ### IsNewedSynthesizedItem
 
-Header line 228 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewedSynthesizedItem -->
+
+> **Summary.** Byte-indexed SyntheticItemNewFlags with low three bits selecting the flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -874,7 +1001,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewedrecipe"></a>
 ### IsNewedRecipe
 
-Header line 231 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewedRecipe -->
+
+> **Summary.** Checks whether the record is marked new recipe.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -893,7 +1023,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewedquest"></a>
 ### IsNewedQuest
 
-Header line 234 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewedQuest -->
+
+> **Summary.** Byte-indexed QuestNewFlags with low three bits selecting the flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -912,7 +1045,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewedpicturebook"></a>
 ### IsNewedPictureBook
 
-Header line 237 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewedPictureBook -->
+
+> **Summary.** Enemy IDs from 2000 use the fish bitset.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -932,7 +1068,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewedpbcategory"></a>
 ### IsNewedPBCategory
 
-Header line 240 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewedPBCategory -->
+
+> **Summary.** Checks whether the record is marked new pb category.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -951,7 +1090,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewedpball"></a>
 ### IsNewedPBAll
 
-Header line 243 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewedPBAll -->
+
+> **Summary.** Checks whether the record is marked new pb all.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -969,7 +1111,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isneweditem"></a>
 ### IsNewedItem
 
-Header line 246 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewedItem -->
+
+> **Summary.** Checks whether the record is marked new item.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -988,7 +1133,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewdisplayplace"></a>
 ### IsNewDisplayPlace
 
-Header line 249 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewDisplayPlace -->
+
+> **Summary.** Reports whether the requested condition is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1007,7 +1155,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ismarkedpoint"></a>
 ### IsMarkedPoint
 
-Header line 252 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsMarkedPoint -->
+
+> **Summary.** Finds a marked point and writes its index and location to the output parameters.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1030,7 +1181,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ismappinglink"></a>
 ### IsMappingLink
 
-Header line 255 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsMappingLink -->
+
+> **Summary.** Checks whether a map-to-map link exists at the specified point.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1051,7 +1205,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isenteredstage"></a>
 ### IsEnteredStage
 
-Header line 258 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsEnteredStage -->
+
+> **Summary.** Checks whether the specified stage has been entered.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1070,7 +1227,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isenteredfloor"></a>
 ### IsEnteredFloor
 
-Header line 261 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsEnteredFloor -->
+
+> **Summary.** Reports whether entered floor is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1089,7 +1249,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isencountedmonster"></a>
 ### IsEncountedMonster
 
-Header line 264 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsEncountedMonster -->
+
+> **Summary.** Reports whether encounted monster is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1108,7 +1271,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iscrossedstage"></a>
 ### IsCrossedStage
 
-Header line 267 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsCrossedStage -->
+
+> **Summary.** Byte-indexed StageCrossFlags with low three bits selecting the flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1127,7 +1293,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iscompletedallmonster"></a>
 ### IsCompletedAllMonster
 
-Header line 270 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsCompletedAllMonster -->
+
+> **Summary.** Returns whether every enemy and fish picture-book entry is complete.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1145,7 +1314,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isclearedquest"></a>
 ### IsClearedQuest
 
-Header line 273 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsClearedQuest -->
+
+> **Summary.** Checks whether the specified quest has been cleared.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1164,7 +1336,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initorthplaceeventmark"></a>
 ### InitOrthPlaceEventMark
 
-Header line 276 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitOrthPlaceEventMark -->
+
+> **Summary.** Initializes orth place event mark data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1182,7 +1357,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initflagmanager"></a>
 ### InitFlagManager
 
-Header line 279 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitFlagManager -->
+
+> **Summary.** Initializes collection, map, quest, recipe, fish, character, and picture-book flags and records.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1200,7 +1378,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getshopdisplaywhistle"></a>
 ### GetShopDisplayWhistle
 
-Header line 282 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetShopDisplayWhistle -->
+
+> **Summary.** Returns shop display whistle data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1219,7 +1400,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getreleasedcharacterinfo"></a>
 ### GetReleasedCharacterInfo
 
-Header line 285 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetReleasedCharacterInfo -->
+
+> **Summary.** Returns released character information data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1238,7 +1422,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getorthplaceeventmark"></a>
 ### GetOrthPlaceEventMark
 
-Header line 288 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetOrthPlaceEventMark -->
+
+> **Summary.** Writes the index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1257,7 +1444,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmonstercollectinfo"></a>
 ### GetMonsterCollectInfo
 
-Header line 291 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMonsterCollectInfo -->
+
+> **Summary.** Uses CollectIndex and the separate info, weakness and feature bytes.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1276,7 +1466,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmapmenufasttraveldestination"></a>
 ### GetMapMenuFastTravelDestination
 
-Header line 294 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMapMenuFastTravelDestination -->
+
+> **Summary.** Returns map menu fast travel destination.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1295,7 +1488,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getabyssgatedestination"></a>
 ### GetAbyssGateDestination
 
-Header line 297 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAbyssGateDestination -->
+
+> **Summary.** Returns maps.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1313,7 +1509,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-explorerlatterrandomrelease"></a>
 ### ExplorerLatterRandomRelease
 
-Header line 300 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ExplorerLatterRandomRelease -->
+
+> **Summary.** Chooses one incomplete enemy or fish record and randomly reveals an uncollected detail.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1332,7 +1531,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-collectmonsterinfo"></a>
 ### CollectMonsterInfo
 
-Header line 303 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CollectMonsterInfo -->
+
+> **Summary.** Only unopened aliases participate.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1351,7 +1553,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearquestflagon"></a>
 ### ClearQuestFlagOn
 
-Header line 306 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearQuestFlagOn -->
+
+> **Summary.** Byte-indexed QuestClearFlags with low three bits selecting the flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1369,7 +1574,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-caughtfish"></a>
 ### CaughtFish
 
-Header line 309 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CaughtFish -->
+
+> **Summary.** Performs caught fish using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1387,7 +1595,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addminingreliccount"></a>
 ### AddMiningRelicCount
 
-Header line 312 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddMiningRelicCount -->
+
+> **Summary.** Adds mining relic count.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1408,7 +1619,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ItemObtainFlags
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ItemObtainFlags -->
+
+> **Summary.** Collection of item obtain flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1417,7 +1631,10 @@ TArray<uint8> ItemObtainFlags;
 
 ### ItemNewFlags
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ItemNewFlags -->
+
+> **Summary.** Collection of item new flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1426,7 +1643,10 @@ TArray<uint8> ItemNewFlags;
 
 ### StageEnterFlags
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StageEnterFlags -->
+
+> **Summary.** Collection of stage enter flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1435,7 +1655,10 @@ TArray<uint8> StageEnterFlags;
 
 ### StageCrossFlags
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StageCrossFlags -->
+
+> **Summary.** Collection of stage cross flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1444,7 +1667,10 @@ TArray<uint8> StageCrossFlags;
 
 ### MonsterCollectInfos
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MonsterCollectInfos -->
+
+> **Summary.** Collection of monster collect infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1455,7 +1681,10 @@ Connected types: [FMIAMonsterCollectInfo](MIAMonsterCollectInfo.md).
 
 ### OrthPlaceReleaseFlag
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OrthPlaceReleaseFlag -->
+
+> **Summary.** Numeric value for orth place release flag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1464,7 +1693,10 @@ int32 OrthPlaceReleaseFlag;
 
 ### SyntheticItemFlags
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SyntheticItemFlags -->
+
+> **Summary.** Collection of synthetic item flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1473,7 +1705,10 @@ TArray<uint8> SyntheticItemFlags;
 
 ### SyntheticItemNewFlags
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SyntheticItemNewFlags -->
+
+> **Summary.** Collection of synthetic item new flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1482,7 +1717,10 @@ TArray<uint8> SyntheticItemNewFlags;
 
 ### QuestClearFlags
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:QuestClearFlags -->
+
+> **Summary.** Collection of quest clear flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1491,7 +1729,10 @@ TArray<uint8> QuestClearFlags;
 
 ### QuestNewFlags
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:QuestNewFlags -->
+
+> **Summary.** Collection of quest new flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1500,7 +1741,10 @@ TArray<uint8> QuestNewFlags;
 
 ### RecipeReleaseFlags
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RecipeReleaseFlags -->
+
+> **Summary.** Collection of recipe release flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1509,7 +1753,10 @@ TArray<uint8> RecipeReleaseFlags;
 
 ### RecipeNewFlags
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RecipeNewFlags -->
+
+> **Summary.** Collection of recipe new flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1518,7 +1765,10 @@ TArray<uint8> RecipeNewFlags;
 
 ### MappingInfos
 
-Header line 61 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MappingInfos -->
+
+> **Summary.** Collection of mapping infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1529,7 +1779,10 @@ Connected types: [FMIAMappingInfo](MIAMappingInfo.md).
 
 ### MappingLinkInfos
 
-Header line 64 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MappingLinkInfos -->
+
+> **Summary.** Collection of mapping link infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1540,7 +1793,10 @@ Connected types: [FMIAMappingLinkInfo](MIAMappingLinkInfo.md).
 
 ### EventMarkingInfos
 
-Header line 67 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EventMarkingInfos -->
+
+> **Summary.** Collection of event marking infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1551,7 +1807,10 @@ Connected types: [FMIAEventMarkingPointInfo](MIAEventMarkingPointInfo.md).
 
 ### MappingStampInfo
 
-Header line 70 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MappingStampInfo -->
+
+> **Summary.** Stored mapping stamp information value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1562,7 +1821,10 @@ Connected types: [FMIAMappingStampInfo](MIAMappingStampInfo.md).
 
 ### FishReleaseFlags
 
-Header line 73 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishReleaseFlags -->
+
+> **Summary.** Collection of fish release flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1571,7 +1833,10 @@ TArray<uint8> FishReleaseFlags;
 
 ### CharaReleaseInfos
 
-Header line 76 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CharaReleaseInfos -->
+
+> **Summary.** Collection of chara release infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1580,7 +1845,10 @@ TArray<uint8> CharaReleaseInfos;
 
 ### RisingLoadActivateFlag
 
-Header line 79 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RisingLoadActivateFlag -->
+
+> **Summary.** Numeric value for rising load activate flag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1589,7 +1857,10 @@ int32 RisingLoadActivateFlag;
 
 ### ShopDisplayWhistles
 
-Header line 82 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShopDisplayWhistles -->
+
+> **Summary.** Collection of shop display whistles values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1598,7 +1869,10 @@ TArray<uint8> ShopDisplayWhistles;
 
 ### CaveUnionWhistle
 
-Header line 85 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CaveUnionWhistle -->
+
+> **Summary.** Numeric value for cave union whistle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1607,7 +1881,10 @@ uint8 CaveUnionWhistle;
 
 ### PBFishNewFlags
 
-Header line 88 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PBFishNewFlags -->
+
+> **Summary.** Collection of pb fish new flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1616,7 +1893,10 @@ TArray<uint8> PBFishNewFlags;
 
 ### PBMonsterNewFlags
 
-Header line 91 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PBMonsterNewFlags -->
+
+> **Summary.** Collection of pb monster new flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1625,7 +1905,10 @@ TArray<uint8> PBMonsterNewFlags;
 
 ### PBCharaNewFlags
 
-Header line 94 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PBCharaNewFlags -->
+
+> **Summary.** Collection of pb chara new flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1634,7 +1917,10 @@ TArray<uint8> PBCharaNewFlags;
 
 ### PBItemNewFlags
 
-Header line 97 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PBItemNewFlags -->
+
+> **Summary.** Collection of pb item new flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1643,7 +1929,10 @@ TArray<uint8> PBItemNewFlags;
 
 ### MiningRelicCounter
 
-Header line 100 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MiningRelicCounter -->
+
+> **Summary.** Numeric value for mining relic counter.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1652,7 +1941,10 @@ int32 MiningRelicCounter;
 
 ### OrthPlaceEventTypes
 
-Header line 103 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OrthPlaceEventTypes -->
+
+> **Summary.** Collection of orth place event types values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

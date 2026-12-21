@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player aim offset behavior and data; extends ga player aim base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_AimOffsetBase">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 73 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 76 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** Handles the play montage completed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -66,7 +76,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpiredwaittime"></a>
 ### OnExpiredWaitTime
 
-Header line 80 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnExpiredWaitTime -->
+
+> **Summary.** Handles the expired wait time event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -84,7 +97,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onaimend"></a>
 ### OnAimEnd
 
-Header line 83 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnAimEnd -->
+
+> **Summary.** Handles the aim end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -105,7 +121,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### AimAnim
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimAnim -->
+
+> **Summary.** Stored aim anim value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -116,7 +135,10 @@ Connected types: [FMIASeekerAimAnimSet](MIASeekerAimAnimSet.md).
 
 ### FireMontage
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FireMontage -->
+
+> **Summary.** Reference to the fire montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -125,7 +147,10 @@ UAnimMontage* FireMontage;
 
 ### AimOffsetRotCC
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetRotCC -->
+
+> **Summary.** Rotation value for aim offset rot cc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -134,7 +159,10 @@ FRotator AimOffsetRotCC;
 
 ### AimOffsetRotCU
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetRotCU -->
+
+> **Summary.** Rotation value for aim offset rot cu.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -143,7 +171,10 @@ FRotator AimOffsetRotCU;
 
 ### AimOffsetRotCD
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetRotCD -->
+
+> **Summary.** Rotation value for aim offset rot cd.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -152,7 +183,10 @@ FRotator AimOffsetRotCD;
 
 ### AimOffsetRotRC
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetRotRC -->
+
+> **Summary.** Rotation value for aim offset rot rc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -161,7 +195,10 @@ FRotator AimOffsetRotRC;
 
 ### AimOffsetRotLC
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetRotLC -->
+
+> **Summary.** Rotation value for aim offset rot lc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -170,7 +207,10 @@ FRotator AimOffsetRotLC;
 
 ### AimOffsetRotRU
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetRotRU -->
+
+> **Summary.** Rotation value for aim offset rot ru.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -179,7 +219,10 @@ FRotator AimOffsetRotRU;
 
 ### AimOffsetRotRD
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetRotRD -->
+
+> **Summary.** Rotation value for aim offset rot rd.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -188,7 +231,10 @@ FRotator AimOffsetRotRD;
 
 ### AimOffsetRotLU
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetRotLU -->
+
+> **Summary.** Rotation value for aim offset rot lu.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -197,7 +243,10 @@ FRotator AimOffsetRotLU;
 
 ### AimOffsetRotLD
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetRotLD -->
+
+> **Summary.** Rotation value for aim offset rot ld.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -206,7 +255,10 @@ FRotator AimOffsetRotLD;
 
 ### LookBackWaitTime
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookBackWaitTime -->
+
+> **Summary.** Timing value for look back wait time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -215,7 +267,10 @@ float LookBackWaitTime;
 
 ### YawScale
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:YawScale -->
+
+> **Summary.** Rate or multiplier for yaw scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -224,7 +279,10 @@ float YawScale;
 
 ### PitchScale
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PitchScale -->
+
+> **Summary.** Rate or multiplier for pitch scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -233,7 +291,10 @@ float PitchScale;
 
 ### LimitYaw
 
-Header line 56 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LimitYaw -->
+
+> **Summary.** Numeric value for limit yaw.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -242,7 +303,10 @@ float LimitYaw;
 
 ### PlayMontage
 
-Header line 59 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontage -->
+
+> **Summary.** Reference to the play montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -251,7 +315,10 @@ UAnimMontage* PlayMontage;
 
 ### AimOffsetMin
 
-Header line 63 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetMin -->
+
+> **Summary.** Rotation value for aim offset min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -260,7 +327,10 @@ FRotator AimOffsetMin;
 
 ### AimOffsetMax
 
-Header line 66 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetMax -->
+
+> **Summary.** Rotation value for aim offset max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

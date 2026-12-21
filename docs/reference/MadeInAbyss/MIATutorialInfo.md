@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups tutorial information fields including b platform, flag no into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIATutorialInfo">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ID
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ID;
 
 ### FlagNo
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FlagNo -->
+
+> **Summary.** Numeric value for flag no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 FlagNo;
 
 ### SortId
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortId -->
+
+> **Summary.** Identifier for sort.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ int32 SortId;
 
 ### Name
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Name -->
+
+> **Summary.** Text used for name.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ FText Name;
 
 ### Gid
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Gid -->
+
+> **Summary.** Numeric value for gid.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ int32 Gid;
 
 ### bPlatform
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPlatform -->
+
+> **Summary.** Boolean flag for platform.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ bool bPlatform;
 
 ### Text
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Text -->
+
+> **Summary.** Text used for text.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

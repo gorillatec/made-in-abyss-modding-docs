@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines artificial intelligence blackboard gameplay or editor data and behavior; extends artificial intelligence controller.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAIBlackboard">Open this type in the interactive class reference</a>
@@ -37,7 +41,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setblackboardvalueasvector"></a>
 ### SetBlackboardValueAsVector
 
-Header line 24 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBlackboardValueAsVector -->
+
+> **Summary.** Sets blackboard value as vector.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -56,7 +63,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setblackboardvalueasint"></a>
 ### SetBlackboardValueAsInt
 
-Header line 27 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBlackboardValueAsInt -->
+
+> **Summary.** Sets blackboard value as int.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setblackboardvalueasfloat"></a>
 ### SetBlackboardValueAsFloat
 
-Header line 30 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBlackboardValueAsFloat -->
+
+> **Summary.** Sets blackboard value as float.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -94,7 +107,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setblackboardvalueasbool"></a>
 ### SetBlackboardValueAsBool
 
-Header line 33 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBlackboardValueAsBool -->
+
+> **Summary.** Sets blackboard value as bool.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -113,7 +129,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setblackboardvalueasactor"></a>
 ### SetBlackboardValueAsActor
 
-Header line 36 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBlackboardValueAsActor -->
+
+> **Summary.** Sets blackboard value as actor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -132,7 +151,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getblackboardvalueasvectorex"></a>
 ### GetBlackboardValueAsVectorEx
 
-Header line 39 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBlackboardValueAsVectorEx -->
+
+> **Summary.** Returns blackboard value as vector ex.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -151,7 +173,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getblackboardvalueasvector"></a>
 ### GetBlackboardValueAsVector
 
-Header line 42 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBlackboardValueAsVector -->
+
+> **Summary.** Returns blackboard value as vector data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -170,7 +195,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getblackboardvalueasint"></a>
 ### GetBlackboardValueAsInt
 
-Header line 45 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBlackboardValueAsInt -->
+
+> **Summary.** Reads an integer value from the blackboard using the supplied key name.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -189,7 +217,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getblackboardvalueasfloat"></a>
 ### GetBlackboardValueAsFloat
 
-Header line 48 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBlackboardValueAsFloat -->
+
+> **Summary.** Returns blackboard value as float data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -208,7 +239,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getblackboardvalueasbool"></a>
 ### GetBlackboardValueAsBool
 
-Header line 51 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBlackboardValueAsBool -->
+
+> **Summary.** Returns blackboard value as bool data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -227,7 +261,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getblackboardvalueasactor"></a>
 ### GetBlackboardValueAsActor
 
-Header line 54 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBlackboardValueAsActor -->
+
+> **Summary.** The wrapper has no distinct matched call.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -249,7 +286,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### BlackboardComponent
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BlackboardComponent -->
+
+> **Summary.** Reference to the blackboard component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -258,7 +298,10 @@ UBlackboardComponent* BlackboardComponent;
 
 ### BehaviorTreeComponent
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BehaviorTreeComponent -->
+
+> **Summary.** Reference to the behavior tree component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

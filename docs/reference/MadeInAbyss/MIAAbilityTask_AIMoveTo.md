@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ability task aimove to.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAbilityTask_AIMoveTo">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onnopath"></a>
 ### OnNoPath
 
-Header line 27 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnNoPath -->
+
+> **Summary.** Handles the no path event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmovecompleted"></a>
 ### OnMoveCompleted
 
-Header line 30 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnMoveCompleted -->
+
+> **Summary.** Handles the move completed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onatgoal"></a>
 ### OnAtGoal
 
-Header line 33 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnAtGoal -->
+
+> **Summary.** Handles the at goal event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -85,7 +98,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-aimoveto"></a>
 ### AIMoveTo
 
-Header line 37 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:AIMoveTo -->
+
+> **Summary.** Performs artificial intelligence move to using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -114,7 +130,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnSuccessed
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnSuccessed -->
+
+> **Summary.** Callback invoked when successed occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -125,7 +144,10 @@ Connected types: [FAIMoveToDelegate](AIMoveToDelegateDelegate.md).
 
 ### OnFailed
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnFailed -->
+
+> **Summary.** Callback invoked when failed occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

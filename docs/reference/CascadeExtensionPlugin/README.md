@@ -1,4 +1,8 @@
 # CascadeExtensionPlugin
+<!-- Generated module summary: CascadeExtensionPlugin -->
+
+> Cascade particle-system modules and interfaces that provide mesh and force-point data.
+
 
 [Reference home](../README.md) · [Find a function](../functions/README.md)
 

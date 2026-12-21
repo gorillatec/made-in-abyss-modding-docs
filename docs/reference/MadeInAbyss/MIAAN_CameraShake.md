@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines an camera shake gameplay or editor data and behavior; extends anim notify.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAN_CameraShake">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### CameraShake
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CameraShake -->
+
+> **Summary.** Stored camera shake value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ TSubclassOf<UCameraShake> CameraShake;
 
 ### CameraShakeScale
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CameraShakeScale -->
+
+> **Summary.** Rate or multiplier for camera shake scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float CameraShakeScale;
 
 ### bPlayerOnly
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPlayerOnly -->
+
+> **Summary.** Boolean flag for player only.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

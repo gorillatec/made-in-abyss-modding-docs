@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared character behavior and data; extends character.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACharacterBase">Open this type in the interactive class reference</a>
@@ -98,7 +102,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-tryactivateabilitybytagwithargument"></a>
 ### TryActivateAbilityByTagWithArgument
 
-Header line 129 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:TryActivateAbilityByTagWithArgument -->
+
+> **Summary.** Activation determines success.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -118,7 +125,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-tryactivateabilitybytag"></a>
 ### TryActivateAbilityByTag
 
-Header line 132 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:TryActivateAbilityByTag -->
+
+> **Summary.** Performs try activate ability by tag using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -137,7 +147,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-startspecificationmovementmode"></a>
 ### StartSpecificationMovementMode
 
-Header line 135 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StartSpecificationMovementMode -->
+
+> **Summary.** Virtual movement mode change followed by movement stop.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -157,7 +170,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setuselookat"></a>
 ### SetUseLookAt
 
-Header line 138 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetUseLookAt -->
+
+> **Summary.** Sets use look at.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -175,7 +191,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-settickinterval"></a>
 ### SetTickInterval
 
-Header line 141 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTickInterval -->
+
+> **Summary.** Sets or updates tick interval.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -193,7 +212,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmaxaccel"></a>
 ### SetMaxAccel
 
-Header line 144 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetMaxAccel -->
+
+> **Summary.** Force maximum acceleration flag, independent of the acceleration value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -211,7 +233,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlookattargetactor"></a>
 ### SetLookAtTargetActor
 
-Header line 147 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetLookAtTargetActor -->
+
+> **Summary.** Sets look at target actor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -230,7 +255,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlookatclampforeyes"></a>
 ### SetLookAtClampForEyes
 
-Header line 150 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetLookAtClampForEyes -->
+
+> **Summary.** Sets look at clamp for eyes.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -249,7 +277,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-sethide"></a>
 ### SetHide
 
-Header line 153 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetHide -->
+
+> **Summary.** Explicit hides suspend ticks.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -267,7 +298,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-sethealth"></a>
 ### SetHealth
 
-Header line 156 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetHealth -->
+
+> **Summary.** Sets health.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -285,7 +319,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setdisable"></a>
 ### SetDisable
 
-Header line 159 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetDisable -->
+
+> **Summary.** Sets disable.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -303,7 +340,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setcheatflying"></a>
 ### SetCheatFlying
 
-Header line 162 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetCheatFlying -->
+
+> **Summary.** Sets cheat flying.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -321,7 +361,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setcharacterlevel"></a>
 ### SetCharacterLevel
 
-Header line 165 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetCharacterLevel -->
+
+> **Summary.** Sets or updates character level.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -340,7 +383,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setaniminstanceclass"></a>
 ### SetAnimInstanceClass
 
-Header line 168 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAnimInstanceClass -->
+
+> **Summary.** Sets anim instance class.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -358,7 +404,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetlookatclampforeyes"></a>
 ### ResetLookAtClampForEyes
 
-Header line 171 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetLookAtClampForEyes -->
+
+> **Summary.** Resets look at clamp for eyes.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -376,7 +425,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetgameplaytag"></a>
 ### ResetGameplayTag
 
-Header line 174 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetGameplayTag -->
+
+> **Summary.** Resets gameplay tag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -394,7 +446,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removegameplaytags"></a>
 ### RemoveGameplayTags
 
-Header line 177 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveGameplayTags -->
+
+> **Summary.** Removes gameplay tags from the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -412,7 +467,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removegameplaytag"></a>
 ### RemoveGameplayTag
 
-Header line 180 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveGameplayTag -->
+
+> **Summary.** Removes gameplay tag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -430,7 +488,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-releasetrap"></a>
 ### ReleaseTrap
 
-Header line 183 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReleaseTrap -->
+
+> **Summary.** Invokes the character trap-release callback.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -448,7 +509,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleasetrap"></a>
 ### OnReleaseTrap
 
-Header line 186 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnReleaseTrap -->
+
+> **Summary.** Has no local gameplay work; the reviewed native body only releases its value arguments.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -468,7 +532,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmovespeedchanged"></a>
 ### OnMoveSpeedChanged
 
-Header line 189 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnMoveSpeedChanged -->
+
+> **Summary.** Handles the move speed changed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -489,7 +556,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onhiddeningame"></a>
 ### OnHiddenInGame
 
-Header line 192 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnHiddenInGame -->
+
+> **Summary.** Handles the hidden in game event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -509,7 +579,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onhealthchanged"></a>
 ### OnHealthChanged
 
-Header line 195 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnHealthChanged -->
+
+> **Summary.** Handles the health changed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -530,7 +603,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ondamaged"></a>
 ### OnDamaged
 
-Header line 198 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnDamaged -->
+
+> **Summary.** Handles the damaged event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -554,7 +630,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onbindbytrap"></a>
 ### OnBindByTrap
 
-Header line 201 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnBindByTrap -->
+
+> **Summary.** Handles the bind by trap event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -576,7 +655,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onabilityended"></a>
 ### OnAbilityEnded
 
-Header line 204 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnAbilityEnded -->
+
+> **Summary.** Handles the ability ended event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -594,7 +676,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onabilityactivated"></a>
 ### OnAbilityActivated
 
-Header line 207 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnAbilityActivated -->
+
+> **Summary.** Handles the ability activated event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -612,7 +697,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-knockback"></a>
 ### Knockback
 
-Header line 210 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Knockback -->
+
+> **Summary.** Performs knockback using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -631,7 +719,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-jackuplocations"></a>
 ### JackUpLocations
 
-Header line 213 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:JackUpLocations -->
+
+> **Summary.** The array version repeats the same per-location trace.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -650,7 +741,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-istraptarget"></a>
 ### IsTrapTarget
 
-Header line 216 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsTrapTarget -->
+
+> **Summary.** Always returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -669,7 +763,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ischeatflying"></a>
 ### IsCheatFlying
 
-Header line 219 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsCheatFlying -->
+
+> **Summary.** Reads the same movement bit used by SetCheatFlying.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -687,7 +784,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasgameplaytag"></a>
 ### HasGameplayTag
 
-Header line 222 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:HasGameplayTag -->
+
+> **Summary.** Checks whether the character owns the requested gameplay tag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -706,7 +806,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasanymatchinggameplaytags"></a>
 ### HasAnyMatchingGameplayTags
 
-Header line 225 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:HasAnyMatchingGameplayTags -->
+
+> **Summary.** Checks whether the actor has any of the requested gameplay tags.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -725,7 +828,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getunderlocation"></a>
 ### GetUnderLocation
 
-Header line 228 · C++ access: `public` · overridable native event; pure
+
+<!-- auto-summary:methods:GetUnderLocation -->
+
+> **Summary.** Writes the location.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent, BlueprintPure)
@@ -745,7 +851,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getshottargetclosestlocation"></a>
 ### GetShotTargetClosestLocation
 
-Header line 231 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetShotTargetClosestLocation -->
+
+> **Summary.** Returns point.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -765,7 +874,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrootmotionvelocity"></a>
 ### GetRootMotionVelocity
 
-Header line 234 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetRootMotionVelocity -->
+
+> **Summary.** Reads cached root motion velocity even when root motion is inactive.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -783,7 +895,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getownedgameplaytags"></a>
 ### GetOwnedGameplayTags
 
-Header line 237 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetOwnedGameplayTags -->
+
+> **Summary.** Writes tag container output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -801,7 +916,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmovespeed"></a>
 ### GetMoveSpeed
 
-Header line 240 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMoveSpeed -->
+
+> **Summary.** Returns move speed data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -819,7 +937,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmovementspeedscale"></a>
 ### GetMovementSpeedScale
 
-Header line 243 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetMovementSpeedScale -->
+
+> **Summary.** Returns movement speed scale data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -837,7 +958,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmovementmode"></a>
 ### GetMovementMode
 
-Header line 246 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMovementMode -->
+
+> **Summary.** Character movement mode byte.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -855,7 +979,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmaxhealth"></a>
 ### GetMaxHealth
 
-Header line 249 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMaxHealth -->
+
+> **Summary.** Returns max health.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -873,7 +1000,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getjackuplocation"></a>
 ### GetJackUpLocation
 
-Header line 252 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetJackUpLocation -->
+
+> **Summary.** Trace channel 14.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -893,7 +1023,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getisdead"></a>
 ### GetIsDead
 
-Header line 255 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetIsDead -->
+
+> **Summary.** Returns is dead.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -911,7 +1044,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gethealth"></a>
 ### GetHealth
 
-Header line 258 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetHealth -->
+
+> **Summary.** Returns health.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -929,7 +1065,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getchargetargetlocations"></a>
 ### GetChargeTargetLocations
 
-Header line 261 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetChargeTargetLocations -->
+
+> **Summary.** Writes locations output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -948,7 +1087,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getchargetargetclosestlocation"></a>
 ### GetChargeTargetClosestLocation
 
-Header line 264 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetChargeTargetClosestLocation -->
+
+> **Summary.** Returns charge target closest location data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -969,7 +1111,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcharacterlevel"></a>
 ### GetCharacterLevel
 
-Header line 267 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCharacterLevel -->
+
+> **Summary.** Returns character level data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -987,7 +1132,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcdo"></a>
 ### GetCDO
 
-Header line 270 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCDO -->
+
+> **Summary.** Runtime class default object, including Blueprint subclasses.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1005,7 +1153,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbindtimebytrap"></a>
 ### GetBindTimeByTrap
 
-Header line 273 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBindTimeByTrap -->
+
+> **Summary.** Returns bind time by trap data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1024,7 +1175,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-findidealnearesttarget"></a>
 ### FindIdealNearestTarget
 
-Header line 276 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FindIdealNearestTarget -->
+
+> **Summary.** Half-FOV cosine test and ascending distance minus bonus times the alignment cubed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1045,7 +1199,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-endspecificationmovementmode"></a>
 ### EndSpecificationMovementMode
 
-Header line 279 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EndSpecificationMovementMode -->
+
+> **Summary.** Without a forced mode, the movement air query chooses falling or walking.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1063,7 +1220,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enablefootik"></a>
 ### EnableFootIK
 
-Header line 282 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EnableFootIK -->
+
+> **Summary.** Enables foot item kind behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1081,7 +1241,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enablecollisionforworldcollision"></a>
 ### EnableCollisionForWorldCollision
 
-Header line 285 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EnableCollisionForWorldCollision -->
+
+> **Summary.** Only WorldStatic and WorldDynamic are changed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1099,7 +1262,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-dumpgameplaytags"></a>
 ### DumpGameplayTags
 
-Header line 288 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DumpGameplayTags -->
+
+> **Summary.** Performs dump gameplay tags using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure=false)
@@ -1117,7 +1283,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disablefootik"></a>
 ### DisableFootIK
 
-Header line 291 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DisableFootIK -->
+
+> **Summary.** Disables foot ik.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1135,7 +1304,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disablecollisionforworldcollision"></a>
 ### DisableCollisionForWorldCollision
 
-Header line 294 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DisableCollisionForWorldCollision -->
+
+> **Summary.** Same two channel writes with inverted condition.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1153,7 +1325,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canactivateabilitybytag"></a>
 ### CanActivateAbilityByTag
 
-Header line 297 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanActivateAbilityByTag -->
+
+> **Summary.** Scans both explicit and parent tags.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1172,7 +1347,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-call_onstatestart"></a>
 ### Call_OnStateStart
 
-Header line 300 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Call_OnStateStart -->
+
+> **Summary.** Performs call on state start using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1191,7 +1369,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-call_onstateend"></a>
 ### Call_OnStateEnd
 
-Header line 303 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Call_OnStateEnd -->
+
+> **Summary.** Performs call on state end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1210,7 +1391,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-branchhasanymatchinggameplaytags"></a>
 ### BranchHasAnyMatchingGameplayTags
 
-Header line 306 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BranchHasAnyMatchingGameplayTags -->
+
+> **Summary.** Selects the matching branch when the actor has one of the requested gameplay tags.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1229,7 +1413,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bindbytrap"></a>
 ### BindByTrap
 
-Header line 309 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BindByTrap -->
+
+> **Summary.** Checks trap eligibility, then starts the bind and returns its duration.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1249,7 +1436,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addgameplaytags"></a>
 ### AddGameplayTags
 
-Header line 312 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddGameplayTags -->
+
+> **Summary.** Adds gameplay tags.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1267,7 +1457,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addgameplaytag"></a>
 ### AddGameplayTag
 
-Header line 315 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddGameplayTag -->
+
+> **Summary.** Adds gameplay tag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1285,7 +1478,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasmatchinggameplaytag"></a>
 ### HasMatchingGameplayTag
 
-Header line 320 · C++ access: `public` · pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:HasMatchingGameplayTag -->
+
+> **Summary.** Reports whether matching gameplay tag is present or available.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1304,7 +1500,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasallmatchinggameplaytags"></a>
 ### HasAllMatchingGameplayTags
 
-Header line 323 · C++ access: `public` · pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:HasAllMatchingGameplayTags -->
+
+> **Summary.** Reports whether all matching gameplay tags is present or available.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1326,7 +1525,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### AbilitySystemComponent
 
-Header line 48 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:AbilitySystemComponent -->
+
+> **Summary.** Reference to the ability system component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -1337,7 +1539,10 @@ Connected types: [UMIAAbilitySystemComponent](MIAAbilitySystemComponent.md).
 
 ### GameplayAbilitySet
 
-Header line 51 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:GameplayAbilitySet -->
+
+> **Summary.** Reference to the gameplay ability set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1348,7 +1553,10 @@ Connected types: [UMIAGameplayAbilitySet](MIAGameplayAbilitySet.md).
 
 ### PassiveGameplayEffects
 
-Header line 54 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:PassiveGameplayEffects -->
+
+> **Summary.** Collection of passive gameplay effects values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1357,7 +1565,10 @@ TArray<TSubclassOf<UGameplayEffect>> PassiveGameplayEffects;
 
 ### AttributeSet
 
-Header line 57 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttributeSet -->
+
+> **Summary.** Reference to the attribute set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -1368,7 +1579,10 @@ Connected types: [UMIAAttributeSet](MIAAttributeSet.md).
 
 ### bAbilitiesInitialized
 
-Header line 60 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bAbilitiesInitialized -->
+
+> **Summary.** Boolean flag for abilities initialized.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1377,7 +1591,10 @@ int32 bAbilitiesInitialized;
 
 ### FootIKComponent
 
-Header line 63 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:FootIKComponent -->
+
+> **Summary.** Reference to the foot item kind component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -1388,7 +1605,10 @@ Connected types: [UFootIKComponent](FootIKComponent.md).
 
 ### ActionVoiceComponent
 
-Header line 66 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:ActionVoiceComponent -->
+
+> **Summary.** Reference to the action voice component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -1399,7 +1619,10 @@ Connected types: [UMIAActionVoiceComponent](MIAActionVoiceComponent.md).
 
 ### RefAnimInstance
 
-Header line 69 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefAnimInstance -->
+
+> **Summary.** Reference to the ref anim instance object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1410,7 +1633,10 @@ Connected types: [UMIAAnimInstanceBase](MIAAnimInstanceBase.md).
 
 ### CharacterLevel
 
-Header line 72 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:CharacterLevel -->
+
+> **Summary.** Numeric value for character level.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1419,7 +1645,10 @@ int32 CharacterLevel;
 
 ### CurrentAbilities
 
-Header line 75 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentAbilities -->
+
+> **Summary.** Collection of current abilities values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -1430,7 +1659,10 @@ Connected types: [UMIAGameplayAbility](MIAGameplayAbility.md).
 
 ### bIsDisabled
 
-Header line 79 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsDisabled -->
+
+> **Summary.** Indicates whether the object is marked disabled.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1439,7 +1671,10 @@ bool bIsDisabled;
 
 ### bIsHided
 
-Header line 82 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsHided -->
+
+> **Summary.** Indicates whether the object is marked hided.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1448,7 +1683,10 @@ bool bIsHided;
 
 ### bDisableSoundNotify
 
-Header line 85 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDisableSoundNotify -->
+
+> **Summary.** Boolean flag for disable sound notify.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -1457,7 +1695,10 @@ bool bDisableSoundNotify;
 
 ### bDisableEffectNotify
 
-Header line 88 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDisableEffectNotify -->
+
+> **Summary.** Boolean flag for disable effect notify.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -1466,7 +1707,10 @@ bool bDisableEffectNotify;
 
 ### bDisableFacialNotify
 
-Header line 91 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDisableFacialNotify -->
+
+> **Summary.** Boolean flag for disable facial notify.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -1475,7 +1719,10 @@ bool bDisableFacialNotify;
 
 ### LastDamageCauser
 
-Header line 94 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LastDamageCauser -->
+
+> **Summary.** Reference to the last damage causer object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1484,7 +1731,10 @@ TWeakObjectPtr<AActor> LastDamageCauser;
 
 ### LookAtClampOutside
 
-Header line 97 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtClampOutside -->
+
+> **Summary.** Numeric value for look at clamp outside.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1493,7 +1743,10 @@ float LookAtClampOutside;
 
 ### LookAtClampInside
 
-Header line 100 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtClampInside -->
+
+> **Summary.** Numeric value for look at clamp inside.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1502,7 +1755,10 @@ float LookAtClampInside;
 
 ### OnStateStartDelegate
 
-Header line 103 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnStateStartDelegate -->
+
+> **Summary.** Callback invoked when state start delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1513,7 +1769,10 @@ Connected types: [FMIACharacterStateDelegate](MIACharacterStateDelegateDelegate.
 
 ### OnStateEndDelegate
 
-Header line 106 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnStateEndDelegate -->
+
+> **Summary.** Callback invoked when state end delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1524,7 +1783,10 @@ Connected types: [FMIACharacterStateDelegate](MIACharacterStateDelegateDelegate.
 
 ### OnTagNotifyBeginDelegate
 
-Header line 109 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnTagNotifyBeginDelegate -->
+
+> **Summary.** Callback invoked when tag notify begin delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1535,7 +1797,10 @@ Connected types: [FMIACharacterTagNotifyBeginDelegate](MIACharacterTagNotifyBegi
 
 ### OnTagNotifyEndDelegate
 
-Header line 112 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnTagNotifyEndDelegate -->
+
+> **Summary.** Callback invoked when tag notify end delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1546,7 +1811,10 @@ Connected types: [FMIACharacterTagNotifyEndDelegate](MIACharacterTagNotifyEndDel
 
 ### OnTagNotifyTickDelegate
 
-Header line 115 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnTagNotifyTickDelegate -->
+
+> **Summary.** Callback invoked when tag notify tick delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1557,7 +1825,10 @@ Connected types: [FMIACharacterTagNotifyTickDelegate](MIACharacterTagNotifyTickD
 
 ### bUseSignificance
 
-Header line 118 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseSignificance -->
+
+> **Summary.** Controls whether significance is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1566,7 +1837,10 @@ bool bUseSignificance;
 
 ### DefaultSignificance
 
-Header line 121 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DefaultSignificance -->
+
+> **Summary.** Category or mode used for default significance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1577,7 +1851,10 @@ Connected types: [EMIASignificanceLevel](EMIASignificanceLevel.md).
 
 ### SignificanceDistance
 
-Header line 124 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SignificanceDistance -->
+
+> **Summary.** Spatial limit or size for significance distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

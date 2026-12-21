@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines kaginematsu interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAKaginematsuInterface">Open this type in the interactive class reference</a>
@@ -39,7 +43,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-showdummyrope"></a>
 ### ShowDummyRope
 
-Header line 20 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ShowDummyRope -->
+
+> **Summary.** Shows dummy rope in the current view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -59,7 +66,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstatestart"></a>
 ### OnStateStart
 
-Header line 23 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnStateStart -->
+
+> **Summary.** Handles the state start event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -79,7 +89,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateend"></a>
 ### OnStateEnd
 
-Header line 26 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnStateEnd -->
+
+> **Summary.** Handles the state end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -100,7 +113,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onhakenset"></a>
 ### OnHakenSet
 
-Header line 29 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnHakenSet -->
+
+> **Summary.** Handles the haken set event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -120,7 +136,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ishakenset"></a>
 ### IsHakenSet
 
-Header line 32 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsHakenSet -->
+
+> **Summary.** Reports whether haken set is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -140,7 +159,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hidedummyrope"></a>
 ### HideDummyRope
 
-Header line 35 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:HideDummyRope -->
+
+> **Summary.** Hides dummy rope from view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -160,7 +182,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getropelength"></a>
 ### GetRopeLength
 
-Header line 38 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GetRopeLength -->
+
+> **Summary.** Returns rope length data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -180,7 +205,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrope"></a>
 ### GetRope
 
-Header line 41 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GetRope -->
+
+> **Summary.** Returns rope data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -200,7 +228,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getarrow"></a>
 ### GetArrow
 
-Header line 44 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GetArrow -->
+
+> **Summary.** Returns arrow data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -221,7 +252,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cleanup"></a>
 ### Cleanup
 
-Header line 47 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:Cleanup -->
+
+> **Summary.** Performs cleanup using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -241,7 +275,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canbottomapproach"></a>
 ### CanBottomApproach
 
-Header line 50 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:CanBottomApproach -->
+
+> **Summary.** Checks whether bottom approach is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

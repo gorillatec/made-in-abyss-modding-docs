@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured holding item info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItemInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ItemId
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ItemId -->
+
+> **Summary.** Identifier for item.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ int32 ItemId;
 
 ### HoldingItemClass
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HoldingItemClass -->
+
+> **Summary.** Stored holding item class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ Connected types: [AMIAHoldingItemBase](MIAHoldingItemBase.md).
 
 ### ItemTag
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ItemTag -->
+
+> **Summary.** Gameplay tag for item tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -49,7 +62,10 @@ FGameplayTag ItemTag;
 
 ### AttachSocketName
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttachSocketName -->
+
+> **Summary.** Stored attach socket name value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -58,7 +74,10 @@ FName AttachSocketName;
 
 ### AttachOffsetLocation
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttachOffsetLocation -->
+
+> **Summary.** Spatial value for attach offset location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -67,7 +86,10 @@ FVector AttachOffsetLocation;
 
 ### AttachOffsetRotation
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttachOffsetRotation -->
+
+> **Summary.** Spatial value for attach offset rotation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -76,7 +98,10 @@ FRotator AttachOffsetRotation;
 
 ### bAttachDetach
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bAttachDetach -->
+
+> **Summary.** Boolean flag for attach detach.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -85,7 +110,10 @@ bool bAttachDetach;
 
 ### bInitialHide
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInitialHide -->
+
+> **Summary.** Boolean flag for initial hide.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -94,7 +122,10 @@ bool bInitialHide;
 
 ### ProjectileInfo
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ProjectileInfo -->
+
+> **Summary.** Stored projectile information value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -105,7 +136,10 @@ Connected types: [FMIAHoldingItemProjectileInfo](MIAHoldingItemProjectileInfo.md
 
 ### PutInfo
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PutInfo -->
+
+> **Summary.** Stored put information value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -116,7 +150,10 @@ Connected types: [FMIAHoldingItemPutInfo](MIAHoldingItemPutInfo.md).
 
 ### ButtonInfo
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonInfo -->
+
+> **Summary.** Stored button information value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

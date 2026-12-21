@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable modular chara setting helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.ModularCharaSettingFunctionLibrary">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-getoptionpartsarraystring"></a>
 ### GetOptionPartsArrayString
 
-Header line 14 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetOptionPartsArrayString -->
+
+> **Summary.** Returns option parts array string data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipcostumestructstring"></a>
 ### GetEquipCostumeStructString
 
-Header line 17 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetEquipCostumeStructString -->
+
+> **Summary.** Returns equip costume struct string data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -68,7 +78,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getappearancestructstring"></a>
 ### GetAppearanceStructString
 
-Header line 20 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetAppearanceStructString -->
+
+> **Summary.** Returns appearance struct string data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +100,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-exportcsvfromlines"></a>
 ### ExportCSVFromLines
 
-Header line 23 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ExportCSVFromLines -->
+
+> **Summary.** Performs export csv from lines using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

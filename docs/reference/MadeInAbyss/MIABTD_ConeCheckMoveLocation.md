@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for btd cone check move location.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABTD_ConeCheckMoveLocation">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RadiusMin
 
-Header line 12 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RadiusMin -->
+
+> **Summary.** Numeric value for radius min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ float RadiusMin;
 
 ### RadiusMax
 
-Header line 15 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RadiusMax -->
+
+> **Summary.** Numeric value for radius max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float RadiusMax;
 
 ### StartAngle
 
-Header line 18 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartAngle -->
+
+> **Summary.** Numeric value for start angle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float StartAngle;
 
 ### EndAngle
 
-Header line 21 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:EndAngle -->
+
+> **Summary.** Numeric value for end angle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float EndAngle;
 
 ### Observed
 
-Header line 24 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:Observed -->
+
+> **Summary.** Stored observed value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

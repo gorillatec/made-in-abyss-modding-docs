@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines u cel scene actor gameplay or editor data and behavior; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.UCelSceneActor">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-resetfade"></a>
 ### ResetFade
 
-Header line 74 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetFade -->
+
+> **Summary.** Resets fade to its default state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-exectick"></a>
 ### ExecTick
 
-Header line 77 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ExecTick -->
+
+> **Summary.** Performs exec tick using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ShadowColor
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShadowColor -->
+
+> **Summary.** Stored shadow color value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -76,7 +89,10 @@ FLinearColor ShadowColor;
 
 ### GlobalLightScale
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GlobalLightScale -->
+
+> **Summary.** Rate or multiplier for global light scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -85,7 +101,10 @@ float GlobalLightScale;
 
 ### SceneLightScale
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SceneLightScale -->
+
+> **Summary.** Rate or multiplier for scene light scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -94,7 +113,10 @@ FLinearColor SceneLightScale;
 
 ### UseUserLight
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseUserLight -->
+
+> **Summary.** Boolean value for use user light.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -103,7 +125,10 @@ bool UseUserLight;
 
 ### UserLightDir
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UserLightDir -->
+
+> **Summary.** Rotation value for user light dir.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -112,7 +137,10 @@ FRotator UserLightDir;
 
 ### UserLightColor
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UserLightColor -->
+
+> **Summary.** Stored user light color value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -121,7 +149,10 @@ FLinearColor UserLightColor;
 
 ### ShadowFadeSpeed
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShadowFadeSpeed -->
+
+> **Summary.** Rate or multiplier for shadow fade speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -130,7 +161,10 @@ float ShadowFadeSpeed;
 
 ### UseCameraFade
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseCameraFade -->
+
+> **Summary.** Boolean value for use camera fade.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -139,7 +173,10 @@ bool UseCameraFade;
 
 ### CameraFadeSpeed
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CameraFadeSpeed -->
+
+> **Summary.** Rate or multiplier for camera fade speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -148,7 +185,10 @@ float CameraFadeSpeed;
 
 ### CalcShadowRayLength
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CalcShadowRayLength -->
+
+> **Summary.** Number or size of calc shadow ray length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -157,7 +197,10 @@ float CalcShadowRayLength;
 
 ### DisableLightHeightScale
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DisableLightHeightScale -->
+
+> **Summary.** Rate or multiplier for disable light height scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -166,7 +209,10 @@ bool DisableLightHeightScale;
 
 ### UCelVisibilityCnl
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UCelVisibilityCnl -->
+
+> **Summary.** Numeric value for u cel visibility cnl.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -175,7 +221,10 @@ int32 UCelVisibilityCnl;
 
 ### UCelSceneLightCnl
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UCelSceneLightCnl -->
+
+> **Summary.** Numeric value for u cel scene light cnl.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -184,7 +233,10 @@ int32 UCelSceneLightCnl;
 
 ### UseAnimCurve
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseAnimCurve -->
+
+> **Summary.** Boolean value for use anim curve.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -193,7 +245,10 @@ bool UseAnimCurve;
 
 ### UseSphereNormal
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseSphereNormal -->
+
+> **Summary.** Boolean value for use sphere normal.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -202,7 +257,10 @@ bool UseSphereNormal;
 
 ### DrawDebugLineTrace
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DrawDebugLineTrace -->
+
+> **Summary.** Boolean value for draw debug line trace.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -211,7 +269,10 @@ bool DrawDebugLineTrace;
 
 ### DrawEnvLight
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DrawEnvLight -->
+
+> **Summary.** Boolean value for draw env light.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -220,7 +281,10 @@ bool DrawEnvLight;
 
 ### ShowDebugShadowRay
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShowDebugShadowRay -->
+
+> **Summary.** Boolean value for show debug shadow ray.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -229,7 +293,10 @@ bool ShowDebugShadowRay;
 
 ### DebugDrawAnimCurve
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DebugDrawAnimCurve -->
+
+> **Summary.** Boolean value for debug draw anim curve.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -238,7 +305,10 @@ bool DebugDrawAnimCurve;
 
 ### DebugDrawSphNorm
 
-Header line 69 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DebugDrawSphNorm -->
+
+> **Summary.** Boolean value for debug draw sph norm.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

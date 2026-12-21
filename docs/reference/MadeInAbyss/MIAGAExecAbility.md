@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for gaexec ability.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGAExecAbility">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onreceivedtagsnotify"></a>
 ### OnReceivedTagsNotify
 
-Header line 41 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnReceivedTagsNotify -->
+
+> **Summary.** Handles the received tags notify event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oninterrupted"></a>
 ### OnInterrupted
 
-Header line 44 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnInterrupted -->
+
+> **Summary.** Handles the interrupted event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onended"></a>
 ### OnEnded
 
-Header line 47 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnEnded -->
+
+> **Summary.** Handles the ended event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -85,7 +98,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-execabilitywithargument"></a>
 ### ExecAbilityWithArgument
 
-Header line 50 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:ExecAbilityWithArgument -->
+
+> **Summary.** Handles exec ability with argument.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-execability"></a>
 ### ExecAbility
 
-Header line 53 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:ExecAbility -->
+
+> **Summary.** Handles exec ability.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -132,7 +151,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnReceivedTagsNotifyDelegate
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnReceivedTagsNotifyDelegate -->
+
+> **Summary.** Callback invoked when received tags notify delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -143,7 +165,10 @@ Connected types: [FMIAGAExecAbilityDelegate](MIAGAExecAbilityDelegateDelegate.md
 
 ### Completed
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Completed -->
+
+> **Summary.** Callback for completed.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -154,7 +179,10 @@ Connected types: [FMIAGAExecAbilityDelegate](MIAGAExecAbilityDelegateDelegate.md
 
 ### Interrupted
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Interrupted -->
+
+> **Summary.** Callback for interrupted.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -165,7 +193,10 @@ Connected types: [FMIAGAExecAbilityDelegate](MIAGAExecAbilityDelegateDelegate.md
 
 ### Failed
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Failed -->
+
+> **Summary.** Callback for failed.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -176,7 +207,10 @@ Connected types: [FMIAGAExecAbilityDelegate](MIAGAExecAbilityDelegateDelegate.md
 
 ### abilityClass
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:abilityClass -->
+
+> **Summary.** Stored ability class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -187,7 +221,10 @@ Connected types: [UMIAGA_CharacterBase](MIAGA_CharacterBase.md).
 
 ### RefExecutor
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefExecutor -->
+
+> **Summary.** Reference to the ref executor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))

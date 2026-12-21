@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Controls enemy artificial intelligence input or AI behavior; extends artificial intelligence controller base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAEnemyAIController">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setterritorylocation"></a>
 ### SetTerritoryLocation
 
-Header line 13 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTerritoryLocation -->
+
+> **Summary.** Sets or updates territory location.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playerisinsideterritory"></a>
 ### PlayerIsInsideTerritory
 
-Header line 16 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:PlayerIsInsideTerritory -->
+
+> **Summary.** Starts is inside territory.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nearcheckfromvector"></a>
 ### NearCheckFromVector
 
-Header line 19 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NearCheckFromVector -->
+
+> **Summary.** Handles near check from vector.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -90,7 +103,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isterritoryinside"></a>
 ### IsTerritoryInside
 
-Header line 22 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsTerritoryInside -->
+
+> **Summary.** Checks whether a target is inside the enemy’s territory bounds.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -110,7 +126,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getterritoryradius"></a>
 ### GetTerritoryRadius
 
-Header line 25 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTerritoryRadius -->
+
+> **Summary.** Returns territory radius.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -128,7 +147,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getterritorylocation"></a>
 ### GetTerritoryLocation
 
-Header line 28 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTerritoryLocation -->
+
+> **Summary.** Returns territory center.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -146,7 +168,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getterritoryheight"></a>
 ### GetTerritoryHeight
 
-Header line 31 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTerritoryHeight -->
+
+> **Summary.** Returns territory height data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)

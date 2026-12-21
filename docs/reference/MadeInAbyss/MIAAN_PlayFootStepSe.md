@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for an play foot step se.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAN_PlayFootStepSe">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bIsLeftFoot
 
-Header line 11 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsLeftFoot -->
+
+> **Summary.** Indicates whether the object is marked left foot.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ bool bIsLeftFoot;
 
 ### bIsCrouching
 
-Header line 14 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsCrouching -->
+
+> **Summary.** Indicates whether the object is marked crouching.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ bool bIsCrouching;
 
 ### Surface
 
-Header line 17 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Surface -->
+
+> **Summary.** Numeric value for surface.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

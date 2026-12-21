@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured player detrimental effect info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPlayerDetrimentalEffectInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### InjuredArmBS
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InjuredArmBS -->
+
+> **Summary.** Reference to the injured arm bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ UBlendSpace1D* InjuredArmBS;
 
 ### InjuredLegBS
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InjuredLegBS -->
+
+> **Summary.** Reference to the injured leg bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ UBlendSpace1D* InjuredLegBS;
 
 ### InjuredArmOverWeightBS
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InjuredArmOverWeightBS -->
+
+> **Summary.** Reference to the injured arm over weight bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ UBlendSpace1D* InjuredArmOverWeightBS;
 
 ### InjuredLegOverWeightBS
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InjuredLegOverWeightBS -->
+
+> **Summary.** Reference to the injured leg over weight bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ UBlendSpace1D* InjuredLegOverWeightBS;
 
 ### HotMontage
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HotMontage -->
+
+> **Summary.** Reference to the hot montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ UAnimMontage* HotMontage;
 
 ### ColdMontage
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ColdMontage -->
+
+> **Summary.** Reference to the cold montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ UAnimMontage* ColdMontage;
 
 ### PoisoningMontage
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PoisoningMontage -->
+
+> **Summary.** Reference to the poisoning montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

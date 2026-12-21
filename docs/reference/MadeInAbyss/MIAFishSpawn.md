@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines fish spawn gameplay or editor data and behavior; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAFishSpawn">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-fishon"></a>
 ### FishOn
 
-Header line 24 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FishOn -->
+
+> **Summary.** Performs fish on using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-fishhookthrown"></a>
 ### FishhookThrown
 
-Header line 27 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FishhookThrown -->
+
+> **Summary.** Performs fishhook thrown using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -66,7 +76,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-fishhookcollect"></a>
 ### FishhookCollect
 
-Header line 30 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FishhookCollect -->
+
+> **Summary.** Performs fishhook collect using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +100,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### FishSpawnInfos
 
-Header line 15 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishSpawnInfos -->
+
+> **Summary.** Collection of fish spawn infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +114,10 @@ Connected types: [FFishSpawnInfo](FishSpawnInfo.md).
 
 ### SpawnedList
 
-Header line 18 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedList -->
+
+> **Summary.** Collection of spawned list values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

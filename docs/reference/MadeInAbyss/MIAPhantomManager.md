@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Coordinates phantom objects and lifecycle; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPhantomManager">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-spawnphantom"></a>
 ### SpawnPhantom
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SpawnPhantom -->
+
+> **Summary.** One random group per activation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onspawnphantom"></a>
 ### OnSpawnPhantom
 
-Header line 41 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnSpawnPhantom -->
+
+> **Summary.** Handles the spawn phantom event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getspawnlocationandrotation"></a>
 ### GetSpawnLocationAndRotation
 
-Header line 44 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetSpawnLocationAndRotation -->
+
+> **Summary.** Samples a single radial candidate.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-destroyphantom"></a>
 ### DestroyPhantom
 
-Header line 47 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DestroyPhantom -->
+
+> **Summary.** Requests retirement for every tracked phantom and clears the active-group latch.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addspawnedphantom"></a>
 ### AddSpawnedPhantom
 
-Header line 50 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddSpawnedPhantom -->
+
+> **Summary.** Adds spawned phantom.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -128,7 +147,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MembersList
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MembersList -->
+
+> **Summary.** Collection of members list values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -139,7 +161,10 @@ Connected types: [FPhantomMembers](PhantomMembers.md).
 
 ### FadeOutDistance
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FadeOutDistance -->
+
+> **Summary.** Spatial limit or size for fade out distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -148,7 +173,10 @@ float FadeOutDistance;
 
 ### FadeInDistance
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FadeInDistance -->
+
+> **Summary.** Spatial limit or size for fade in distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -157,7 +185,10 @@ float FadeInDistance;
 
 ### RelocationDistance
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RelocationDistance -->
+
+> **Summary.** Spatial limit or size for relocation distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -166,7 +197,10 @@ float RelocationDistance;
 
 ### VoicePlaybackIntervalMin
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VoicePlaybackIntervalMin -->
+
+> **Summary.** Numeric value for voice playback interval min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -175,7 +209,10 @@ float VoicePlaybackIntervalMin;
 
 ### VoicePlaybackIntervalMax
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VoicePlaybackIntervalMax -->
+
+> **Summary.** Numeric value for voice playback interval max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -184,7 +221,10 @@ float VoicePlaybackIntervalMax;
 
 ### SpawnedList
 
-Header line 33 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:SpawnedList -->
+
+> **Summary.** Collection of spawned list values.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player reg rope action behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_RegRopeActionBase">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-phaseplaymontage_onfailed"></a>
 ### PhasePlayMontage_OnFailed
 
-Header line 56 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:PhasePlayMontage_OnFailed -->
+
+> **Summary.** Performs phase play montage on failed using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-phaseplaymontage_oncompleted"></a>
 ### PhasePlayMontage_OnCompleted
 
-Header line 59 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:PhasePlayMontage_OnCompleted -->
+
+> **Summary.** Performs phase play montage on completed using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-phaseplaymontage_onallcompleted"></a>
 ### PhasePlayMontage_OnAllCompleted
 
-Header line 62 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:PhasePlayMontage_OnAllCompleted -->
+
+> **Summary.** Performs phase play montage on all completed using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +100,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-phasemoveto_onfinished"></a>
 ### PhaseMoveTo_OnFinished
 
-Header line 65 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:PhaseMoveTo_OnFinished -->
+
+> **Summary.** Performs phase move to on finished using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -105,7 +121,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-phasemoveto_onfailed"></a>
 ### PhaseMoveTo_OnFailed
 
-Header line 68 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:PhaseMoveTo_OnFailed -->
+
+> **Summary.** Performs phase move to on failed using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -123,7 +142,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-phasemoveto_onalmostarrived"></a>
 ### PhaseMoveTo_OnAlmostArrived
 
-Header line 71 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:PhaseMoveTo_OnAlmostArrived -->
+
+> **Summary.** Performs phase move to on almost arrived using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -141,7 +163,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-charafadein_onfinished"></a>
 ### CharaFadeIn_OnFinished
 
-Header line 75 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:CharaFadeIn_OnFinished -->
+
+> **Summary.** Performs chara fade in on finished using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -162,7 +187,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Montage1
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Montage1 -->
+
+> **Summary.** Reference to the montage1 object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -171,7 +199,10 @@ UAnimMontage* Montage1;
 
 ### Montage2
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Montage2 -->
+
+> **Summary.** Reference to the montage2 object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -180,7 +211,10 @@ UAnimMontage* Montage2;
 
 ### bNeedMoveTo
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bNeedMoveTo -->
+
+> **Summary.** Boolean flag for need move to.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -189,7 +223,10 @@ bool bNeedMoveTo;
 
 ### ApproachLocArrowType
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ApproachLocArrowType -->
+
+> **Summary.** Category or mode used for approach loc arrow type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -200,7 +237,10 @@ Connected types: [EMIAKaginematsuArrowType](EMIAKaginematsuArrowType.md).
 
 ### RefGimmick
 
-Header line 31 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefGimmick -->
+
+> **Summary.** Reference to the ref gimmick object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -209,7 +249,10 @@ AActor* RefGimmick;
 
 ### RefApproachLocArrow
 
-Header line 34 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefApproachLocArrow -->
+
+> **Summary.** Reference to the ref approach loc arrow object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -218,7 +261,10 @@ UArrowComponent* RefApproachLocArrow;
 
 ### PlayingMontage
 
-Header line 37 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayingMontage -->
+
+> **Summary.** Reference to the playing montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -227,7 +273,10 @@ UAnimMontage* PlayingMontage;
 
 ### PlayMontageQueue
 
-Header line 40 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontageQueue -->
+
+> **Summary.** Collection of play montage queue values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -236,7 +285,10 @@ TArray<UAnimMontage*> PlayMontageQueue;
 
 ### CurrentPlayMontageTask
 
-Header line 43 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentPlayMontageTask -->
+
+> **Summary.** Reference to the current play montage task object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -245,7 +297,10 @@ UGameplayTask* CurrentPlayMontageTask;
 
 ### RefReg
 
-Header line 46 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefReg -->
+
+> **Summary.** Reference to the ref reg object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -256,7 +311,10 @@ Connected types: [AMIAAISupporterBase](MIAAISupporterBase.md).
 
 ### RefRegRopeHelper
 
-Header line 49 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefRegRopeHelper -->
+
+> **Summary.** Reference to the ref reg rope helper object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))

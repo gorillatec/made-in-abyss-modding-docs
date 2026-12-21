@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds modular character behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAModularCharacterComponent">Open this type in the interactive class reference</a>
@@ -40,7 +44,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-switchconditionedpartsmesh"></a>
 ### SwitchConditionedPartsMesh
 
-Header line 112 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SwitchConditionedPartsMesh -->
+
+> **Summary.** Updates conditional backpack and hat mesh visibility from their condition and suppression bits.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -58,7 +65,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setvisibilityparts"></a>
 ### SetVisibilityParts
 
-Header line 115 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetVisibilityParts -->
+
+> **Summary.** Sets visibility parts.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -77,7 +87,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-settargetskeletalmeshcomponent"></a>
 ### SetTargetSkeletalMeshComponent
 
-Header line 118 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTargetSkeletalMeshComponent -->
+
+> **Summary.** Stores the target directly, including null.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -95,7 +108,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpartsid"></a>
 ### GetPartsId
 
-Header line 121 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPartsId -->
+
+> **Summary.** Looks up the current manager ID by mesh type.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -114,7 +130,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmeshcomponents"></a>
 ### GetMeshComponents
 
-Header line 124 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMeshComponents -->
+
+> **Summary.** Returns mesh components.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -133,7 +152,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmeshcomponent"></a>
 ### GetMeshComponent
 
-Header line 127 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMeshComponent -->
+
+> **Summary.** Returns mesh component.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -152,7 +174,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enablecachedobject"></a>
 ### EnableCachedObject
 
-Header line 130 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EnableCachedObject -->
+
+> **Summary.** Has no local gameplay work; the reviewed native body only releases its value arguments.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -170,7 +195,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-costumeparttopartsmeshtype"></a>
 ### CostumePartToPartsMeshType
 
-Header line 133 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CostumePartToPartsMeshType -->
+
+> **Summary.** The six native lookup pairs map slots 0–5 to mesh types 4–9.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -189,7 +217,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-copy"></a>
 ### Copy
 
-Header line 136 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Copy -->
+
+> **Summary.** Uses the SDK synchronized appearance fields as current state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -208,7 +239,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearcachedobject"></a>
 ### ClearCachedObject
 
-Header line 139 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearCachedObject -->
+
+> **Summary.** Clears cached object.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -226,7 +260,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changepartsmesh"></a>
 ### ChangePartsMesh
 
-Header line 142 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangePartsMesh -->
+
+> **Summary.** Body assignment targets the specified component or owner character.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -249,7 +286,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_syncchangewhistle"></a>
 ### BP_SyncChangeWhistle
 
-Header line 145 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_SyncChangeWhistle -->
+
+> **Summary.** Handles Blueprint sync change whistle.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -268,7 +308,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_syncchangepartsmesh"></a>
 ### BP_SyncChangePartsMesh
 
-Header line 148 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_SyncChangePartsMesh -->
+
+> **Summary.** Performs Blueprint sync change parts mesh using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -292,7 +335,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_syncchangecostumebyid"></a>
 ### BP_SyncChangeCostumeById
 
-Header line 151 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_SyncChangeCostumeById -->
+
+> **Summary.** Performs Blueprint sync change costume by identifier using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -314,7 +360,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnCompletedDelegate
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnCompletedDelegate -->
+
+> **Summary.** Callback invoked when completed delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -325,7 +374,10 @@ Connected types: [FMIAModularCharacterVoidDelegate](MIAModularCharacterVoidDeleg
 
 ### OnChangedVisibilityPartsDelegate
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnChangedVisibilityPartsDelegate -->
+
+> **Summary.** Callback invoked when changed visibility parts delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -336,7 +388,10 @@ Connected types: [FMIAModularCharacterChangedVisibilityDelegate](MIAModularChara
 
 ### GenericPartsMeshSourceDataSet
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GenericPartsMeshSourceDataSet -->
+
+> **Summary.** Reference to the generic parts mesh source data set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -347,7 +402,10 @@ Connected types: [UMIAPartsMeshSourceDataSet](MIAPartsMeshSourceDataSet.md).
 
 ### NamedPartsMeshSourceDataSet
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NamedPartsMeshSourceDataSet -->
+
+> **Summary.** Reference to the named parts mesh source data set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -358,7 +416,10 @@ Connected types: [UMIAPartsMeshSourceDataSet](MIAPartsMeshSourceDataSet.md).
 
 ### PartsMaterialSourceDataSet
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PartsMaterialSourceDataSet -->
+
+> **Summary.** Reference to the parts material source data set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -369,7 +430,10 @@ Connected types: [UMIAPartsMaterialSourceDataSet](MIAPartsMaterialSourceDataSet.
 
 ### bForceAllMipStreaming
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bForceAllMipStreaming -->
+
+> **Summary.** Boolean flag for force all mip streaming.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -378,7 +442,10 @@ bool bForceAllMipStreaming;
 
 ### bDefaultConstruction
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDefaultConstruction -->
+
+> **Summary.** Boolean flag for default construction.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -387,7 +454,10 @@ bool bDefaultConstruction;
 
 ### bNamed
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bNamed -->
+
+> **Summary.** Boolean flag for named.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -396,7 +466,10 @@ bool bNamed;
 
 ### bRoomwear
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bRoomwear -->
+
+> **Summary.** Boolean flag for roomwear.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -405,7 +478,10 @@ bool bRoomwear;
 
 ### DefaultWhistleRank
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DefaultWhistleRank -->
+
+> **Summary.** Category or mode used for default whistle rank.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -416,7 +492,10 @@ Connected types: [EWhistleRank](EWhistleRank.md).
 
 ### bDefaultSecondWhistle
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDefaultSecondWhistle -->
+
+> **Summary.** Boolean flag for default second whistle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -425,7 +504,10 @@ bool bDefaultSecondWhistle;
 
 ### DefaultAppearance
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DefaultAppearance -->
+
+> **Summary.** Stored default appearance value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -436,7 +518,10 @@ Connected types: [FMIACharacterAppearance](MIACharacterAppearance.md).
 
 ### DefaultCostume
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DefaultCostume -->
+
+> **Summary.** Stored default costume value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -447,7 +532,10 @@ Connected types: [FMIAEquipCostume](MIAEquipCostume.md).
 
 ### DefaultMiscAdditionalParts
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DefaultMiscAdditionalParts -->
+
+> **Summary.** Collection of default misc additional parts values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -456,7 +544,10 @@ TArray<int32> DefaultMiscAdditionalParts;
 
 ### RefFaceMeshManager
 
-Header line 69 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefFaceMeshManager -->
+
+> **Summary.** Reference to the ref face mesh manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -467,7 +558,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### RefHairMeshManager
 
-Header line 72 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefHairMeshManager -->
+
+> **Summary.** Reference to the ref hair mesh manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -478,7 +572,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### RefHatMeshManager
 
-Header line 75 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefHatMeshManager -->
+
+> **Summary.** Reference to the ref hat mesh manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -489,7 +586,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### RefTopsMeshManager
 
-Header line 78 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefTopsMeshManager -->
+
+> **Summary.** Reference to the ref tops mesh manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -500,7 +600,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### RefBottomsMeshManager
 
-Header line 81 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefBottomsMeshManager -->
+
+> **Summary.** Reference to the ref bottoms mesh manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -511,7 +614,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### RefGloveMeshManager
 
-Header line 84 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefGloveMeshManager -->
+
+> **Summary.** Reference to the ref glove mesh manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -522,7 +628,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### RefBootsMeshManager
 
-Header line 87 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefBootsMeshManager -->
+
+> **Summary.** Reference to the ref boots mesh manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -533,7 +642,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### RefBackpackMeshManager
 
-Header line 90 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefBackpackMeshManager -->
+
+> **Summary.** Reference to the ref backpack mesh manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -544,7 +656,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### RefWhistleMeshManager
 
-Header line 93 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefWhistleMeshManager -->
+
+> **Summary.** Reference to the ref whistle mesh manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -555,7 +670,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### RefMiscMeshManagers
 
-Header line 96 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefMiscMeshManagers -->
+
+> **Summary.** Collection of ref misc mesh managers values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -566,7 +684,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### PartsMeshManagerBodies
 
-Header line 99 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PartsMeshManagerBodies -->
+
+> **Summary.** Collection of parts mesh manager bodies values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -577,7 +698,10 @@ Connected types: [UMIAPartsMeshManager](MIAPartsMeshManager.md).
 
 ### CachedObjects
 
-Header line 103 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:CachedObjects -->
+
+> **Summary.** Collection of cached objects values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -586,7 +710,10 @@ TArray<UObject*> CachedObjects;
 
 ### TargetSkeletalMeshComp
 
-Header line 106 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetSkeletalMeshComp -->
+
+> **Summary.** Reference to the target skeletal mesh comp object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

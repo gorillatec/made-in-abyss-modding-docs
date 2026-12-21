@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared anim instance behavior and data; extends anim instance.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAnimInstanceBase">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setcurrentlookatalphaforneck"></a>
 ### SetCurrentLookAtAlphaForNeck
 
-Header line 75 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetCurrentLookAtAlphaForNeck -->
+
+> **Summary.** Sets or updates current look at alpha for neck.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bUseLookAt
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseLookAt -->
+
+> **Summary.** Controls whether look at is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -57,7 +67,10 @@ bool bUseLookAt;
 
 ### LookAtTargetActor
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtTargetActor -->
+
+> **Summary.** Reference to the look at target actor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -66,7 +79,10 @@ AActor* LookAtTargetActor;
 
 ### LookAtEyeMod
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtEyeMod -->
+
+> **Summary.** Numeric value for look at eye mod.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -75,7 +91,10 @@ float LookAtEyeMod;
 
 ### LookAtAlpha
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtAlpha -->
+
+> **Summary.** Numeric value for look at alpha.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -84,7 +103,10 @@ float LookAtAlpha;
 
 ### LookAtAlphaForNeck
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtAlphaForNeck -->
+
+> **Summary.** Numeric value for look at alpha for neck.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -93,7 +115,10 @@ float LookAtAlphaForNeck;
 
 ### LookAtLocation
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtLocation -->
+
+> **Summary.** Spatial value for look at location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -102,7 +127,10 @@ FVector LookAtLocation;
 
 ### LookAtClampOutside
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtClampOutside -->
+
+> **Summary.** Numeric value for look at clamp outside.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -111,7 +139,10 @@ float LookAtClampOutside;
 
 ### LookAtClampInside
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtClampInside -->
+
+> **Summary.** Numeric value for look at clamp inside.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -120,7 +151,10 @@ float LookAtClampInside;
 
 ### CurrentLookAtAlpha
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentLookAtAlpha -->
+
+> **Summary.** Numeric value for current look at alpha.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -129,7 +163,10 @@ float CurrentLookAtAlpha;
 
 ### CurrentLookAtAlphaForNeck
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentLookAtAlphaForNeck -->
+
+> **Summary.** Numeric value for current look at alpha for neck.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -138,7 +175,10 @@ float CurrentLookAtAlphaForNeck;
 
 ### CurrentLookAtLocation
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentLookAtLocation -->
+
+> **Summary.** Spatial value for current look at location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -147,7 +187,10 @@ FVector CurrentLookAtLocation;
 
 ### CurrentLookAtLocationForEyeL
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentLookAtLocationForEyeL -->
+
+> **Summary.** Vector value for current look at location for eye l.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -156,7 +199,10 @@ FVector CurrentLookAtLocationForEyeL;
 
 ### CurrentLookAtLocationForEyeR
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentLookAtLocationForEyeR -->
+
+> **Summary.** Vector value for current look at location for eye r.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -165,7 +211,10 @@ FVector CurrentLookAtLocationForEyeR;
 
 ### CurrentLookAtClampForEyeL
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentLookAtClampForEyeL -->
+
+> **Summary.** Numeric value for current look at clamp for eye l.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -174,7 +223,10 @@ float CurrentLookAtClampForEyeL;
 
 ### CurrentLookAtClampForEyeR
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentLookAtClampForEyeR -->
+
+> **Summary.** Numeric value for current look at clamp for eye r.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -183,7 +235,10 @@ float CurrentLookAtClampForEyeR;
 
 ### LookAtDistance
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtDistance -->
+
+> **Summary.** Spatial limit or size for look at distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -192,7 +247,10 @@ float LookAtDistance;
 
 ### LookAtSocketName
 
-Header line 61 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtSocketName -->
+
+> **Summary.** Stored look at socket name value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -201,7 +259,10 @@ FName LookAtSocketName;
 
 ### bEnableLookAtTargetLocation
 
-Header line 64 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEnableLookAtTargetLocation -->
+
+> **Summary.** Controls whether look at target location is enabled.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -210,7 +271,10 @@ bool bEnableLookAtTargetLocation;
 
 ### LookAtTargetLocation
 
-Header line 67 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtTargetLocation -->
+
+> **Summary.** Spatial value for look at target location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -219,7 +283,10 @@ FVector LookAtTargetLocation;
 
 ### LookAtInterpSpeed
 
-Header line 70 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LookAtInterpSpeed -->
+
+> **Summary.** Rate or multiplier for look at interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

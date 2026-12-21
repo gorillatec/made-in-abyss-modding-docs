@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured holding item similar info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItemSimilarInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ItemId
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ItemId -->
+
+> **Summary.** Identifier for item.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ int32 ItemId;
 
 ### ItemClass
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ItemClass -->
+
+> **Summary.** Stored item class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ Connected types: [AMIAHoldingItemBase](MIAHoldingItemBase.md).
 
 ### HoldingItemClass
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HoldingItemClass -->
+
+> **Summary.** Stored holding item class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -51,7 +64,10 @@ Connected types: [AMIAHoldingItemBase](MIAHoldingItemBase.md).
 
 ### SimilarItemId
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SimilarItemId -->
+
+> **Summary.** Identifier for similar item.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

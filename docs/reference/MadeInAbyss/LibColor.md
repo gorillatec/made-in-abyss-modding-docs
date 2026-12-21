@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable lib color helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.LibColor">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-linearcolortolabcolor"></a>
 ### LinearColorToLabColor
 
-Header line 14 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:LinearColorToLabColor -->
+
+> **Summary.** Applies sRGB decoding even though the input type is FLinearColor.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-lerplabcolortolinearcolor"></a>
 ### LerpLabColorToLinearColor
 
-Header line 17 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:LerpLabColorToLinearColor -->
+
+> **Summary.** Interpolates all four floats without clamping the interpolation parameter.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -70,7 +80,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-lerpcolorusinglab"></a>
 ### LerpColorUsingLab
 
-Header line 20 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:LerpColorUsingLab -->
+
+> **Summary.** Handles lerp color using lab.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -91,7 +104,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-labcolortolinearcolor"></a>
 ### LabColorToLinearColor
 
-Header line 23 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:LabColorToLinearColor -->
+
+> **Summary.** Uses a white-point-adjusted inverse matrix followed by sRGB encoding.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)

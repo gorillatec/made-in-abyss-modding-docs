@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adjusts particle size from speed over its lifetime.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleModuleSizeBySpeedOverTime">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Size
 
-Header line 13 · C++ `private` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:Size -->
+
+> **Summary.** Distribution mapping speed and lifetime to size.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FRawDistributionVector Size;
 
 ### InvertSpeed
 
-Header line 16 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:InvertSpeed -->
+
+> **Summary.** Reverses speed’s effect on size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ bool InvertSpeed;
 
 ### MaxSize
 
-Header line 19 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxSize -->
+
+> **Summary.** Largest allowed particle size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ FVector MaxSize;
 
 ### MinSize
 
-Header line 22 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MinSize -->
+
+> **Summary.** Smallest allowed particle size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

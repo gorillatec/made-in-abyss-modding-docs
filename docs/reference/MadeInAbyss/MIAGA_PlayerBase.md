@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player behavior and data; extends ga seeker base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_PlayerBase">Open this type in the interactive class reference</a>
@@ -34,7 +38,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick_updatejumpvelocity"></a>
 ### OnTick_UpdateJumpVelocity
 
-Header line 83 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick_UpdateJumpVelocity -->
+
+> **Summary.** Airborne input preserves the launch vector XY magnitude.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onskillstatechanged"></a>
 ### OnSkillStateChanged
 
-Header line 87 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnSkillStateChanged -->
+
+> **Summary.** Refreshes available ring-item actions after a skill changes.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-internal_onopenedringmenu"></a>
 ### Internal_OnOpenedRingMenu
 
-Header line 91 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:Internal_OnOpenedRingMenu -->
+
+> **Summary.** Refreshes available actions for the currently selected ring items.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-internal_onclosedringmenu"></a>
 ### Internal_OnClosedRingMenu
 
-Header line 94 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:Internal_OnClosedRingMenu -->
+
+> **Summary.** Set RingOpeningItemId from activation context.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsequencetargetpointtransform"></a>
 ### GetSequenceTargetPointTransform
 
-Header line 98 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSequenceTargetPointTransform -->
+
+> **Summary.** Returns sequence target point transform.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -126,7 +145,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getreloadmotionplayrate"></a>
 ### GetReloadMotionPlayRate
 
-Header line 101 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetReloadMotionPlayRate -->
+
+> **Summary.** Returns the bow reload rate.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -144,7 +166,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkforwardchargetotarget"></a>
 ### CheckForwardChargeToTarget
 
-Header line 105 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:CheckForwardChargeToTarget -->
+
+> **Summary.** Native distance, capsule minimum range, height and flying gates, then sphere obstruction.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -168,7 +193,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefPlayer
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefPlayer -->
+
+> **Summary.** Reference to the ref player object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -179,7 +207,10 @@ Connected types: [AMIAPlayerBase](MIAPlayerBase.md).
 
 ### bWantUnequipHoldingItem
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWantUnequipHoldingItem -->
+
+> **Summary.** Boolean flag for want unequip holding item.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -188,7 +219,10 @@ bool bWantUnequipHoldingItem;
 
 ### bWantEquipHoldingItem
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWantEquipHoldingItem -->
+
+> **Summary.** Boolean flag for want equip holding item.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -197,7 +231,10 @@ bool bWantEquipHoldingItem;
 
 ### bWantRestoreOthersItem
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWantRestoreOthersItem -->
+
+> **Summary.** Boolean flag for want restore others item.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -206,7 +243,10 @@ bool bWantRestoreOthersItem;
 
 ### bDisableMove
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDisableMove -->
+
+> **Summary.** Boolean flag for disable move.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -215,7 +255,10 @@ bool bDisableMove;
 
 ### bForceCloseRingMenu
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bForceCloseRingMenu -->
+
+> **Summary.** Boolean flag for force close ring menu.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -224,7 +267,10 @@ bool bForceCloseRingMenu;
 
 ### bKeepButtonPressedR2
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bKeepButtonPressedR2 -->
+
+> **Summary.** Boolean flag for keep button pressed r2.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -233,7 +279,10 @@ bool bKeepButtonPressedR2;
 
 ### bEndAbilityWhenClosedRingMenu
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEndAbilityWhenClosedRingMenu -->
+
+> **Summary.** Boolean flag for end ability when closed ring menu.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -242,7 +291,10 @@ bool bEndAbilityWhenClosedRingMenu;
 
 ### ReEquipDelayTime
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReEquipDelayTime -->
+
+> **Summary.** Timing value for re equip delay time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -251,7 +303,10 @@ float ReEquipDelayTime;
 
 ### bDisableCancelAbilityDueToItemSwap
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDisableCancelAbilityDueToItemSwap -->
+
+> **Summary.** Boolean flag for disable cancel ability due to item swap.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -260,7 +315,10 @@ bool bDisableCancelAbilityDueToItemSwap;
 
 ### bNotAllowEquip
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bNotAllowEquip -->
+
+> **Summary.** Boolean flag for not allow equip.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -269,7 +327,10 @@ bool bNotAllowEquip;
 
 ### bSatietyCheck
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bSatietyCheck -->
+
+> **Summary.** Boolean flag for satiety check.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -278,7 +339,10 @@ bool bSatietyCheck;
 
 ### AllowEquipItemTags
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AllowEquipItemTags -->
+
+> **Summary.** Gameplay tag for allow equip item tags.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -287,7 +351,10 @@ FGameplayTagContainer AllowEquipItemTags;
 
 ### AnimPlayRate
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnimPlayRate -->
+
+> **Summary.** Rate or multiplier for anim play rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -296,7 +363,10 @@ float AnimPlayRate;
 
 ### bKeepJumpVelocityInAir
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bKeepJumpVelocityInAir -->
+
+> **Summary.** Boolean flag for keep jump velocity in air.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -305,7 +375,10 @@ bool bKeepJumpVelocityInAir;
 
 ### KeepJumpVelocityInAirDeceleration
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KeepJumpVelocityInAirDeceleration -->
+
+> **Summary.** Numeric value for keep jump velocity in air deceleration.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -314,7 +387,10 @@ float KeepJumpVelocityInAirDeceleration;
 
 ### RefPostprocessCamera
 
-Header line 70 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefPostprocessCamera -->
+
+> **Summary.** Reference to the ref postprocess camera object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -325,7 +401,10 @@ Connected types: [AMIATPSCameraBase](MIATPSCameraBase.md).
 
 ### RefPostprocessMaterial
 
-Header line 73 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefPostprocessMaterial -->
+
+> **Summary.** Reference to the ref postprocess material object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -334,7 +413,10 @@ UMaterialInstanceDynamic* RefPostprocessMaterial;
 
 ### UpdateJumpVelocityTask
 
-Header line 76 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:UpdateJumpVelocityTask -->
+
+> **Summary.** Reference to the update jump velocity task object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

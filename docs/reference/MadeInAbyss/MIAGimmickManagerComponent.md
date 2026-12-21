@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Coordinates gimmick objects and lifecycle; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGimmickManagerComponent">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatesignificance"></a>
 ### UpdateSignificance
 
-Header line 27 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateSignificance -->
+
+> **Summary.** Updates significance.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-unregistergimmick"></a>
 ### UnregisterGimmick
 
-Header line 30 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UnregisterGimmick -->
+
+> **Summary.** Removes all matching pointers by swapping in the tail entry, including duplicates.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-registergimmick"></a>
 ### RegisterGimmick
 
-Header line 33 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RegisterGimmick -->
+
+> **Summary.** Performs register gimmick using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +100,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onlevelsetup"></a>
 ### OnLevelSetup
 
-Header line 36 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnLevelSetup -->
+
+> **Summary.** The argument is unused.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -105,7 +121,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializeminingpoints"></a>
 ### InitializeMiningPoints
 
-Header line 39 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitializeMiningPoints -->
+
+> **Summary.** ID 5 uses parameters 0 through 4.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -123,7 +142,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializecollectingpoints"></a>
 ### InitializeCollectingPoints
 
-Header line 42 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitializeCollectingPoints -->
+
+> **Summary.** Saved -1 removes a point and -2 rolls it.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -141,7 +163,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getnorthvector"></a>
 ### GetNorthVector
 
-Header line 45 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetNorthVector -->
+
+> **Summary.** Adds each magnetic field direction with inverse-square attenuation beyond unit denominator.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -164,7 +189,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Gimmicks
 
-Header line 15 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Gimmicks -->
+
+> **Summary.** Collection of gimmicks values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -175,7 +203,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md).
 
 ### SignificanceBucketSize
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SignificanceBucketSize -->
+
+> **Summary.** Number or size of significance bucket size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -184,7 +215,10 @@ TArray<int32> SignificanceBucketSize;
 
 ### SignificanceDistance
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SignificanceDistance -->
+
+> **Summary.** Spatial limit or size for significance distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines character interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACharacterInterface">Open this type in the interactive class reference</a>
@@ -45,7 +49,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-resetcapsulecollision"></a>
 ### ResetCapsuleCollision
 
-Header line 25 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ResetCapsuleCollision -->
+
+> **Summary.** Resets capsule collision to its default state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -65,7 +72,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onhit"></a>
 ### OnHit
 
-Header line 28 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnHit -->
+
+> **Summary.** Handles the hit event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -90,7 +100,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isonceoverlap"></a>
 ### IsOnceOverlap
 
-Header line 31 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsOnceOverlap -->
+
+> **Summary.** Reports whether once overlap is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -110,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ismoving"></a>
 ### IsMoving
 
-Header line 34 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsMoving -->
+
+> **Summary.** Reports whether moving is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -130,7 +146,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isinair"></a>
 ### IsInAir
 
-Header line 37 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsInAir -->
+
+> **Summary.** Reports whether in air is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -150,7 +169,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isidle"></a>
 ### IsIdle
 
-Header line 40 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsIdle -->
+
+> **Summary.** Reports whether idle is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -170,7 +192,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbusy"></a>
 ### IsBusy
 
-Header line 43 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:IsBusy -->
+
+> **Summary.** Reports whether busy is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -190,7 +215,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getusoundvowelcomponent"></a>
 ### GetUSoundVowelComponent
 
-Header line 46 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetUSoundVowelComponent -->
+
+> **Summary.** Returns u sound vowel component data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -210,7 +238,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmodularcharactercomponent"></a>
 ### GetModularCharacterComponent
 
-Header line 49 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetModularCharacterComponent -->
+
+> **Summary.** Returns modular character component data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -230,7 +261,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfacialmanagercomponent"></a>
 ### GetFacialManagerComponent
 
-Header line 52 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetFacialManagerComponent -->
+
+> **Summary.** Returns facial manager component data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -250,7 +284,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentability"></a>
 ### GetCurrentAbility
 
-Header line 55 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GetCurrentAbility -->
+
+> **Summary.** Returns current ability data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -271,7 +308,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcharacterstatus"></a>
 ### GetCharacterStatus
 
-Header line 58 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCharacterStatus -->
+
+> **Summary.** Returns character status data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -291,7 +331,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbloodyexpressioncomponent"></a>
 ### GetBloodyExpressionComponent
 
-Header line 61 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetBloodyExpressionComponent -->
+
+> **Summary.** Returns bloody expression component data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -311,7 +354,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-eventrespawn"></a>
 ### EventRespawn
 
-Header line 64 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:EventRespawn -->
+
+> **Summary.** Handles the respawn event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -331,7 +377,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canmotioncancelnow"></a>
 ### CanMotionCancelNow
 
-Header line 67 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:CanMotionCancelNow -->
+
+> **Summary.** Checks whether motion cancel now is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -351,7 +400,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cancelability"></a>
 ### CancelAbility
 
-Header line 70 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:CancelAbility -->
+
+> **Summary.** Checks whether cel ability is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -371,7 +423,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cancelabilities"></a>
 ### CancelAbilities
 
-Header line 73 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:CancelAbilities -->
+
+> **Summary.** Checks whether cel abilities is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

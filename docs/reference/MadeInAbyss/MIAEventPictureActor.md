@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines event picture actor gameplay or editor data and behavior; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAEventPictureActor">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setrenderoffset"></a>
 ### SetRenderOffset
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRenderOffset -->
+
+> **Summary.** Sets or updates render offset.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playanime"></a>
 ### PlayAnime
 
-Header line 41 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:PlayAnime -->
+
+> **Summary.** Starts anime playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -73,7 +83,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hide"></a>
 ### Hide
 
-Header line 44 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:Hide -->
+
+> **Summary.** Hides from view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -94,7 +107,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrenderoffset"></a>
 ### GetRenderOffset
 
-Header line 47 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetRenderOffset -->
+
+> **Summary.** Returns render offset data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -112,7 +128,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-animeinout"></a>
 ### AnimeInOut
 
-Header line 50 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:AnimeInOut -->
+
+> **Summary.** Performs anime in out using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -137,7 +156,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### WidgetComponent
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WidgetComponent -->
+
+> **Summary.** Reference to the widget component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -148,7 +170,10 @@ Connected types: [UMIAWidgetComponent](MIAWidgetComponent.md).
 
 ### PictureWidget
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PictureWidget -->
+
+> **Summary.** Reference to the picture widget object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -159,7 +184,10 @@ Connected types: [UMIAEventPictureWidget](MIAEventPictureWidget.md).
 
 ### ID
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -168,7 +196,10 @@ int32 ID;
 
 ### PlaySpeed
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlaySpeed -->
+
+> **Summary.** Rate or multiplier for play speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -177,7 +208,10 @@ float PlaySpeed;
 
 ### Space
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Space -->
+
+> **Summary.** Category or mode used for space.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -186,7 +220,10 @@ EWidgetSpace Space;
 
 ### bIsLoading
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsLoading -->
+
+> **Summary.** Indicates whether the object is marked loading.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -195,7 +232,10 @@ bool bIsLoading;
 
 ### bIsBusy
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsBusy -->
+
+> **Summary.** Indicates whether the object is marked busy.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

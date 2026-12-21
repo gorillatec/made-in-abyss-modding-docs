@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages costume cursor interface elements.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.CostumeCursor">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-update"></a>
 ### Update
 
-Header line 14 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Update -->
+
+> **Summary.** Replaces the costume cursor’s equipment data with the supplied costume.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevslot"></a>
 ### PrevSlot
 
-Header line 17 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevSlot -->
+
+> **Summary.** Moves to the previous slot.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -70,7 +80,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevpart"></a>
 ### PrevPart
 
-Header line 20 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevPart -->
+
+> **Summary.** Moves to the previous part.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextslot"></a>
 ### NextSlot
 
-Header line 23 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextSlot -->
+
+> **Summary.** Moves to the next slot.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -108,7 +124,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextpart"></a>
 ### NextPart
 
-Header line 26 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextPart -->
+
+> **Summary.** Moves to the next part.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -127,7 +146,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 29 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Initializes the costume cursor state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -146,7 +168,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfocus"></a>
 ### GetFocus
 
-Header line 32 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetFocus -->
+
+> **Summary.** Writes the costume part, accessory slot index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)

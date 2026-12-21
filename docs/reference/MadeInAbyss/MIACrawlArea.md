@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines crawl area gameplay or editor data and behavior; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACrawlArea">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-oncomponentendoverlap_outer"></a>
 ### OnComponentEndOverlap_Outer
 
-Header line 33 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnComponentEndOverlap_Outer -->
+
+> **Summary.** Ends the crawl-area response when a character leaves the outer area.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oncomponentbeginoverlap_inner"></a>
 ### OnComponentBeginOverlap_Inner
 
-Header line 36 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnComponentBeginOverlap_Inner -->
+
+> **Summary.** Starts the crawl-entry response when an eligible character overlaps the inner area.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -75,7 +85,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SceneComp
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SceneComp -->
+
+> **Summary.** Reference to the scene comp object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -84,7 +97,10 @@ USceneComponent* SceneComp;
 
 ### Size
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Size -->
+
+> **Summary.** Number or size of size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -93,7 +109,10 @@ FVector Size;
 
 ### InnerCollision
 
-Header line 23 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:InnerCollision -->
+
+> **Summary.** Reference to the inner collision object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -102,7 +121,10 @@ UBoxComponent* InnerCollision;
 
 ### OuterCollision
 
-Header line 26 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:OuterCollision -->
+
+> **Summary.** Reference to the outer collision object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

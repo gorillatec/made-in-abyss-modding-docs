@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player aim behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_AimBase">Open this type in the interactive class reference</a>
@@ -46,7 +50,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatetargetlocation"></a>
 ### UpdateTargetLocation
 
-Header line 88 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateTargetLocation -->
+
+> **Summary.** Updates target location from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -64,7 +71,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatecrosshair"></a>
 ### UpdateCrosshair
 
-Header line 91 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateCrosshair -->
+
+> **Summary.** Updates crosshair from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -82,7 +92,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstatestarted"></a>
 ### OnStateStarted
 
-Header line 94 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateStarted -->
+
+> **Summary.** Handles the state started event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -101,7 +114,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateended"></a>
 ### OnStateEnded
 
-Header line 97 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateEnded -->
+
+> **Summary.** Handles the state ended event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -120,7 +136,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onnockedarrow"></a>
 ### OnNockedArrow
 
-Header line 100 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnNockedArrow -->
+
+> **Summary.** Handles the nocked arrow event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -138,7 +157,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onactionaimstart_end"></a>
 ### OnActionAimStart_End
 
-Header line 103 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnActionAimStart_End -->
+
+> **Summary.** Handles the action aim start end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -156,7 +178,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onactionaimend_end"></a>
 ### OnActionAimEnd_End
 
-Header line 106 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnActionAimEnd_End -->
+
+> **Summary.** Handles the action aim end end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -174,7 +199,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-firing"></a>
 ### Firing
 
-Header line 109 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Firing -->
+
+> **Summary.** Performs firing using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -192,7 +220,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_setcrosshairpredicthit"></a>
 ### BP_SetCrosshairPredictHit
 
-Header line 112 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_SetCrosshairPredictHit -->
+
+> **Summary.** Performs Blueprint set crosshair predict hit using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -212,7 +243,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playfiremotion"></a>
 ### BP_PlayFireMotion
 
-Header line 115 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_PlayFireMotion -->
+
+> **Summary.** Performs Blueprint play fire motion using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -232,7 +266,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_ontick"></a>
 ### BP_OnTick
 
-Header line 118 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_OnTick -->
+
+> **Summary.** Performs Blueprint on tick using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -251,7 +288,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onreloadstart"></a>
 ### BP_OnReloadStart
 
-Header line 121 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnReloadStart -->
+
+> **Summary.** Performs Blueprint on reload start using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -271,7 +311,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onreloadend"></a>
 ### BP_OnReloadEnd
 
-Header line 124 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnReloadEnd -->
+
+> **Summary.** Performs Blueprint on reload end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -291,7 +334,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_oncrosshairstopped"></a>
 ### BP_OnCrosshairStopped
 
-Header line 127 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnCrosshairStopped -->
+
+> **Summary.** Performs Blueprint on crosshair stopped using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -311,7 +357,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_oncrosshairmoved"></a>
 ### BP_OnCrosshairMoved
 
-Header line 130 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnCrosshairMoved -->
+
+> **Summary.** Performs Blueprint on crosshair moved using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -331,7 +380,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onactionaimstart_end"></a>
 ### BP_OnActionAimStart_End
 
-Header line 133 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnActionAimStart_End -->
+
+> **Summary.** Performs Blueprint on action aim start end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -351,7 +403,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onactionaimend_end"></a>
 ### BP_OnActionAimEnd_End
 
-Header line 136 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnActionAimEnd_End -->
+
+> **Summary.** Performs Blueprint on action aim end end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -371,7 +426,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_getcrosshairspreadrate"></a>
 ### BP_GetCrosshairSpreadRate
 
-Header line 139 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_GetCrosshairSpreadRate -->
+
+> **Summary.** Performs Blueprint get crosshair spread rate using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -391,7 +449,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_callcrosshairincreasespread"></a>
 ### BP_CallCrosshairIncreaseSpread
 
-Header line 142 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_CallCrosshairIncreaseSpread -->
+
+> **Summary.** Performs Blueprint call crosshair increase spread using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -414,7 +475,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefWeapon
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefWeapon -->
+
+> **Summary.** Reference to the ref weapon object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -425,7 +489,10 @@ Connected types: [AMIAHoldingItem_RangedWeaponBase](MIAHoldingItem_RangedWeaponB
 
 ### InitialSpeed
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InitialSpeed -->
+
+> **Summary.** Rate or multiplier for initial speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -434,7 +501,10 @@ float InitialSpeed;
 
 ### MinSpreadDegree
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MinSpreadDegree -->
+
+> **Summary.** Numeric value for min spread degree.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -443,7 +513,10 @@ float MinSpreadDegree;
 
 ### MaxSpreadDegree
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxSpreadDegree -->
+
+> **Summary.** Numeric value for max spread degree.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -452,7 +525,10 @@ float MaxSpreadDegree;
 
 ### Crosshair_MaxSpreadUnit
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Crosshair_MaxSpreadUnit -->
+
+> **Summary.** Numeric value for crosshair max spread unit.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -461,7 +537,10 @@ float Crosshair_MaxSpreadUnit;
 
 ### Crosshair_DecreaseSpreadTime
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Crosshair_DecreaseSpreadTime -->
+
+> **Summary.** Timing value for crosshair decrease spread time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -470,7 +549,10 @@ float Crosshair_DecreaseSpreadTime;
 
 ### CrosshairModifier_InputMove
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CrosshairModifier_InputMove -->
+
+> **Summary.** Numeric value for crosshair modifier input move.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -479,7 +561,10 @@ float CrosshairModifier_InputMove;
 
 ### CrosshairModifier_TurnAxis
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CrosshairModifier_TurnAxis -->
+
+> **Summary.** Numeric value for crosshair modifier turn axis.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -488,7 +573,10 @@ float CrosshairModifier_TurnAxis;
 
 ### CrosshairModifier_MouseAxis
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CrosshairModifier_MouseAxis -->
+
+> **Summary.** Numeric value for crosshair modifier mouse axis.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -497,7 +585,10 @@ float CrosshairModifier_MouseAxis;
 
 ### bAimDownSight
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bAimDownSight -->
+
+> **Summary.** Boolean flag for aim down sight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -506,7 +597,10 @@ bool bAimDownSight;
 
 ### bEnableCrosshairSpread
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEnableCrosshairSpread -->
+
+> **Summary.** Controls whether crosshair spread is enabled.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -515,7 +609,10 @@ bool bEnableCrosshairSpread;
 
 ### TargetLocation
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetLocation -->
+
+> **Summary.** Spatial value for target location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -524,7 +621,10 @@ FVector TargetLocation;
 
 ### ActualTargetLocation
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ActualTargetLocation -->
+
+> **Summary.** Spatial value for actual target location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -533,7 +633,10 @@ FVector ActualTargetLocation;
 
 ### PredictHitEnemy
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PredictHitEnemy -->
+
+> **Summary.** Boolean value for predict hit enemy.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -542,7 +645,10 @@ bool PredictHitEnemy;
 
 ### ParabolicHeightOffset
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParabolicHeightOffset -->
+
+> **Summary.** Spatial value for parabolic height offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -551,7 +657,10 @@ float ParabolicHeightOffset;
 
 ### DefaultBulletClass
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DefaultBulletClass -->
+
+> **Summary.** Stored default bullet class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -562,7 +671,10 @@ Connected types: [AMIAProjectileBase](MIAProjectileBase.md).
 
 ### AimOffsetCenterLoc
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetCenterLoc -->
+
+> **Summary.** Vector value for aim offset center loc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -571,7 +683,10 @@ FVector AimOffsetCenterLoc;
 
 ### AimOffsetCenterRot
 
-Header line 69 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetCenterRot -->
+
+> **Summary.** Rotation value for aim offset center rot.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -580,7 +695,10 @@ FRotator AimOffsetCenterRot;
 
 ### AimOffsetPitchMinRot
 
-Header line 72 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetPitchMinRot -->
+
+> **Summary.** Rotation value for aim offset pitch min rot.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -589,7 +707,10 @@ FRotator AimOffsetPitchMinRot;
 
 ### AimOffsetPitchMaxRot
 
-Header line 75 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetPitchMaxRot -->
+
+> **Summary.** Rotation value for aim offset pitch max rot.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -598,7 +719,10 @@ FRotator AimOffsetPitchMaxRot;
 
 ### bWeaponBrokenEnd
 
-Header line 78 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWeaponBrokenEnd -->
+
+> **Summary.** Boolean flag for weapon broken end.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -607,7 +731,10 @@ bool bWeaponBrokenEnd;
 
 ### BulletClass
 
-Header line 82 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:BulletClass -->
+
+> **Summary.** Stored bullet class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))

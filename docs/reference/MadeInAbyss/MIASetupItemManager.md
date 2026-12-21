@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Coordinates setup item objects and lifecycle.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASetupItemManager">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-removegimmickitem"></a>
 ### RemoveGimmickItem
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveGimmickItem -->
+
+> **Summary.** Removes gimmick item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-registerusedimpressionbox"></a>
 ### RegisterUsedImpressionBox
 
-Header line 49 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RegisterUsedImpressionBox -->
+
+> **Summary.** Handles register used impression box.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isusedimpressionbox"></a>
 ### IsUsedImpressionBox
 
-Header line 52 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsUsedImpressionBox -->
+
+> **Summary.** Checks whether the impression box has already been used.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -86,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsetupitemmanager"></a>
 ### GetSetupItemManager
 
-Header line 55 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetSetupItemManager -->
+
+> **Summary.** Returns setup item manager.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -104,7 +120,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addgimmickitem"></a>
 ### AddGimmickItem
 
-Header line 58 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddGimmickItem -->
+
+> **Summary.** Adds gimmick item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -125,7 +144,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RopeInfos
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RopeInfos -->
+
+> **Summary.** Collection of rope infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -136,7 +158,10 @@ Connected types: [FMIASetupItemInfo](MIASetupItemInfo.md).
 
 ### HakenInfos
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HakenInfos -->
+
+> **Summary.** Collection of haken infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -147,7 +172,10 @@ Connected types: [FMIASetupItemInfo](MIASetupItemInfo.md).
 
 ### GimmickItemInfos
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GimmickItemInfos -->
+
+> **Summary.** Lookup table for gimmick item infos.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -158,7 +186,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md), [FMIASetupItemInfo](MIASe
 
 ### GimmickItemInfoDB
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GimmickItemInfoDB -->
+
+> **Summary.** Reference to the gimmick item information db object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -167,7 +198,10 @@ UDataTable* GimmickItemInfoDB;
 
 ### ItemWithReuseTimeUsedTimes
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ItemWithReuseTimeUsedTimes -->
+
+> **Summary.** Lookup table for item with reuse time used times.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -176,7 +210,10 @@ TMap<int32, float> ItemWithReuseTimeUsedTimes;
 
 ### UsedImpressionBoxInfos
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UsedImpressionBoxInfos -->
+
+> **Summary.** Collection of used impression box infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -187,7 +224,10 @@ Connected types: [FMIAUsedImpressionBoxInfo](MIAUsedImpressionBoxInfo.md).
 
 ### TempGimmickItemSpawnInfos
 
-Header line 37 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:TempGimmickItemSpawnInfos -->
+
+> **Summary.** Collection of temp gimmick item spawn infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -198,7 +238,10 @@ Connected types: [FMIAGimmickItemSpawnInfo](MIAGimmickItemSpawnInfo.md).
 
 ### UnusedGimmickItemSpawnInfos
 
-Header line 40 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:UnusedGimmickItemSpawnInfos -->
+
+> **Summary.** Collection of unused gimmick item spawn infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

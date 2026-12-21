@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured postprocess material info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPostprocessMaterialInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Tag
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Tag -->
+
+> **Summary.** Gameplay tag for tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ FGameplayTag Tag;
 
 ### Material
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Material -->
+
+> **Summary.** Reference to the material object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ UMaterialInterface* Material;
 
 ### bUseMaterialInstanceDynamic
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseMaterialInstanceDynamic -->
+
+> **Summary.** Controls whether material instance dynamic is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ bool bUseMaterialInstanceDynamic;
 
 ### Setting
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Setting -->
+
+> **Summary.** Stored setting value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ FPostProcessSettings Setting;
 
 ### MaterialInstanceDynamic
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaterialInstanceDynamic -->
+
+> **Summary.** Reference to the material instance dynamic object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages capture chara interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACaptureCharaWidget">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setgenericcharacapture"></a>
 ### SetGenericCharaCapture
 
-Header line 23 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetGenericCharaCapture -->
+
+> **Summary.** Sets or updates generic chara capture.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -56,7 +63,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getruckid"></a>
 ### GetRuckId
 
-Header line 26 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetRuckId -->
+
+> **Summary.** Returns ruck id.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -78,7 +88,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### CaptureCharacter
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CaptureCharacter -->
+
+> **Summary.** Reference to the capture character object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +102,10 @@ Connected types: [AMIACaptureCharacter](MIACaptureCharacter.md).
 
 ### ArrangementIndex
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArrangementIndex -->
+
+> **Summary.** Position of arrangement in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

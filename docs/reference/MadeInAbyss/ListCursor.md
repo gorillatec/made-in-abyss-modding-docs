@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages list cursor interface elements.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.ListCursor">Open this type in the interactive class reference</a>
@@ -49,7 +53,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setpageposition"></a>
 ### SetPagePosition
 
-Header line 12 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetPagePosition -->
+
+> **Summary.** Sets or updates page position.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -68,7 +75,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlistindex"></a>
 ### SetListIndex
 
-Header line 15 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetListIndex -->
+
+> **Summary.** Selects an in-range list item and normalizes the visible cursor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +97,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-select"></a>
 ### Select
 
-Header line 18 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Select -->
+
+> **Summary.** Selects from available choices.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -106,7 +119,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevpageposition"></a>
 ### PrevPagePosition
 
-Header line 21 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevPagePosition -->
+
+> **Summary.** Moves to the previous page position.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -125,7 +141,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevpage"></a>
 ### PrevPage
 
-Header line 24 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevPage -->
+
+> **Summary.** Moves to the previous page.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -144,7 +163,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevcsr"></a>
 ### PrevCsr
 
-Header line 27 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevCsr -->
+
+> **Summary.** Moves to the previous csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -163,7 +185,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextpageposition"></a>
 ### NextPagePosition
 
-Header line 30 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextPagePosition -->
+
+> **Summary.** Moves to the next page position.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -182,7 +207,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextpage"></a>
 ### NextPage
 
-Header line 33 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextPage -->
+
+> **Summary.** Moves to the next page.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -201,7 +229,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextcsr"></a>
 ### NextCsr
 
-Header line 36 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextCsr -->
+
+> **Summary.** Moves to the next csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -220,7 +251,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 39 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Sets list size, visible window size and initial selected index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -240,7 +274,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpagesize"></a>
 ### GetPageSize
 
-Header line 42 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPageSize -->
+
+> **Summary.** Returns visible items per page.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -258,7 +295,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpageposition"></a>
 ### GetPagePosition
 
-Header line 45 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPagePosition -->
+
+> **Summary.** Returns first visible item index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -276,7 +316,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpagelistindiceswithmargin"></a>
 ### GetPageListIndicesWithMargin
 
-Header line 48 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetPageListIndicesWithMargin -->
+
+> **Summary.** The leading margin includes negative placeholders for slots before the first entry.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -295,7 +338,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpagelistindiceswithbackmargin"></a>
 ### GetPageListIndicesWithBackMargin
 
-Header line 51 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetPageListIndicesWithBackMargin -->
+
+> **Summary.** Starts at the first visible index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -314,7 +360,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpagelistindices"></a>
 ### GetPageListIndices
 
-Header line 54 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetPageListIndices -->
+
+> **Summary.** Returns result.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -332,7 +381,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpageindex"></a>
 ### GetPageIndex
 
-Header line 57 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPageIndex -->
+
+> **Summary.** Returns relative page index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -350,7 +402,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistsize"></a>
 ### GetListSize
 
-Header line 60 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetListSize -->
+
+> **Summary.** Returns list size.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -368,7 +423,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistindices"></a>
 ### GetListIndices
 
-Header line 63 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetListIndices -->
+
+> **Summary.** Returns every item index in the cursor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -386,7 +444,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistindex"></a>
 ### GetListIndex
 
-Header line 66 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetListIndex -->
+
+> **Summary.** Returns list index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -404,7 +465,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getindexofindiceswithmargin"></a>
 ### GetIndexOfIndicesWithMargin
 
-Header line 69 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetIndexOfIndicesWithMargin -->
+
+> **Summary.** Finds an item index within the visible page range plus the requested margin.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -424,7 +488,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-conv_listcursortostring"></a>
 ### Conv_ListCursorToString
 
-Header line 72 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:Conv_ListCursorToString -->
+
+> **Summary.** Formats list cursor selection, visible item count, and page size for debugging.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -442,7 +509,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changelistsize"></a>
 ### ChangeListSize
 
-Header line 75 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangeListSize -->
+
+> **Summary.** Changes list size from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -460,7 +530,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addcsr"></a>
 ### AddCsr
 
-Header line 78 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddCsr -->
+
+> **Summary.** Adds csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

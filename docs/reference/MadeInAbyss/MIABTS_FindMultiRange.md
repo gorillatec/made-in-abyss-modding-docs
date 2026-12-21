@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines bts find multi range gameplay or editor data and behavior; extends bt service.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABTS_FindMultiRange">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bTerritoryInside
 
-Header line 15 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bTerritoryInside -->
+
+> **Summary.** Boolean flag for territory inside.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ bool bTerritoryInside;
 
 ### bPlayerOnly
 
-Header line 18 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPlayerOnly -->
+
+> **Summary.** Boolean flag for player only.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ bool bPlayerOnly;
 
 ### RangeInfos
 
-Header line 21 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RangeInfos -->
+
+> **Summary.** Collection of range infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -55,7 +68,10 @@ Connected types: [FMIADecoratorRangeInfo](MIADecoratorRangeInfo.md).
 
 ### Observed
 
-Header line 24 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:Observed -->
+
+> **Summary.** Stored observed value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ FBlackboardKeySelector Observed;
 
 ### bUseTarget
 
-Header line 27 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseTarget -->
+
+> **Summary.** Controls whether target is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -73,7 +92,10 @@ bool bUseTarget;
 
 ### MatchTarget
 
-Header line 30 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:MatchTarget -->
+
+> **Summary.** Stored match target value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -82,7 +104,10 @@ FBlackboardKeySelector MatchTarget;
 
 ### Target
 
-Header line 33 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:Target -->
+
+> **Summary.** Reference to the target object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -91,7 +116,10 @@ AActor* Target;
 
 ### ServiceIndex
 
-Header line 36 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:ServiceIndex -->
+
+> **Summary.** Position of service in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

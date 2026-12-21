@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for player abyss cursing duration time.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPlayerAbyssCursingDurationTimeInfoSet">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RedWhistleDurationTimes
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RedWhistleDurationTimes -->
+
+> **Summary.** Collection of red whistle duration times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ TArray<float> RedWhistleDurationTimes;
 
 ### BlueWhistleDurationTimes
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BlueWhistleDurationTimes -->
+
+> **Summary.** Collection of blue whistle duration times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ TArray<float> BlueWhistleDurationTimes;
 
 ### MoonWhistleDurationTimes
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoonWhistleDurationTimes -->
+
+> **Summary.** Collection of moon whistle duration times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ TArray<float> MoonWhistleDurationTimes;
 
 ### BlackWhistleDurationTimes
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BlackWhistleDurationTimes -->
+
+> **Summary.** Collection of black whistle duration times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ TArray<float> BlackWhistleDurationTimes;
 
 ### WhiteWhistleDurationTimes
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WhiteWhistleDurationTimes -->
+
+> **Summary.** Collection of white whistle duration times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

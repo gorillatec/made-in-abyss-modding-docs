@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for aihuman weapon set.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAIHumanWeaponSet">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### EquipedIdleWalkRun
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EquipedIdleWalkRun -->
+
+> **Summary.** Reference to the equiped idle walk run object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ UBlendSpaceBase* EquipedIdleWalkRun;
 
 ### AimedIdleWalkRun
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimedIdleWalkRun -->
+
+> **Summary.** Reference to the aimed idle walk run object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ UBlendSpaceBase* AimedIdleWalkRun;
 
 ### EvadeMontages
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EvadeMontages -->
+
+> **Summary.** Collection of evade montages values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ TArray<UAnimMontage*> EvadeMontages;
 
 ### DamageMontages
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageMontages -->
+
+> **Summary.** Stored damage montages value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ Connected types: [FMIAAIHumanDamageMontages](MIAAIHumanDamageMontages.md).
 
 ### ShootingMotions
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShootingMotions -->
+
+> **Summary.** Stored shooting motions value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -75,7 +94,10 @@ Connected types: [FMIAAIHumanShootingMotions](MIAAIHumanShootingMotions.md).
 
 ### FallMontages
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FallMontages -->
+
+> **Summary.** Reference to the fall montages object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -84,7 +106,10 @@ UAnimMontage* FallMontages;
 
 ### LandMontages
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LandMontages -->
+
+> **Summary.** Reference to the land montages object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for an play particle effect.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAN_PlayParticleEffect">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### HideByDistance
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HideByDistance -->
+
+> **Summary.** Spatial limit or size for hide by distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ float HideByDistance;
 
 ### HideByMaps
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HideByMaps -->
+
+> **Summary.** Collection of hide by maps values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ TArray<int32> HideByMaps;
 
 ### IDTag
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IDTag -->
+
+> **Summary.** Stored identifier tag value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ FName IDTag;
 
 ### OverrideLocationOffsets
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OverrideLocationOffsets -->
+
+> **Summary.** Collection of override location offsets values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ Connected types: [FMIAPlayParticleEffect_OverrideLocationOffset](MIAPlayParticle
 
 ### OverrideRotationOffsets
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OverrideRotationOffsets -->
+
+> **Summary.** Collection of override rotation offsets values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -75,7 +94,10 @@ Connected types: [FMIAPlayParticleEffect_OverrideRotationOffset](MIAPlayParticle
 
 ### OverrideScales
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OverrideScales -->
+
+> **Summary.** Collection of override scales values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured seeker attack param for import data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerAttackParamForImport">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SkillLevel
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SkillLevel -->
+
+> **Summary.** Numeric value for skill level.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ float SkillLevel;
 
 ### AttackDamage
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackDamage -->
+
+> **Summary.** Numeric value for attack damage.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float AttackDamage;
 
 ### AttackRange
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackRange -->
+
+> **Summary.** Spatial limit or size for attack range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float AttackRange;
 
 ### ForwardChargeRange
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForwardChargeRange -->
+
+> **Summary.** Spatial limit or size for forward charge range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float ForwardChargeRange;
 
 ### ForwardChargeSpeed
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForwardChargeSpeed -->
+
+> **Summary.** Rate or multiplier for forward charge speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ float ForwardChargeSpeed;
 
 ### KnockbackDirV
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KnockbackDirV -->
+
+> **Summary.** Numeric value for knockback dir v.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ float KnockbackDirV;
 
 ### KnockbackDirH
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KnockbackDirH -->
+
+> **Summary.** Numeric value for knockback dir h.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +114,10 @@ float KnockbackDirH;
 
 ### KnockbackScale
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KnockbackScale -->
+
+> **Summary.** Rate or multiplier for knockback scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +126,10 @@ float KnockbackScale;
 
 ### TargetSearchRange
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetSearchRange -->
+
+> **Summary.** Spatial limit or size for target search range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -107,7 +138,10 @@ float TargetSearchRange;
 
 ### TargetPriorityRange
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetPriorityRange -->
+
+> **Summary.** Spatial limit or size for target priority range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -116,7 +150,10 @@ float TargetPriorityRange;
 
 ### TargetFOV
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetFOV -->
+
+> **Summary.** Numeric value for target field of view.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -125,7 +162,10 @@ float TargetFOV;
 
 ### HitStopTimeDilation
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HitStopTimeDilation -->
+
+> **Summary.** Numeric value for hit stop time dilation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -134,7 +174,10 @@ float HitStopTimeDilation;
 
 ### HitStopDuration
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HitStopDuration -->
+
+> **Summary.** Timing value for hit stop duration.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -143,7 +186,10 @@ float HitStopDuration;
 
 ### bGlobalHitStop
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bGlobalHitStop -->
+
+> **Summary.** Boolean flag for global hit stop.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -152,7 +198,10 @@ bool bGlobalHitStop;
 
 ### CutInCameraName
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CutInCameraName -->
+
+> **Summary.** Text used for cut in camera name.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -161,7 +210,10 @@ FString CutInCameraName;
 
 ### CutInCameraChance
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CutInCameraChance -->
+
+> **Summary.** Numeric value for cut in camera chance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

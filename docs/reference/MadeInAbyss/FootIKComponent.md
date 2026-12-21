@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds foot item kind behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.FootIKComponent">Open this type in the interactive class reference</a>
@@ -36,7 +40,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatehipoffset"></a>
 ### UpdateHipOffset
 
-Header line 34 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateHipOffset -->
+
+> **Summary.** Updates hip offset from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -55,7 +62,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatefootrotation"></a>
 ### UpdateFootRotation
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateFootRotation -->
+
+> **Summary.** Updates foot rotation from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatefootoffset"></a>
 ### UpdateFootOffset
 
-Header line 40 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateFootOffset -->
+
+> **Summary.** Updates foot offset from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -95,7 +108,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatecapsulehalfheight"></a>
 ### UpdateCapsuleHalfHeight
 
-Header line 43 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateCapsuleHalfHeight -->
+
+> **Summary.** Updates capsule half height from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -115,7 +131,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetvariables"></a>
 ### ResetVariables
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetVariables -->
+
+> **Summary.** Resets variables to its default state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -133,7 +152,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetenableupdateikcount"></a>
 ### ResetEnableUpdateIKCount
 
-Header line 49 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetEnableUpdateIKCount -->
+
+> **Summary.** Resets enable update item kind count to its default state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -151,7 +173,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplacementnum"></a>
 ### GetPlacementNum
 
-Header line 52 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPlacementNum -->
+
+> **Summary.** Returns placement num data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -169,7 +194,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplacement"></a>
 ### GetPlacement
 
-Header line 55 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPlacement -->
+
+> **Summary.** Returns placement data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -188,7 +216,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enableupdateik"></a>
 ### EnableUpdateIK
 
-Header line 58 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EnableUpdateIK -->
+
+> **Summary.** Enables update item kind behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -206,7 +237,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disableupdateik"></a>
 ### DisableUpdateIK
 
-Header line 61 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DisableUpdateIK -->
+
+> **Summary.** Disables update item kind behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -227,7 +261,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Placements
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Placements -->
+
+> **Summary.** Collection of placements values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -238,7 +275,10 @@ Connected types: [FFootIKPlacement](FootIKPlacement.md).
 
 ### HipOffset
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HipOffset -->
+
+> **Summary.** Spatial value for hip offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -247,7 +287,10 @@ float HipOffset;
 
 ### CapsuleHalfHeight
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CapsuleHalfHeight -->
+
+> **Summary.** Spatial limit or size for capsule half height.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -256,7 +299,10 @@ float CapsuleHalfHeight;
 
 ### Desc
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Desc -->
+
+> **Summary.** Stored desc value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -267,7 +313,10 @@ Connected types: [FFootIKDesc](FootIKDesc.md).
 
 ### bEnableSystem
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEnableSystem -->
+
+> **Summary.** Controls whether system is enabled.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -276,7 +325,10 @@ bool bEnableSystem;
 
 ### EnableUpdateIKCount
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnableUpdateIKCount -->
+
+> **Summary.** Number of enable update item kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

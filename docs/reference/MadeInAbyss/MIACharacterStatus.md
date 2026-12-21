@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Tracks character health, status effects, attributes, equipment, and selected items.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACharacterStatus">Open this type in the interactive class reference</a>
@@ -106,7 +110,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-useselectweapon"></a>
 ### UseSelectWeapon
 
-Header line 148 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UseSelectWeapon -->
+
+> **Summary.** Dispatches to the bag interface.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -124,7 +131,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-useselectothers"></a>
 ### UseSelectOthers
 
-Header line 151 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UseSelectOthers -->
+
+> **Summary.** Dispatches to the bag interface.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -142,7 +152,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-useselectitem"></a>
 ### UseSelectItem
 
-Header line 154 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UseSelectItem -->
+
+> **Summary.** Dispatches to the bag interface.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -160,7 +173,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-useselectbullet"></a>
 ### UseSelectBullet
 
-Header line 157 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UseSelectBullet -->
+
+> **Summary.** Dispatches to the bag interface.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -178,7 +194,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-useitembykind"></a>
 ### UseItemByKind
 
-Header line 160 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UseItemByKind -->
+
+> **Summary.** Dispatches to the bag interface.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -197,7 +216,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-useitembyid"></a>
 ### UseItemById
 
-Header line 163 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UseItemById -->
+
+> **Summary.** Dispatches to the bag interface.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -217,7 +239,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updateselectiteminfowhenadding"></a>
 ### UpdateSelectItemInfoWhenAdding
 
-Header line 166 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateSelectItemInfoWhenAdding -->
+
+> **Summary.** Updates select item information when adding from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -236,7 +261,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updateselectiteminfo"></a>
 ### UpdateSelectItemInfo
 
-Header line 169 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateSelectItemInfo -->
+
+> **Summary.** Updates select item information from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -256,7 +284,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updaterisingloadlocation"></a>
 ### UpdateRisingLoadLocation
 
-Header line 172 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateRisingLoadLocation -->
+
+> **Summary.** Use SetPreviewLoadFloor to supply the current floor until the native initialization path is available.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -275,7 +306,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updateorthparamater"></a>
 ### UpdateOrthParamater
 
-Header line 175 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateOrthParamater -->
+
+> **Summary.** Updates orth paramater.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -293,7 +327,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updateequipitemremove"></a>
 ### UpdateEquipItemRemove
 
-Header line 178 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateEquipItemRemove -->
+
+> **Summary.** Updates equip item remove from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -312,7 +349,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatecarryslot"></a>
 ### UpdateCarrySlot
 
-Header line 181 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateCarrySlot -->
+
+> **Summary.** Updates carry slot from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -332,7 +372,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updateallsettingitemlist"></a>
 ### UpdateAllSettingItemList
 
-Header line 184 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateAllSettingItemList -->
+
+> **Summary.** Updates all setting item list.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -350,7 +393,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updateacquiredskill"></a>
 ### UpdateAcquiredSkill
 
-Header line 187 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateAcquiredSkill -->
+
+> **Summary.** Refreshes satiety.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -368,7 +414,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updateaccessoryparamater"></a>
 ### UpdateAccessoryParamater
 
-Header line 190 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateAccessoryParamater -->
+
+> **Summary.** Additive life bonus, multiplicative satiety and stamina suppression, unchanged life bonus skips gauge broadcasts.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -386,7 +435,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-swapringindex"></a>
 ### SwapRingIndex
 
-Header line 193 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SwapRingIndex -->
+
+> **Summary.** Performs swap ring index using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -405,7 +457,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-statustick"></a>
 ### StatusTick
 
-Header line 196 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StatusTick -->
+
+> **Summary.** Uses SDK inventory and load-floor context.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -423,7 +478,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-settimelifedecrease"></a>
 ### SetTimeLifeDecrease
 
-Header line 199 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTimeLifeDecrease -->
+
+> **Summary.** Returns a signed delta.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -443,7 +501,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsubtractionmotion"></a>
 ### SetSubtractionMotion
 
-Header line 202 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetSubtractionMotion -->
+
+> **Summary.** Triggered motions subtract immediately unless exported.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -463,7 +524,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setstaminapenalty"></a>
 ### SetStaminaPenalty
 
-Header line 205 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetStaminaPenalty -->
+
+> **Summary.** Sets or updates stamina penalty.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -481,7 +545,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setshortcut"></a>
 ### SetShortcut
 
-Header line 208 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetShortcut -->
+
+> **Summary.** Sets or updates shortcut.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -500,7 +567,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsettingindex"></a>
 ### SetSettingIndex
 
-Header line 211 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetSettingIndex -->
+
+> **Summary.** Selects the equipment-setting slot for the requested item category.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -519,7 +589,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setrisingloadoccurtime"></a>
 ### SetRisingLoadOccurTime
 
-Header line 214 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRisingLoadOccurTime -->
+
+> **Summary.** Sets or updates rising load occur time.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -537,7 +610,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setrisingloaddecreaserate"></a>
 ### SetRisingLoadDecreaseRate
 
-Header line 217 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRisingLoadDecreaseRate -->
+
+> **Summary.** Sets or updates rising load decrease rate.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -555,7 +631,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setrecoverystamina"></a>
 ### SetRecoveryStamina
 
-Header line 220 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRecoveryStamina -->
+
+> **Summary.** Sets or updates recovery stamina.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -573,7 +652,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setorthparameter"></a>
 ### SetOrthParameter
 
-Header line 223 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetOrthParameter -->
+
+> **Summary.** Has no local gameplay work; the reviewed native body only releases its value arguments.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -591,7 +673,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlimitfunction"></a>
 ### SetLimitFunction
 
-Header line 226 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetLimitFunction -->
+
+> **Summary.** The setter notifies only on change.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -610,7 +695,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setemptyequipslot"></a>
 ### SetEmptyEquipSlot
 
-Header line 229 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetEmptyEquipSlot -->
+
+> **Summary.** Sets or updates empty equip slot.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -629,7 +717,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setdamage"></a>
 ### SetDamage
 
-Header line 232 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetDamage -->
+
+> **Summary.** Subtracts damage.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -647,7 +738,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-selectringpoint"></a>
 ### SelectRingPoint
 
-Header line 235 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SelectRingPoint -->
+
+> **Summary.** Selects ring point.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -665,7 +759,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetrisingloadtimer"></a>
 ### ResetRisingLoadTimer
 
-Header line 238 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetRisingLoadTimer -->
+
+> **Summary.** Clears rising load timer.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -683,7 +780,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-recoverysubgauge"></a>
 ### RecoverySubGauge
 
-Header line 241 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RecoverySubGauge -->
+
+> **Summary.** Restores the selected sub-gauge and applies any associated recovery effects.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -702,7 +802,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-recoverylife"></a>
 ### RecoveryLife
 
-Header line 244 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RecoveryLife -->
+
+> **Summary.** A delta update, clamped against the current maximum.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -720,7 +823,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-recoveryitem"></a>
 ### RecoveryItem
 
-Header line 247 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RecoveryItem -->
+
+> **Summary.** Cuisine or property bit 5 requires a cooking recipe.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -738,7 +844,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onchangeabnormalstate"></a>
 ### OnChangeAbnormalState
 
-Header line 250 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnChangeAbnormalState -->
+
+> **Summary.** Handles the change abnormal state event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -756,7 +865,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-issetbackpackcomponent"></a>
 ### IsSetBackpackComponent
 
-Header line 253 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsSetBackpackComponent -->
+
+> **Summary.** Reports whether set backpack component is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -774,7 +886,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isrisingload"></a>
 ### IsRisingLoad
 
-Header line 256 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsRisingLoad -->
+
+> **Summary.** Reports whether any rising-load timer is active.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -792,7 +907,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializerisingloadlocation"></a>
 ### InitializeRisingLoadLocation
 
-Header line 259 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitializeRisingLoadLocation -->
+
+> **Summary.** Initializes rising load location.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -810,7 +928,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 262 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Initializes the character status state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -830,7 +951,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getweaponskilleffectvalue"></a>
 ### GetWeaponSkillEffectValue
 
-Header line 265 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetWeaponSkillEffectValue -->
+
+> **Summary.** Returns weapon skill effect value data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -850,7 +974,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsubgaugevalue"></a>
 ### GetSubGaugeValue
 
-Header line 268 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSubGaugeValue -->
+
+> **Summary.** Returns satiety for status kind zero or stamina for kind one.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -869,7 +996,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsubgaugerate"></a>
 ### GetSubGaugeRate
 
-Header line 271 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSubGaugeRate -->
+
+> **Summary.** Returns sub gauge rate data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -888,7 +1018,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstatusinfo"></a>
 ### GetStatusInfo
 
-Header line 274 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetStatusInfo -->
+
+> **Summary.** Writes value, rate output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -908,7 +1041,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstaminarecoveryremainingtime"></a>
 ### GetStaminaRecoveryRemainingTime
 
-Header line 277 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetStaminaRecoveryRemainingTime -->
+
+> **Summary.** Returns stamina recovery remaining time data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -927,7 +1063,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskillrank"></a>
 ### GetSkillRank
 
-Header line 280 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSkillRank -->
+
+> **Summary.** Returns skill rank data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -947,7 +1086,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskillneweffectvalue"></a>
 ### GetSkillNewEffectValue
 
-Header line 283 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSkillNewEffectValue -->
+
+> **Summary.** Writes the result, result.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -967,7 +1109,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskilleffectvalue"></a>
 ### GetSkillEffectValue
 
-Header line 286 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSkillEffectValue -->
+
+> **Summary.** Returns skill effect value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -987,7 +1132,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getshortcutinfo"></a>
 ### GetShortcutInfo
 
-Header line 289 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetShortcutInfo -->
+
+> **Summary.** Writes slot idx, item identifier output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1007,7 +1155,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getshortcutindex"></a>
 ### GetShortcutIndex
 
-Header line 292 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetShortcutIndex -->
+
+> **Summary.** Always returns INDEX_NONE, indicating no shortcut slot is selected.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1026,7 +1177,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getshortcutid"></a>
 ### GetShortcutId
 
-Header line 295 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetShortcutId -->
+
+> **Summary.** Returns shortcut identifier data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1045,7 +1199,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsettingindex"></a>
 ### GetSettingIndex
 
-Header line 298 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetSettingIndex -->
+
+> **Summary.** Returns the selected quick-slot index for an item category.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1064,7 +1221,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getselectweapon"></a>
 ### GetSelectWeapon
 
-Header line 301 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetSelectWeapon -->
+
+> **Summary.** Returns select weapon.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1083,7 +1243,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getselectothers"></a>
 ### GetSelectOthers
 
-Header line 304 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetSelectOthers -->
+
+> **Summary.** Returns the selected non-weapon ring item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1101,7 +1264,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrisingloadinfotostring"></a>
 ### GetRisingLoadInfoToString
 
-Header line 307 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetRisingLoadInfoToString -->
+
+> **Summary.** Returns rising load info to string.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1119,7 +1285,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrecoveryinfo"></a>
 ### GetRecoveryInfo
 
-Header line 310 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetRecoveryInfo -->
+
+> **Summary.** Writes value, rate output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1141,7 +1310,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getoffensivepower"></a>
 ### GetOffensivePower
 
-Header line 313 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetOffensivePower -->
+
+> **Summary.** Returns base offense plus accessory bonuses and, when requested, selected weapon and ammunition offense.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1161,7 +1333,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmaxstamina"></a>
 ### GetMaxStamina
 
-Header line 316 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMaxStamina -->
+
+> **Summary.** Returns max stamina data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1179,7 +1354,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmaxlife"></a>
 ### GetMaxLife
 
-Header line 319 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMaxLife -->
+
+> **Summary.** Returns max life.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1197,7 +1375,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlimitfuncbit"></a>
 ### GetLimitFuncBit
 
-Header line 322 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetLimitFuncBit -->
+
+> **Summary.** Returns limit func bit data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1215,7 +1396,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemringmenuinfo"></a>
 ### GetItemRingMenuInfo
 
-Header line 325 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetItemRingMenuInfo -->
+
+> **Summary.** Returns ring.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1233,7 +1417,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemidbykind"></a>
 ### GetItemIdByKind
 
-Header line 328 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetItemIdByKind -->
+
+> **Summary.** Returns item id by kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1252,7 +1439,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipcostumeinfo"></a>
 ### GetEquipCostumeInfo
 
-Header line 331 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetEquipCostumeInfo -->
+
+> **Summary.** Writes item identifier output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1271,7 +1461,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdefensepower"></a>
 ### GetDefensePower
 
-Header line 334 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetDefensePower -->
+
+> **Summary.** Returns base defense plus bonuses from the five armor slots.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1290,7 +1483,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getattackfactor"></a>
 ### GetAttackFactor
 
-Header line 337 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAttackFactor -->
+
+> **Summary.** Returns attack factor data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1308,7 +1504,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-forcedrecoverystatus"></a>
 ### ForcedRecoveryStatus
 
-Header line 340 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ForcedRecoveryStatus -->
+
+> **Summary.** Applies recovery amounts, clamps health and gauges, then handles status-specific effects.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1326,7 +1525,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-decsubgauge"></a>
 ### DecSubGauge
 
-Header line 343 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DecSubGauge -->
+
+> **Summary.** Uses pre-decrement positivity.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1346,7 +1548,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-decselectweapondurable"></a>
 ### DecSelectWeaponDurable
 
-Header line 346 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DecSelectWeaponDurable -->
+
+> **Summary.** Tutorial 101 runs before decrement.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1364,7 +1569,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-decfasttravel"></a>
 ### DecFastTravel
 
-Header line 349 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DecFastTravel -->
+
+> **Summary.** Handles dec fast travel.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1383,7 +1591,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-conv_charastatustostring"></a>
 ### Conv_CharaStatusToString
 
-Header line 352 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:Conv_CharaStatusToString -->
+
+> **Summary.** Performs conv chara status to string using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1401,7 +1612,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changeselectitemtofirstvaliditem"></a>
 ### ChangeSelectItemToFirstValidItem
 
-Header line 355 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangeSelectItemToFirstValidItem -->
+
+> **Summary.** Changes select item to first valid item from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1419,7 +1633,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changeselectitembykind"></a>
 ### ChangeSelectItemByKind
 
-Header line 358 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangeSelectItemByKind -->
+
+> **Summary.** Changes select item by kind from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1438,7 +1655,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changeselectitembyid"></a>
 ### ChangeSelectItemById
 
-Header line 361 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangeSelectItemById -->
+
+> **Summary.** Moves the selected item slot to the slot containing the requested ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1457,7 +1677,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changeselectbullet"></a>
 ### ChangeSelectBullet
 
-Header line 364 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangeSelectBullet -->
+
+> **Summary.** Changes select bullet from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1476,7 +1699,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canuseshortcut"></a>
 ### CanUseShortcut
 
-Header line 367 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CanUseShortcut -->
+
+> **Summary.** Checks whether use shortcut is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1495,7 +1721,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canuseringitembykind"></a>
 ### CanUseRingItemByKind
 
-Header line 370 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanUseRingItemByKind -->
+
+> **Summary.** Checks whether use ring item by kind is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1514,7 +1743,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canuseringitembyid"></a>
 ### CanUseRingItemById
 
-Header line 373 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanUseRingItemById -->
+
+> **Summary.** Checks whether use ring item by identifier is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1533,7 +1765,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canselectactionmenu"></a>
 ### CanSelectActionMenu
 
-Header line 376 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanSelectActionMenu -->
+
+> **Summary.** Always reports that status actions can be selected.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1552,7 +1787,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canrecoveryitem"></a>
 ### CanRecoveryItem
 
-Header line 379 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanRecoveryItem -->
+
+> **Summary.** Eligibility uses displayed values and overlapping detoxification bits.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1571,7 +1809,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addexplorerexp"></a>
 ### AddExplorerExp
 
-Header line 382 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddExplorerExp -->
+
+> **Summary.** Returns whether a level was gained.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1591,7 +1832,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-activateshortcut"></a>
 ### ActivateShortcut
 
-Header line 385 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ActivateShortcut -->
+
+> **Summary.** Performs activate shortcut using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1612,7 +1856,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnEndedInitialzeDelegate
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnEndedInitialzeDelegate -->
+
+> **Summary.** Callback invoked when ended initialze delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1623,7 +1870,10 @@ Connected types: [FMIACharacterStatusDelegate](MIACharacterStatusDelegateDelegat
 
 ### OnTriggeredRisingLoadDelegate
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnTriggeredRisingLoadDelegate -->
+
+> **Summary.** Callback invoked when triggered rising load delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1634,7 +1884,10 @@ Connected types: [FMIARisingLoadDelegate](MIARisingLoadDelegateDelegate.md).
 
 ### OnSignOfRisingLoadDelegate
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnSignOfRisingLoadDelegate -->
+
+> **Summary.** Callback invoked when sign of rising load delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1645,7 +1898,10 @@ Connected types: [FMIASignOfRisingLoadDelegate](MIASignOfRisingLoadDelegateDeleg
 
 ### OnRateOfRisingLoadDelegate
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnRateOfRisingLoadDelegate -->
+
+> **Summary.** Callback invoked when rate of rising load delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1656,7 +1912,10 @@ Connected types: [FMIARateOfRisingLoadDelegate](MIARateOfRisingLoadDelegateDeleg
 
 ### OnCancelingRisingLoadSign
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnCancelingRisingLoadSign -->
+
+> **Summary.** Callback invoked when canceling rising load sign occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1667,7 +1926,10 @@ Connected types: [FMIACharacterStatusDelegate](MIACharacterStatusDelegateDelegat
 
 ### OnChangedFatigueMotionDelegate
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnChangedFatigueMotionDelegate -->
+
+> **Summary.** Callback invoked when changed fatigue motion delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1678,7 +1940,10 @@ Connected types: [FMIAStatusMotionDelegate](MIAStatusMotionDelegateDelegate.md).
 
 ### OnChangedMaxLifeGaugeDelegate
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnChangedMaxLifeGaugeDelegate -->
+
+> **Summary.** Callback invoked when changed max life gauge delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1689,7 +1954,10 @@ Connected types: [FMIALifeGaugeDelegate](MIALifeGaugeDelegateDelegate.md).
 
 ### OnUpdateLifeGaugeDelegate
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnUpdateLifeGaugeDelegate -->
+
+> **Summary.** Callback invoked when update life gauge delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1700,7 +1968,10 @@ Connected types: [FMIALifeGaugeDelegate](MIALifeGaugeDelegateDelegate.md).
 
 ### OnChangedSubGaugeValue
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnChangedSubGaugeValue -->
+
+> **Summary.** Callback invoked when changed sub gauge value occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1711,7 +1982,10 @@ Connected types: [FMIAChangeSubGaugeDelegate](MIAChangeSubGaugeDelegateDelegate.
 
 ### OnUpdateSelectItemDelegate
 
-Header line 69 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnUpdateSelectItemDelegate -->
+
+> **Summary.** Callback invoked when update select item delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1722,7 +1996,10 @@ Connected types: [FMIASelectItemDelegate](MIASelectItemDelegateDelegate.md).
 
 ### OnPreSelectRingPointDelegate
 
-Header line 72 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnPreSelectRingPointDelegate -->
+
+> **Summary.** Callback invoked when pre select ring point delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1733,7 +2010,10 @@ Connected types: [FMIASelectItemDelegate](MIASelectItemDelegateDelegate.md).
 
 ### OnExplorerLevelUpDelegate
 
-Header line 75 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnExplorerLevelUpDelegate -->
+
+> **Summary.** Callback invoked when explorer level up delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1744,7 +2024,10 @@ Connected types: [FMIACharacterStatusDelegate](MIACharacterStatusDelegateDelegat
 
 ### OnSkillRankUpDelegate
 
-Header line 78 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnSkillRankUpDelegate -->
+
+> **Summary.** Callback invoked when skill rank up delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1755,7 +2038,10 @@ Connected types: [FMIASkillRankUpDelegate](MIASkillRankUpDelegateDelegate.md).
 
 ### OnSetSettingIndexDelegate
 
-Header line 81 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnSetSettingIndexDelegate -->
+
+> **Summary.** Callback invoked when set setting index delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1766,7 +2052,10 @@ Connected types: [FMIASetSettingIndexDelegate](MIASetSettingIndexDelegateDelegat
 
 ### OnTutorialDelegate
 
-Header line 84 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnTutorialDelegate -->
+
+> **Summary.** Callback invoked when tutorial delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1777,7 +2066,10 @@ Connected types: [FMIATutorialDelegate](MIATutorialDelegateDelegate.md).
 
 ### OnStaminaPenaltyDelegate
 
-Header line 87 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnStaminaPenaltyDelegate -->
+
+> **Summary.** Callback invoked when stamina penalty delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1788,7 +2080,10 @@ Connected types: [FMIAStaminaPenaltyDelegate](MIAStaminaPenaltyDelegateDelegate.
 
 ### OnStarvingDelegate
 
-Header line 90 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnStarvingDelegate -->
+
+> **Summary.** Callback invoked when starving delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1799,7 +2094,10 @@ Connected types: [FMIACharacterStatusDelegate](MIACharacterStatusDelegateDelegat
 
 ### Attribute
 
-Header line 93 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Attribute -->
+
+> **Summary.** Stored attribute value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1810,7 +2108,10 @@ Connected types: [FMIACharacterAttribute](MIACharacterAttribute.md).
 
 ### Life
 
-Header line 96 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Life -->
+
+> **Summary.** Numeric value for life.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1819,7 +2120,10 @@ float Life;
 
 ### Parameter
 
-Header line 99 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Parameter -->
+
+> **Summary.** Stored parameter value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1830,7 +2134,10 @@ Connected types: [FMIALvParameter](MIALvParameter.md).
 
 ### bIsCalculate
 
-Header line 102 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsCalculate -->
+
+> **Summary.** Indicates whether the object is marked calculate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1839,7 +2146,10 @@ bool bIsCalculate;
 
 ### bInitializeStatus
 
-Header line 105 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInitializeStatus -->
+
+> **Summary.** Boolean flag for initialize status.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1848,7 +2158,10 @@ bool bInitializeStatus;
 
 ### Satiety
 
-Header line 108 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Satiety -->
+
+> **Summary.** Numeric value for satiety.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1857,7 +2170,10 @@ float Satiety;
 
 ### Stamina
 
-Header line 111 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Stamina -->
+
+> **Summary.** Numeric value for stamina.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1866,7 +2182,10 @@ float Stamina;
 
 ### RisingLoadGauge
 
-Header line 114 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RisingLoadGauge -->
+
+> **Summary.** Numeric value for rising load gauge.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1875,7 +2194,10 @@ float RisingLoadGauge;
 
 ### RisingLoadReleaseTimer
 
-Header line 117 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RisingLoadReleaseTimer -->
+
+> **Summary.** Timing value for rising load release timer.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1884,7 +2206,10 @@ float RisingLoadReleaseTimer;
 
 ### StatusInfo
 
-Header line 121 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:StatusInfo -->
+
+> **Summary.** Reference to the status information object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1895,7 +2220,10 @@ Connected types: [UMIACharaStatusSetting](MIACharaStatusSetting.md).
 
 ### AccSuppRates
 
-Header line 124 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:AccSuppRates -->
+
+> **Summary.** Collection of accessory suppression rates values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1904,7 +2232,10 @@ TArray<float> AccSuppRates;
 
 ### RisingLoadTimers
 
-Header line 127 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RisingLoadTimers -->
+
+> **Summary.** Collection of rising load timers values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1913,7 +2244,10 @@ TArray<float> RisingLoadTimers;
 
 ### SubGaugeWorks
 
-Header line 130 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SubGaugeWorks -->
+
+> **Summary.** Collection of sub gauge works values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1924,7 +2258,10 @@ Connected types: [FMIASubGaugeWork](MIASubGaugeWork.md).
 
 ### BulletList
 
-Header line 133 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:BulletList -->
+
+> **Summary.** Collection of bullet list values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1935,7 +2272,10 @@ Connected types: [FMIAItem](MIAItem.md).
 
 ### ArrowList
 
-Header line 136 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArrowList -->
+
+> **Summary.** Collection of arrow list values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1946,7 +2286,10 @@ Connected types: [FMIAItem](MIAItem.md).
 
 ### BaitList
 
-Header line 139 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:BaitList -->
+
+> **Summary.** Collection of bait list values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1957,7 +2300,10 @@ Connected types: [FMIAItem](MIAItem.md).
 
 ### DurableRedRates
 
-Header line 142 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:DurableRedRates -->
+
+> **Summary.** Collection of durable red rates values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

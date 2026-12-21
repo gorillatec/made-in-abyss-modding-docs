@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared artificial intelligence supporter behavior and data; extends artificial intelligence character base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAISupporterBase">Open this type in the interactive class reference</a>
@@ -36,7 +40,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-storeposesnapshot"></a>
 ### StorePoseSnapshot
 
-Header line 80 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StorePoseSnapshot -->
+
+> **Summary.** Saves the referenced animation instance’s current pose under the fixed PoseSnapshot name.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -54,7 +61,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-showprop"></a>
 ### ShowProp
 
-Header line 83 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ShowProp -->
+
+> **Summary.** Shows prop in the current view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-showandteleport"></a>
 ### ShowAndTeleport
 
-Header line 86 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ShowAndTeleport -->
+
+> **Summary.** Moves the supporter to a navigable location near its player and then displays it.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -93,7 +106,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-restorepitchroll"></a>
 ### RestorePitchRoll
 
-Header line 89 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RestorePitchRoll -->
+
+> **Summary.** Restores pitch roll.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -111,7 +127,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onsupporterteleport"></a>
 ### OnSupporterTeleport
 
-Header line 92 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnSupporterTeleport -->
+
+> **Summary.** Handles the supporter teleport event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -131,7 +150,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onresurrection"></a>
 ### OnResurrection
 
-Header line 95 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnResurrection -->
+
+> **Summary.** Handles the resurrection event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -151,7 +173,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-headlightonoff"></a>
 ### HeadLightOnOff
 
-Header line 98 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:HeadLightOnOff -->
+
+> **Summary.** Handles head light on off.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -169,7 +194,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-findteleportablelocation"></a>
 ### FindTeleportableLocation
 
-Header line 101 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FindTeleportableLocation -->
+
+> **Summary.** Finds teleportable location.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -188,7 +216,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-combolottery"></a>
 ### ComboLottery
 
-Header line 104 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ComboLottery -->
+
+> **Summary.** Handles combo lottery.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -206,7 +237,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcdamage"></a>
 ### CalcDamage
 
-Header line 107 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CalcDamage -->
+
+> **Summary.** Calculates damage.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -230,7 +264,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SupporterID
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SupporterID -->
+
+> **Summary.** Identifier for supporter.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -239,7 +276,10 @@ int32 SupporterID;
 
 ### Index
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Index -->
+
+> **Summary.** Position of the selected entry in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -248,7 +288,10 @@ int32 Index;
 
 ### Name
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Name -->
+
+> **Summary.** Text used for name.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -257,7 +300,10 @@ FText Name;
 
 ### CharaID
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CharaID -->
+
+> **Summary.** Identifier for chara.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -266,7 +312,10 @@ int32 CharaID;
 
 ### bIsAppearance
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsAppearance -->
+
+> **Summary.** Indicates whether the object is marked appearance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -275,7 +324,10 @@ bool bIsAppearance;
 
 ### ResurrectionTime
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ResurrectionTime -->
+
+> **Summary.** Timing value for resurrection time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -284,7 +336,10 @@ float ResurrectionTime;
 
 ### ResurrectionTimer
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ResurrectionTimer -->
+
+> **Summary.** Timing value for resurrection timer.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -293,7 +348,10 @@ float ResurrectionTimer;
 
 ### CheckHeadLightTimer
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CheckHeadLightTimer -->
+
+> **Summary.** Timing value for check head light timer.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -302,7 +360,10 @@ float CheckHeadLightTimer;
 
 ### CheckCrouchTimer
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CheckCrouchTimer -->
+
+> **Summary.** Timing value for check crouch timer.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -311,7 +372,10 @@ float CheckCrouchTimer;
 
 ### CrouchingStartAsset
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CrouchingStartAsset -->
+
+> **Summary.** Reference to the crouching start asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -320,7 +384,10 @@ UAnimMontage* CrouchingStartAsset;
 
 ### CrouchingEndAsset
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CrouchingEndAsset -->
+
+> **Summary.** Reference to the crouching end asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -329,7 +396,10 @@ UAnimMontage* CrouchingEndAsset;
 
 ### ExplorerManager
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ExplorerManager -->
+
+> **Summary.** Stored explorer manager value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -340,7 +410,10 @@ Connected types: [FMIAExplorerManager](MIAExplorerManager.md).
 
 ### Parameter
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Parameter -->
+
+> **Summary.** Stored parameter value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -351,7 +424,10 @@ Connected types: [FMIALvParameter](MIALvParameter.md).
 
 ### ModularCharacterComponent
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ModularCharacterComponent -->
+
+> **Summary.** Reference to the modular character component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -362,7 +438,10 @@ Connected types: [UMIAModularCharacterComponent](MIAModularCharacterComponent.md
 
 ### FacialManagerComponent
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FacialManagerComponent -->
+
+> **Summary.** Reference to the facial manager component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -373,7 +452,10 @@ Connected types: [UMIAFacialManagerComponent](MIAFacialManagerComponent.md).
 
 ### WaterSurfaceEffectComponent
 
-Header line 69 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WaterSurfaceEffectComponent -->
+
+> **Summary.** Reference to the water surface effect component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -384,7 +466,10 @@ Connected types: [UMIAWaterSurfaceEffectComponent](MIAWaterSurfaceEffectComponen
 
 ### BloodyExpressionComponent
 
-Header line 72 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodyExpressionComponent -->
+
+> **Summary.** Reference to the bloody expression component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -395,7 +480,10 @@ Connected types: [UMIABloodyExpressionComponent](MIABloodyExpressionComponent.md
 
 ### USoundVowelComponent
 
-Header line 75 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:USoundVowelComponent -->
+
+> **Summary.** Reference to the u sound vowel component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

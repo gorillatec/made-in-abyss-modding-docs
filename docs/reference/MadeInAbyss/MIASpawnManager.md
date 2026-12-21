@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Tracks world spawners, schedules enemy arrivals, and manages raid and lure state.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASpawnManager">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-wakeup"></a>
 ### Wakeup
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Wakeup -->
+
+> **Summary.** Resolves the map’s random-spawn lottery, removes rejected simple spawners, then wakes registered spawners.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setraidenable"></a>
 ### SetRaidEnable
 
-Header line 40 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRaidEnable -->
+
+> **Summary.** Returns the previous flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -70,7 +80,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removelureitem"></a>
 ### RemoveLureItem
 
-Header line 43 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveLureItem -->
+
+> **Summary.** Removes lure item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -88,7 +101,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Resets map-local spawner lists, timers, raid state, lure records, and hidden-enemy tracking.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -106,7 +122,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hideenemies"></a>
 ### HideEnemies
 
-Header line 49 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:HideEnemies -->
+
+> **Summary.** Disabling an enemy can run Blueprint events.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -124,7 +143,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-findnearbyenemy"></a>
 ### FindNearbyEnemy
 
-Header line 52 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FindNearbyEnemy -->
+
+> **Summary.** Finds a nearby enemy using player zero and spawner territory checks.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -143,7 +165,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enemywasinvited"></a>
 ### EnemyWasInvited
 
-Header line 55 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EnemyWasInvited -->
+
+> **Summary.** Handles enemy was invited.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -165,7 +190,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SpawnerList
 
-Header line 17 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:SpawnerList -->
+
+> **Summary.** Lookup table for spawner list.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -176,7 +204,10 @@ Connected types: [AMIASpawnBase](MIASpawnBase.md).
 
 ### RaidSpawnerList
 
-Header line 20 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:RaidSpawnerList -->
+
+> **Summary.** Collection of raid spawner list values.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -187,7 +218,10 @@ Connected types: [AMIASpawnRaidEnemy](MIASpawnRaidEnemy.md).
 
 ### MapStayTime
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MapStayTime -->
+
+> **Summary.** Timing value for map stay time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -196,7 +230,10 @@ float MapStayTime;
 
 ### LureInfos
 
-Header line 26 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:LureInfos -->
+
+> **Summary.** Lookup table for lure infos.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -207,7 +244,10 @@ Connected types: [FLureInfo](LureInfo.md).
 
 ### SmokeCandles
 
-Header line 29 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:SmokeCandles -->
+
+> **Summary.** Collection of smoke candles values.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -218,7 +258,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md).
 
 ### HidedEnemies
 
-Header line 32 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:HidedEnemies -->
+
+> **Summary.** Collection of hided enemies values.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))

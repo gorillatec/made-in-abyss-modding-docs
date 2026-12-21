@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Places particles along an adjustable elliptical spiral.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleModuleLocationSpiral">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### StartLocation
 
-Header line 13 · C++ `private` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:StartLocation -->
+
+> **Summary.** Starting offset of the spiral.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FRawDistributionVector StartLocation;
 
 ### Radius
 
-Header line 16 · C++ `private` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:Radius -->
+
+> **Summary.** Distribution for spiral radius.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ FRawDistributionFloat Radius;
 
 ### DeltaAngle
 
-Header line 19 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:DeltaAngle -->
+
+> **Summary.** Angular step between spiral points.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float DeltaAngle;
 
 ### EllipseA
 
-Header line 22 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:EllipseA -->
+
+> **Summary.** First horizontal ellipse radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float EllipseA;
 
 ### EllipseB
 
-Header line 25 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:EllipseB -->
+
+> **Summary.** Second horizontal ellipse radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ float EllipseB;
 
 ### DiscHeight
 
-Header line 28 · C++ `private` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:DiscHeight -->
+
+> **Summary.** Distribution for vertical spiral height.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ FRawDistributionFloat DiscHeight;
 
 ### FalloffFactor
 
-Header line 31 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:FalloffFactor -->
+
+> **Summary.** Strength of radial falloff.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

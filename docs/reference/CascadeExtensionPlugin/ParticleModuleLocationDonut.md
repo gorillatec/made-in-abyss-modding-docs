@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Spawns particles in a flat or volumetric donut region.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleModuleLocationDonut">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Center
 
-Header line 12 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Center -->
+
+> **Summary.** Center of the donut-shaped spawn region.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FVector Center;
 
 ### MinRadius
 
-Header line 15 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MinRadius -->
+
+> **Summary.** Inner radius excluded from spawning.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float MinRadius;
 
 ### MaxRadius
 
-Header line 18 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxRadius -->
+
+> **Summary.** Outer radius of the spawn region.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float MaxRadius;
 
 ### SurfaceOnly
 
-Header line 21 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SurfaceOnly -->
+
+> **Summary.** Spawns on the donut surface instead of its volume.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ bool SurfaceOnly;
 
 ### IsFlat
 
-Header line 24 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:IsFlat -->
+
+> **Summary.** Restricts positions to a flat ring.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

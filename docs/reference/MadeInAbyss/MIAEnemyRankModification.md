@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups enemy rank modification fields including rank1, rank2 into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAEnemyRankModification">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Rank1
 
-Header line 9 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rank1 -->
+
+> **Summary.** Numeric value for rank1.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ int32 Rank1;
 
 ### Rank2
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rank2 -->
+
+> **Summary.** Numeric value for rank2.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ int32 Rank2;
 
 ### Rank3
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rank3 -->
+
+> **Summary.** Numeric value for rank3.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ int32 Rank3;
 
 ### Rank4
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rank4 -->
+
+> **Summary.** Numeric value for rank4.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ int32 Rank4;
 
 ### Rank5
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rank5 -->
+
+> **Summary.** Numeric value for rank5.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ int32 Rank5;
 
 ### Rank6
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rank6 -->
+
+> **Summary.** Numeric value for rank6.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

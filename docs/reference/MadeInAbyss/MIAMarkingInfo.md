@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups marking information fields including mapping point type, points into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAMarkingInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MappingPointType
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MappingPointType -->
+
+> **Summary.** Category or mode used for mapping point type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [EMappingPointType](EMappingPointType.md).
 
 ### Points
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Points -->
+
+> **Summary.** Collection of points values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -42,7 +52,10 @@ Connected types: [FMIAMarkingPointInfo](MIAMarkingPointInfo.md).
 
 ### ReservedPoints
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReservedPoints -->
+
+> **Summary.** Collection of reserved points values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups option fields including anti aliasing quality, background music volume into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAOption">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### GammaValue
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GammaValue -->
+
+> **Summary.** Numeric value for gamma value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ uint8 GammaValue;
 
 ### DisplayLanguage
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DisplayLanguage -->
+
+> **Summary.** Numeric value for display language.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ uint8 DisplayLanguage;
 
 ### VoiceLanguage
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VoiceLanguage -->
+
+> **Summary.** Numeric value for voice language.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ uint8 VoiceLanguage;
 
 ### ConfirmEventSkip
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ConfirmEventSkip -->
+
+> **Summary.** Boolean value for confirm event skip.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ bool ConfirmEventSkip;
 
 ### MessageSpeed
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MessageSpeed -->
+
+> **Summary.** Rate or multiplier for message speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ uint8 MessageSpeed;
 
 ### ShowCompass
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShowCompass -->
+
+> **Summary.** Boolean value for show compass.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ bool ShowCompass;
 
 ### ShowLog
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShowLog -->
+
+> **Summary.** Boolean value for show log.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -83,7 +108,10 @@ bool ShowLog;
 
 ### Difficulty
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Difficulty -->
+
+> **Summary.** Boolean value for difficulty.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -92,7 +120,10 @@ bool Difficulty;
 
 ### MiniMapFixed
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MiniMapFixed -->
+
+> **Summary.** Boolean value for mini map fixed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -101,7 +132,10 @@ bool MiniMapFixed;
 
 ### CameraYAxisInverted
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CameraYAxisInverted -->
+
+> **Summary.** Boolean value for camera y axis inverted.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -110,7 +144,10 @@ bool CameraYAxisInverted;
 
 ### CameraXAxisInverted
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CameraXAxisInverted -->
+
+> **Summary.** Boolean value for camera x axis inverted.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -119,7 +156,10 @@ bool CameraXAxisInverted;
 
 ### CameraYAxisSensitivity
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CameraYAxisSensitivity -->
+
+> **Summary.** Numeric value for camera y axis sensitivity.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -128,7 +168,10 @@ uint8 CameraYAxisSensitivity;
 
 ### CameraXAxisSensitivity
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CameraXAxisSensitivity -->
+
+> **Summary.** Numeric value for camera x axis sensitivity.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -137,7 +180,10 @@ uint8 CameraXAxisSensitivity;
 
 ### Vibration
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Vibration -->
+
+> **Summary.** Boolean value for vibration.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -146,7 +192,10 @@ bool Vibration;
 
 ### MasterVolume
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MasterVolume -->
+
+> **Summary.** Numeric value for master volume.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -155,7 +204,10 @@ uint8 MasterVolume;
 
 ### BgmVolume
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BgmVolume -->
+
+> **Summary.** Numeric value for background music volume.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -164,7 +216,10 @@ uint8 BgmVolume;
 
 ### VoiceVolume
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VoiceVolume -->
+
+> **Summary.** Numeric value for voice volume.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -173,7 +228,10 @@ uint8 VoiceVolume;
 
 ### SeVolume
 
-Header line 61 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SeVolume -->
+
+> **Summary.** Numeric value for se volume.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -182,7 +240,10 @@ uint8 SeVolume;
 
 ### EnvironmentVolume
 
-Header line 64 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnvironmentVolume -->
+
+> **Summary.** Numeric value for environment volume.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -191,7 +252,10 @@ uint8 EnvironmentVolume;
 
 ### ScreenMode
 
-Header line 67 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ScreenMode -->
+
+> **Summary.** Numeric value for screen mode.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -200,7 +264,10 @@ uint8 ScreenMode;
 
 ### Resolution
 
-Header line 70 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Resolution -->
+
+> **Summary.** Vector value for resolution.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -209,7 +276,10 @@ FVector2D Resolution;
 
 ### VerticalSync
 
-Header line 73 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VerticalSync -->
+
+> **Summary.** Numeric value for vertical sync.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -218,7 +288,10 @@ uint8 VerticalSync;
 
 ### ViewDistanceQuality
 
-Header line 76 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ViewDistanceQuality -->
+
+> **Summary.** Numeric value for view distance quality.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -227,7 +300,10 @@ uint8 ViewDistanceQuality;
 
 ### AntiAliasingQuality
 
-Header line 79 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AntiAliasingQuality -->
+
+> **Summary.** Numeric value for anti aliasing quality.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -236,7 +312,10 @@ uint8 AntiAliasingQuality;
 
 ### PostProcessingQuality
 
-Header line 82 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PostProcessingQuality -->
+
+> **Summary.** Numeric value for post processing quality.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -245,7 +324,10 @@ uint8 PostProcessingQuality;
 
 ### ShadowQuality
 
-Header line 85 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShadowQuality -->
+
+> **Summary.** Numeric value for shadow quality.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -254,7 +336,10 @@ uint8 ShadowQuality;
 
 ### TextureQuality
 
-Header line 88 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TextureQuality -->
+
+> **Summary.** Numeric value for texture quality.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -263,7 +348,10 @@ uint8 TextureQuality;
 
 ### VisualEffectQuality
 
-Header line 91 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VisualEffectQuality -->
+
+> **Summary.** Numeric value for visual effect quality.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -272,7 +360,10 @@ uint8 VisualEffectQuality;
 
 ### FoliageQuality
 
-Header line 94 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FoliageQuality -->
+
+> **Summary.** Numeric value for foliage quality.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -281,7 +372,10 @@ uint8 FoliageQuality;
 
 ### ShadingQuality
 
-Header line 97 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShadingQuality -->
+
+> **Summary.** Numeric value for shading quality.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -290,7 +384,10 @@ uint8 ShadingQuality;
 
 ### MouseSensitivity
 
-Header line 100 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MouseSensitivity -->
+
+> **Summary.** Numeric value for mouse sensitivity.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -299,7 +396,10 @@ uint8 MouseSensitivity;
 
 ### HelpGuide
 
-Header line 103 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpGuide -->
+
+> **Summary.** Numeric value for help guide.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

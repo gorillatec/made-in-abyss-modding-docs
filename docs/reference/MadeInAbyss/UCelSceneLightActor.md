@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines u cel scene light actor gameplay or editor data and behavior; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.UCelSceneLightActor">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SceneLightCol
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SceneLightCol -->
+
+> **Summary.** Stored scene light col value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FLinearColor SceneLightCol;
 
 ### SceneLightDir
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SceneLightDir -->
+
+> **Summary.** Rotation value for scene light dir.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ FRotator SceneLightDir;
 
 ### Priority
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Priority -->
+
+> **Summary.** Numeric value for priority.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float Priority;
 
 ### ScalePer
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ScalePer -->
+
+> **Summary.** Numeric value for scale per.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

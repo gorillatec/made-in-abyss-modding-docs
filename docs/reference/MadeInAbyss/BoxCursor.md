@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages box cursor interface elements.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.BoxCursor">Open this type in the interactive class reference</a>
@@ -49,7 +53,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setlistindex"></a>
 ### SetListIndex
 
-Header line 14 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetListIndex -->
+
+> **Summary.** Sets list index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -68,7 +75,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-select"></a>
 ### Select
 
-Header line 17 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Select -->
+
+> **Summary.** Selects from available choices.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +97,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevpage"></a>
 ### PrevPage
 
-Header line 20 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevPage -->
+
+> **Summary.** Moves to the previous page.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -106,7 +119,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevline"></a>
 ### PrevLine
 
-Header line 23 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevLine -->
+
+> **Summary.** Moves to the previous line.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -125,7 +141,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevcsr"></a>
 ### PrevCsr
 
-Header line 26 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevCsr -->
+
+> **Summary.** Moves to the previous csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -144,7 +163,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextpage"></a>
 ### NextPage
 
-Header line 29 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextPage -->
+
+> **Summary.** Moves to the next page.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -163,7 +185,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextline"></a>
 ### NextLine
 
-Header line 32 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextLine -->
+
+> **Summary.** Moves to the next line.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -182,7 +207,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextcsr"></a>
 ### NextCsr
 
-Header line 35 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextCsr -->
+
+> **Summary.** Moves to the next csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -201,7 +229,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Initializes the box cursor state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -222,7 +253,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getscrollbarlistcursor"></a>
 ### GetScrollBarListCursor
 
-Header line 41 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetScrollBarListCursor -->
+
+> **Summary.** Copies the box cursor’s row, selection, and scroll state into a list cursor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -241,7 +275,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpagesize"></a>
 ### GetPageSize
 
-Header line 44 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPageSize -->
+
+> **Summary.** Returns page size data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -259,7 +296,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpageposition"></a>
 ### GetPagePosition
 
-Header line 47 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPagePosition -->
+
+> **Summary.** Returns first visible item index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -277,7 +317,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpagelistindices"></a>
 ### GetPageListIndices
 
-Header line 50 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetPageListIndices -->
+
+> **Summary.** Returns the visible item indices on the current page.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -295,7 +338,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpagelineposition"></a>
 ### GetPageLinePosition
 
-Header line 53 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPageLinePosition -->
+
+> **Summary.** Returns the selected item’s row within the current page.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -313,7 +359,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpageindex"></a>
 ### GetPageIndex
 
-Header line 56 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPageIndex -->
+
+> **Summary.** Returns relative page index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -331,7 +380,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistsize"></a>
 ### GetListSize
 
-Header line 59 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetListSize -->
+
+> **Summary.** Returns number of items.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -349,7 +401,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistindex"></a>
 ### GetListIndex
 
-Header line 62 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetListIndex -->
+
+> **Summary.** Returns selected item index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -367,7 +422,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlinesize"></a>
 ### GetLineSize
 
-Header line 65 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetLineSize -->
+
+> **Summary.** Returns line size data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -385,7 +443,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlineposition"></a>
 ### GetLinePosition
 
-Header line 68 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetLinePosition -->
+
+> **Summary.** Returns line position data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -403,7 +464,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-deccsr"></a>
 ### DecCsr
 
-Header line 71 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DecCsr -->
+
+> **Summary.** Performs dec csr using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -422,7 +486,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-conv_boxcursortostring"></a>
 ### Conv_BoxCursorToString
 
-Header line 74 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:Conv_BoxCursorToString -->
+
+> **Summary.** Formats box cursor selection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -440,7 +507,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changelistsize"></a>
 ### ChangeListSize
 
-Header line 77 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangeListSize -->
+
+> **Summary.** Changes list size from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -458,7 +528,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addcsr"></a>
 ### AddCsr
 
-Header line 80 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddCsr -->
+
+> **Summary.** Adds csr to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds ability system behavior to its owning actor; extends ability system component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAbilitySystemComponent">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-mia_tryactivateabilitybyclass"></a>
 ### MIA_TryActivateAbilityByClass
 
-Header line 18 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MIA_TryActivateAbilityByClass -->
+
+> **Summary.** A failed activation also requests the class default object when needed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentability"></a>
 ### GetCurrentAbility
 
-Header line 21 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetCurrentAbility -->
+
+> **Summary.** Returns current ability data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentabilities"></a>
 ### GetCurrentAbilities
 
-Header line 24 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetCurrentAbilities -->
+
+> **Summary.** Returns the requested value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -90,7 +103,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-findcurrentability"></a>
 ### FindCurrentAbility
 
-Header line 27 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FindCurrentAbility -->
+
+> **Summary.** Returns the first ability instance.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -109,7 +125,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_cancelability"></a>
 ### BP_CancelAbility
 
-Header line 30 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_CancelAbility -->
+
+> **Summary.** Handles Blueprint cancel ability.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -127,7 +146,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_cancelabilities"></a>
 ### BP_CancelAbilities
 
-Header line 33 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_CancelAbilities -->
+
+> **Summary.** Handles Blueprint cancel abilities.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

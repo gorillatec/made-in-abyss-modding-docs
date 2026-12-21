@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured seeker middle waist info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerMiddleWaistInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### IdleBS
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleBS -->
+
+> **Summary.** Reference to the idle bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ UBlendSpace* IdleBS;
 
 ### OverweightBS
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OverweightBS -->
+
+> **Summary.** Reference to the overweight bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ UBlendSpace* OverweightBS;
 
 ### ToMiddleWaist
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ToMiddleWaist -->
+
+> **Summary.** Reference to the to middle waist object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ UAnimMontage* ToMiddleWaist;
 
 ### ToNormal
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ToNormal -->
+
+> **Summary.** Reference to the to normal object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores and updates gimmick runtime state.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGimmickState">Open this type in the interactive class reference</a>
@@ -80,7 +84,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setseesawrockstate"></a>
 ### SetSeesawRockState
 
-Header line 80 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetSeesawRockState -->
+
+> **Summary.** Stores the indexed seesaw mesh transform and discovery state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -100,7 +107,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsecretdoorrockstate"></a>
 ### SetSecretDoorRockState
 
-Header line 83 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetSecretDoorRockState -->
+
+> **Summary.** Stores the indexed secret-door rock pickaxe count.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -119,7 +129,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setplaceditemstate"></a>
 ### SetPlacedItemState
 
-Header line 86 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetPlacedItemState -->
+
+> **Summary.** Stores pickup state for a placed item on a map.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -139,7 +152,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmovablerockstate"></a>
 ### SetMovableRockState
 
-Header line 89 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetMovableRockState -->
+
+> **Summary.** Stores discovery, movement state, and rock and mesh transforms.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -161,7 +177,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setminingpointstatecurrentmap"></a>
 ### SetMiningPointStateCurrentMap
 
-Header line 92 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetMiningPointStateCurrentMap -->
+
+> **Summary.** Stores mining-point state using the current map number.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -181,7 +200,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setminingpointstate"></a>
 ### SetMiningPointState
 
-Header line 95 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetMiningPointState -->
+
+> **Summary.** Stores pickaxe count and item ID for a map mining point.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -202,7 +224,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlaserandmirrorstate"></a>
 ### SetLaserAndMirrorState
 
-Header line 98 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetLaserAndMirrorState -->
+
+> **Summary.** Stores the indexed laser or mirror location and discovery state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -221,7 +246,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setinformshipstatecurrentmap"></a>
 ### SetInformShipStateCurrentMap
 
-Header line 101 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetInformShipStateCurrentMap -->
+
+> **Summary.** Looks up PlayMapNo and applies the map-specific operation if a game instance exists.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -240,7 +268,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setinformshipstate"></a>
 ### SetInformShipState
 
-Header line 104 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetInformShipState -->
+
+> **Summary.** Updates the first matching pair, otherwise appends.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -260,7 +291,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setglassrockstate"></a>
 ### SetGlassRockState
 
-Header line 107 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetGlassRockState -->
+
+> **Summary.** Sets glass rock state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -279,7 +313,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setdroppeditemstate"></a>
 ### SetDroppedItemState
 
-Header line 110 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetDroppedItemState -->
+
+> **Summary.** Sets dropped item state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -301,7 +338,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setdominostonesstate"></a>
 ### SetDominoStonesState
 
-Header line 113 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetDominoStonesState -->
+
+> **Summary.** Stores direction for the indexed domino stone.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -320,7 +360,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setcollectingstate"></a>
 ### SetCollectingState
 
-Header line 116 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetCollectingState -->
+
+> **Summary.** Stores a collection state for a map and index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -340,7 +383,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setburnmarkforfecalstate"></a>
 ### SetBurnMarkForFecalState
 
-Header line 119 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBurnMarkForFecalState -->
+
+> **Summary.** Sets burn mark for fecal state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -360,7 +406,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setbackpackofexplorerstatecurrentmap"></a>
 ### SetBackpackOfExplorerStateCurrentMap
 
-Header line 122 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBackpackOfExplorerStateCurrentMap -->
+
+> **Summary.** Looks up PlayMapNo and applies the map-specific operation if a game instance exists.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -379,7 +428,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setbackpackofexplorerstate"></a>
 ### SetBackpackOfExplorerState
 
-Header line 125 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBackpackOfExplorerState -->
+
+> **Summary.** Updates the first matching pair, otherwise appends.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -399,7 +451,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setappletreestate"></a>
 ### SetAppleTreeState
 
-Header line 128 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAppleTreeState -->
+
+> **Summary.** Sets apple tree state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -419,7 +474,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setamakagamestate"></a>
 ### SetAmakagameState
 
-Header line 131 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAmakagameState -->
+
+> **Summary.** Sets amakagame state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -438,7 +496,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removedroppeditemstate"></a>
 ### RemoveDroppedItemState
 
-Header line 134 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveDroppedItemState -->
+
+> **Summary.** Removes the dropped-item state matching an index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -456,7 +517,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onlevelsetup"></a>
 ### OnLevelSetup
 
-Header line 137 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnLevelSetup -->
+
+> **Summary.** Handles the level setup event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -474,7 +538,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isinformshipexists"></a>
 ### IsInformShipExists
 
-Header line 140 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsInformShipExists -->
+
+> **Summary.** One-based stage numbers, with independent bounds on the stage and generated array.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -493,7 +560,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbackpackofexplorerexists"></a>
 ### IsBackpackOfExplorerExists
 
-Header line 143 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsBackpackOfExplorerExists -->
+
+> **Summary.** One-based stage numbers, with independent bounds on the stage and generated array.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -512,7 +582,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initinformshipexists"></a>
 ### InitInformShipExists
 
-Header line 146 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitInformShipExists -->
+
+> **Summary.** Excludes eight map IDs from entered stages.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -530,7 +603,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initbackpackofexplorerexists"></a>
 ### InitBackpackOfExplorerExists
 
-Header line 149 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitBackpackOfExplorerExists -->
+
+> **Summary.** Fifty independent 20 percent rolls outside Hello mode.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -548,7 +624,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initabyssstates"></a>
 ### InitAbyssStates
 
-Header line 152 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitAbyssStates -->
+
+> **Summary.** Direct native tail call to ClearAbyssStates.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -566,7 +645,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getseesawrockstate"></a>
 ### GetSeesawRockState
 
-Header line 155 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetSeesawRockState -->
+
+> **Summary.** Loads discovery state and saved seesaw mesh transform.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -587,7 +669,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsecretdoorrockstate"></a>
 ### GetSecretDoorRockState
 
-Header line 158 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetSecretDoorRockState -->
+
+> **Summary.** Loads the indexed secret-door rock pickaxe count.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -606,7 +691,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplaceditemstate"></a>
 ### GetPlacedItemState
 
-Header line 161 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetPlacedItemState -->
+
+> **Summary.** Loads whether an indexed placed item has been picked up on a map.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -626,7 +714,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmovablerockstate"></a>
 ### GetMovableRockState
 
-Header line 164 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetMovableRockState -->
+
+> **Summary.** Loads discovery, movement state and saved rock and mesh transforms.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -649,7 +740,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getminingpointstatecurrentmap"></a>
 ### GetMiningPointStateCurrentMap
 
-Header line 167 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetMiningPointStateCurrentMap -->
+
+> **Summary.** Loads mining-point state for the current map.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -669,7 +763,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getminingpointstate"></a>
 ### GetMiningPointState
 
-Header line 170 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetMiningPointState -->
+
+> **Summary.** Loads the pickaxe count and item ID saved for a map mining point.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -690,7 +787,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlaserandmirrorstate"></a>
 ### GetLaserAndMirrorState
 
-Header line 173 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetLaserAndMirrorState -->
+
+> **Summary.** Loads laser or mirror discovery state and its saved location.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -710,7 +810,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getinformshipstatecurrentmap"></a>
 ### GetInformShipStateCurrentMap
 
-Header line 176 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetInformShipStateCurrentMap -->
+
+> **Summary.** Looks up PlayMapNo and applies the map-specific operation if a game instance exists.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -729,7 +832,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getinformshipstate"></a>
 ### GetInformShipState
 
-Header line 179 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetInformShipState -->
+
+> **Summary.** Returns the requested value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -749,7 +855,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getglassrockstate"></a>
 ### GetGlassRockState
 
-Header line 182 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetGlassRockState -->
+
+> **Summary.** Loads whether the indexed glass rock has been destroyed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -768,7 +877,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdroppeditemstates"></a>
 ### GetDroppedItemStates
 
-Header line 185 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetDroppedItemStates -->
+
+> **Summary.** Returns dropped item states.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -786,7 +898,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdroppeditemstate"></a>
 ### GetDroppedItemState
 
-Header line 188 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetDroppedItemState -->
+
+> **Summary.** A miss leaves every output except bFound untouched.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -809,7 +924,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdroppeditemindex"></a>
 ### GetDroppedItemIndex
 
-Header line 191 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetDroppedItemIndex -->
+
+> **Summary.** Writes the index, index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -827,7 +945,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdominostonesstate"></a>
 ### GetDominoStonesState
 
-Header line 194 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetDominoStonesState -->
+
+> **Summary.** Loads stored domino direction for the indexed stone.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -846,7 +967,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcollectingstate"></a>
 ### GetCollectingState
 
-Header line 197 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetCollectingState -->
+
+> **Summary.** Loads the stored collection state for a map and index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -866,7 +990,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getburnmarkforfecalstate"></a>
 ### GetBurnMarkForFecalState
 
-Header line 200 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetBurnMarkForFecalState -->
+
+> **Summary.** Writes the index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -886,7 +1013,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbackpackofexplorerstatecurrentmap"></a>
 ### GetBackpackOfExplorerStateCurrentMap
 
-Header line 203 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetBackpackOfExplorerStateCurrentMap -->
+
+> **Summary.** Looks up PlayMapNo and applies the map-specific operation if a game instance exists.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -905,7 +1035,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbackpackofexplorerstate"></a>
 ### GetBackpackOfExplorerState
 
-Header line 206 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetBackpackOfExplorerState -->
+
+> **Summary.** Returns the requested value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -925,7 +1058,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getappletreestate"></a>
 ### GetAppleTreeState
 
-Header line 209 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetAppleTreeState -->
+
+> **Summary.** Loads stored apple-tree fruit state for a map and tree index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -946,7 +1082,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getamakagamestate"></a>
 ### GetAmakagameState
 
-Header line 212 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetAmakagameState -->
+
+> **Summary.** Writes the index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -965,7 +1104,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearplaceditemstate"></a>
 ### ClearPlacedItemState
 
-Header line 215 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearPlacedItemState -->
+
+> **Summary.** Clears records and releases their backing allocation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -983,7 +1125,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearminingpointstate"></a>
 ### ClearMiningPointState
 
-Header line 218 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearMiningPointState -->
+
+> **Summary.** Clears records and releases their backing allocation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1001,7 +1146,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearmapstates"></a>
 ### ClearMapStates
 
-Header line 221 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearMapStates -->
+
+> **Summary.** Drops puzzle and loose-item state without clearing expedition resources.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1019,7 +1167,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearinformshipstate"></a>
 ### ClearInformShipState
 
-Header line 224 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearInformShipState -->
+
+> **Summary.** Releases both records and their availability flags.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1037,7 +1188,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearcollectingstate"></a>
 ### ClearCollectingState
 
-Header line 227 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearCollectingState -->
+
+> **Summary.** Clears records and releases their backing allocation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1055,7 +1209,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearburnmarkforfecalstate"></a>
 ### ClearBurnMarkForFecalState
 
-Header line 230 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearBurnMarkForFecalState -->
+
+> **Summary.** Clears records and releases their backing allocation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1073,7 +1230,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearbackpackofexplorerstate"></a>
 ### ClearBackpackOfExplorerState
 
-Header line 233 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearBackpackOfExplorerState -->
+
+> **Summary.** Releases both records and their availability flags.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1091,7 +1251,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearappletreestate"></a>
 ### ClearAppleTreeState
 
-Header line 236 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearAppleTreeState -->
+
+> **Summary.** Clears records and releases their backing allocation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1109,7 +1272,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearabyssstates"></a>
 ### ClearAbyssStates
 
-Header line 239 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearAbyssStates -->
+
+> **Summary.** Clears the expedition resources, both availability arrays, and map state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1130,7 +1296,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MiningPointStates
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MiningPointStates -->
+
+> **Summary.** Collection of mining point states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1141,7 +1310,10 @@ Connected types: [FMIAMiningPointState](MIAMiningPointState.md).
 
 ### SecretDoorRockStates
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SecretDoorRockStates -->
+
+> **Summary.** Collection of secret door rock states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1152,7 +1324,10 @@ Connected types: [FMIASecretDoorRockState](MIASecretDoorRockState.md).
 
 ### DominoStonesStates
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DominoStonesStates -->
+
+> **Summary.** Collection of domino stones states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1163,7 +1338,10 @@ Connected types: [FMIADominoStonesState](MIADominoStonesState.md).
 
 ### MovableRockStates
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MovableRockStates -->
+
+> **Summary.** Collection of movable rock states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1174,7 +1352,10 @@ Connected types: [FMIAMovableRockState](MIAMovableRockState.md).
 
 ### SeesawRockStates
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SeesawRockStates -->
+
+> **Summary.** Collection of seesaw rock states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1185,7 +1366,10 @@ Connected types: [FMIASeesawRockState](MIASeesawRockState.md).
 
 ### LaserAndMirrorStates
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LaserAndMirrorStates -->
+
+> **Summary.** Collection of laser and mirror states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1196,7 +1380,10 @@ Connected types: [FMIALaserAndMirrorState](MIALaserAndMirrorState.md).
 
 ### GlassRockStates
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GlassRockStates -->
+
+> **Summary.** Collection of glass rock states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1207,7 +1394,10 @@ Connected types: [FMIAGlassRockState](MIAGlassRockState.md).
 
 ### BackpackOfExplorerStates
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BackpackOfExplorerStates -->
+
+> **Summary.** Collection of backpack of explorer states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1218,7 +1408,10 @@ Connected types: [FMIABackpackOfExplorerState](MIABackpackOfExplorerState.md).
 
 ### BackpackOfExplorerExists
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BackpackOfExplorerExists -->
+
+> **Summary.** Collection of backpack of explorer exists values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1227,7 +1420,10 @@ TArray<bool> BackpackOfExplorerExists;
 
 ### DroppedItemStates
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DroppedItemStates -->
+
+> **Summary.** Collection of dropped item states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1238,7 +1434,10 @@ Connected types: [FMIADroppedItemState](MIADroppedItemState.md).
 
 ### InformShipStates
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InformShipStates -->
+
+> **Summary.** Collection of inform ship states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1249,7 +1448,10 @@ Connected types: [FMIAInformShipState](MIAInformShipState.md).
 
 ### InformShipExists
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InformShipExists -->
+
+> **Summary.** Collection of inform ship exists values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1258,7 +1460,10 @@ TArray<bool> InformShipExists;
 
 ### BurnMarkForFecalStates
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BurnMarkForFecalStates -->
+
+> **Summary.** Collection of burn mark for fecal states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1269,7 +1474,10 @@ Connected types: [FMIABurnMarkForFecalState](MIABurnMarkForFecalState.md).
 
 ### PlacedItemStates
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlacedItemStates -->
+
+> **Summary.** Collection of placed item states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1280,7 +1488,10 @@ Connected types: [FMIAPlacedItemState](MIAPlacedItemState.md).
 
 ### CollectingStates
 
-Header line 69 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CollectingStates -->
+
+> **Summary.** Collection of collecting states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1291,7 +1502,10 @@ Connected types: [FMIACollectingState](MIACollectingState.md).
 
 ### AppleTreeStates
 
-Header line 72 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AppleTreeStates -->
+
+> **Summary.** Collection of apple tree states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1302,7 +1516,10 @@ Connected types: [FMIAAppleTreeState](MIAAppleTreeState.md).
 
 ### AmakagameStates
 
-Header line 75 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AmakagameStates -->
+
+> **Summary.** Collection of amakagame states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

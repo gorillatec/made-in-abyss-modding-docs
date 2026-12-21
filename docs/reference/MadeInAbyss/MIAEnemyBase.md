@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Common enemy actor behavior for health, attacks, damage, targeting, and spawner lifecycle.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAEnemyBase">Open this type in the interactive class reference</a>
@@ -61,7 +65,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-successqte"></a>
 ### SuccessQTE
 
-Header line 117 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SuccessQTE -->
+
+> **Summary.** Handles success quick-time event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -79,7 +86,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-subclasstoenemyid"></a>
 ### SubclassToEnemyID
 
-Header line 120 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SubclassToEnemyID -->
+
+> **Summary.** Performs the subclass to enemy id operation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -98,7 +108,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsneakingmarkupdate"></a>
 ### SetSneakingMarkUpdate
 
-Header line 123 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetSneakingMarkUpdate -->
+
+> **Summary.** Sets sneaking mark update.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -116,7 +129,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setpenddingkill"></a>
 ### SetPenddingKill
 
-Header line 127 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:SetPenddingKill -->
+
+> **Summary.** Sets pendding kill.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -134,7 +150,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playenemyse"></a>
 ### PlayEnemySe
 
-Header line 131 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayEnemySe -->
+
+> **Summary.** Plays enemy se.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -154,7 +173,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onupdategauge"></a>
 ### OnUpdateGauge
 
-Header line 134 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnUpdateGauge -->
+
+> **Summary.** Handles the update gauge event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -174,7 +196,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onspawned"></a>
 ### OnSpawned
 
-Header line 137 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnSpawned -->
+
+> **Summary.** Handles the spawned event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -194,7 +219,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onshowtargeting"></a>
 ### OnShowTargeting
 
-Header line 140 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnShowTargeting -->
+
+> **Summary.** Handles the show targeting event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -214,7 +242,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onshowlost"></a>
 ### OnShowLost
 
-Header line 143 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnShowLost -->
+
+> **Summary.** Handles the show lost event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -234,7 +265,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onshowgauge"></a>
 ### OnShowGauge
 
-Header line 146 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnShowGauge -->
+
+> **Summary.** Handles the show gauge event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -254,7 +288,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpredisappear"></a>
 ### OnPreDisappear
 
-Header line 149 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnPreDisappear -->
+
+> **Summary.** Handles the pre disappear event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -272,7 +309,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onnotifyitemon"></a>
 ### OnNotifyItemOn
 
-Header line 153 · C++ access: `protected` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnNotifyItemOn -->
+
+> **Summary.** Handles the notify item on event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -292,7 +332,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onnotifyitemoff"></a>
 ### OnNotifyItemOff
 
-Header line 156 · C++ access: `protected` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnNotifyItemOff -->
+
+> **Summary.** Handles the notify item off event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -312,7 +355,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onnotifyhitcolson"></a>
 ### OnNotifyHitColsOn
 
-Header line 159 · C++ access: `protected` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnNotifyHitColsOn -->
+
+> **Summary.** Handles the notify hit cols on event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -332,7 +378,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onnotifyhitcolsoff"></a>
 ### OnNotifyHitColsOff
 
-Header line 162 · C++ access: `protected` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnNotifyHitColsOff -->
+
+> **Summary.** Handles the notify hit cols off event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -352,7 +401,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onhitcollisionoverlap"></a>
 ### OnHitCollisionOverlap
 
-Header line 166 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnHitCollisionOverlap -->
+
+> **Summary.** Handles the hit collision overlap event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -375,7 +427,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onhidesneakingmark"></a>
 ### OnHideSneakingMark
 
-Header line 169 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnHideSneakingMark -->
+
+> **Summary.** Handles the hide sneaking mark event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -395,7 +450,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onactivityend"></a>
 ### OnActivityEnd
 
-Header line 172 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnActivityEnd -->
+
+> **Summary.** Handles the activity end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -415,7 +473,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-lotterymaterials"></a>
 ### LotteryMaterials
 
-Header line 175 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:LotteryMaterials -->
+
+> **Summary.** Handles lottery materials.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -433,7 +494,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-killenemy"></a>
 ### KillEnemy
 
-Header line 178 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:KillEnemy -->
+
+> **Summary.** Notifies the owner spawner that this enemy was killed and marks its death complete.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -453,7 +517,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isterritoryinside"></a>
 ### IsTerritoryInside
 
-Header line 181 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsTerritoryInside -->
+
+> **Summary.** Checks whether a location is within the enemy’s spawner territory.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -472,7 +539,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-istaking"></a>
 ### IsTaking
 
-Header line 184 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsTaking -->
+
+> **Summary.** Checks whether the enemy is currently being grabbed or carried.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -490,7 +560,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-issneaking"></a>
 ### IsSneaking
 
-Header line 187 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsSneaking -->
+
+> **Summary.** Checks whether it is sneaking.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -509,7 +582,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-issignofplayer"></a>
 ### IsSignOfPlayer
 
-Header line 190 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsSignOfPlayer -->
+
+> **Summary.** Reports whether the owning spawner’s current player-sign flag is set.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -527,7 +603,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isplayqte"></a>
 ### IsPlayQTE
 
-Header line 193 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:IsPlayQTE -->
+
+> **Summary.** Checks whether the enemy is in a Quick Time Event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -547,7 +626,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettakingwait"></a>
 ### GetTakingWait
 
-Header line 196 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTakingWait -->
+
+> **Summary.** Returns taking wait.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -565,7 +647,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdeadmontage"></a>
 ### GetDeadMontage
 
-Header line 199 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetDeadMontage -->
+
+> **Summary.** Returns dead montage.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -583,7 +668,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdamagetype"></a>
 ### GetDamageType
 
-Header line 202 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetDamageType -->
+
+> **Summary.** Returns damage type.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -603,7 +691,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcalcedattackvalue"></a>
 ### GetCalcedAttackValue
 
-Header line 205 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCalcedAttackValue -->
+
+> **Summary.** Returns calced attack value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -623,7 +714,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getattackvalue"></a>
 ### GetAttackValue
 
-Header line 208 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAttackValue -->
+
+> **Summary.** Returns attack value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -642,7 +736,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getattackinfo"></a>
 ### GetAttackInfo
 
-Header line 211 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAttackInfo -->
+
+> **Summary.** Returns attack information data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -662,7 +759,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-failedqte"></a>
 ### FailedQTE
 
-Header line 214 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FailedQTE -->
+
+> **Summary.** Handles failed quick-time event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -680,7 +780,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-eventsenddamage"></a>
 ### EventSendDamage
 
-Header line 217 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EventSendDamage -->
+
+> **Summary.** Handles the send damage event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -704,7 +807,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checksneaking"></a>
 ### CheckSneaking
 
-Header line 220 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CheckSneaking -->
+
+> **Summary.** Checks sneaking.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -723,7 +829,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcdamage"></a>
 ### CalcDamage
 
-Header line 223 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CalcDamage -->
+
+> **Summary.** Calculates damage from supplied values.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -747,7 +856,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnPreDisappearDelegate
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnPreDisappearDelegate -->
+
+> **Summary.** Callback invoked when pre disappear delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -758,7 +870,10 @@ Connected types: [FMIACharacterVoidDelegate](MIACharacterVoidDelegateDelegate.md
 
 ### DeadAsset
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DeadAsset -->
+
+> **Summary.** Reference to the dead asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -767,7 +882,10 @@ UAnimMontage* DeadAsset;
 
 ### NumbnessDeadAsset
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NumbnessDeadAsset -->
+
+> **Summary.** Reference to the numbness dead asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -776,7 +894,10 @@ UAnimMontage* NumbnessDeadAsset;
 
 ### DeadAssetQTE
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DeadAssetQTE -->
+
+> **Summary.** Reference to the dead asset Quick Time Event object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -785,7 +906,10 @@ UAnimMontage* DeadAssetQTE;
 
 ### EnemySoundAsset
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnemySoundAsset -->
+
+> **Summary.** Reference to the enemy sound asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -794,7 +918,10 @@ USoundCue* EnemySoundAsset;
 
 ### DamageFromPickel
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageFromPickel -->
+
+> **Summary.** Reference to the damage from pickel object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -803,7 +930,10 @@ USoundCue* DamageFromPickel;
 
 ### DamageFromMachete
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageFromMachete -->
+
+> **Summary.** Reference to the damage from machete object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -812,7 +942,10 @@ USoundCue* DamageFromMachete;
 
 ### DamageFromGun
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageFromGun -->
+
+> **Summary.** Reference to the damage from gun object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -821,7 +954,10 @@ USoundCue* DamageFromGun;
 
 ### DamageFromBow
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageFromBow -->
+
+> **Summary.** Reference to the damage from bow object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -830,7 +966,10 @@ USoundCue* DamageFromBow;
 
 ### DamageFromReg
 
-Header line 61 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageFromReg -->
+
+> **Summary.** Reference to the damage from reg object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -839,7 +978,10 @@ USoundCue* DamageFromReg;
 
 ### BloodyEffectParticle
 
-Header line 64 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BloodyEffectParticle -->
+
+> **Summary.** Reference to the bloody effect particle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -848,7 +990,10 @@ UParticleSystem* BloodyEffectParticle;
 
 ### EnemyId
 
-Header line 67 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnemyId -->
+
+> **Summary.** Identifier for enemy.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -857,7 +1002,10 @@ int32 EnemyId;
 
 ### PlateOffsetZ
 
-Header line 70 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlateOffsetZ -->
+
+> **Summary.** Numeric value for plate offset z.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -866,7 +1014,10 @@ float PlateOffsetZ;
 
 ### SpawnCheckRadius
 
-Header line 73 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnCheckRadius -->
+
+> **Summary.** Spatial limit or size for spawn check radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -875,7 +1026,10 @@ float SpawnCheckRadius;
 
 ### Rank
 
-Header line 76 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rank -->
+
+> **Summary.** Category or mode used for rank.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -886,7 +1040,10 @@ Connected types: [EMonsterRank](EMonsterRank.md).
 
 ### bEnableGauge
 
-Header line 79 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEnableGauge -->
+
+> **Summary.** Controls whether gauge is enabled.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -895,7 +1052,10 @@ bool bEnableGauge;
 
 ### bInitializedHPGauge
 
-Header line 82 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInitializedHPGauge -->
+
+> **Summary.** Records whether the enemy health gauge was initialized.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -904,7 +1064,10 @@ bool bInitializedHPGauge;
 
 ### bEndOfDeath
 
-Header line 85 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEndOfDeath -->
+
+> **Summary.** Indicates the enemy death sequence has completed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -913,7 +1076,10 @@ bool bEndOfDeath;
 
 ### bKilledByPlayer
 
-Header line 88 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bKilledByPlayer -->
+
+> **Summary.** Records whether a player caused the enemy death.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -922,7 +1088,10 @@ bool bKilledByPlayer;
 
 ### KilledWeapon
 
-Header line 91 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KilledWeapon -->
+
+> **Summary.** Category or mode used for killed weapon.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -933,7 +1102,10 @@ Connected types: [EWeaponKind](EWeaponKind.md).
 
 ### KillZ
 
-Header line 94 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KillZ -->
+
+> **Summary.** Numeric value for kill z.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -942,7 +1114,10 @@ float KillZ;
 
 ### bNumbnessDeath
 
-Header line 97 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bNumbnessDeath -->
+
+> **Summary.** Boolean flag for numbness death.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -951,7 +1126,10 @@ bool bNumbnessDeath;
 
 ### SneakingParam
 
-Header line 100 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SneakingParam -->
+
+> **Summary.** Stored sneaking param value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -962,7 +1140,10 @@ Connected types: [FSneakingParam](SneakingParam.md).
 
 ### AttackID
 
-Header line 103 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackID -->
+
+> **Summary.** Identifier for attack.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -971,7 +1152,10 @@ int32 AttackID;
 
 ### OwnerSpawner
 
-Header line 106 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OwnerSpawner -->
+
+> **Summary.** Spawner that owns this enemy.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -982,7 +1166,10 @@ Connected types: [AMIASpawnBase](MIASpawnBase.md).
 
 ### TargetPointActor
 
-Header line 109 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetPointActor -->
+
+> **Summary.** Reference to the target point actor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -991,7 +1178,10 @@ AActor* TargetPointActor;
 
 ### EnemyController
 
-Header line 112 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnemyController -->
+
+> **Summary.** Reference to the enemy controller object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

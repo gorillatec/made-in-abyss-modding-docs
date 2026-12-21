@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds climb wall behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAClimbWallComponent">Open this type in the interactive class reference</a>
@@ -38,7 +42,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onownercapsuleendoverlap"></a>
 ### OnOwnerCapsuleEndOverlap
 
-Header line 101 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnOwnerCapsuleEndOverlap -->
+
+> **Summary.** Handles the owner capsule end overlap event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -59,7 +66,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onownercapsulebeginoverlap"></a>
 ### OnOwnerCapsuleBeginOverlap
 
-Header line 104 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnOwnerCapsuleBeginOverlap -->
+
+> **Summary.** Handles the owner capsule begin overlap event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -82,7 +92,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmantlemoveend"></a>
 ### OnMantleMoveEnd
 
-Header line 107 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnMantleMoveEnd -->
+
+> **Summary.** Handles the mantle move end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -100,7 +113,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onclimbmovestart"></a>
 ### OnClimbMoveStart
 
-Header line 110 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnClimbMoveStart -->
+
+> **Summary.** Handles the climb move start event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -118,7 +134,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onclimbmove"></a>
 ### OnClimbMove
 
-Header line 113 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnClimbMove -->
+
+> **Summary.** Handles the climb move event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -136,7 +155,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isledge"></a>
 ### IsLedge
 
-Header line 116 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsLedge -->
+
+> **Summary.** Reports whether ledge is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -154,7 +176,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfrontfacingwall"></a>
 ### IsFrontFacingWall
 
-Header line 119 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsFrontFacingWall -->
+
+> **Summary.** Reports whether front facing wall is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -172,7 +197,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkslip"></a>
 ### CheckSlip
 
-Header line 122 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CheckSlip -->
+
+> **Summary.** Checks slip against current state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -191,7 +219,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkmantleup"></a>
 ### CheckMantleUp
 
-Header line 125 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CheckMantleUp -->
+
+> **Summary.** Checks mantle up against current state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -210,7 +241,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-broadcastonplayclimbmantledownmontage"></a>
 ### BroadcastOnPlayClimbMantleDownMontage
 
-Header line 128 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BroadcastOnPlayClimbMantleDownMontage -->
+
+> **Summary.** Performs broadcast on play climb mantle down montage using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -228,7 +262,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-broadcastclimbingstart"></a>
 ### BroadcastClimbingStart
 
-Header line 131 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BroadcastClimbingStart -->
+
+> **Summary.** Performs broadcast climbing start using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -246,7 +283,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-broadcastclimbingend"></a>
 ### BroadcastClimbingEnd
 
-Header line 134 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BroadcastClimbingEnd -->
+
+> **Summary.** Performs broadcast climbing end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -267,7 +307,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### TopOffsetZ
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TopOffsetZ -->
+
+> **Summary.** Numeric value for top offset z.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -276,7 +319,10 @@ float TopOffsetZ;
 
 ### BottomOffsetZ
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BottomOffsetZ -->
+
+> **Summary.** Numeric value for bottom offset z.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -285,7 +331,10 @@ float BottomOffsetZ;
 
 ### ReachHandOffsetY
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReachHandOffsetY -->
+
+> **Summary.** Numeric value for reach hand offset y.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -294,7 +343,10 @@ float ReachHandOffsetY;
 
 ### ReachHandOffsetZ
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReachHandOffsetZ -->
+
+> **Summary.** Numeric value for reach hand offset z.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -303,7 +355,10 @@ float ReachHandOffsetZ;
 
 ### SlippingCheckOffsetY
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SlippingCheckOffsetY -->
+
+> **Summary.** Numeric value for slipping check offset y.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -312,7 +367,10 @@ float SlippingCheckOffsetY;
 
 ### CapsuleRadius
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CapsuleRadius -->
+
+> **Summary.** Spatial limit or size for capsule radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -321,7 +379,10 @@ float CapsuleRadius;
 
 ### OnBeginFaceWallDelegate
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnBeginFaceWallDelegate -->
+
+> **Summary.** Callback invoked when begin face wall delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -332,7 +393,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnEndFaceWallDelegate
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnEndFaceWallDelegate -->
+
+> **Summary.** Callback invoked when end face wall delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -343,7 +407,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnEnterLedgeDelegate
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnEnterLedgeDelegate -->
+
+> **Summary.** Callback invoked when enter ledge delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -354,7 +421,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnLeftLedgeDelegate
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnLeftLedgeDelegate -->
+
+> **Summary.** Callback invoked when left ledge delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -365,7 +435,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnClimbingStartDelegate
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnClimbingStartDelegate -->
+
+> **Summary.** Callback invoked when climbing start delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -376,7 +449,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnClimbingEndDelegate
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnClimbingEndDelegate -->
+
+> **Summary.** Callback invoked when climbing end delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -387,7 +463,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnReachedBottomDelegate
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnReachedBottomDelegate -->
+
+> **Summary.** Callback invoked when reached bottom delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -398,7 +477,10 @@ Connected types: [FMIAClimbWallReachedBottomDelegate](MIAClimbWallReachedBottomD
 
 ### OnLeftBottomDelegate
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnLeftBottomDelegate -->
+
+> **Summary.** Callback invoked when left bottom delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -409,7 +491,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnSlippedDelegate
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnSlippedDelegate -->
+
+> **Summary.** Callback invoked when slipped delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -420,7 +505,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnStartMantleUpDelegate
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnStartMantleUpDelegate -->
+
+> **Summary.** Callback invoked when start mantle up delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -431,7 +519,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnStartMantleDownDelegate
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnStartMantleDownDelegate -->
+
+> **Summary.** Callback invoked when start mantle down delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -442,7 +533,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnPlayClimbMantleDownMontageDelegate
 
-Header line 69 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnPlayClimbMantleDownMontageDelegate -->
+
+> **Summary.** Callback invoked when play climb mantle down montage delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -453,7 +547,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### OnStartMantleMoveDelegate
 
-Header line 72 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnStartMantleMoveDelegate -->
+
+> **Summary.** Callback invoked when start mantle move delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -464,7 +561,10 @@ Connected types: [FMIAClimbWallVoidDelegate](MIAClimbWallVoidDelegateDelegate.md
 
 ### ClimbStartLocation
 
-Header line 75 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClimbStartLocation -->
+
+> **Summary.** Spatial value for climb start location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -473,7 +573,10 @@ FVector ClimbStartLocation;
 
 ### ClimbStartRotation
 
-Header line 78 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClimbStartRotation -->
+
+> **Summary.** Spatial value for climb start rotation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -482,7 +585,10 @@ FRotator ClimbStartRotation;
 
 ### ClimbWallNormal
 
-Header line 81 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClimbWallNormal -->
+
+> **Summary.** Vector value for climb wall normal.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -491,7 +597,10 @@ FVector ClimbWallNormal;
 
 ### MantleTargetLocation
 
-Header line 84 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MantleTargetLocation -->
+
+> **Summary.** Spatial value for mantle target location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -500,7 +609,10 @@ FVector MantleTargetLocation;
 
 ### MantleTargetRotation
 
-Header line 87 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MantleTargetRotation -->
+
+> **Summary.** Spatial value for mantle target rotation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -509,7 +621,10 @@ FRotator MantleTargetRotation;
 
 ### bNeedMoveTo
 
-Header line 90 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bNeedMoveTo -->
+
+> **Summary.** Boolean flag for need move to.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -518,7 +633,10 @@ bool bNeedMoveTo;
 
 ### bApproachBottom
 
-Header line 93 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bApproachBottom -->
+
+> **Summary.** Boolean flag for approach bottom.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -527,7 +645,10 @@ bool bApproachBottom;
 
 ### bHoldForwardInput
 
-Header line 96 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bHoldForwardInput -->
+
+> **Summary.** Boolean flag for hold forward input.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

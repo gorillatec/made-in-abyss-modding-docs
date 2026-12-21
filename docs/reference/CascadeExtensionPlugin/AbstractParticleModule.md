@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Base Cascade module with shared timing, loop and random-seed settings.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.AbstractParticleModule">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RandomSeedInfo
 
-Header line 11 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:RandomSeedInfo -->
+
+> **Summary.** Random seed configuration for repeatable particle behavior.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FParticleRandomSeedInfo RandomSeedInfo;
 
 ### StartDelay
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartDelay -->
+
+> **Summary.** Delay before this module begins.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 StartDelay;
 
 ### MaxDuration
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxDuration -->
+
+> **Summary.** Maximum active duration of the module.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ int32 MaxDuration;
 
 ### LoopAfter
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LoopAfter -->
+
+> **Summary.** Number of loops before the module stops applying.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

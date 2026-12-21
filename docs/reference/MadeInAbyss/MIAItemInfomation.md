@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups item infomation fields including abnormal state, accessory slot into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAItemInfomation">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ID
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ID;
 
 ### SortId
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortId -->
+
+> **Summary.** Identifier for sort.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 SortId;
 
 ### Index
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Index -->
+
+> **Summary.** Position of the selected entry in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ int32 Index;
 
 ### Name
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Name -->
+
+> **Summary.** Text used for name.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ FText Name;
 
 ### Gid
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Gid -->
+
+> **Summary.** Numeric value for gid.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ int32 Gid;
 
 ### IconId
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IconId -->
+
+> **Summary.** Identifier for icon.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ int32 IconId;
 
 ### Kind
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Kind -->
+
+> **Summary.** Category or mode used for kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -91,7 +116,10 @@ Connected types: [EItemKind](EItemKind.md).
 
 ### Kind2
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Kind2 -->
+
+> **Summary.** Category or mode used for kind2.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -102,7 +130,10 @@ Connected types: [EItemKind](EItemKind.md).
 
 ### Grade
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Grade -->
+
+> **Summary.** Numeric value for grade.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -111,7 +142,10 @@ int32 Grade;
 
 ### Offensive
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Offensive -->
+
+> **Summary.** Numeric value for offensive.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -120,7 +154,10 @@ float Offensive;
 
 ### AbnormalState
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AbnormalState -->
+
+> **Summary.** Category or mode used for abnormal state.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -131,7 +168,10 @@ Connected types: [EMonsAbnormalState](EMonsAbnormalState.md).
 
 ### OccurAbnormal
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OccurAbnormal -->
+
+> **Summary.** Numeric value for occur abnormal.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -140,7 +180,10 @@ float OccurAbnormal;
 
 ### Defensive
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Defensive -->
+
+> **Summary.** Numeric value for defensive.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -149,7 +192,10 @@ float Defensive;
 
 ### OccurCritical
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OccurCritical -->
+
+> **Summary.** Numeric value for occur critical.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -158,7 +204,10 @@ float OccurCritical;
 
 ### MaxHave
 
-Header line 56 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxHave -->
+
+> **Summary.** Numeric value for max have.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -167,7 +216,10 @@ int32 MaxHave;
 
 ### Weight
 
-Header line 59 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Weight -->
+
+> **Summary.** Numeric value for weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -176,7 +228,10 @@ int32 Weight;
 
 ### Retailers
 
-Header line 62 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Retailers -->
+
+> **Summary.** Category or mode used for retailers.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -187,7 +242,10 @@ Connected types: [ERetailersKind](ERetailersKind.md).
 
 ### Price
 
-Header line 65 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Price -->
+
+> **Summary.** Numeric value for price.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -196,7 +254,10 @@ int32 Price;
 
 ### ReleaseCondition
 
-Header line 68 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReleaseCondition -->
+
+> **Summary.** Numeric value for release condition.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -205,7 +266,10 @@ int32 ReleaseCondition;
 
 ### GeneralValue
 
-Header line 71 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GeneralValue -->
+
+> **Summary.** Numeric value for general value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -214,7 +278,10 @@ float GeneralValue;
 
 ### HelpId
 
-Header line 74 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpId -->
+
+> **Summary.** Identifier for help.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -223,7 +290,10 @@ TArray<int32> HelpId;
 
 ### Property
 
-Header line 77 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Property -->
+
+> **Summary.** Numeric value for property.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -232,7 +302,10 @@ int32 Property;
 
 ### AccessorySlot
 
-Header line 80 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AccessorySlot -->
+
+> **Summary.** Numeric value for accessory slot.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -241,7 +314,10 @@ int32 AccessorySlot;
 
 ### bPictureBook
 
-Header line 83 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPictureBook -->
+
+> **Summary.** Boolean flag for picture book.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -250,7 +326,10 @@ bool bPictureBook;
 
 ### MiningPlace
 
-Header line 86 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MiningPlace -->
+
+> **Summary.** Collection of mining place values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -259,7 +338,10 @@ TArray<int32> MiningPlace;
 
 ### SlotCategory
 
-Header line 89 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SlotCategory -->
+
+> **Summary.** Category or mode used for slot category.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -270,7 +352,10 @@ Connected types: [ESlotCategory](ESlotCategory.md).
 
 ### RelicExp
 
-Header line 92 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RelicExp -->
+
+> **Summary.** Numeric value for relic exp.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -279,7 +364,10 @@ int32 RelicExp;
 
 ### Explanation
 
-Header line 95 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Explanation -->
+
+> **Summary.** Text used for explanation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

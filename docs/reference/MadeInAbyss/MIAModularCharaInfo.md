@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups modular chara information fields including additional parts, appearance into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAModularCharaInfo">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ID
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ID;
 
 ### Appearance
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Appearance -->
+
+> **Summary.** Stored appearance value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -46,7 +56,10 @@ Connected types: [FMIACharacterAppearance](MIACharacterAppearance.md).
 
 ### Costume
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Costume -->
+
+> **Summary.** Stored costume value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -57,7 +70,10 @@ Connected types: [FMIAEquipCostume](MIAEquipCostume.md).
 
 ### AdditionalParts
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AdditionalParts -->
+
+> **Summary.** Collection of additional parts values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -66,7 +82,10 @@ TArray<int32> AdditionalParts;
 
 ### CapsuleHalf
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CapsuleHalf -->
+
+> **Summary.** Numeric value for capsule half.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -75,7 +94,10 @@ float CapsuleHalf;
 
 ### IdleBlendSpace
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleBlendSpace -->
+
+> **Summary.** Reference to the idle blend space object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

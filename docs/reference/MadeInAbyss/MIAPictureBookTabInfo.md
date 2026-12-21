@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups picture book tab information fields including items, list cursor into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPictureBookTabInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Items
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Items -->
+
+> **Summary.** Collection of items values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ TArray<int32> Items;
 
 ### ListCursor
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ListCursor -->
+
+> **Summary.** Reference to the list cursor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ Connected types: [UListCursor](ListCursor.md).
 
 ### ReleaseFlags
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ReleaseFlags -->
+
+> **Summary.** Collection of release flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

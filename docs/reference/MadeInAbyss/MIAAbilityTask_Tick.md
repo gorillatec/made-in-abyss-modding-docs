@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines ability task tick gameplay or editor data and behavior; extends ability task.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAbilityTask_Tick">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-tickwithtimelimit"></a>
 ### TickWithTimeLimit
 
-Header line 23 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:TickWithTimeLimit -->
+
+> **Summary.** Performs tick with time limit using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-tick"></a>
 ### Tick
 
-Header line 26 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:Tick -->
+
+> **Summary.** Advances the ability task using elapsed frame time and updates its progress.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -72,7 +82,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnTick
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnTick -->
+
+> **Summary.** Callback invoked when tick occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -83,7 +96,10 @@ Connected types: [FTickDelegate](TickDelegateDelegate.md).
 
 ### OnExpired
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnExpired -->
+
+> **Summary.** Callback invoked when expired occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

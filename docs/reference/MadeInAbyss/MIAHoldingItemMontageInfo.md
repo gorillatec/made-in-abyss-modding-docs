@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups holding item montage information fields including climb wall, normal into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItemMontageInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Normal
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Normal -->
+
+> **Summary.** Stored normal value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [FMIAHoldingItemMontageIndividualInfo](MIAHoldingItemMontageInd
 
 ### ClimbWall
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClimbWall -->
+
+> **Summary.** Stored climb wall value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -42,7 +52,10 @@ Connected types: [FMIAHoldingItemMontageIndividualInfo](MIAHoldingItemMontageInd
 
 ### Rope
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rope -->
+
+> **Summary.** Stored rope value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ Connected types: [FMIAHoldingItemMontageIndividualInfo](MIAHoldingItemMontageInd
 
 ### RopeAir
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RopeAir -->
+
+> **Summary.** Stored rope air value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

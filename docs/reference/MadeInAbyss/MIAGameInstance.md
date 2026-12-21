@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores session-wide state and coordinates saves, maps, players, quests, and world systems.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGameInstance">Open this type in the interactive class reference</a>
@@ -127,7 +131,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-writeachievement"></a>
 ### WriteAchievement
 
-Header line 250 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:WriteAchievement -->
+
+> **Summary.** Performs write achievement using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -148,7 +155,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatequestmark"></a>
 ### UpdateQuestMark
 
-Header line 253 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateQuestMark -->
+
+> **Summary.** Updates quest mark.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -166,7 +176,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-showautosaveicon"></a>
 ### ShowAutoSaveIcon
 
-Header line 256 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ShowAutoSaveIcon -->
+
+> **Summary.** Shows or hides the autosave widget, attaching it to viewport layer 101 when needed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -184,7 +197,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-settutorialflag"></a>
 ### SetTutorialFlag
 
-Header line 259 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTutorialFlag -->
+
+> **Summary.** Sets or updates tutorial flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -202,7 +218,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsupporter"></a>
 ### SetSupporter
 
-Header line 262 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetSupporter -->
+
+> **Summary.** Sets supporter.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -221,7 +240,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setspecificindexsupporter"></a>
 ### SetSpecificIndexSupporter
 
-Header line 265 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetSpecificIndexSupporter -->
+
+> **Summary.** Assigns a supporter ID to an existing hired-supporter slot.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -240,7 +262,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setquestsurveycountup"></a>
 ### SetQuestSurveyCountup
 
-Header line 268 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetQuestSurveyCountup -->
+
+> **Summary.** Sets quest survey countup.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -258,7 +283,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setquestsubjugation"></a>
 ### SetQuestSubjugation
 
-Header line 271 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetQuestSubjugation -->
+
+> **Summary.** Sets quest subjugation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -277,7 +305,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setorderquestwork"></a>
 ### SetOrderQuestWork
 
-Header line 274 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetOrderQuestWork -->
+
+> **Summary.** Sets or updates order quest work.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -298,7 +329,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setorderquestachieve"></a>
 ### SetOrderQuestAchieve
 
-Header line 277 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetOrderQuestAchieve -->
+
+> **Summary.** Sets or updates order quest achieve.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -318,7 +352,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setminimapunknown"></a>
 ### SetMiniMapUnknown
 
-Header line 280 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetMiniMapUnknown -->
+
+> **Summary.** Sets or updates mini map unknown.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -338,7 +375,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmapinfo"></a>
 ### SetMapInfo
 
-Header line 283 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetMapInfo -->
+
+> **Summary.** Sets or updates map information.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -358,7 +398,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setfasttravelparam"></a>
 ### SetFastTravelParam
 
-Header line 286 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetFastTravelParam -->
+
+> **Summary.** Sets or updates fast travel param.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -380,7 +423,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-seteventvalue"></a>
 ### SetEventValue
 
-Header line 289 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetEventValue -->
+
+> **Summary.** Sets event value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -399,7 +445,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setabysstime"></a>
 ### SetAbyssTime
 
-Header line 292 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAbyssTime -->
+
+> **Summary.** One in-game hour is 300 seconds.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -418,7 +467,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-savesystemdata"></a>
 ### SaveSystemData
 
-Header line 295 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SaveSystemData -->
+
+> **Summary.** Saves system data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -436,7 +488,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-savegame"></a>
 ### SaveGame
 
-Header line 298 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SaveGame -->
+
+> **Summary.** Saves game.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -455,7 +510,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-returnsysmenuorth"></a>
 ### ReturnSysMenuOrth
 
-Header line 301 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ReturnSysMenuOrth -->
+
+> **Summary.** Returns sys menu orth.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -475,7 +533,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removesupporter"></a>
 ### RemoveSupporter
 
-Header line 304 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveSupporter -->
+
+> **Summary.** Removes supporter.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -494,7 +555,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removeeventmarkingpoint"></a>
 ### RemoveEventMarkingPoint
 
-Header line 307 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveEventMarkingPoint -->
+
+> **Summary.** The notification follows the removal attempt, including for an absent marker.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -513,7 +577,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removealleventmarkingpoint"></a>
 ### RemoveAllEventMarkingPoint
 
-Header line 310 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveAllEventMarkingPoint -->
+
+> **Summary.** Emit removal events before clearing.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -531,7 +598,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-reinitializeweatheronsubloaded"></a>
 ### ReinitializeWeatherOnSubLoaded
 
-Header line 313 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ReinitializeWeatherOnSubLoaded -->
+
+> **Summary.** Performs reinitialize weather on sub loaded using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -551,7 +621,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playtutorial"></a>
 ### PlayTutorial
 
-Header line 316 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayTutorial -->
+
+> **Summary.** Plays tutorial.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -571,7 +644,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-orbitingtakeover"></a>
 ### OrbitingTakeOver
 
-Header line 319 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OrbitingTakeOver -->
+
+> **Summary.** Performs orbiting take over using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -592,7 +668,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onremoveeventmarkingpoint"></a>
 ### OnRemoveEventMarkingPoint
 
-Header line 322 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnRemoveEventMarkingPoint -->
+
+> **Summary.** Handles the remove event marking point event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -613,7 +692,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onaddeventmarkingpoint"></a>
 ### OnAddEventMarkingPoint
 
-Header line 325 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnAddEventMarkingPoint -->
+
+> **Summary.** Handles the add event marking point event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -639,7 +721,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-makesavedata"></a>
 ### MakeSaveData
 
-Header line 328 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MakeSaveData -->
+
+> **Summary.** Creates a versioned save snapshot and records whether it is a level transition.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -657,7 +742,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-makebackloglist"></a>
 ### MakeBackLogList
 
-Header line 331 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:MakeBackLogList -->
+
+> **Summary.** Builds back log list.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -675,7 +763,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-loadsystemdata"></a>
 ### LoadSystemData
 
-Header line 334 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:LoadSystemData -->
+
+> **Summary.** Loads system data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -693,7 +784,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-loadgame"></a>
 ### LoadGame
 
-Header line 337 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:LoadGame -->
+
+> **Summary.** Loads game.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -712,7 +806,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-listupsavedata"></a>
 ### ListupSaveData
 
-Header line 340 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ListupSaveData -->
+
+> **Summary.** Handles listup save data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -730,7 +827,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-istutorialviewed"></a>
 ### IsTutorialViewed
 
-Header line 343 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:IsTutorialViewed -->
+
+> **Summary.** Checks the saved tutorial bit associated with the requested tutorial ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -749,7 +849,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isretirehide"></a>
 ### IsRetireHide
 
-Header line 346 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsRetireHide -->
+
+> **Summary.** Checks whether Hello mode has reached the retirement-hide event threshold.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -767,7 +870,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isplayevent"></a>
 ### IsPlayEvent
 
-Header line 349 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsPlayEvent -->
+
+> **Summary.** Checks whether the AngelScript level is running an event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -785,7 +891,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isorthmap"></a>
 ### IsOrthMap
 
-Header line 352 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsOrthMap -->
+
+> **Summary.** Checks whether the current level is Map80.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -803,7 +912,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnamedifferentlanguage"></a>
 ### IsNameDifferentLanguage
 
-Header line 355 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNameDifferentLanguage -->
+
+> **Summary.** Reports whether name different language is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -821,7 +933,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-islevelsavedata"></a>
 ### IsLevelSaveData
 
-Header line 358 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:IsLevelSaveData -->
+
+> **Summary.** Reports whether level save data is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -839,7 +954,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isgameloaded"></a>
 ### IsGameLoaded
 
-Header line 361 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:IsGameLoaded -->
+
+> **Summary.** Reports whether game loaded is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -857,7 +975,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfasttravelparam"></a>
 ### IsFastTravelParam
 
-Header line 364 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsFastTravelParam -->
+
+> **Summary.** Checks whether travel has a nonzero life or satiety cost.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -875,7 +996,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iseventmarkingpoint"></a>
 ### IsEventMarkingPoint
 
-Header line 367 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:IsEventMarkingPoint -->
+
+> **Summary.** Tail call to the mapping library.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -895,7 +1019,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iseventflag"></a>
 ### IsEventFlag
 
-Header line 370 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsEventFlag -->
+
+> **Summary.** Read one packed event bit with an editor bounds check.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -914,7 +1041,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isactiveeventskip"></a>
 ### IsActiveEventSkip
 
-Header line 373 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsActiveEventSkip -->
+
+> **Summary.** Checks whether event skip input is currently allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -933,7 +1063,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializeweatheronloaded"></a>
 ### InitializeWeatherOnLoaded
 
-Header line 376 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:InitializeWeatherOnLoaded -->
+
+> **Summary.** Initializes weather on loaded data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -953,7 +1086,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializenewgame"></a>
 ### InitializeNewGame
 
-Header line 379 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:InitializeNewGame -->
+
+> **Summary.** Initializes player data and other state for a new game.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -974,7 +1110,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializemappingonloaded"></a>
 ### InitializeMappingOnLoaded
 
-Header line 382 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:InitializeMappingOnLoaded -->
+
+> **Summary.** Initializes mapping on loaded data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -994,7 +1133,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializemapgimmicks"></a>
 ### InitializeMapGimmicks
 
-Header line 385 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:InitializeMapGimmicks -->
+
+> **Summary.** Always returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -1015,7 +1157,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializehelloparamater"></a>
 ### InitializeHelloParamater
 
-Header line 388 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitializeHelloParamater -->
+
+> **Summary.** Initializes hello paramater.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1033,7 +1178,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializegimmicksonloaded"></a>
 ### InitializeGimmicksOnLoaded
 
-Header line 391 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:InitializeGimmicksOnLoaded -->
+
+> **Summary.** Initializes gimmicks on loaded data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -1053,7 +1201,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initfasttravelparam"></a>
 ### InitFastTravelParam
 
-Header line 394 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitFastTravelParam -->
+
+> **Summary.** Initializes fast travel param.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1071,7 +1222,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasorderquest"></a>
 ### HasOrderQuest
 
-Header line 397 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:HasOrderQuest -->
+
+> **Summary.** Reports whether order quest is present or available.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1090,7 +1244,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasitemkind"></a>
 ### HasItemKind
 
-Header line 400 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:HasItemKind -->
+
+> **Summary.** All three native bag scans pass -1 as the unrestricted work selector.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1112,7 +1269,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasitem"></a>
 ### HasItem
 
-Header line 403 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:HasItem -->
+
+> **Summary.** Checks selected backpack, item box and important-bag inventories for the requested item.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1134,7 +1294,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasclientquest"></a>
 ### HasClientQuest
 
-Header line 406 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:HasClientQuest -->
+
+> **Summary.** Checks for a valid, nonzero-kind order quest assigned to the requested client.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1153,7 +1316,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gotoorth"></a>
 ### GoToOrth
 
-Header line 409 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GoToOrth -->
+
+> **Summary.** Handles go to orth.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -1173,7 +1339,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gotoabyss"></a>
 ### GoToAbyss
 
-Header line 412 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GoToAbyss -->
+
+> **Summary.** Handles go to abyss.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -1193,7 +1362,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvoicevolume"></a>
 ### GetVoiceVolume
 
-Header line 415 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetVoiceVolume -->
+
+> **Summary.** Returns voice volume data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1211,7 +1383,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getusernameofdisplaylanguage"></a>
 ### GetUserNameOfDisplayLanguage
 
-Header line 418 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetUserNameOfDisplayLanguage -->
+
+> **Summary.** Returns the player’s name translated into the selected display language.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1229,7 +1404,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsupporternum"></a>
 ### GetSupporterNum
 
-Header line 421 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSupporterNum -->
+
+> **Summary.** Returns supporter num data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1247,7 +1425,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsupporterindex"></a>
 ### GetSupporterIndex
 
-Header line 424 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSupporterIndex -->
+
+> **Summary.** Returns supporter index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1266,7 +1447,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstagefloorno"></a>
 ### GetStageFloorNo
 
-Header line 427 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetStageFloorNo -->
+
+> **Summary.** Maps the current map number to one of five Abyss floors.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1284,7 +1468,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsevolume"></a>
 ### GetSeVolume
 
-Header line 430 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetSeVolume -->
+
+> **Summary.** Returns se volume data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1302,7 +1489,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getscreenresolutions"></a>
 ### GetScreenResolutions
 
-Header line 433 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetScreenResolutions -->
+
+> **Summary.** Appends resolution pairs.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1321,7 +1511,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getorderquestwork"></a>
 ### GetOrderQuestWork
 
-Header line 436 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetOrderQuestWork -->
+
+> **Summary.** Returns order quest work data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1341,7 +1534,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getoptionhelpguide"></a>
 ### GetOptionHelpGuide
 
-Header line 439 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetOptionHelpGuide -->
+
+> **Summary.** Returns option help guide.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1359,7 +1555,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlastsaveslot"></a>
 ### GetLastSaveSlot
 
-Header line 442 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetLastSaveSlot -->
+
+> **Summary.** Writes the result, result.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1379,7 +1578,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getgameinstance"></a>
 ### GetGameInstance
 
-Header line 445 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetGameInstance -->
+
+> **Summary.** Returns game instance.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1397,7 +1599,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getflagmanager"></a>
 ### GetFlagManager
 
-Header line 448 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetFlagManager -->
+
+> **Summary.** Returns flag manager.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1415,7 +1620,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfasttravelparam"></a>
 ### GetFastTravelParam
 
-Header line 451 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetFastTravelParam -->
+
+> **Summary.** Writes the out max life, out old life, out now life.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1437,7 +1645,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-geteventvalue"></a>
 ### GetEventValue
 
-Header line 454 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetEventValue -->
+
+> **Summary.** Returns event value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1456,7 +1667,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdefaultname"></a>
 ### GetDefaultName
 
-Header line 457 · C++ access: `public` · Blueprint implementation event; pure
+
+<!-- auto-summary:methods:GetDefaultName -->
+
+> **Summary.** Returns default name data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent, BlueprintPure)
@@ -1476,7 +1690,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentsavegameversion"></a>
 ### GetCurrentSaveGameVersion
 
-Header line 460 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCurrentSaveGameVersion -->
+
+> **Summary.** Returns current save game version data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1494,7 +1711,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbgmvolume"></a>
 ### GetBgmVolume
 
-Header line 463 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetBgmVolume -->
+
+> **Summary.** Returns background music volume data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1512,7 +1732,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getabysstime"></a>
 ### GetAbyssTime
 
-Header line 466 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAbyssTime -->
+
+> **Summary.** Returns abyss time.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1531,7 +1754,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-get_playtime"></a>
 ### get_PlayTime
 
-Header line 469 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:get_PlayTime -->
+
+> **Summary.** Performs get play time using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1549,7 +1775,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ftextreplaceplayername"></a>
 ### FTextReplacePlayerName
 
-Header line 472 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:FTextReplacePlayerName -->
+
+> **Summary.** Handles f text replace player name.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1568,7 +1797,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ftextreplaceitemname"></a>
 ### FTextReplaceItemName
 
-Header line 475 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:FTextReplaceItemName -->
+
+> **Summary.** Uses the literal uppercase placeholder, a database display string and case-sensitive string replacement.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1588,7 +1820,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ftextreplaceenemyname"></a>
 ### FTextReplaceEnemyName
 
-Header line 478 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:FTextReplaceEnemyName -->
+
+> **Summary.** Uses the literal uppercase placeholder, a database display string and case-sensitive string replacement.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1608,7 +1843,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-forcedquestclear"></a>
 ### ForcedQuestClear
 
-Header line 481 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ForcedQuestClear -->
+
+> **Summary.** Removes the first matching order quest and sets its cleared quest flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1626,7 +1864,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-expandhasitemkind"></a>
 ### ExpandHasItemKind
 
-Header line 484 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:ExpandHasItemKind -->
+
+> **Summary.** Searches selected inventory containers for an item kind and optional work category.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1649,7 +1890,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-eventflagon"></a>
 ### EventFlagOn
 
-Header line 487 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EventFlagOn -->
+
+> **Summary.** Handles event flag on.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1667,7 +1911,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-eventflagoff"></a>
 ### EventFlagOff
 
-Header line 490 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EventFlagOff -->
+
+> **Summary.** Clear one packed event bit.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1685,7 +1932,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enableeventweather"></a>
 ### EnableEventWeather
 
-Header line 493 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EnableEventWeather -->
+
+> **Summary.** Enables event weather behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -1706,7 +1956,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-downloadmarkinginfos"></a>
 ### DownloadMarkingInfos
 
-Header line 496 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:DownloadMarkingInfos -->
+
+> **Summary.** Performs download marking infos using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -1726,7 +1979,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disableeventweather"></a>
 ### DisableEventWeather
 
-Header line 499 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:DisableEventWeather -->
+
+> **Summary.** Disables event weather behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -1746,7 +2002,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-deleteitem"></a>
 ### DeleteItem
 
-Header line 502 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DeleteItem -->
+
+> **Summary.** Removes important items outright or consumes matching item stacks from smallest upward.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1765,7 +2024,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-deletegame"></a>
 ### DeleteGame
 
-Header line 505 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DeleteGame -->
+
+> **Summary.** Removes game.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1784,7 +2046,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cleartempbacklog"></a>
 ### ClearTempBackLog
 
-Header line 508 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClearTempBackLog -->
+
+> **Summary.** Clears temp back log data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1802,7 +2067,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cleanupsavedata"></a>
 ### CleanupSaveData
 
-Header line 511 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CleanupSaveData -->
+
+> **Summary.** Releases the in-memory save snapshot after save processing.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1820,7 +2088,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changelevel"></a>
 ### ChangeLevel
 
-Header line 514 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ChangeLevel -->
+
+> **Summary.** Changes level from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -1840,7 +2111,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changedisplaylanguage"></a>
 ### ChangeDisplayLanguage
 
-Header line 517 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ChangeDisplayLanguage -->
+
+> **Summary.** Always returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -1860,7 +2134,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canclearorderquest"></a>
 ### CanClearOrderQuest
 
-Header line 520 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanClearOrderQuest -->
+
+> **Summary.** Checks whether clear order quest is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1879,7 +2156,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-asplaysequence"></a>
 ### ASPlaySequence
 
-Header line 523 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ASPlaySequence -->
+
+> **Summary.** Performs as play sequence using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -1901,7 +2181,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-applyloaddata"></a>
 ### ApplyLoadData
 
-Header line 526 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ApplyLoadData -->
+
+> **Summary.** Restores preview player data and backpack.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1919,7 +2202,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-applylevelsavedata"></a>
 ### ApplyLevelSaveData
 
-Header line 529 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ApplyLevelSaveData -->
+
+> **Summary.** Restores the editor snapshot used for an inter-level transition.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1937,7 +2223,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addtempbacklog"></a>
 ### AddTempBackLog
 
-Header line 532 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddTempBackLog -->
+
+> **Summary.** Adds temp back log.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1956,7 +2245,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addquest"></a>
 ### AddQuest
 
-Header line 535 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddQuest -->
+
+> **Summary.** Adds quest.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1974,7 +2266,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addmoney"></a>
 ### AddMoney
 
-Header line 538 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddMoney -->
+
+> **Summary.** Adds money with signed 32-bit saturation and returns the updated balance.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1993,7 +2288,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-additem"></a>
 ### AddItem
 
-Header line 541 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddItem -->
+
+> **Summary.** Fills partial stacks from fullest to least before creating new slots.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -2012,7 +2310,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addeventmarkingpoint"></a>
 ### AddEventMarkingPoint
 
-Header line 544 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddEventMarkingPoint -->
+
+> **Summary.** The event fires after the map call, even if a duplicate was ignored.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -2036,7 +2337,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addbacklog"></a>
 ### AddBackLog
 
-Header line 547 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddBackLog -->
+
+> **Summary.** Adds a dialogue log entry.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -2055,7 +2359,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addabysstime"></a>
 ### AddAbyssTime
 
-Header line 550 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddAbyssTime -->
+
+> **Summary.** Adds the requested item or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -2077,7 +2384,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ShippingCountry
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShippingCountry -->
+
+> **Summary.** Text used for shipping country.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, Config, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2086,7 +2396,10 @@ FString ShippingCountry;
 
 ### Option
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Option -->
+
+> **Summary.** Stored option value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2097,7 +2410,10 @@ Connected types: [FMIAOption](MIAOption.md).
 
 ### InputMapping
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InputMapping -->
+
+> **Summary.** Stored input mapping value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2108,7 +2424,10 @@ Connected types: [FMIAInputMapping](MIAInputMapping.md).
 
 ### bIsSysLoad
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsSysLoad -->
+
+> **Summary.** Indicates whether the object is marked sys load.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2117,7 +2436,10 @@ bool bIsSysLoad;
 
 ### bIsSaveData
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsSaveData -->
+
+> **Summary.** Indicates whether the object is marked save data.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2126,7 +2448,10 @@ bool bIsSaveData;
 
 ### PlayBgmNo
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayBgmNo -->
+
+> **Summary.** Numeric value for play background music no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2135,7 +2460,10 @@ int32 PlayBgmNo;
 
 ### PlayBgmVolume
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayBgmVolume -->
+
+> **Summary.** Numeric value for play background music volume.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2144,7 +2472,10 @@ float PlayBgmVolume;
 
 ### PlayBgmHandle
 
-Header line 69 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayBgmHandle -->
+
+> **Summary.** Numeric value for play background music handle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2153,7 +2484,10 @@ int32 PlayBgmHandle;
 
 ### TitleIndex
 
-Header line 72 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TitleIndex -->
+
+> **Summary.** Position of title in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2162,7 +2496,10 @@ int32 TitleIndex;
 
 ### PlayerAttribute
 
-Header line 75 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayerAttribute -->
+
+> **Summary.** Stored player attribute value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2173,7 +2510,10 @@ Connected types: [FMIACharacterAttribute](MIACharacterAttribute.md).
 
 ### BackPackContents
 
-Header line 78 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BackPackContents -->
+
+> **Summary.** Stored back pack contents value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2184,7 +2524,10 @@ Connected types: [FMIABackPack](MIABackPack.md).
 
 ### Money
 
-Header line 81 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Money -->
+
+> **Summary.** Numeric value for money.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2193,7 +2536,10 @@ int32 Money;
 
 ### Itembox
 
-Header line 84 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Itembox -->
+
+> **Summary.** Stored itembox value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2204,7 +2550,10 @@ Connected types: [FMIAItemBox](MIAItemBox.md).
 
 ### ImportantBag
 
-Header line 87 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ImportantBag -->
+
+> **Summary.** Stored important bag value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2215,7 +2564,10 @@ Connected types: [FMIAImportantBag](MIAImportantBag.md).
 
 ### bIsHelloMode
 
-Header line 90 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsHelloMode -->
+
+> **Summary.** Indicates whether the object is marked hello mode.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2224,7 +2576,10 @@ bool bIsHelloMode;
 
 ### bRegMode
 
-Header line 93 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bRegMode -->
+
+> **Summary.** Boolean flag for reg mode.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2233,7 +2588,10 @@ bool bRegMode;
 
 ### bForceExplorerCloth
 
-Header line 96 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bForceExplorerCloth -->
+
+> **Summary.** Boolean flag for force explorer cloth.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2242,7 +2600,10 @@ bool bForceExplorerCloth;
 
 ### HiredSupporter
 
-Header line 99 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HiredSupporter -->
+
+> **Summary.** Collection of hired supporter values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2251,7 +2612,10 @@ TArray<int32> HiredSupporter;
 
 ### PlayTime
 
-Header line 102 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:PlayTime -->
+
+> **Summary.** Timing value for play time.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2260,7 +2624,10 @@ double PlayTime;
 
 ### PlayCount
 
-Header line 105 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayCount -->
+
+> **Summary.** Number of play.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2269,7 +2636,10 @@ int32 PlayCount;
 
 ### EventProgress
 
-Header line 108 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EventProgress -->
+
+> **Summary.** Numeric value for event progress.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2278,7 +2648,10 @@ int32 EventProgress;
 
 ### QuestManager
 
-Header line 111 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:QuestManager -->
+
+> **Summary.** Stored quest manager value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2289,7 +2662,10 @@ Connected types: [FMIAQuestManager](MIAQuestManager.md).
 
 ### bClearedHello
 
-Header line 114 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bClearedHello -->
+
+> **Summary.** Boolean flag for cleared hello.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2298,7 +2674,10 @@ bool bClearedHello;
 
 ### bReleasedDeep
 
-Header line 117 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bReleasedDeep -->
+
+> **Summary.** Boolean flag for released deep.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2307,7 +2686,10 @@ bool bReleasedDeep;
 
 ### EnemyLotteryList
 
-Header line 120 · C++ `public` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:EnemyLotteryList -->
+
+> **Summary.** Collection of enemy lottery list values.
 
 ```cpp
 UPROPERTY(EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2316,7 +2698,10 @@ TArray<uint32> EnemyLotteryList;
 
 ### MenuIndex
 
-Header line 123 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MenuIndex -->
+
+> **Summary.** Position of menu in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2325,7 +2710,10 @@ int32 MenuIndex;
 
 ### PlayEventNo
 
-Header line 126 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayEventNo -->
+
+> **Summary.** Numeric value for play event no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2334,7 +2722,10 @@ int32 PlayEventNo;
 
 ### PlayMapNo
 
-Header line 129 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMapNo -->
+
+> **Summary.** Numeric value for play map no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2343,7 +2734,10 @@ int32 PlayMapNo;
 
 ### PrevMapNo
 
-Header line 132 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PrevMapNo -->
+
+> **Summary.** Numeric value for prev map no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2352,7 +2746,10 @@ int32 PrevMapNo;
 
 ### PrevMapPoint
 
-Header line 135 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PrevMapPoint -->
+
+> **Summary.** Numeric value for prev map point.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2361,7 +2758,10 @@ int32 PrevMapPoint;
 
 ### EventFlags
 
-Header line 138 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EventFlags -->
+
+> **Summary.** Collection of event flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2370,7 +2770,10 @@ TArray<uint8> EventFlags;
 
 ### EventValues
 
-Header line 141 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EventValues -->
+
+> **Summary.** Collection of event values values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2379,7 +2782,10 @@ TArray<int32> EventValues;
 
 ### FFBEs
 
-Header line 144 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FFBEs -->
+
+> **Summary.** Collection of ffb es values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2388,7 +2794,10 @@ TArray<UForceFeedbackEffect*> FFBEs;
 
 ### BackLogs
 
-Header line 147 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BackLogs -->
+
+> **Summary.** Collection of back logs values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2399,7 +2808,10 @@ Connected types: [FMIALog](MIALog.md).
 
 ### TempBackLogs
 
-Header line 150 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TempBackLogs -->
+
+> **Summary.** Collection of temp back logs values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2410,7 +2822,10 @@ Connected types: [FMIALog](MIALog.md).
 
 ### LoadWidget
 
-Header line 153 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LoadWidget -->
+
+> **Summary.** Stored load widget value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2421,7 +2836,10 @@ Connected types: [ULoadScreenWidget](../LoadingScreen/LoadScreenWidget.md).
 
 ### LoadWidgetObject
 
-Header line 156 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LoadWidgetObject -->
+
+> **Summary.** Reference to the load widget object object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -2432,7 +2850,10 @@ Connected types: [ULoadScreenWidget](../LoadingScreen/LoadScreenWidget.md).
 
 ### AutoSaveWidget
 
-Header line 159 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AutoSaveWidget -->
+
+> **Summary.** Stored auto save widget value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2441,7 +2862,10 @@ TSubclassOf<UUserWidget> AutoSaveWidget;
 
 ### AutoSaveWidgetObject
 
-Header line 162 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AutoSaveWidgetObject -->
+
+> **Summary.** Reference to the auto save widget object object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -2450,7 +2874,10 @@ UUserWidget* AutoSaveWidgetObject;
 
 ### bAbyssTimeTick
 
-Header line 165 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bAbyssTimeTick -->
+
+> **Summary.** Boolean flag for abyss time tick.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2459,7 +2886,10 @@ bool bAbyssTimeTick;
 
 ### MapScreenState
 
-Header line 168 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MapScreenState -->
+
+> **Summary.** Stored map screen state value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2470,7 +2900,10 @@ Connected types: [FMIAMapScreenState](MIAMapScreenState.md).
 
 ### WeatherState
 
-Header line 171 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeatherState -->
+
+> **Summary.** Reference to the weather state object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2481,7 +2914,10 @@ Connected types: [UMIAWeatherState](MIAWeatherState.md).
 
 ### bEventWeatherEnabled
 
-Header line 174 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEventWeatherEnabled -->
+
+> **Summary.** Boolean flag for event weather enabled.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2490,7 +2926,10 @@ bool bEventWeatherEnabled;
 
 ### EventWeatherParams
 
-Header line 177 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EventWeatherParams -->
+
+> **Summary.** Stored event weather params value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2501,7 +2940,10 @@ Connected types: [FMIAWeatherParams](MIAWeatherParams.md).
 
 ### EventWeatherVolumeIndex
 
-Header line 180 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EventWeatherVolumeIndex -->
+
+> **Summary.** Position of event weather volume in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2510,7 +2952,10 @@ int32 EventWeatherVolumeIndex;
 
 ### bResetWeather
 
-Header line 183 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bResetWeather -->
+
+> **Summary.** Boolean flag for reset weather.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2519,7 +2964,10 @@ bool bResetWeather;
 
 ### bPauseWeather
 
-Header line 186 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPauseWeather -->
+
+> **Summary.** Boolean flag for pause weather.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2528,7 +2976,10 @@ bool bPauseWeather;
 
 ### GimmickState
 
-Header line 189 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GimmickState -->
+
+> **Summary.** Reference to the gimmick state object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2539,7 +2990,10 @@ Connected types: [UMIAGimmickState](MIAGimmickState.md).
 
 ### SpawnManager
 
-Header line 192 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnManager -->
+
+> **Summary.** Reference to the spawn manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2550,7 +3004,10 @@ Connected types: [UMIASpawnManager](MIASpawnManager.md).
 
 ### PhantomManager
 
-Header line 195 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PhantomManager -->
+
+> **Summary.** Reference to the phantom manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2561,7 +3018,10 @@ Connected types: [AMIAPhantomManager](MIAPhantomManager.md).
 
 ### SetupItemManager
 
-Header line 198 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SetupItemManager -->
+
+> **Summary.** Reference to the setup item manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2572,7 +3032,10 @@ Connected types: [UMIASetupItemManager](MIASetupItemManager.md).
 
 ### TutorialQueueForPlayback
 
-Header line 201 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TutorialQueueForPlayback -->
+
+> **Summary.** Collection of tutorial queue for playback values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2581,7 +3044,10 @@ TArray<int32> TutorialQueueForPlayback;
 
 ### SystemSaveGame
 
-Header line 204 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SystemSaveGame -->
+
+> **Summary.** Reference to the system save game object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2592,7 +3058,10 @@ Connected types: [UMIASystemSaveGame](MIASystemSaveGame.md).
 
 ### CurrentSaveGame
 
-Header line 207 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentSaveGame -->
+
+> **Summary.** Reference to the current save game object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2603,7 +3072,10 @@ Connected types: [UMIASaveGame](MIASaveGame.md).
 
 ### DeleteSaveGame
 
-Header line 210 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DeleteSaveGame -->
+
+> **Summary.** Reference to the delete save game object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2614,7 +3086,10 @@ Connected types: [UMIASaveGame](MIASaveGame.md).
 
 ### SlotInfos
 
-Header line 213 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SlotInfos -->
+
+> **Summary.** Collection of slot infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2625,7 +3100,10 @@ Connected types: [FSaveHeader](SaveHeader.md).
 
 ### MergedTutorialFlags
 
-Header line 216 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MergedTutorialFlags -->
+
+> **Summary.** Collection of merged tutorial flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2634,7 +3112,10 @@ TArray<uint8> MergedTutorialFlags;
 
 ### bSaveLoadCompleted
 
-Header line 219 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bSaveLoadCompleted -->
+
+> **Summary.** Boolean flag for save load completed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2643,7 +3124,10 @@ bool bSaveLoadCompleted;
 
 ### RetireSaveGame
 
-Header line 222 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RetireSaveGame -->
+
+> **Summary.** Reference to the retire save game object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2654,7 +3138,10 @@ Connected types: [UMIASaveGame](MIASaveGame.md).
 
 ### OnSystemLoadCompleted
 
-Header line 226 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnSystemLoadCompleted -->
+
+> **Summary.** Callback invoked when system load completed occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2665,7 +3152,10 @@ Connected types: [FMIASystemLoadCompletedDelegate](MIASystemLoadCompletedDelegat
 
 ### OnSystemSaveCompleted
 
-Header line 229 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnSystemSaveCompleted -->
+
+> **Summary.** Callback invoked when system save completed occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2676,7 +3166,10 @@ Connected types: [FMIASystemSaveCompletedDelegate](MIASystemSaveCompletedDelegat
 
 ### OnLoadCompleted
 
-Header line 232 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnLoadCompleted -->
+
+> **Summary.** Callback invoked when load completed occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2687,7 +3180,10 @@ Connected types: [FMIALoadCompletedDelegate](MIALoadCompletedDelegateDelegate.md
 
 ### OnSaveCompleted
 
-Header line 235 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnSaveCompleted -->
+
+> **Summary.** Callback invoked when save completed occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2698,7 +3194,10 @@ Connected types: [FMIASaveCompletedDelegate](MIASaveCompletedDelegateDelegate.md
 
 ### OnListupCompleted
 
-Header line 238 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnListupCompleted -->
+
+> **Summary.** Callback invoked when listup completed occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2709,7 +3208,10 @@ Connected types: [FMIAListupCompletedDelegate](MIAListupCompletedDelegateDelegat
 
 ### LSD_PlayVoiceID
 
-Header line 242 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LSD_PlayVoiceID -->
+
+> **Summary.** Identifier for lsd play voice.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -2718,7 +3220,10 @@ int32 LSD_PlayVoiceID;
 
 ### LS_WorkTag
 
-Header line 245 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LS_WorkTag -->
+
+> **Summary.** Stored ls work tag value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

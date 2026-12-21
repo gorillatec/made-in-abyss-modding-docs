@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable skill helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASkillFunctionLibrary">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-reflectskilleffect"></a>
 ### ReflectSkillEffect
 
-Header line 18 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:ReflectSkillEffect -->
+
+> **Summary.** Handles reflect skill effect.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskillkindiconid"></a>
 ### GetSkillKindIconId
 
-Header line 21 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSkillKindIconId -->
+
+> **Summary.** Returns skill kind icon id.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convertweaponkind2skillsubcate"></a>
 ### ConvertWeaponKind2SkillSubCate
 
-Header line 24 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ConvertWeaponKind2SkillSubCate -->
+
+> **Summary.** Maps weapon values 1.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -90,7 +103,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convertweaponkind2skillkind"></a>
 ### ConvertWeaponKind2SkillKind
 
-Header line 27 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ConvertWeaponKind2SkillKind -->
+
+> **Summary.** Converts weapon kind2 skill kind to the requested type.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines facial instance gameplay or editor data and behavior.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAFacialInstance">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontimelinefinished"></a>
 ### OnTimelineFinished
 
-Header line 17 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnTimelineFinished -->
+
+> **Summary.** Handles the timeline finished event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ontimeline"></a>
 ### OnTimeline
 
-Header line 20 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnTimeline -->
+
+> **Summary.** Handles the timeline event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -65,7 +75,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onrepeattimerend"></a>
 ### OnRepeatTimerEnd
 
-Header line 23 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnRepeatTimerEnd -->
+
+> **Summary.** Handles the repeat timer end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +99,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Timeline
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Timeline -->
+
+> **Summary.** Reference to the timeline object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

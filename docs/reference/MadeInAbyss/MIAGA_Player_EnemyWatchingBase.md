@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player enemy watching behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_EnemyWatchingBase">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 71 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpireddelaytime"></a>
 ### OnExpiredDelayTime
 
-Header line 74 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnExpiredDelayTime -->
+
+> **Summary.** Handles the expired delay time event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -65,7 +75,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onupdatedviewscale"></a>
 ### BP_OnUpdatedViewScale
 
-Header line 78 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnUpdatedViewScale -->
+
+> **Summary.** Performs Blueprint on updated view scale using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -88,7 +101,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefFieldScope
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefFieldScope -->
+
+> **Summary.** Reference to the ref field scope object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -99,7 +115,10 @@ Connected types: [AMIAHoldingItem_FieldScopeBase](MIAHoldingItem_FieldScopeBase.
 
 ### RefCamera
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefCamera -->
+
+> **Summary.** Reference to the ref camera object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -110,7 +129,10 @@ Connected types: [AMIATPSCameraBase](MIATPSCameraBase.md).
 
 ### KeyRepeatWaitFirst
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KeyRepeatWaitFirst -->
+
+> **Summary.** Numeric value for key repeat wait first.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -119,7 +141,10 @@ float KeyRepeatWaitFirst;
 
 ### KeyRepeatWaitSecond
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KeyRepeatWaitSecond -->
+
+> **Summary.** Numeric value for key repeat wait second.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -128,7 +153,10 @@ float KeyRepeatWaitSecond;
 
 ### ZoomStep
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ZoomStep -->
+
+> **Summary.** Numeric value for zoom step.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -137,7 +165,10 @@ float ZoomStep;
 
 ### ZoomInterpSpeed
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ZoomInterpSpeed -->
+
+> **Summary.** Rate or multiplier for zoom interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -146,7 +177,10 @@ float ZoomInterpSpeed;
 
 ### RecognitionDistStep
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RecognitionDistStep -->
+
+> **Summary.** Numeric value for recognition dist step.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -155,7 +189,10 @@ float RecognitionDistStep;
 
 ### AnalysisDurationTime
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnalysisDurationTime -->
+
+> **Summary.** Timing value for analysis duration time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -164,7 +201,10 @@ float AnalysisDurationTime;
 
 ### RegressRate
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RegressRate -->
+
+> **Summary.** Rate or multiplier for regress rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -173,7 +213,10 @@ float RegressRate;
 
 ### OutsideCameraThreshold
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OutsideCameraThreshold -->
+
+> **Summary.** Numeric value for outside camera threshold.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -182,7 +225,10 @@ float OutsideCameraThreshold;
 
 ### RStickCorrectScale
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RStickCorrectScale -->
+
+> **Summary.** Rate or multiplier for r stick correct scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -191,7 +237,10 @@ float RStickCorrectScale;
 
 ### ViewScale
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ViewScale -->
+
+> **Summary.** Rate or multiplier for view scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -200,7 +249,10 @@ float ViewScale;
 
 ### IntViewScale
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IntViewScale -->
+
+> **Summary.** Rate or multiplier for int view scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -209,7 +261,10 @@ int32 IntViewScale;
 
 ### LastTraceHitChara
 
-Header line 55 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:LastTraceHitChara -->
+
+> **Summary.** Reference to the last trace hit chara object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -218,7 +273,10 @@ TWeakObjectPtr<ACharacter> LastTraceHitChara;
 
 ### ActiveChara
 
-Header line 58 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ActiveChara -->
+
+> **Summary.** Reference to the active chara object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -227,7 +285,10 @@ TWeakObjectPtr<ACharacter> ActiveChara;
 
 ### ZoomSE
 
-Header line 61 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ZoomSE -->
+
+> **Summary.** Reference to the zoom se object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -236,7 +297,10 @@ UAudioComponent* ZoomSE;
 
 ### AnalyzingSE
 
-Header line 64 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnalyzingSE -->
+
+> **Summary.** Reference to the analyzing se object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))

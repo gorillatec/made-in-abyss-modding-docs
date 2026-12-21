@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ans seeker lying pos correction.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAANS_Seeker_LyingPosCorrection">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### UpdateAttitudeMode
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UpdateAttitudeMode -->
+
+> **Summary.** Category or mode used for update attitude mode.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [EMIAANS_LyingPosCorrection_UpdateAttitudeMode](EMIAANS_LyingPo
 
 ### AttitudeBlendIn
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttitudeBlendIn -->
+
+> **Summary.** Numeric value for attitude blend in.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -46,7 +56,10 @@ float AttitudeBlendIn;
 
 ### AttitudeBlendOut
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttitudeBlendOut -->
+
+> **Summary.** Numeric value for attitude blend out.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds projectile trajectory behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAProjectileTrajectoryComponent">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setpoints"></a>
 ### SetPoints
 
-Header line 33 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetPoints -->
+
+> **Summary.** Sets or updates points.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SplineComponent
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SplineComponent -->
+
+> **Summary.** Reference to the spline component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -58,7 +68,10 @@ USplineComponent* SplineComponent;
 
 ### MaxArraySize
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxArraySize -->
+
+> **Summary.** Number or size of max array size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -67,7 +80,10 @@ int32 MaxArraySize;
 
 ### Mesh
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Mesh -->
+
+> **Summary.** Reference to the mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -76,7 +92,10 @@ UStaticMesh* Mesh;
 
 ### SplineMeshMaterial
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SplineMeshMaterial -->
+
+> **Summary.** Reference to the spline mesh material object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -85,7 +104,10 @@ UMaterialInterface* SplineMeshMaterial;
 
 ### SplineMeshes
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SplineMeshes -->
+
+> **Summary.** Collection of spline meshes values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

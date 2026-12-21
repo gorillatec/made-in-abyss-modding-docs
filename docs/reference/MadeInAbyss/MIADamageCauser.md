@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines damage causer gameplay or editor data and behavior; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIADamageCauser">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-getdamagevalue"></a>
 ### GetDamageValue
 
-Header line 28 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetDamageValue -->
+
+> **Summary.** Returns damage value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcauserweaponkind"></a>
 ### GetCauserWeaponKind
 
-Header line 31 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCauserWeaponKind -->
+
+> **Summary.** Returns causer weapon kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -67,7 +77,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Causer
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Causer -->
+
+> **Summary.** Reference to the causer object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -76,7 +89,10 @@ AActor* Causer;
 
 ### DamageType
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageType -->
+
+> **Summary.** Stored damage type value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -87,7 +103,10 @@ Connected types: [FMIADamageType](MIADamageType.md).
 
 ### AttackResult
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackResult -->
+
+> **Summary.** Stored attack result value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +117,10 @@ Connected types: [FAttackResult](AttackResult.md).
 
 ### OverwriteDamageReactStrengthType
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OverwriteDamageReactStrengthType -->
+
+> **Summary.** Category or mode used for overwrite damage react strength type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

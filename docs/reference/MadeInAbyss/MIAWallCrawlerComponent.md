@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds wall crawler behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAWallCrawlerComponent">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-walkwallto"></a>
 ### WalkWallTo
 
-Header line 34 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:WalkWallTo -->
+
+> **Summary.** Projects movement onto the current surface.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-pushtowall"></a>
 ### PushToWall
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PushToWall -->
+
+> **Summary.** Uses visibility traces to push a moving wall crawler toward the nearby surface.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -72,7 +82,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onoverlapend"></a>
 ### OnOverlapEnd
 
-Header line 41 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnOverlapEnd -->
+
+> **Summary.** The comparison uses the exact generated class FName.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -93,7 +106,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onoverlapbegin"></a>
 ### OnOverlapBegin
 
-Header line 44 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnOverlapBegin -->
+
+> **Summary.** The comparison uses the exact generated class FName.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -116,7 +132,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isinwallterritory"></a>
 ### IsInWallTerritory
 
-Header line 48 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsInWallTerritory -->
+
+> **Summary.** Reports whether in wall territory is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -137,7 +156,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### CharacterOwner
 
-Header line 19 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:CharacterOwner -->
+
+> **Summary.** Reference to the character owner object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, DuplicateTransient, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -148,7 +170,10 @@ Connected types: [AMIAEnemyBase](MIAEnemyBase.md).
 
 ### OwnerMovementComponent
 
-Header line 22 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:OwnerMovementComponent -->
+
+> **Summary.** Reference to the owner movement component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, DuplicateTransient, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -157,7 +182,10 @@ UCharacterMovementComponent* OwnerMovementComponent;
 
 ### WallTerritory
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WallTerritory -->
+
+> **Summary.** Reference to the wall territory object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -168,7 +196,10 @@ Connected types: [AMIAWallTerritory](MIAWallTerritory.md).
 
 ### bLookDown
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bLookDown -->
+
+> **Summary.** Boolean flag for look down.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

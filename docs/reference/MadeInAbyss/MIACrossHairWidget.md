@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages cross hair interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACrossHairWidget">Open this type in the interactive class reference</a>
@@ -34,7 +38,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setspreaddecreasespeed"></a>
 ### SetSpreadDecreaseSpeed
 
-Header line 36 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetSpreadDecreaseSpeed -->
+
+> **Summary.** Sets crosshair spread recovery speed and refreshes spread state using the native unit scale.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setpredicthitflag"></a>
 ### SetPredictHitFlag
 
-Header line 39 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetPredictHitFlag -->
+
+> **Summary.** Sets predict hit flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -70,7 +80,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-pausedecreasespread"></a>
 ### PauseDecreaseSpread
 
-Header line 42 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PauseDecreaseSpread -->
+
+> **Summary.** Handles pause decrease spread.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -88,7 +101,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 45 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Applies observed four-direction translation and color.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -106,7 +122,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initparam"></a>
 ### InitParam
 
-Header line 48 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitParam -->
+
+> **Summary.** Initializes param.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -126,7 +145,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-init"></a>
 ### Init
 
-Header line 51 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Init -->
+
+> **Summary.** Initializes the crosshair widget and its target display.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -148,7 +170,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-increasespread"></a>
 ### IncreaseSpread
 
-Header line 54 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:IncreaseSpread -->
+
+> **Summary.** Handles increase spread.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -166,7 +191,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getspreadrate"></a>
 ### GetSpreadRate
 
-Header line 57 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSpreadRate -->
+
+> **Summary.** Returns spread.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -187,7 +215,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### PredictHitColor
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PredictHitColor -->
+
+> **Summary.** Stored predict hit color value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -196,7 +227,10 @@ FLinearColor PredictHitColor;
 
 ### NormalColor
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NormalColor -->
+
+> **Summary.** Stored normal color value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -205,7 +239,10 @@ FLinearColor NormalColor;
 
 ### RefArrowTop
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefArrowTop -->
+
+> **Summary.** Reference to the ref arrow top object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -214,7 +251,10 @@ UImage* RefArrowTop;
 
 ### RefArrowBottom
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefArrowBottom -->
+
+> **Summary.** Reference to the ref arrow bottom object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -223,7 +263,10 @@ UImage* RefArrowBottom;
 
 ### RefArrowLeft
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefArrowLeft -->
+
+> **Summary.** Reference to the ref arrow left object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -232,7 +275,10 @@ UImage* RefArrowLeft;
 
 ### RefArrowRight
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefArrowRight -->
+
+> **Summary.** Reference to the ref arrow right object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -241,7 +287,10 @@ UImage* RefArrowRight;
 
 ### RefMiscParts
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefMiscParts -->
+
+> **Summary.** Collection of ref misc parts values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))

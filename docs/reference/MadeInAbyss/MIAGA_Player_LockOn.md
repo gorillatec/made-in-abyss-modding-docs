@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player lock on.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_LockOn">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-righttarget"></a>
 ### RightTarget
 
-Header line 34 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RightTarget -->
+
+> **Summary.** Performs right target using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 38 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -66,7 +76,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onattachedholdingitem"></a>
 ### OnAttachedHoldingItem
 
-Header line 42 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnAttachedHoldingItem -->
+
+> **Summary.** Handles the attached holding item event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -85,7 +98,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-lefttarget"></a>
 ### LeftTarget
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:LeftTarget -->
+
+> **Summary.** Performs left target using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -106,7 +122,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### TargetActor
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetActor -->
+
+> **Summary.** Reference to the current target actor.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -115,7 +134,10 @@ AActor* TargetActor;
 
 ### TargetSearchRange
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetSearchRange -->
+
+> **Summary.** Spatial limit or size for target search range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -124,7 +146,10 @@ float TargetSearchRange;
 
 ### TargetFOV
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetFOV -->
+
+> **Summary.** Numeric value for target field of view.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -133,7 +158,10 @@ float TargetFOV;
 
 ### TargetMarkerClass
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetMarkerClass -->
+
+> **Summary.** Stored target marker class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -142,7 +170,10 @@ TSubclassOf<UUserWidget> TargetMarkerClass;
 
 ### TargetMarker
 
-Header line 28 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetMarker -->
+
+> **Summary.** Reference to the target marker object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

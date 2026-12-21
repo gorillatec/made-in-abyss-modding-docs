@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines spawn simple gameplay or editor data and behavior; extends spawn base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASpawnSimple">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-partylocationreset"></a>
 ### PartyLocationReset
 
-Header line 48 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PartyLocationReset -->
+
+> **Summary.** Party slot zero belongs to the player.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onrejected"></a>
 ### OnRejected
 
-Header line 51 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnRejected -->
+
+> **Summary.** Handles the rejected event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -67,7 +77,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convertreinforcetosimple"></a>
 ### ConvertReinforceToSimple
 
-Header line 54 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ConvertReinforceToSimple -->
+
+> **Summary.** Converts reinforce to simple to the requested type.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### StartInhabitNum
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartInhabitNum -->
+
+> **Summary.** Number or size of start inhabit num.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +114,10 @@ int32 StartInhabitNum;
 
 ### RandomGroup
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RandomGroup -->
+
+> **Summary.** Numeric value for random group.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -107,7 +126,10 @@ int32 RandomGroup;
 
 ### RandomIndex
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RandomIndex -->
+
+> **Summary.** Position of random in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -116,7 +138,10 @@ int32 RandomIndex;
 
 ### bCheckStopRandomSpawn
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCheckStopRandomSpawn -->
+
+> **Summary.** Boolean flag for check stop random spawn.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -125,7 +150,10 @@ bool bCheckStopRandomSpawn;
 
 ### bInfiniteSpawn
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInfiniteSpawn -->
+
+> **Summary.** Boolean flag for infinite spawn.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -134,7 +162,10 @@ bool bInfiniteSpawn;
 
 ### ExclusiveSpawners
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ExclusiveSpawners -->
+
+> **Summary.** Collection of exclusive spawners values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -145,7 +176,10 @@ Connected types: [AMIASpawnBase](MIASpawnBase.md).
 
 ### QTE_PlayLocation
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:QTE_PlayLocation -->
+
+> **Summary.** Spatial value for Quick Time Event play location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -154,7 +188,10 @@ ATargetPoint* QTE_PlayLocation;
 
 ### QTE_PlayerLocation
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:QTE_PlayerLocation -->
+
+> **Summary.** Spatial value for Quick Time Event player location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -163,7 +200,10 @@ ATargetPoint* QTE_PlayerLocation;
 
 ### QTE_SupporterLocations
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:QTE_SupporterLocations -->
+
+> **Summary.** Collection of Quick Time Event supporter locations values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -172,7 +212,10 @@ TArray<ATargetPoint*> QTE_SupporterLocations;
 
 ### QTE_EnemyLocation
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:QTE_EnemyLocation -->
+
+> **Summary.** Spatial value for Quick Time Event enemy location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -181,7 +224,10 @@ ATargetPoint* QTE_EnemyLocation;
 
 ### QTE_DeathMotion
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:QTE_DeathMotion -->
+
+> **Summary.** Boolean value for Quick Time Event death motion.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

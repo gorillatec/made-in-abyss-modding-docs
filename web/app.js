@@ -21,7 +21,9 @@
   }
   const entries = raw.filter(x => x && x.title && x.kind && safePath(x.path)).map((x, i) => {
     const title = str(x.title), kind = str(x.kind), subtitle = str(x.subtitle);
-    return {title, kind, subtitle, path:x.path, order:i, normalized:title.toLowerCase(), haystack:[title,kind,subtitle,str(x.terms)].join(' ').toLowerCase()};
+    const summary=str(x.summary);
+    const evidence=str(x.summary_evidence);
+    return {title, kind, subtitle, summary, evidence, path:x.path, order:i, normalized:title.toLowerCase(), haystack:[title,kind,subtitle,summary,evidence,str(x.terms)].join(' ').toLowerCase()};
   });
   const kinds = new Map();
   for (const entry of entries) kinds.set(entry.kind, (kinds.get(entry.kind) || 0) + 1);
@@ -55,6 +57,9 @@
     top.append(make('span', entry.kind, 'kind-tag'), make('span', entry.title, 'result-title'));
     content.append(top);
     if (entry.subtitle) content.append(make('span', entry.subtitle, 'result-subtitle'));
+    if (entry.summary) content.append(make('span', entry.summary, 'result-summary'));
+    if (entry.summary_evidence) content.append(make('span', entry.summary_evidence, 'result-evidence'));
+    if (entry.evidence) content.append(make('span', entry.evidence, 'result-evidence'));
     const arrow = make('span', '↗', 'result-arrow'); arrow.setAttribute('aria-hidden', 'true');
     a.append(content, arrow); return a;
   }

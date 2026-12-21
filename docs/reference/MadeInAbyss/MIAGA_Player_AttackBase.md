@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player attack behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_AttackBase">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatetarget"></a>
 ### UpdateTarget
 
-Header line 14 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateTarget -->
+
+> **Summary.** Updates target from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettarget"></a>
 ### GetTarget
 
-Header line 17 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTarget -->
+
+> **Summary.** Returns target data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)

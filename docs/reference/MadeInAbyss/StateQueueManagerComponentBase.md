@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared state queue manager component behavior and data; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.StateQueueManagerComponentBase">Open this type in the interactive class reference</a>
@@ -40,7 +44,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-sendevent"></a>
 ### SendEvent
 
-Header line 17 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SendEvent -->
+
+> **Summary.** Performs send event using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -59,7 +66,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-runslots"></a>
 ### RunSlots
 
-Header line 20 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RunSlots -->
+
+> **Summary.** Performs run slots using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -77,7 +87,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-runall"></a>
 ### RunAll
 
-Header line 23 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RunAll -->
+
+> **Summary.** Performs run all using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -95,7 +108,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-run"></a>
 ### Run
 
-Header line 26 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Run -->
+
+> **Summary.** Performs run using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -113,7 +129,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-registerstatequeue"></a>
 ### RegisterStateQueue
 
-Header line 29 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RegisterStateQueue -->
+
+> **Summary.** Performs register state queue using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -132,7 +151,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-pushstate"></a>
 ### PushState
 
-Header line 32 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PushState -->
+
+> **Summary.** Performs push state using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -151,7 +173,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isidleslots"></a>
 ### IsIdleSlots
 
-Header line 35 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsIdleSlots -->
+
+> **Summary.** Reports whether idle slots is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -170,7 +195,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isidleall"></a>
 ### IsIdleAll
 
-Header line 38 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsIdleAll -->
+
+> **Summary.** Reports whether idle all is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -188,7 +216,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isidle"></a>
 ### IsIdle
 
-Header line 41 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsIdle -->
+
+> **Summary.** Reports whether idle is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -207,7 +238,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstatequeue"></a>
 ### GetStateQueue
 
-Header line 44 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetStateQueue -->
+
+> **Summary.** Returns state queue data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -226,7 +260,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getresultslots"></a>
 ### GetResultSlots
 
-Header line 47 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetResultSlots -->
+
+> **Summary.** Returns result slots data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -245,7 +282,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getresultall"></a>
 ### GetResultAll
 
-Header line 50 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetResultAll -->
+
+> **Summary.** Returns result all data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -263,7 +303,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getresult"></a>
 ### GetResult
 
-Header line 53 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetResult -->
+
+> **Summary.** Returns result data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -282,7 +325,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdebugstring"></a>
 ### GetDebugString
 
-Header line 56 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetDebugString -->
+
+> **Summary.** Returns debug string data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)

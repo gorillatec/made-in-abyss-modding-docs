@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines spawn kassho gameplay or editor data and behavior; extends spawn simple.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASpawnKassho">Open this type in the interactive class reference</a>
@@ -40,7 +44,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-spawnkassho"></a>
 ### SpawnKassho
 
-Header line 41 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SpawnKassho -->
+
+> **Summary.** Spawns configured classes using UE target points and removes bound player delegates.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -58,7 +65,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removeplayerdelegates"></a>
 ### RemovePlayerDelegates
 
-Header line 45 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:RemovePlayerDelegates -->
+
+> **Summary.** Removes player delegates.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -76,7 +86,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onupdatevisual"></a>
 ### OnUpdateVisual
 
-Header line 49 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnUpdateVisual -->
+
+> **Summary.** Handles the update visual event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -96,7 +109,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstatestart"></a>
 ### OnStateStart
 
-Header line 52 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateStart -->
+
+> **Summary.** The jump checks share one damage block.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -115,7 +131,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateend"></a>
 ### OnStateEnd
 
-Header line 55 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateEnd -->
+
+> **Summary.** Releases by-value tag container storage only.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -134,7 +153,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onendplayeroverlap"></a>
 ### OnEndPlayerOverlap
 
-Header line 59 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnEndPlayerOverlap -->
+
+> **Summary.** Only the player class exits.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -155,7 +177,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ondamaged"></a>
 ### OnDamaged
 
-Header line 63 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnDamaged -->
+
+> **Summary.** Handles the damaged event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -175,7 +200,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oncoverbraek"></a>
 ### OnCoverBraek
 
-Header line 66 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnCoverBraek -->
+
+> **Summary.** Handles the cover braek event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -195,7 +223,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onbullethit"></a>
 ### OnBulletHit
 
-Header line 70 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnBulletHit -->
+
+> **Summary.** Uses projectile ID to query the item offensive value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -217,7 +248,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onbeginplayeroverlap"></a>
 ### OnBeginPlayerOverlap
 
-Header line 73 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnBeginPlayerOverlap -->
+
+> **Summary.** Only the player class enters.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -240,7 +274,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onattacked"></a>
 ### OnAttacked
 
-Header line 77 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnAttacked -->
+
+> **Summary.** The attack event always applies 80 damage.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -258,7 +295,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getliferate"></a>
 ### GetLifeRate
 
-Header line 80 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetLifeRate -->
+
+> **Summary.** Returns life rate.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -276,7 +316,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcdamage"></a>
 ### CalcDamage
 
-Header line 83 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CalcDamage -->
+
+> **Summary.** No lower clamp.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -294,7 +337,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addplayerdelegates"></a>
 ### AddPlayerDelegates
 
-Header line 87 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:AddPlayerDelegates -->
+
+> **Summary.** Adds player delegates to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -315,7 +361,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bRidingOnCap
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bRidingOnCap -->
+
+> **Summary.** Boolean flag for riding on cap.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -324,7 +373,10 @@ bool bRidingOnCap;
 
 ### bIsBreaked
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsBreaked -->
+
+> **Summary.** Indicates whether the object is marked breaked.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -333,7 +385,10 @@ bool bIsBreaked;
 
 ### bIsSpawned
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsSpawned -->
+
+> **Summary.** Indicates whether the object is marked spawned.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -342,7 +397,10 @@ bool bIsSpawned;
 
 ### MaxLife
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxLife -->
+
+> **Summary.** Numeric value for max life.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -351,7 +409,10 @@ float MaxLife;
 
 ### Life
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Life -->
+
+> **Summary.** Numeric value for life.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -360,7 +421,10 @@ float Life;
 
 ### OverlapCollision
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OverlapCollision -->
+
+> **Summary.** Reference to the overlap collision object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -369,7 +433,10 @@ USphereComponent* OverlapCollision;
 
 ### BulletCheckCollision
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BulletCheckCollision -->
+
+> **Summary.** Reference to the bullet check collision object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

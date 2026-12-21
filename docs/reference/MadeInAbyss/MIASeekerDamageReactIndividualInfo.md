@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured seeker damage react individual info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerDamageReactIndividualInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MontageSmallForward
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageSmallForward -->
+
+> **Summary.** Reference to the montage small forward object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ UAnimMontage* MontageSmallForward;
 
 ### MontageSmallBack
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageSmallBack -->
+
+> **Summary.** Reference to the montage small back object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ UAnimMontage* MontageSmallBack;
 
 ### MontageSmallLeft
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageSmallLeft -->
+
+> **Summary.** Reference to the montage small left object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ UAnimMontage* MontageSmallLeft;
 
 ### MontageSmallRight
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageSmallRight -->
+
+> **Summary.** Reference to the montage small right object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ UAnimMontage* MontageSmallRight;
 
 ### MontageSmallAbove
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageSmallAbove -->
+
+> **Summary.** Reference to the montage small above object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ UAnimMontage* MontageSmallAbove;
 
 ### MontageSmallBelow
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageSmallBelow -->
+
+> **Summary.** Reference to the montage small below object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ UAnimMontage* MontageSmallBelow;
 
 ### MontageMidiumForward
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageMidiumForward -->
+
+> **Summary.** Reference to the montage midium forward object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -83,7 +108,10 @@ UAnimMontage* MontageMidiumForward;
 
 ### MontageMidiumBack
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageMidiumBack -->
+
+> **Summary.** Reference to the montage midium back object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -92,7 +120,10 @@ UAnimMontage* MontageMidiumBack;
 
 ### MontageLargeForward
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageLargeForward -->
+
+> **Summary.** Reference to the montage large forward object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages assist list interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAssistListWidget">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-getselectsubitem"></a>
 ### GetSelectSubItem
 
-Header line 34 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSelectSubItem -->
+
+> **Summary.** The list fallback has Work = -1.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getselectmainitem"></a>
 ### GetSelectMainItem
 
-Header line 37 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSelectMainItem -->
+
+> **Summary.** The list fallback has Work = -1.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -68,7 +78,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistitem"></a>
 ### GetListItem
 
-Header line 40 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetListItem -->
+
+> **Summary.** The list fallback has Work = -1.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -88,7 +101,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-displayassistlist"></a>
 ### DisplayAssistList
 
-Header line 43 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:DisplayAssistList -->
+
+> **Summary.** Handles display assist list.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -110,7 +126,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-closeassistlist"></a>
 ### CloseAssistList
 
-Header line 46 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:CloseAssistList -->
+
+> **Summary.** Performs close assist list using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -133,7 +152,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ListPageSize
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ListPageSize -->
+
+> **Summary.** Number or size of list page size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -142,7 +164,10 @@ int32 ListPageSize;
 
 ### MainItems
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MainItems -->
+
+> **Summary.** Collection of main items values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -153,7 +178,10 @@ Connected types: [FMIAListItem](MIAListItem.md).
 
 ### SubItems
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SubItems -->
+
+> **Summary.** Collection of sub items values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -164,7 +192,10 @@ Connected types: [FMIAListItem](MIAListItem.md).
 
 ### PanelCursor
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PanelCursor -->
+
+> **Summary.** Reference to the panel cursor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -175,7 +206,10 @@ Connected types: [UListCursor](ListCursor.md).
 
 ### ListCursors
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ListCursors -->
+
+> **Summary.** Collection of list cursors values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -186,7 +220,10 @@ Connected types: [UListCursor](ListCursor.md).
 
 ### WorkListCursor
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WorkListCursor -->
+
+> **Summary.** Reference to the work list cursor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

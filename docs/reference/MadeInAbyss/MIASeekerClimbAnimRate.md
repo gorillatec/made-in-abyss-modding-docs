@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured seeker climb anim rate data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerClimbAnimRate">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Normal
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Normal -->
+
+> **Summary.** Stored normal value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [FMIASeekerSkillParamFloat](MIASeekerSkillParamFloat.md).
 
 ### InjuredLeg
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InjuredLeg -->
+
+> **Summary.** Stored injured leg value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -42,7 +52,10 @@ Connected types: [FMIASeekerSkillParamFloat](MIASeekerSkillParamFloat.md).
 
 ### InjuredArm
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InjuredArm -->
+
+> **Summary.** Stored injured arm value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ Connected types: [FMIASeekerSkillParamFloat](MIASeekerSkillParamFloat.md).
 
 ### InjuredBoth
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InjuredBoth -->
+
+> **Summary.** Stored injured both value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

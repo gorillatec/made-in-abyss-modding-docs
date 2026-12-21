@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player climb wall mantle.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_ClimbWall_Mantle">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-restorebehavior"></a>
 ### RestoreBehavior
 
-Header line 17 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RestoreBehavior -->
+
+> **Summary.** Performs restore behavior using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initbehavior"></a>
 ### InitBehavior
 
-Header line 20 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitBehavior -->
+
+> **Summary.** Initializes behavior data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefClimbWallComponent
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefClimbWallComponent -->
+
+> **Summary.** Reference to the ref climb wall component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups weapon guide information fields including b attention, btn ids into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAWeaponGuideInfo">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### itemKind
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:itemKind -->
+
+> **Summary.** Category or mode used for item kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [EItemKind](EItemKind.md).
 
 ### ItemId
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ItemId -->
+
+> **Summary.** Identifier for item.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -46,7 +56,10 @@ int32 ItemId;
 
 ### bAttention
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bAttention -->
+
+> **Summary.** Boolean flag for attention.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -55,7 +68,10 @@ bool bAttention;
 
 ### BtnIds
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BtnIds -->
+
+> **Summary.** Collection of btn ids values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

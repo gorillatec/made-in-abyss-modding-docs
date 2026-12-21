@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Applies weather volume behavior to actors in a world area; extends trigger volume.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAWeatherVolume">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setupweather"></a>
 ### SetupWeather
 
-Header line 32 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetupWeather -->
+
+> **Summary.** Configures weather.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isactive"></a>
 ### IsActive
 
-Header line 35 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsActive -->
+
+> **Summary.** Reports whether active is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -66,7 +76,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-endoverlap"></a>
 ### EndOverlap
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EndOverlap -->
+
+> **Summary.** Performs end overlap using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -85,7 +98,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-beginoverlap"></a>
 ### BeginOverlap
 
-Header line 41 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BeginOverlap -->
+
+> **Summary.** Performs begin overlap using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### WeatherVolumeNo
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeatherVolumeNo -->
+
+> **Summary.** Numeric value for weather volume no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -116,7 +135,10 @@ int32 WeatherVolumeNo;
 
 ### Priority
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Priority -->
+
+> **Summary.** Numeric value for priority.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -125,7 +147,10 @@ int32 Priority;
 
 ### WeatherParams
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeatherParams -->
+
+> **Summary.** Collection of weather params values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -136,7 +161,10 @@ Connected types: [FMIAWeatherParams](MIAWeatherParams.md).
 
 ### bActive
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bActive -->
+
+> **Summary.** Boolean flag for active.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -145,7 +173,10 @@ bool bActive;
 
 ### WindDirectionArrows
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WindDirectionArrows -->
+
+> **Summary.** Collection of wind direction arrows values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

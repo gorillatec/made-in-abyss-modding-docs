@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups character infomation fields including icon identifier, identifier into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACharacterInfomation">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ID
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ID;
 
 ### Index
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Index -->
+
+> **Summary.** Position of the selected entry in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 Index;
 
 ### SortId
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortId -->
+
+> **Summary.** Identifier for sort.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ int32 SortId;
 
 ### IconId
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IconId -->
+
+> **Summary.** Identifier for icon.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ int32 IconId;
 
 ### Name
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Name -->
+
+> **Summary.** Text used for name.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ FText Name;
 
 ### Whistle
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Whistle -->
+
+> **Summary.** Category or mode used for whistle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -82,7 +104,10 @@ Connected types: [EWhistleRank](EWhistleRank.md).
 
 ### PreferTaste
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PreferTaste -->
+
+> **Summary.** Category or mode used for prefer taste.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -93,7 +118,10 @@ Connected types: [EPreferTaste](EPreferTaste.md).
 
 ### PreferMaterial
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PreferMaterial -->
+
+> **Summary.** Category or mode used for prefer material.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -104,7 +132,10 @@ Connected types: [EPreferMaterial](EPreferMaterial.md).
 
 ### PreferMethod
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PreferMethod -->
+
+> **Summary.** Category or mode used for prefer method.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

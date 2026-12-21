@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player rope climb behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_RopeClimbBase">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-preparejump"></a>
 ### PrepareJump
 
-Header line 68 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrepareJump -->
+
+> **Summary.** Performs prepare jump using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 72 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstatestarted"></a>
 ### OnStateStarted
 
-Header line 76 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateStarted -->
+
+> **Summary.** Handles the state started event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -88,7 +101,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateended"></a>
 ### OnStateEnded
 
-Header line 79 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateEnded -->
+
+> **Summary.** Handles the state ended event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onattachedholdingitem"></a>
 ### OnAttachedHoldingItem
 
-Header line 82 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnAttachedHoldingItem -->
+
+> **Summary.** Handles the attached holding item event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -126,7 +145,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onattachedholdingitem"></a>
 ### BP_OnAttachedHoldingItem
 
-Header line 85 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnAttachedHoldingItem -->
+
+> **Summary.** Performs Blueprint on attached holding item using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -146,7 +168,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_checklinetrace"></a>
 ### BP_CheckLineTrace
 
-Header line 88 · C++ access: `public` · callable; world context
+
+<!-- auto-summary:methods:BP_CheckLineTrace -->
+
+> **Summary.** Performs Blueprint check line trace using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -171,7 +196,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefHookedGimmick
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefHookedGimmick -->
+
+> **Summary.** Reference to the ref hooked gimmick object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -182,7 +210,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md).
 
 ### RefRopeTopArrow
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefRopeTopArrow -->
+
+> **Summary.** Reference to the ref rope top arrow object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -191,7 +222,10 @@ UArrowComponent* RefRopeTopArrow;
 
 ### RefRopeBottomArrow
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefRopeBottomArrow -->
+
+> **Summary.** Reference to the ref rope bottom arrow object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -200,7 +234,10 @@ UArrowComponent* RefRopeBottomArrow;
 
 ### RefApproachTopArrow
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefApproachTopArrow -->
+
+> **Summary.** Reference to the ref approach top arrow object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -209,7 +246,10 @@ UArrowComponent* RefApproachTopArrow;
 
 ### RefHookPointArrow
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefHookPointArrow -->
+
+> **Summary.** Reference to the ref hook point arrow object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -218,7 +258,10 @@ UArrowComponent* RefHookPointArrow;
 
 ### RefClimbWallComponent
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefClimbWallComponent -->
+
+> **Summary.** Reference to the ref climb wall component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -229,7 +272,10 @@ Connected types: [UMIAClimbWallComponent](MIAClimbWallComponent.md).
 
 ### OnStartMantleUpDelegate
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnStartMantleUpDelegate -->
+
+> **Summary.** Callback invoked when start mantle up delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -240,7 +286,10 @@ Connected types: [FMIARopeClimbVoidDelegate](MIARopeClimbVoidDelegateDelegate.md
 
 ### OnReachedBottomDelegate
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnReachedBottomDelegate -->
+
+> **Summary.** Callback invoked when reached bottom delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -251,7 +300,10 @@ Connected types: [FMIARopeClimbVoidDelegate](MIARopeClimbVoidDelegateDelegate.md
 
 ### OnLeftBottomDelegate
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnLeftBottomDelegate -->
+
+> **Summary.** Callback invoked when left bottom delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -262,7 +314,10 @@ Connected types: [FMIARopeClimbVoidDelegate](MIARopeClimbVoidDelegateDelegate.md
 
 ### InAirRotSpeed
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InAirRotSpeed -->
+
+> **Summary.** Rate or multiplier for in air rot speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -271,7 +326,10 @@ float InAirRotSpeed;
 
 ### ForceScaleA
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForceScaleA -->
+
+> **Summary.** Numeric value for force scale a.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -280,7 +338,10 @@ float ForceScaleA;
 
 ### ForceScaleB
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForceScaleB -->
+
+> **Summary.** Numeric value for force scale b.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -289,7 +350,10 @@ float ForceScaleB;
 
 ### ForceScaleC
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForceScaleC -->
+
+> **Summary.** Numeric value for force scale c.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -298,7 +362,10 @@ float ForceScaleC;
 
 ### bRegRopeMode
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bRegRopeMode -->
+
+> **Summary.** Boolean flag for reg rope mode.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -307,7 +374,10 @@ bool bRegRopeMode;
 
 ### HarnessMesh
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HarnessMesh -->
+
+> **Summary.** Reference to the harness mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages skill panel interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASkillPanelWidget">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setskillstate"></a>
 ### SetSkillState
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetSkillState -->
+
+> **Summary.** Sets skill state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -53,7 +60,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setpanelscroll"></a>
 ### SetPanelScroll
 
-Header line 41 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetPanelScroll -->
+
+> **Summary.** Sets panel scroll.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -72,7 +82,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setendscrolltime"></a>
 ### SetEndScrollTime
 
-Header line 44 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetEndScrollTime -->
+
+> **Summary.** Sets end scroll time.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -90,7 +103,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskilliconwidget"></a>
 ### GetSkillIconWidget
 
-Header line 47 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetSkillIconWidget -->
+
+> **Summary.** Returns icon.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -109,7 +125,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpanelinfo"></a>
 ### GetPanelInfo
 
-Header line 50 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPanelInfo -->
+
+> **Summary.** Returns panel info.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -128,7 +147,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpageposition"></a>
 ### GetPagePosition
 
-Header line 53 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPagePosition -->
+
+> **Summary.** Returns page position.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -146,7 +168,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-collectskilltrees"></a>
 ### CollectSkillTrees
 
-Header line 56 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CollectSkillTrees -->
+
+> **Summary.** Handles collect skill trees.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -168,7 +193,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnEndedScroll
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnEndedScroll -->
+
+> **Summary.** Callback invoked when ended scroll occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -179,7 +207,10 @@ Connected types: [FEndedScrollDelegate](EndedScrollDelegateDelegate.md).
 
 ### OnFinishedAnimeIn
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnFinishedAnimeIn -->
+
+> **Summary.** Callback invoked when finished anime in occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintCallable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -190,7 +221,10 @@ Connected types: [FFinishedAnimeInDelegate](FinishedAnimeInDelegateDelegate.md).
 
 ### PanelRef
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PanelRef -->
+
+> **Summary.** Reference to the panel ref object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -199,7 +233,10 @@ UPanelWidget* PanelRef;
 
 ### ScrollAmount
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ScrollAmount -->
+
+> **Summary.** Numeric value for scroll amount.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -208,7 +245,10 @@ float ScrollAmount;
 
 ### SkillTrees
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SkillTrees -->
+
+> **Summary.** Lookup table for skill trees.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -219,7 +259,10 @@ Connected types: [ESkillSubCategory](ESkillSubCategory.md), [UMIASkillTreeWidget
 
 ### bReverse
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bReverse -->
+
+> **Summary.** Boolean flag for reverse.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages face cursor interface elements.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.FaceCursor">Open this type in the interactive class reference</a>
@@ -36,7 +40,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-prevcsr"></a>
 ### PrevCsr
 
-Header line 12 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevCsr -->
+
+> **Summary.** Moves to the previous csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -55,7 +62,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextcsr"></a>
 ### NextCsr
 
-Header line 15 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextCsr -->
+
+> **Summary.** Moves to the next csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -74,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 18 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Initializes the face cursor state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -94,7 +107,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getshowlist"></a>
 ### GetShowList
 
-Header line 21 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetShowList -->
+
+> **Summary.** Returns result.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -113,7 +129,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpagesize"></a>
 ### GetPageSize
 
-Header line 24 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPageSize -->
+
+> **Summary.** Returns page size data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -131,7 +150,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpageposition"></a>
 ### GetPagePosition
 
-Header line 27 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPagePosition -->
+
+> **Summary.** Returns first visible item index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -149,7 +171,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpageindex"></a>
 ### GetPageIndex
 
-Header line 30 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPageIndex -->
+
+> **Summary.** Returns relative page index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -167,7 +192,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistsize"></a>
 ### GetListSize
 
-Header line 33 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetListSize -->
+
+> **Summary.** Returns list size data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -185,7 +213,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistindex"></a>
 ### GetListIndex
 
-Header line 36 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetListIndex -->
+
+> **Summary.** Returns selected item index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -203,7 +234,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-conv_facecursortostring"></a>
 ### Conv_FaceCursorToString
 
-Header line 39 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:Conv_FaceCursorToString -->
+
+> **Summary.** Formats face cursor selection, visible item count, and page size for debugging.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)

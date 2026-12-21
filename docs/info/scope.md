@@ -14,4 +14,6 @@ This SDK is a reconstructed modding project based on the shipped game. The origi
 
 Compile changes in the editor and test them in the game. A successful compile does not prove quest progression, saving, combat, or transitions behave correctly.
 
+The class browser and global search include short summaries for reflected types, fields and functions, recovered methods, Blueprint functions, assets, and script declarations. Summary source labels show whether a description comes from a recovered implementation or graph, an engine header comment, or an inference from a reflected name and signature. Read the method's recovery status and caveat alongside its summary. Summaries make the reference easier to scan; they do not establish behavior by themselves.
+
 Do not distribute reference shells as replacements for working game assets unless that replacement is intentional and tested. This documentation does not grant redistribution rights to game assets, source, or third-party material.

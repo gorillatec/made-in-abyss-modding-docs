@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines u cel env light actor gameplay or editor data and behavior; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.UCelEnvLightActor">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### EnvCol
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnvCol -->
+
+> **Summary.** Stored env col value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FLinearColor EnvCol;
 
 ### Radius
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Radius -->
+
+> **Summary.** Spatial limit or size for radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float Radius;
 
 ### Intensity
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Intensity -->
+
+> **Summary.** Numeric value for intensity.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float Intensity;
 
 ### Visiblity
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Visiblity -->
+
+> **Summary.** Boolean value for visiblity.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Interp, meta=(AllowPrivateAccess=true))

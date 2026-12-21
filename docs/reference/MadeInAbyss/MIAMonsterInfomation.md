@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured monster infomation data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAMonsterInfomation">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ID
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ID;
 
 ### Name
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Name -->
+
+> **Summary.** Text used for name.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ FText Name;
 
 ### Rank
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rank -->
+
+> **Summary.** Category or mode used for rank.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -55,7 +68,10 @@ Connected types: [EMonsterRank](EMonsterRank.md).
 
 ### PhysicalStrength
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PhysicalStrength -->
+
+> **Summary.** Numeric value for physical strength.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ float PhysicalStrength;
 
 ### DefensePower
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DefensePower -->
+
+> **Summary.** Numeric value for defense power.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -73,7 +92,10 @@ float DefensePower;
 
 ### AttackInfomations
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackInfomations -->
+
+> **Summary.** Collection of attack infomations values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -84,7 +106,10 @@ Connected types: [FMIAMonsterAttackInfomation](MIAMonsterAttackInfomation.md).
 
 ### ResistantAbnormalStates
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ResistantAbnormalStates -->
+
+> **Summary.** Collection of resistant abnormal states values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -93,7 +118,10 @@ TArray<float> ResistantAbnormalStates;
 
 ### AbnormalStateEffectTimes
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AbnormalStateEffectTimes -->
+
+> **Summary.** Collection of abnormal state effect times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -102,7 +130,10 @@ TArray<float> AbnormalStateEffectTimes;
 
 ### WeaknessMagnifications
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeaknessMagnifications -->
+
+> **Summary.** Collection of weakness magnifications values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -111,7 +142,10 @@ TArray<float> WeaknessMagnifications;
 
 ### Materials
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Materials -->
+
+> **Summary.** Collection of materials values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -120,7 +154,10 @@ TArray<int32> Materials;
 
 ### MaterialDropRates
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaterialDropRates -->
+
+> **Summary.** Collection of material drop rates values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -129,7 +166,10 @@ TArray<int32> MaterialDropRates;
 
 ### BambooShootTime
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BambooShootTime -->
+
+> **Summary.** Timing value for bamboo shoot time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -138,7 +178,10 @@ int32 BambooShootTime;
 
 ### DamageSmall
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageSmall -->
+
+> **Summary.** Numeric value for damage small.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -147,7 +190,10 @@ float DamageSmall;
 
 ### DamageMedium
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DamageMedium -->
+
+> **Summary.** Numeric value for damage medium.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -156,7 +202,10 @@ float DamageMedium;
 
 ### AgentSize
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AgentSize -->
+
+> **Summary.** Number or size of agent size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -165,7 +214,10 @@ int32 AgentSize;
 
 ### SpawnSize
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnSize -->
+
+> **Summary.** Number or size of spawn size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -174,7 +226,10 @@ float SpawnSize;
 
 ### DismantlingWaiting
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DismantlingWaiting -->
+
+> **Summary.** Collection of dismantling waiting values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -183,7 +238,10 @@ TArray<int32> DismantlingWaiting;
 
 ### ExperiencePoint
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ExperiencePoint -->
+
+> **Summary.** Numeric value for experience point.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -192,7 +250,10 @@ int32 ExperiencePoint;
 
 ### AdjustmentExperiencePoint
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AdjustmentExperiencePoint -->
+
+> **Summary.** Numeric value for adjustment experience point.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -201,7 +262,10 @@ int32 AdjustmentExperiencePoint;
 
 ### DegreeOfRisk
 
-Header line 69 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DegreeOfRisk -->
+
+> **Summary.** Numeric value for degree of risk.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -210,7 +274,10 @@ int32 DegreeOfRisk;
 
 ### CollectIndex
 
-Header line 72 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CollectIndex -->
+
+> **Summary.** Position of collect in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -219,7 +286,10 @@ int32 CollectIndex;
 
 ### HabitatFloor
 
-Header line 75 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HabitatFloor -->
+
+> **Summary.** Collection of habitat floor values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -228,7 +298,10 @@ TArray<int32> HabitatFloor;
 
 ### Habitat
 
-Header line 78 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Habitat -->
+
+> **Summary.** Collection of habitat values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -237,7 +310,10 @@ TArray<int32> Habitat;
 
 ### AnalysisTime
 
-Header line 81 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnalysisTime -->
+
+> **Summary.** Timing value for analysis time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

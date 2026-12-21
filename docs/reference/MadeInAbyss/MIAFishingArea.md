@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines fishing area gameplay or editor data and behavior; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAFishingArea">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-oncomponentendoverlap_inner"></a>
 ### OnComponentEndOverlap_Inner
 
-Header line 84 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnComponentEndOverlap_Inner -->
+
+> **Summary.** Handles the component end overlap inner event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oncomponentbeginoverlap_inner"></a>
 ### OnComponentBeginOverlap_Inner
 
-Header line 87 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnComponentBeginOverlap_Inner -->
+
+> **Summary.** Handles the component begin overlap inner event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -73,7 +83,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-generateotherspline"></a>
 ### GenerateOtherSpline
 
-Header line 91 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GenerateOtherSpline -->
+
+> **Summary.** Performs generate other spline using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -94,7 +107,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SceneComp
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SceneComp -->
+
+> **Summary.** Reference to the scene comp object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -103,7 +119,10 @@ USceneComponent* SceneComp;
 
 ### AreaSpline
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AreaSpline -->
+
+> **Summary.** Reference to the area spline object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -112,7 +131,10 @@ USplineComponent* AreaSpline;
 
 ### CastPointHandle
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CastPointHandle -->
+
+> **Summary.** Reference to the cast point handle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -121,7 +143,10 @@ USceneComponent* CastPointHandle;
 
 ### FishSpawners
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishSpawners -->
+
+> **Summary.** Collection of fish spawners values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -132,7 +157,10 @@ Connected types: [AMIAFishSpawn](MIAFishSpawn.md).
 
 ### CastPointDistance
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CastPointDistance -->
+
+> **Summary.** Spatial limit or size for cast point distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -141,7 +169,10 @@ float CastPointDistance;
 
 ### FilletPointDistance
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FilletPointDistance -->
+
+> **Summary.** Spatial limit or size for fillet point distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -150,7 +181,10 @@ float FilletPointDistance;
 
 ### bSwapCastFillet
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bSwapCastFillet -->
+
+> **Summary.** Boolean flag for swap cast fillet.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -159,7 +193,10 @@ bool bSwapCastFillet;
 
 ### CastPointSubDivideNum
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CastPointSubDivideNum -->
+
+> **Summary.** Number or size of cast point sub divide num.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -168,7 +205,10 @@ int32 CastPointSubDivideNum;
 
 ### FilletPointSubDivideNum
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FilletPointSubDivideNum -->
+
+> **Summary.** Number or size of fillet point sub divide num.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -177,7 +217,10 @@ int32 FilletPointSubDivideNum;
 
 ### CollisionSubDivideNum
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CollisionSubDivideNum -->
+
+> **Summary.** Number or size of collision sub divide num.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -186,7 +229,10 @@ int32 CollisionSubDivideNum;
 
 ### FishingAreaIcon
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishingAreaIcon -->
+
+> **Summary.** Reference to the fishing area icon object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -195,7 +241,10 @@ UBillboardComponent* FishingAreaIcon;
 
 ### CastPointIcon
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CastPointIcon -->
+
+> **Summary.** Reference to the cast point icon object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -204,7 +253,10 @@ UBillboardComponent* CastPointIcon;
 
 ### FilletPointIcon
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FilletPointIcon -->
+
+> **Summary.** Reference to the fillet point icon object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -213,7 +265,10 @@ UBillboardComponent* FilletPointIcon;
 
 ### InnerMesh
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InnerMesh -->
+
+> **Summary.** Reference to the inner mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -222,7 +277,10 @@ UStaticMesh* InnerMesh;
 
 ### OuterMesh
 
-Header line 61 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OuterMesh -->
+
+> **Summary.** Reference to the outer mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -231,7 +289,10 @@ UStaticMesh* OuterMesh;
 
 ### CastPointSpline
 
-Header line 65 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:CastPointSpline -->
+
+> **Summary.** Reference to the cast point spline object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -240,7 +301,10 @@ USplineComponent* CastPointSpline;
 
 ### FilletPointSpline
 
-Header line 68 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:FilletPointSpline -->
+
+> **Summary.** Reference to the fillet point spline object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -249,7 +313,10 @@ USplineComponent* FilletPointSpline;
 
 ### InnerCollisions
 
-Header line 71 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:InnerCollisions -->
+
+> **Summary.** Collection of inner collisions values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -258,7 +325,10 @@ TArray<USplineMeshComponent*> InnerCollisions;
 
 ### OuterCollisions
 
-Header line 74 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:OuterCollisions -->
+
+> **Summary.** Collection of outer collisions values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -267,7 +337,10 @@ TArray<USplineMeshComponent*> OuterCollisions;
 
 ### bDirty
 
-Header line 77 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDirty -->
+
+> **Summary.** Boolean flag for dirty.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

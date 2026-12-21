@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores abnormal infomation information used by game systems; extends data asset.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAbnormalInfomation">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-import"></a>
 ### Import
 
-Header line 21 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Import -->
+
+> **Summary.** Performs import using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Settings
 
-Header line 12 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Settings -->
+
+> **Summary.** Collection of settings values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -59,7 +69,10 @@ Connected types: [FMIAAbnormalSetting](MIAAbnormalSetting.md).
 
 ### EnemySettings
 
-Header line 15 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnemySettings -->
+
+> **Summary.** Collection of enemy settings values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

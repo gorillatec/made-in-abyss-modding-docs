@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured battle cut in camera param data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABattleCutInCameraParam">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bInterporation
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInterporation -->
+
+> **Summary.** Boolean flag for interporation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ bool bInterporation;
 
 ### SrcInfo
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SrcInfo -->
+
+> **Summary.** Stored src information value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ Connected types: [FMIABattleCutInCameraInterpInfo](MIABattleCutInCameraInterpInf
 
 ### DstInfo
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DstInfo -->
+
+> **Summary.** Stored dst information value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -51,7 +64,10 @@ Connected types: [FMIABattleCutInCameraInterpInfo](MIABattleCutInCameraInterpInf
 
 ### LocInterpSpeed
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LocInterpSpeed -->
+
+> **Summary.** Rate or multiplier for loc interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -60,7 +76,10 @@ float LocInterpSpeed;
 
 ### RotInterpSpeed
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RotInterpSpeed -->
+
+> **Summary.** Rate or multiplier for rot interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -69,7 +88,10 @@ float RotInterpSpeed;
 
 ### FOVInterpSpeed
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FOVInterpSpeed -->
+
+> **Summary.** Rate or multiplier for field of view interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -78,7 +100,10 @@ float FOVInterpSpeed;
 
 ### ArmLengthInterpSpeed
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmLengthInterpSpeed -->
+
+> **Summary.** Rate or multiplier for arm length interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

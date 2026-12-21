@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines save game gameplay or editor data and behavior; extends save game.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASaveGame">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SavedDataVersion
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SavedDataVersion -->
+
+> **Summary.** Numeric value for saved data version.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 SavedDataVersion;
 
 ### SaveHeader
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SaveHeader -->
+
+> **Summary.** Stored save header value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

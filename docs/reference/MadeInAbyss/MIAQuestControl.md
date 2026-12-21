@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines quest control gameplay or editor data and behavior.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAQuestControl">Open this type in the interactive class reference</a>
@@ -41,7 +45,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatequesttabinfo"></a>
 ### UpdateQuestTabInfo
 
-Header line 29 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateQuestTabInfo -->
+
+> **Summary.** Updates quest tab info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -61,7 +68,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-orderquest"></a>
 ### OrderQuest
 
-Header line 32 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OrderQuest -->
+
+> **Summary.** Handles order quest.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -80,7 +90,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-listdecidefunc"></a>
 ### ListDecideFunc
 
-Header line 35 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ListDecideFunc -->
+
+> **Summary.** Handles list decide func.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -99,7 +112,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-liquidatequest"></a>
 ### LiquidateQuest
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:LiquidateQuest -->
+
+> **Summary.** Handles liquidate quest.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -118,7 +134,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedquest"></a>
 ### IsReleasedQuest
 
-Header line 41 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedQuest -->
+
+> **Summary.** Checks whether the specified quest has been released.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -137,7 +156,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isquesttearmstarget"></a>
 ### IsQuestTearmsTarget
 
-Header line 44 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsQuestTearmsTarget -->
+
+> **Summary.** Checks whether the current quest targets the specified item.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -156,7 +178,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewdisplay"></a>
 ### IsNewDisplay
 
-Header line 47 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewDisplay -->
+
+> **Summary.** Checks the quest new-display bit regardless of quest release state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -175,7 +200,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 50 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Initializes the quest control state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -196,7 +224,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getquesttarget"></a>
 ### GetQuestTarget
 
-Header line 53 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetQuestTarget -->
+
+> **Summary.** Returns result.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -215,7 +246,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getquestliststate"></a>
 ### GetQuestListState
 
-Header line 56 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetQuestListState -->
+
+> **Summary.** Returns quest list state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -235,7 +269,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getquestlistinfo"></a>
 ### GetQuestListInfo
 
-Header line 59 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetQuestListInfo -->
+
+> **Summary.** Returns quest list info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -255,7 +292,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getexplorerinfo"></a>
 ### GetExplorerInfo
 
-Header line 62 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetExplorerInfo -->
+
+> **Summary.** Returns explorer info.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -275,7 +315,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-createquesttabinfo"></a>
 ### CreateQuestTabInfo
 
-Header line 65 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CreateQuestTabInfo -->
+
+> **Summary.** Creates quest tab info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -298,7 +341,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-createacceptquestlist"></a>
 ### CreateAcceptQuestList
 
-Header line 68 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CreateAcceptQuestList -->
+
+> **Summary.** Creates accept quest list.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -319,7 +365,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cancelquest"></a>
 ### CancelQuest
 
-Header line 71 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CancelQuest -->
+
+> **Summary.** Handles cancel quest.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -341,7 +390,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### QuestReleaseFlags
 
-Header line 20 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:QuestReleaseFlags -->
+
+> **Summary.** Collection of quest release flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -350,7 +402,10 @@ TArray<uint8> QuestReleaseFlags;
 
 ### QuestDisplayFlags
 
-Header line 23 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:QuestDisplayFlags -->
+
+> **Summary.** Collection of quest display flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

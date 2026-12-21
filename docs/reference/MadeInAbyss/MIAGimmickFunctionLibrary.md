@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable gimmick helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGimmickFunctionLibrary">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setgimmicklockrotation"></a>
 ### SetGimmickLockRotation
 
-Header line 17 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetGimmickLockRotation -->
+
+> **Summary.** Sets gimmick lock rotation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -54,7 +61,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setgimmicklockposition"></a>
 ### SetGimmickLockPosition
 
-Header line 20 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetGimmickLockPosition -->
+
+> **Summary.** Sets gimmick lock position.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getnorthvector"></a>
 ### GetNorthVector
 
-Header line 23 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetNorthVector -->
+
+> **Summary.** Returns default north vector.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -96,7 +109,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getgimmickstomark"></a>
 ### GetGimmicksToMark
 
-Header line 26 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetGimmicksToMark -->
+
+> **Summary.** Appends unique map markers with the Gimmick actor tag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -115,7 +131,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getgimmicksforheightmap"></a>
 ### GetGimmicksForHeightMap
 
-Header line 29 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetGimmicksForHeightMap -->
+
+> **Summary.** Sorts marked gimmicks by decreasing horizontal distance from player zero.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -134,7 +153,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getgimmicksfordetailmap"></a>
 ### GetGimmicksForDetailMap
 
-Header line 32 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetGimmicksForDetailMap -->
+
+> **Summary.** Sorts marked gimmicks from lower to higher world height.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -153,7 +175,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addgimmick"></a>
 ### AddGimmick
 
-Header line 35 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:AddGimmick -->
+
+> **Summary.** Adds gimmick.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))

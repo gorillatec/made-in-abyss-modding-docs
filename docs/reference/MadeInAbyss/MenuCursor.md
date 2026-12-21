@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages menu cursor interface elements; extends list cursor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MenuCursor">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-isselect"></a>
 ### IsSelect
 
-Header line 12 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsSelect -->
+
+> **Summary.** Checks the selection mask bit for the requested cursor index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initmenucursor"></a>
 ### InitMenuCursor
 
-Header line 15 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitMenuCursor -->
+
+> **Summary.** Initializes cursor slots and navigation state from menu items.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

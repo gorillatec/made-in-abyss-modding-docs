@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured holding item button action info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItemButtonActionInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ButtonRR_ActionTag
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonRR_ActionTag -->
+
+> **Summary.** Gameplay tag for button rr action tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ FGameplayTag ButtonRR_ActionTag;
 
 ### ButtonRR_GA
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonRR_GA -->
+
+> **Summary.** Stored button rr ga value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ TSubclassOf<UGameplayAbility> ButtonRR_GA;
 
 ### ButtonRU_ActionTag
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonRU_ActionTag -->
+
+> **Summary.** Gameplay tag for button ru action tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ FGameplayTag ButtonRU_ActionTag;
 
 ### ButtonRU_GA
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonRU_GA -->
+
+> **Summary.** Stored button ru ga value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ TSubclassOf<UGameplayAbility> ButtonRU_GA;
 
 ### ButtonRL_ActionTag
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonRL_ActionTag -->
+
+> **Summary.** Gameplay tag for button rl action tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ FGameplayTag ButtonRL_ActionTag;
 
 ### ButtonRL_GA
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonRL_GA -->
+
+> **Summary.** Stored button rl ga value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ TSubclassOf<UGameplayAbility> ButtonRL_GA;
 
 ### ButtonR2_ActionTag
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonR2_ActionTag -->
+
+> **Summary.** Gameplay tag for button r2 action tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -83,7 +108,10 @@ FGameplayTag ButtonR2_ActionTag;
 
 ### ButtonR2_GA
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonR2_GA -->
+
+> **Summary.** Stored button r2 ga value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -92,7 +120,10 @@ TSubclassOf<UGameplayAbility> ButtonR2_GA;
 
 ### ButtonL2OK_ActionTag
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonL2OK_ActionTag -->
+
+> **Summary.** Gameplay tag for button l2 ok action tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -101,7 +132,10 @@ FGameplayTag ButtonL2OK_ActionTag;
 
 ### ButtonL2OK_GA
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonL2OK_GA -->
+
+> **Summary.** Stored button l2 ok ga value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

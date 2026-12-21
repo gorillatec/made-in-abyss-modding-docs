@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared holding item bow behavior and data; extends holding item ranged weapon base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItem_BowBase">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onclosedringmenu"></a>
 ### OnClosedRingMenu
 
-Header line 39 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnClosedRingMenu -->
+
+> **Summary.** Handles the closed ring menu event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-createfitarrow"></a>
 ### CreateFitArrow
 
-Header line 43 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CreateFitArrow -->
+
+> **Summary.** Creates fit arrow from supplied values.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -68,7 +78,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### IdleToAimMontage
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleToAimMontage -->
+
+> **Summary.** Reference to the idle to aim montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -77,7 +90,10 @@ UAnimMontage* IdleToAimMontage;
 
 ### ShotMontage
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ShotMontage -->
+
+> **Summary.** Reference to the shot montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -86,7 +102,10 @@ UAnimMontage* ShotMontage;
 
 ### AimIdleMontage
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimIdleMontage -->
+
+> **Summary.** Reference to the aim idle montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -95,7 +114,10 @@ UAnimMontage* AimIdleMontage;
 
 ### AimOffsetShotMontage
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AimOffsetShotMontage -->
+
+> **Summary.** Reference to the aim offset shot montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -104,7 +126,10 @@ UAnimMontage* AimOffsetShotMontage;
 
 ### FitArrowMeshes
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FitArrowMeshes -->
+
+> **Summary.** Lookup table for fit arrow meshes.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -113,7 +138,10 @@ TMap<int32, UStaticMesh*> FitArrowMeshes;
 
 ### FitArrowComponent
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FitArrowComponent -->
+
+> **Summary.** Reference to the fit arrow component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -122,7 +150,10 @@ UStaticMeshComponent* FitArrowComponent;
 
 ### HandAttachedArrowComponent
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HandAttachedArrowComponent -->
+
+> **Summary.** Reference to the hand attached arrow component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines chara status setting gameplay or editor data and behavior; extends data asset.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACharaStatusSetting">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-settingdump"></a>
 ### SettingDump
 
-Header line 61 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SettingDump -->
+
+> **Summary.** Sets or updates ting dump.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-import"></a>
 ### Import
 
-Header line 64 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Import -->
+
+> **Summary.** Performs import using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RucksackWeights
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RucksackWeights -->
+
+> **Summary.** Collection of rucksack weights values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -76,7 +89,10 @@ TArray<float> RucksackWeights;
 
 ### RucksackWeightExpInfos
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RucksackWeightExpInfos -->
+
+> **Summary.** Collection of rucksack weight exp infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -87,7 +103,10 @@ Connected types: [FRucksackWeightExpInfo](RucksackWeightExpInfo.md).
 
 ### SignOfRemainingRates
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SignOfRemainingRates -->
+
+> **Summary.** Collection of sign of remaining rates values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -96,7 +115,10 @@ TArray<float> SignOfRemainingRates;
 
 ### SignOfMarginRate
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SignOfMarginRate -->
+
+> **Summary.** Rate or multiplier for sign of margin rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -105,7 +127,10 @@ float SignOfMarginRate;
 
 ### RedWhistleTimes
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RedWhistleTimes -->
+
+> **Summary.** Collection of red whistle times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -114,7 +139,10 @@ TArray<float> RedWhistleTimes;
 
 ### BlueWhistleTimes
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BlueWhistleTimes -->
+
+> **Summary.** Collection of blue whistle times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -123,7 +151,10 @@ TArray<float> BlueWhistleTimes;
 
 ### MoonWhistleTimes
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoonWhistleTimes -->
+
+> **Summary.** Collection of moon whistle times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -132,7 +163,10 @@ TArray<float> MoonWhistleTimes;
 
 ### BlackWhistleTimes
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BlackWhistleTimes -->
+
+> **Summary.** Collection of black whistle times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -141,7 +175,10 @@ TArray<float> BlackWhistleTimes;
 
 ### WhiteWhistleTimes
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WhiteWhistleTimes -->
+
+> **Summary.** Collection of white whistle times values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -150,7 +187,10 @@ TArray<float> WhiteWhistleTimes;
 
 ### SatietyAttackInfo
 
-Header line 43 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SatietyAttackInfo -->
+
+> **Summary.** Collection of satiety attack information values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -161,7 +201,10 @@ Connected types: [FGaugeChangeInfo](GaugeChangeInfo.md).
 
 ### SatietyFatigueThreshold
 
-Header line 46 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SatietyFatigueThreshold -->
+
+> **Summary.** Numeric value for satiety fatigue threshold.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -170,7 +213,10 @@ float SatietyFatigueThreshold;
 
 ### RisingLoadSettings
 
-Header line 49 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RisingLoadSettings -->
+
+> **Summary.** Collection of rising load settings values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -181,7 +227,10 @@ Connected types: [FMIARisingLoadSetting](MIARisingLoadSetting.md).
 
 ### SatietySubtractions
 
-Header line 52 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SatietySubtractions -->
+
+> **Summary.** Collection of satiety subtractions values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -192,7 +241,10 @@ Connected types: [FMIAMotionSubtraction](MIAMotionSubtraction.md).
 
 ### RecoveryStaminaInfos
 
-Header line 55 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RecoveryStaminaInfos -->
+
+> **Summary.** Collection of recovery stamina infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

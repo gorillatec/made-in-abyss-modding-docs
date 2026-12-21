@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured seeker loaded layered blend data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerLoadedLayeredBlend">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### IdleBS
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleBS -->
+
+> **Summary.** Reference to the idle bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ UBlendSpace1D* IdleBS;
 
 ### IdleWalkBS
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleWalkBS -->
+
+> **Summary.** Reference to the idle walk bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ UBlendSpace1D* IdleWalkBS;
 
 ### IdleRunBS
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleRunBS -->
+
+> **Summary.** Reference to the idle run bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ UBlendSpace1D* IdleRunBS;
 
 ### IdleOverweightBS
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleOverweightBS -->
+
+> **Summary.** Reference to the idle overweight bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ UBlendSpace1D* IdleOverweightBS;
 
 ### BoringIdle
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BoringIdle -->
+
+> **Summary.** Reference to the boring idle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ UAnimMontage* BoringIdle;
 
 ### Montage
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Montage -->
+
+> **Summary.** Reference to the montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ UAnimMontage* Montage;
 
 ### BlendType
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BlendType -->
+
+> **Summary.** Category or mode used for blend type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))

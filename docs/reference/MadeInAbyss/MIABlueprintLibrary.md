@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines blueprint library gameplay or editor data and behavior; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABlueprintLibrary">Open this type in the interactive class reference</a>
@@ -48,7 +52,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setcustomdepthproperty"></a>
 ### SetCustomDepthProperty
 
-Header line 27 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetCustomDepthProperty -->
+
+> **Summary.** The shipping implementation ignores stencilValue.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +76,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setactorrootcomponent"></a>
 ### SetActorRootComponent
 
-Header line 30 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetActorRootComponent -->
+
+> **Summary.** Sets actor root component.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setactordisabled"></a>
 ### SetActorDisabled
 
-Header line 33 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetActorDisabled -->
+
+> **Summary.** Set hidden first, then invert the requested flag for collision and tick.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -108,7 +121,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-projectworldlocationtoscreenwithdistance"></a>
 ### ProjectWorldLocationToScreenWithDistance
 
-Header line 36 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:ProjectWorldLocationToScreenWithDistance -->
+
+> **Summary.** Handles project world location to screen with distance.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -130,7 +146,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iswitheditor"></a>
 ### IsWithEditor
 
-Header line 39 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsWithEditor -->
+
+> **Summary.** Reports whether the editor build is active; this shipping build returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -148,7 +167,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isvalid_threadsafe"></a>
 ### IsValid_ThreadSafe
 
-Header line 42 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsValid_ThreadSafe -->
+
+> **Summary.** Checks whether the object is valid and not pending destruction.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -167,7 +189,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbuildshipping"></a>
 ### IsBuildShipping
 
-Header line 45 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsBuildShipping -->
+
+> **Summary.** Always returns true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -185,7 +210,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getworldcontextobject"></a>
 ### GetWorldContextObject
 
-Header line 48 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetWorldContextObject -->
+
+> **Summary.** Null target falls back to the virtual world getter on GEngine.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -204,7 +232,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdefaultobject"></a>
 ### GetDefaultObject
 
-Header line 51 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetDefaultObject -->
+
+> **Summary.** Creates the default object on demand if the class exists.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -223,7 +254,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdefaultcomponentsbyclass"></a>
 ### GetDefaultComponentsByClass
 
-Header line 54 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetDefaultComponentsByClass -->
+
+> **Summary.** Return CDO components when present.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -244,7 +278,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getallanimnotifies"></a>
 ### GetAllAnimNotifies
 
-Header line 57 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetAllAnimNotifies -->
+
+> **Summary.** The output is emptied before checking the sequence.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -263,7 +300,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-finddefaultcomponentbyclass"></a>
 ### FindDefaultComponentByClass
 
-Header line 60 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:FindDefaultComponentByClass -->
+
+> **Summary.** Finds default component by class.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -283,7 +323,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disablecomponentssimulatephysics"></a>
 ### DisableComponentsSimulatePhysics
 
-Header line 63 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:DisableComponentsSimulatePhysics -->
+
+> **Summary.** Disable only simulating primitive components.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -301,7 +344,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-copystaticmeshbycomponent"></a>
 ### CopyStaticMeshByComponent
 
-Header line 66 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CopyStaticMeshByComponent -->
+
+> **Summary.** Copies available mesh assets and materials onto the destination actor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -321,7 +367,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-copystaticmeshbyclass"></a>
 ### CopyStaticMeshByClass
 
-Header line 69 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CopyStaticMeshByClass -->
+
+> **Summary.** Clear destination material overrides before copying the default static mesh and local scale.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -341,7 +390,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-copystaticmesh"></a>
 ### CopyStaticMesh
 
-Header line 72 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CopyStaticMesh -->
+
+> **Summary.** Copies available mesh assets and materials onto the destination actor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -361,7 +413,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-copyskeletalmesh"></a>
 ### CopySkeletalMesh
 
-Header line 75 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CopySkeletalMesh -->
+
+> **Summary.** Copy the first skeletal mesh and relative scale to an existing component.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -381,7 +436,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcprojectilelaunchvectorandvelocity2"></a>
 ### CalcProjectileLaunchVectorAndVelocity2
 
-Header line 78 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CalcProjectileLaunchVectorAndVelocity2 -->
+
+> **Summary.** The denominator uses the sine lane of the initial line-of-sight pitch.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -405,7 +463,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcprojectilelaunchvectorandvelocity"></a>
 ### CalcProjectileLaunchVectorAndVelocity
 
-Header line 81 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CalcProjectileLaunchVectorAndVelocity -->
+
+> **Summary.** Preserves the two different gravity literals and max(heightOffset minus elevation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -428,7 +489,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcprojectilelaunchvectorandgravity"></a>
 ### CalcProjectileLaunchVectorAndGravity
 
-Header line 84 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CalcProjectileLaunchVectorAndGravity -->
+
+> **Summary.** Solves gravity from speed and height.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -452,7 +516,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-applyexternaleffectcontainerspec"></a>
 ### ApplyExternalEffectContainerSpec
 
-Header line 87 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ApplyExternalEffectContainerSpec -->
+
+> **Summary.** Applies external effect container spec.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -471,7 +538,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addtargetstoeffectcontainerspec"></a>
 ### AddTargetsToEffectContainerSpec
 
-Header line 90 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:AddTargetsToEffectContainerSpec -->
+
+> **Summary.** Adds targets to effect container spec.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

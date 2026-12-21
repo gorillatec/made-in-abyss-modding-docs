@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines particle system actor gameplay or editor data and behavior; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAParticleSystemActor">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-spawnparticleattached"></a>
 ### SpawnParticleAttached
 
-Header line 28 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SpawnParticleAttached -->
+
+> **Summary.** Spawns particle attached.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -56,7 +63,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setparticlealpha"></a>
 ### SetParticleAlpha
 
-Header line 31 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetParticleAlpha -->
+
+> **Summary.** Iterates the spawned particle list without clamping the parameter.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfaded"></a>
 ### IsFaded
 
-Header line 34 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsFaded -->
+
+> **Summary.** The SDK uses the existing FadeOut timer to drive the private native fade state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -93,7 +106,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-fadeout"></a>
 ### FadeOut
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FadeOut -->
+
+> **Summary.** Fades out.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -113,7 +129,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-fadein"></a>
 ### FadeIn
 
-Header line 40 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FadeIn -->
+
+> **Summary.** The SDK uses the existing FadeOut timer to drive the private native fade state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -135,7 +154,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SceneComp
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SceneComp -->
+
+> **Summary.** Reference to the scene comp object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -144,7 +166,10 @@ USceneComponent* SceneComp;
 
 ### ParticleTemplate
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParticleTemplate -->
+
+> **Summary.** Reference to the particle template object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -153,7 +178,10 @@ UParticleSystem* ParticleTemplate;
 
 ### SpawnedParticles
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedParticles -->
+
+> **Summary.** Collection of spawned particles values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable menu helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAMenuFunctionLibrary">Open this type in the interactive class reference</a>
@@ -50,7 +54,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-itemringlistshowcontrol"></a>
 ### ItemRingListShowControl
 
-Header line 33 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ItemRingListShowControl -->
+
+> **Summary.** Handles item ring list show control.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -72,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initsynthesizeinfo"></a>
 ### InitSynthesizeInfo
 
-Header line 36 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:InitSynthesizeInfo -->
+
+> **Summary.** Moves a freshly initialized synthetic entry into the output.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -90,7 +100,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initevacuateinfo"></a>
 ### InitEvacuateInfo
 
-Header line 39 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:InitEvacuateInfo -->
+
+> **Summary.** Resets the tab index and releases both arrays.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -108,7 +121,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettabkindfromstoragesite"></a>
 ### GetTabKindFromStorageSite
 
-Header line 42 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetTabKindFromStorageSite -->
+
+> **Summary.** Returns tab kind from storage site.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -127,7 +143,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsupporterparameter"></a>
 ### GetSupporterParameter
 
-Header line 45 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSupporterParameter -->
+
+> **Summary.** Live supporter attributes take precedence over the level row.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -153,7 +172,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsupporterinfomation"></a>
 ### GetSupporterInfomation
 
-Header line 48 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetSupporterInfomation -->
+
+> **Summary.** Returns supporter infomation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -179,7 +201,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstoragesitefromtabkind"></a>
 ### GetStorageSiteFromTabKind
 
-Header line 51 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetStorageSiteFromTabKind -->
+
+> **Summary.** Returns storage site from tab kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -198,7 +223,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getskilliconid"></a>
 ### GetSkillIconId
 
-Header line 54 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetSkillIconId -->
+
+> **Summary.** Returns skill icon id.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -217,7 +245,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getringmenumousedeadzone"></a>
 ### GetRingMenuMouseDeadZone
 
-Header line 57 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetRingMenuMouseDeadZone -->
+
+> **Summary.** Returns ring menu mouse dead zone.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -235,7 +266,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrefinekindnum"></a>
 ### GetRefineKindNum
 
-Header line 60 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetRefineKindNum -->
+
+> **Summary.** Returns refine kind num.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -253,7 +287,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrefinekindlist"></a>
 ### GetRefineKindList
 
-Header line 63 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetRefineKindList -->
+
+> **Summary.** Returns found.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -272,7 +309,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getprotisthabitattext"></a>
 ### GetProtistHabitatText
 
-Header line 66 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetProtistHabitatText -->
+
+> **Summary.** Shows up to ShowNum map names, retaining the language-dependent separator on wrapped lines.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -293,7 +333,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlogmessage"></a>
 ### GetLogMessage
 
-Header line 69 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetLogMessage -->
+
+> **Summary.** Returns log.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -313,7 +356,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemdetailcategory"></a>
 ### GetItemDetailCategory
 
-Header line 72 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetItemDetailCategory -->
+
+> **Summary.** Writes the kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -332,7 +378,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcustominfofromselect"></a>
 ### GetCustomInfoFromSelect
 
-Header line 75 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetCustomInfoFromSelect -->
+
+> **Summary.** Writes the kind, kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -354,7 +403,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcompareparam"></a>
 ### GetCompareParam
 
-Header line 78 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetCompareParam -->
+
+> **Summary.** Returns compare param.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -374,7 +426,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convskillkindfromcharacteristiciconid"></a>
 ### ConvSkillKindFromCharacteristicIconId
 
-Header line 81 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:ConvSkillKindFromCharacteristicIconId -->
+
+> **Summary.** Handles conv skill kind from characteristic icon id.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -393,7 +448,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convertmoveitem"></a>
 ### ConvertMoveItem
 
-Header line 84 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:ConvertMoveItem -->
+
+> **Summary.** Converts move item.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -413,7 +471,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-conv_miaitemtomiamenuiteminfo"></a>
 ### Conv_MIAItemToMIAMenuItemInfo
 
-Header line 87 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:Conv_MIAItemToMIAMenuItemInfo -->
+
+> **Summary.** Handles conv mia item to mia menu item info.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -432,7 +493,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canclearquest"></a>
 ### CanClearQuest
 
-Header line 90 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:CanClearQuest -->
+
+> **Summary.** Only collection quests qualify.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -453,7 +517,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcringfocusindexformouse"></a>
 ### CalcRingFocusIndexForMouse
 
-Header line 93 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CalcRingFocusIndexForMouse -->
+
+> **Summary.** Calculates ring focus index for mouse.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -473,7 +540,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcringfocusindex"></a>
 ### CalcRingFocusIndex
 
-Header line 96 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CalcRingFocusIndex -->
+
+> **Summary.** Calculates ring focus index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -493,7 +563,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-calcmouseamount"></a>
 ### CalcMouseAmount
 
-Header line 99 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:CalcMouseAmount -->
+
+> **Summary.** Calculates mouse amount.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -512,7 +585,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-appendtexts"></a>
 ### AppendTexts
 
-Header line 102 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:AppendTexts -->
+
+> **Summary.** Handles append texts.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

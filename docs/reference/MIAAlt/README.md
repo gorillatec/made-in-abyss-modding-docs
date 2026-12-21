@@ -1,4 +1,8 @@
 # MIAAlt
+<!-- Generated module summary: MIAAlt -->
+
+> Alternate animation-modifier notify interface with a callback for an added notify event.
+
 
 [Reference home](../README.md) · [Find a function](../functions/README.md)
 

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups lab color fields including a, alpha into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.LabColor">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### L
 
-Header line 9 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:L -->
+
+> **Summary.** Numeric value for l.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ float L;
 
 ### A
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:A -->
+
+> **Summary.** Numeric value for a.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ float A;
 
 ### B
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:B -->
+
+> **Summary.** Numeric value for b.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ float B;
 
 ### Alpha
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Alpha -->
+
+> **Summary.** Numeric value for alpha.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

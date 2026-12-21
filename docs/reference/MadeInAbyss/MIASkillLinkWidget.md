@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages skill link interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASkillLinkWidget">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-settoplink"></a>
 ### SetTopLink
 
-Header line 18 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetTopLink -->
+
+> **Summary.** Sets or updates top link.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setbottomlink"></a>
 ### SetBottomLink
 
-Header line 21 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetBottomLink -->
+
+> **Summary.** Sets or updates bottom link.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -73,7 +83,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### TopSkillId
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TopSkillId -->
+
+> **Summary.** Identifier for top skill.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -82,7 +95,10 @@ int32 TopSkillId;
 
 ### BtmSkillId
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BtmSkillId -->
+
+> **Summary.** Identifier for btm skill.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

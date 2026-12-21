@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups generator setting fields including amplitude, b out of sync into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGeneratorSetting">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Type
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Type -->
+
+> **Summary.** Category or mode used for type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [EPulseType](EPulseType.md).
 
 ### CycleMin
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CycleMin -->
+
+> **Summary.** Numeric value for cycle min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ float CycleMin;
 
 ### CycleMax
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CycleMax -->
+
+> **Summary.** Numeric value for cycle max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -49,7 +62,10 @@ float CycleMax;
 
 ### bOutOfSync
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bOutOfSync -->
+
+> **Summary.** Boolean flag for out of sync.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -58,7 +74,10 @@ bool bOutOfSync;
 
 ### Duty
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Duty -->
+
+> **Summary.** Numeric value for duty.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -67,7 +86,10 @@ float Duty;
 
 ### ScaleMin
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ScaleMin -->
+
+> **Summary.** Numeric value for scale min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -76,7 +98,10 @@ float ScaleMin;
 
 ### ScaleMax
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ScaleMax -->
+
+> **Summary.** Numeric value for scale max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -85,7 +110,10 @@ float ScaleMax;
 
 ### Offset
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Offset -->
+
+> **Summary.** Spatial value for offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -94,7 +122,10 @@ float Offset;
 
 ### Amplitude
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Amplitude -->
+
+> **Summary.** Numeric value for amplitude.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

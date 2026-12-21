@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured foot ikdesc data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.FootIKDesc">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### AdjustOffset
 
-Header line 9 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AdjustOffset -->
+
+> **Summary.** Spatial value for adjust offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ float AdjustOffset;
 
 ### TraceDistance
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TraceDistance -->
+
+> **Summary.** Spatial limit or size for trace distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ float TraceDistance;
 
 ### TraceRadius
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TraceRadius -->
+
+> **Summary.** Spatial limit or size for trace radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ float TraceRadius;
 
 ### FootInterpSpeed
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FootInterpSpeed -->
+
+> **Summary.** Rate or multiplier for foot interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ float FootInterpSpeed;
 
 ### HipInterpSpeed
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HipInterpSpeed -->
+
+> **Summary.** Rate or multiplier for hip interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ float HipInterpSpeed;
 
 ### CapsuleHeightInterpSpeed
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CapsuleHeightInterpSpeed -->
+
+> **Summary.** Rate or multiplier for capsule height interp speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ float CapsuleHeightInterpSpeed;
 
 ### RotClampRollMin
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RotClampRollMin -->
+
+> **Summary.** Numeric value for rot clamp roll min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -83,7 +108,10 @@ float RotClampRollMin;
 
 ### RotClampRollMax
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RotClampRollMax -->
+
+> **Summary.** Numeric value for rot clamp roll max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -92,7 +120,10 @@ float RotClampRollMax;
 
 ### RotClampPitchMin
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RotClampPitchMin -->
+
+> **Summary.** Numeric value for rot clamp pitch min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -101,7 +132,10 @@ float RotClampPitchMin;
 
 ### RotClampPitchMax
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RotClampPitchMax -->
+
+> **Summary.** Numeric value for rot clamp pitch max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -110,7 +144,10 @@ float RotClampPitchMax;
 
 ### SocketNames
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SocketNames -->
+
+> **Summary.** Collection of socket names values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

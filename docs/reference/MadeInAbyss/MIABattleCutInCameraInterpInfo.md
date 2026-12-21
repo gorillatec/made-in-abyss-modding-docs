@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured battle cut in camera interp data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABattleCutInCameraInterpInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Location
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Location -->
+
+> **Summary.** Spatial value for location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ FVector Location;
 
 ### Rotation
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rotation -->
+
+> **Summary.** Spatial value for rotation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ FRotator Rotation;
 
 ### FOV
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FOV -->
+
+> **Summary.** Numeric value for field of view.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ float FOV;
 
 ### ArmLength
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmLength -->
+
+> **Summary.** Number or size of arm length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

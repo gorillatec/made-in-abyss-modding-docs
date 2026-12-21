@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines picture book control gameplay or editor data and behavior.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPictureBookControl">Open this type in the interactive class reference</a>
@@ -49,7 +53,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-releasednewcategoryoff"></a>
 ### ReleasedNewCategoryOff
 
-Header line 20 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReleasedNewCategoryOff -->
+
+> **Summary.** Builds four picture-book tabs from cooked data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +74,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevtab"></a>
 ### PrevTab
 
-Header line 23 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevTab -->
+
+> **Summary.** Moves to the previous tab.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +96,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevopenitem"></a>
 ### PrevOpenItem
 
-Header line 26 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevOpenItem -->
+
+> **Summary.** Moves to the previous open item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -105,7 +118,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nexttab"></a>
 ### NextTab
 
-Header line 29 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextTab -->
+
+> **Summary.** Moves to the next tab.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -124,7 +140,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextopenitem"></a>
 ### NextOpenItem
 
-Header line 32 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextOpenItem -->
+
+> **Summary.** Moves to the next open item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -143,7 +162,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasednewlistitem"></a>
 ### IsReleasedNewListItem
 
-Header line 35 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedNewListItem -->
+
+> **Summary.** Builds four picture-book tabs from cooked data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -162,7 +184,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedlistitem"></a>
 ### IsReleasedListItem
 
-Header line 38 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedListItem -->
+
+> **Summary.** Checks whether the selected picture-book entry is released.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -181,7 +206,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedlist"></a>
 ### IsReleasedList
 
-Header line 41 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedList -->
+
+> **Summary.** Checks whether the requested picture-book category is fully released.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -200,7 +228,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreleasedcategoryitem"></a>
 ### IsReleasedCategoryItem
 
-Header line 44 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedCategoryItem -->
+
+> **Summary.** Category 255 selects the active tab.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -220,7 +251,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 47 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Builds four picture-book tabs from cooked data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -240,7 +274,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettabindex"></a>
 ### GetTabIndex
 
-Header line 50 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTabIndex -->
+
+> **Summary.** Returns active tab.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -258,7 +295,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getshowhabitatfloor"></a>
 ### GetShowHabitatFloor
 
-Header line 53 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetShowHabitatFloor -->
+
+> **Summary.** Returns show habitat floor.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -276,7 +316,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getshowhabitat"></a>
 ### GetShowHabitat
 
-Header line 56 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetShowHabitat -->
+
+> **Summary.** Returns constant mode value 5 for the picture-book habitat display.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -294,7 +337,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getprotisthabitatfloor"></a>
 ### GetProtistHabitatFloor
 
-Header line 59 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetProtistHabitatFloor -->
+
+> **Summary.** Builds four picture-book tabs from cooked data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -313,7 +359,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getprotisthabitat"></a>
 ### GetProtistHabitat
 
-Header line 62 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetProtistHabitat -->
+
+> **Summary.** Information bit 1 enables the habitat list.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -332,7 +381,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getprotistfeaturestext"></a>
 ### GetProtistFeaturesText
 
-Header line 65 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetProtistFeaturesText -->
+
+> **Summary.** Builds four picture-book tabs from cooked data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -351,7 +403,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpageindex"></a>
 ### GetPageIndex
 
-Header line 68 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPageIndex -->
+
+> **Summary.** Returns page index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -369,7 +424,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistitemid"></a>
 ### GetListItemId
 
-Header line 71 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetListItemId -->
+
+> **Summary.** Writes the index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -388,7 +446,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistindex"></a>
 ### GetListIndex
 
-Header line 74 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetListIndex -->
+
+> **Summary.** Returns list index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -406,7 +467,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlistcursor"></a>
 ### GetListCursor
 
-Header line 77 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetListCursor -->
+
+> **Summary.** Returns list cursor.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -424,7 +488,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemname"></a>
 ### GetItemName
 
-Header line 80 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetItemName -->
+
+> **Summary.** Builds four picture-book tabs from cooked data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -443,7 +510,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcharafeaturestext"></a>
 ### GetCharaFeaturesText
 
-Header line 83 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetCharaFeaturesText -->
+
+> **Summary.** Builds four picture-book tabs from cooked data.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -462,7 +532,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcategoryitemid"></a>
 ### GetCategoryItemId
 
-Header line 86 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCategoryItemId -->
+
+> **Summary.** Returns the requested value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -485,7 +558,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### TabInfos
 
-Header line 14 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:TabInfos -->
+
+> **Summary.** Collection of tab infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

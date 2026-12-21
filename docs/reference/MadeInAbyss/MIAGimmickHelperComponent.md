@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds gimmick helper behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGimmickHelperComponent">Open this type in the interactive class reference</a>
@@ -36,7 +40,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onstatestart"></a>
 ### OnStateStart
 
-Header line 28 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnStateStart -->
+
+> **Summary.** Rechecks live player-zero state, independently of the supplied tag deltas.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -55,7 +62,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateend"></a>
 ### OnStateEnd
 
-Header line 31 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnStateEnd -->
+
+> **Summary.** Rechecks live player-zero state, independently of the supplied tag deltas.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -74,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onclosedoptionmenu"></a>
 ### OnClosedOptionMenu
 
-Header line 34 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnClosedOptionMenu -->
+
+> **Summary.** Rechecks live player-zero state, independently of the supplied tag deltas.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -92,7 +105,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_setactionhelp"></a>
 ### BP_SetActionHelp
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_SetActionHelp -->
+
+> **Summary.** Handles Blueprint set action help.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -114,7 +130,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onplayerstatestart"></a>
 ### BP_OnPlayerStateStart
 
-Header line 41 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_OnPlayerStateStart -->
+
+> **Summary.** Handles Blueprint on player state start.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -132,7 +151,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onplayerstateend"></a>
 ### BP_OnPlayerStateEnd
 
-Header line 44 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_OnPlayerStateEnd -->
+
+> **Summary.** Handles Blueprint on player state end.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -151,7 +173,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onleftcollision"></a>
 ### BP_OnLeftCollision
 
-Header line 47 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_OnLeftCollision -->
+
+> **Summary.** Tracks collisions, uses the owner interaction interface and guards recursive Blueprint callbacks.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -172,7 +197,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onenteredcollision"></a>
 ### BP_OnEnteredCollision
 
-Header line 50 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_OnEnteredCollision -->
+
+> **Summary.** Tracks collisions, uses the owner interaction interface and guards recursive Blueprint callbacks.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -193,7 +221,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_isinteractablenow"></a>
 ### BP_IsInteractableNow
 
-Header line 53 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_IsInteractableNow -->
+
+> **Summary.** Tracks collisions, uses the owner interaction interface and guards recursive Blueprint callbacks.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -213,7 +244,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_interact"></a>
 ### BP_Interact
 
-Header line 56 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BP_Interact -->
+
+> **Summary.** Tracks collisions, uses the owner interaction interface and guards recursive Blueprint callbacks.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -236,7 +270,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefChara
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefChara -->
+
+> **Summary.** Reference to the ref chara object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -245,7 +282,10 @@ ACharacter* RefChara;
 
 ### bDisableActionHelpCheck
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDisableActionHelpCheck -->
+
+> **Summary.** Boolean flag for disable action help check.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

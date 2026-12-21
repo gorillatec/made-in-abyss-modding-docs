@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player climb attack behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_ClimbAttackBase">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onweaponbroken"></a>
 ### OnWeaponBroken
 
-Header line 19 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnWeaponBroken -->
+
+> **Summary.** Records that the climbing weapon has broken.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmontage"></a>
 ### GetMontage
 
-Header line 23 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMontage -->
+
+> **Summary.** Returns nullptr.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -67,7 +77,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### AttackTag
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackTag -->
+
+> **Summary.** Gameplay tag for attack tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

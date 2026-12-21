@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups rising load resistance fields including level, rising accumulation into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIARisingLoadResistance">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Level
 
-Header line 9 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Level -->
+
+> **Summary.** Numeric value for level.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ uint8 Level;
 
 ### RisingAccumulation
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RisingAccumulation -->
+
+> **Summary.** Numeric value for rising accumulation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

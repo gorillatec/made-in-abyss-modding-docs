@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured seeker jump info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerJumpInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Normal
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Normal -->
+
+> **Summary.** Stored normal value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [FMIASeekerJumpBehaviorInfo](MIASeekerJumpBehaviorInfo.md).
 
 ### FatalLoopMontage
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FatalLoopMontage -->
+
+> **Summary.** Reference to the fatal loop montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ UAnimMontage* FatalLoopMontage;
 
 ### FatalEndMontage
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FatalEndMontage -->
+
+> **Summary.** Reference to the fatal end montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

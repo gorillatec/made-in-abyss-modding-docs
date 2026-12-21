@@ -4,6 +4,10 @@
 
 **Class · USoundPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Declares vowel playback and facial morph controls; SDK methods are stubs.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FUSoundPlugin.USoundVowelComponent">Open this type in the interactive class reference</a>
@@ -42,7 +46,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stopvowel"></a>
 ### StopVowel
 
-Header line 78 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopVowel -->
+
+> **Summary.** Stops vowel playback and optionally closes the facial morph.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -61,7 +68,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setvowelmorph"></a>
 ### SetVowelMorph
 
-Header line 81 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetVowelMorph -->
+
+> **Summary.** Applies the facial morph for a vowel index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -79,7 +89,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlanuagemode"></a>
 ### SetLanuageMode
 
-Header line 84 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetLanuageMode -->
+
+> **Summary.** Selects the active voice-language mode.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -97,7 +110,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlanguagemodeoffset"></a>
 ### SetLanguageModeOffset
 
-Header line 87 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetLanguageModeOffset -->
+
+> **Summary.** Sets the cue-index offset for a language mode.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -116,7 +132,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setlanguagemodelangdir"></a>
 ### SetLanguageModeLangDir
 
-Header line 90 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetLanguageModeLangDir -->
+
+> **Summary.** Assigns a sound directory to a language mode.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -135,7 +154,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setenablevowelmorph"></a>
 ### SetEnableVowelMorph
 
-Header line 93 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetEnableVowelMorph -->
+
+> **Summary.** Enables or disables facial vowel morph updates.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -153,7 +175,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playvowel"></a>
 ### PlayVowel
 
-Header line 96 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayVowel -->
+
+> **Summary.** Plays a vowel cue with position, volume and handle options.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -175,7 +200,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isplay"></a>
 ### IsPlay
 
-Header line 99 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsPlay -->
+
+> **Summary.** Reports whether a vowel is playing.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -193,7 +221,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvowelplayertype"></a>
 ### GetVowelPlayerType
 
-Header line 102 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetVowelPlayerType -->
+
+> **Summary.** Returns the playback type used for vowels.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -211,7 +242,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvowelhandle"></a>
 ### GetVowelHandle
 
-Header line 105 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetVowelHandle -->
+
+> **Summary.** Returns the active vowel playback handle.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -229,7 +263,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getvowel"></a>
 ### GetVowel
 
-Header line 108 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetVowel -->
+
+> **Summary.** Returns the selected vowel cue index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -247,7 +284,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlanuagemode"></a>
 ### GetLanuageMode
 
-Header line 111 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetLanuageMode -->
+
+> **Summary.** Returns the active voice-language mode.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -265,7 +305,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlanguagemodelangdir"></a>
 ### GetLanguageModeLangDir
 
-Header line 114 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetLanguageModeLangDir -->
+
+> **Summary.** Returns the sound directory for a language mode.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -284,7 +327,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-feedbackvolumebyworld"></a>
 ### FeedbackVolumeByWorld
 
-Header line 117 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:FeedbackVolumeByWorld -->
+
+> **Summary.** Calculates feedback volume for a world position.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -302,7 +348,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-feedbackvolumebyactor"></a>
 ### FeedbackVolumeByActor
 
-Header line 120 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:FeedbackVolumeByActor -->
+
+> **Summary.** Calculates feedback volume using an actor’s location.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -320,7 +369,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-feedbackvolume"></a>
 ### FeedbackVolume
 
-Header line 123 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FeedbackVolume -->
+
+> **Summary.** Calculates playback volume from configured feedback.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -341,7 +393,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### VowelAudioComponent
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VowelAudioComponent -->
+
+> **Summary.** Audio component used to play the vowel.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -350,7 +405,10 @@ UAudioComponent* VowelAudioComponent;
 
 ### EnableVowelMorph
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnableVowelMorph -->
+
+> **Summary.** Updates facial morphs during vowel playback.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -359,7 +417,10 @@ bool EnableVowelMorph;
 
 ### FaceMesh
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FaceMesh -->
+
+> **Summary.** Skeletal mesh receiving vowel morph updates.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -368,7 +429,10 @@ USkeletalMeshComponent* FaceMesh;
 
 ### SocketName
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SocketName -->
+
+> **Summary.** Socket used for positioned sound playback.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -377,7 +441,10 @@ FName SocketName;
 
 ### UseUSoundVoice
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UseUSoundVoice -->
+
+> **Summary.** Routes vowel audio through USound voice handling.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -386,7 +453,10 @@ bool UseUSoundVoice;
 
 ### VowelSoundWaveName
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VowelSoundWaveName -->
+
+> **Summary.** Sound-wave name used to resolve vowel playback.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -395,7 +465,10 @@ FString VowelSoundWaveName;
 
 ### VowelSoundCueBase
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VowelSoundCueBase -->
+
+> **Summary.** Sound cue for positioned vowel playback.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -404,7 +477,10 @@ USoundCue* VowelSoundCueBase;
 
 ### VowelSoundCueBase_NoPos
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VowelSoundCueBase_NoPos -->
+
+> **Summary.** Sound cue when no position is supplied.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -413,7 +489,10 @@ USoundCue* VowelSoundCueBase_NoPos;
 
 ### UsePosition
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UsePosition -->
+
+> **Summary.** Uses a world position for playback.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -422,7 +501,10 @@ bool UsePosition;
 
 ### UISound
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UISound -->
+
+> **Summary.** Routes sound through UI handling.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -431,7 +513,10 @@ bool UISound;
 
 ### MorphNameA
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MorphNameA -->
+
+> **Summary.** Morph-target name for vowel A.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -440,7 +525,10 @@ FName MorphNameA;
 
 ### MorphNameI
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MorphNameI -->
+
+> **Summary.** Morph-target name for vowel I.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -449,7 +537,10 @@ FName MorphNameI;
 
 ### MorphNameU
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MorphNameU -->
+
+> **Summary.** Morph-target name for vowel U.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -458,7 +549,10 @@ FName MorphNameU;
 
 ### MorphNameE
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MorphNameE -->
+
+> **Summary.** Morph-target name for vowel E.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -467,7 +561,10 @@ FName MorphNameE;
 
 ### MorphNameO
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MorphNameO -->
+
+> **Summary.** Morph-target name for vowel O.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -476,7 +573,10 @@ FName MorphNameO;
 
 ### OneTargetOnly
 
-Header line 61 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OneTargetOnly -->
+
+> **Summary.** Allows only one vowel morph target to be active.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -485,7 +585,10 @@ bool OneTargetOnly;
 
 ### MorphOpenSpeed
 
-Header line 64 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MorphOpenSpeed -->
+
+> **Summary.** Speed for opening the mouth morph.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -494,7 +597,10 @@ float MorphOpenSpeed;
 
 ### MorphCloseSpeed
 
-Header line 67 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MorphCloseSpeed -->
+
+> **Summary.** Speed for returning the mouth to a closed pose.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -503,7 +609,10 @@ float MorphCloseSpeed;
 
 ### MorphOpenWait
 
-Header line 70 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MorphOpenWait -->
+
+> **Summary.** Delay before the open-morph phase.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -512,7 +621,10 @@ float MorphOpenWait;
 
 ### MorphNormalize
 
-Header line 73 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MorphNormalize -->
+
+> **Summary.** Normalizes the selected morph-target weights.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines reg rope set gameplay or editor data and behavior; extends data asset.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIARegRopeSet">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### IdleMoveBS
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleMoveBS -->
+
+> **Summary.** Reference to the idle move bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ UBlendSpace1D* IdleMoveBS;
 
 ### ArmMesh
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmMesh -->
+
+> **Summary.** Reference to the arm mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ USkeletalMesh* ArmMesh;
 
 ### WireMaterial
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WireMaterial -->
+
+> **Summary.** Reference to the wire material object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

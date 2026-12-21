@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines option control gameplay or editor data and behavior.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAOptionControl">Open this type in the interactive class reference</a>
@@ -45,7 +49,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updateoptionvalue"></a>
 ### UpdateOptionValue
 
-Header line 34 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateOptionValue -->
+
+> **Summary.** Updates option value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -64,7 +71,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatedisplaylanguage"></a>
 ### UpdateDisplayLanguage
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateDisplayLanguage -->
+
+> **Summary.** Sets the selected display language and refreshes the active interface culture.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -82,7 +92,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setoptionvalue"></a>
 ### SetOptionValue
 
-Header line 40 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetOptionValue -->
+
+> **Summary.** Sets option value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -102,7 +115,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-returnoptionstodefalut"></a>
 ### ReturnOptionsToDefalut
 
-Header line 43 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReturnOptionsToDefalut -->
+
+> **Summary.** Returns options to defalut.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -121,7 +137,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Initializes the option control state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -139,7 +158,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getresolutionplateinfo"></a>
 ### GetResolutionPlateInfo
 
-Header line 49 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetResolutionPlateInfo -->
+
+> **Summary.** Writes the kind, value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -160,7 +182,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplatekindfromitem"></a>
 ### GetPlateKindFromItem
 
-Header line 52 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPlateKindFromItem -->
+
+> **Summary.** Returns plate kind from item.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -179,7 +204,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getplateinfofromitem"></a>
 ### GetPlateInfoFromItem
 
-Header line 55 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetPlateInfoFromItem -->
+
+> **Summary.** Writes the kind, value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -201,7 +229,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getoptionvalue"></a>
 ### GetOptionValue
 
-Header line 58 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetOptionValue -->
+
+> **Summary.** Returns option value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -221,7 +252,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getoptionitem"></a>
 ### GetOptionItem
 
-Header line 61 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetOptionItem -->
+
+> **Summary.** Uses the existing SDK category list with the native zero-enum fallback.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -241,7 +275,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getoptioncategoryitems"></a>
 ### GetOptionCategoryItems
 
-Header line 64 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetOptionCategoryItems -->
+
+> **Summary.** Returns result.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -260,7 +297,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getkeyconfigplateinfo"></a>
 ### GetKeyConfigPlateInfo
 
-Header line 67 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetKeyConfigPlateInfo -->
+
+> **Summary.** Returns key config plate info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -280,7 +320,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdisplaylanguageplateinfo"></a>
 ### GetDisplayLanguagePlateInfo
 
-Header line 70 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetDisplayLanguagePlateInfo -->
+
+> **Summary.** Writes the kind, value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -301,7 +344,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-decideoptionvalue"></a>
 ### DecideOptionValue
 
-Header line 73 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DecideOptionValue -->
+
+> **Summary.** Always returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -320,7 +366,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-closedreflect"></a>
 ### ClosedReflect
 
-Header line 76 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ClosedReflect -->
+
+> **Summary.** Handles closed reflect.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -338,7 +387,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkoptionvalue"></a>
 ### CheckOptionValue
 
-Header line 79 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CheckOptionValue -->
+
+> **Summary.** Checks option value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -359,7 +411,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkkeyconfigvalue"></a>
 ### CheckKeyConfigValue
 
-Header line 82 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CheckKeyConfigValue -->
+
+> **Summary.** Checks key config value.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -379,7 +434,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changekeyconfig"></a>
 ### ChangeKeyConfig
 
-Header line 85 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangeKeyConfig -->
+
+> **Summary.** Changes key config.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -399,7 +457,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canchangekeyconfig"></a>
 ### CanChangeKeyConfig
 
-Header line 88 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanChangeKeyConfig -->
+
+> **Summary.** The item is unused.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -422,7 +483,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bCallTitle
 
-Header line 18 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCallTitle -->
+
+> **Summary.** Boolean flag for call title.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -431,7 +495,10 @@ bool bCallTitle;
 
 ### ResolutionTexts
 
-Header line 22 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ResolutionTexts -->
+
+> **Summary.** Collection of resolution texts values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -440,7 +507,10 @@ TArray<FString> ResolutionTexts;
 
 ### ResolutionValues
 
-Header line 25 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ResolutionValues -->
+
+> **Summary.** Collection of resolution values values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -449,7 +519,10 @@ TArray<FVector2D> ResolutionValues;
 
 ### DisplayLanguages
 
-Header line 28 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:DisplayLanguages -->
+
+> **Summary.** Collection of display languages values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

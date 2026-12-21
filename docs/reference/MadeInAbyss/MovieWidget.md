@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages movie interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MovieWidget">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnEndedMovie
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnEndedMovie -->
+
+> **Summary.** Callback invoked when ended movie occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintCallable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [FMIAEndedMovieDelegate](MIAEndedMovieDelegateDelegate.md).
 
 ### MediaPlayer
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MediaPlayer -->
+
+> **Summary.** Reference to the media player object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -46,7 +56,10 @@ UMediaPlayer* MediaPlayer;
 
 ### MediaSource
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MediaSource -->
+
+> **Summary.** Reference to the media source object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -55,7 +68,10 @@ UMediaSource* MediaSource;
 
 ### bIsSkip
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsSkip -->
+
+> **Summary.** Indicates whether the object is marked skip.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ bool bIsSkip;
 
 ### SkipWait
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SkipWait -->
+
+> **Summary.** Numeric value for skip wait.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

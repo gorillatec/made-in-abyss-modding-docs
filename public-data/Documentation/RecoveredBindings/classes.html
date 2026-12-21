@@ -25,6 +25,8 @@ th{text-transform:uppercase;font-size:11px;letter-spacing:.06em;color:var(--dim)
 .empty{padding:18px 4px;color:var(--dim)}.minor{padding:8px 0 0}.foot{margin:23px 0 0;font-size:13px;color:var(--dim)}#detail[aria-busy=true]{opacity:.6}#problem{background:#ffefe2;padding:15px;color:#784500}
 @media(max-width:1000px){main{padding:17px;gap:16px;grid-template-columns:265px minmax(0,1fr)}.sheet{padding:16px}h1{font-size:31px}.bar{padding:15px 18px}th,td{padding:10px 6px}}
 @media(max-width:770px){main{display:block;padding:14px}#toc{position:static;max-height:none}#list{max-height:165px}h1{font-size:29px;margin-bottom:12px}.sheet{margin-top:16px;padding:14px}header nav{font-size:13px;gap:13px}#tabs{gap:0}#tabs button{padding:9px 8px;font-size:14px}.wide{display:none}thead{display:none}table,tbody,tr,td{display:block;width:100%}tr{padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:4px 3px}td:before{content:attr(data-field);display:block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim);font-weight:600}.method-row{grid-template-columns:1fr 1fr}.method-row small{grid-column:span 2}.bar{gap:7px}.row{gap:6px}}
+
+.type-summary{margin:10px 0 0;padding:11px 14px;background:#eef4f1;border-left:3px solid #056960;color:#293f47;font-size:15px}.type-summary[hidden]{display:none}.member-summary{margin:6px 0 0;color:#31454d;font-size:14px;font-weight:400;line-height:1.45}.summary-source{display:block;margin:3px 0 0;color:#68787d;font-size:11px;font-weight:400}.method .member-summary{padding:8px 11px;background:#eef4f1;border-left:2px solid #7aa99d}.inherited-member .member-summary{color:#45555c}.type-glossary{margin-top:18px;border-top:1px solid var(--line);padding-top:8px}.type-glossary h3{margin:8px 0;font-size:15px}.type-glossary dt{font-weight:700;color:var(--ink)}.type-glossary dd{margin:0 0 8px;color:var(--dim)}
 </style></head>
 <body>
 <header><div class="bar"><b>Made in Abyss · SDK / Native types</b><nav><a href="index.html">Script bindings</a><a href="../RecoveredLogic/index.html">Blueprint logic</a><a href="README.html">Sources</a></nav></div></header>
@@ -37,9 +39,9 @@ th{text-transform:uppercase;font-size:11px;letter-spacing:.06em;color:var(--dim)
 <div class="row line" id="pager"><button id="prev">Previous</button><span id="pages" class="meta"></span><button id="next">Next</button></div></aside>
 <section id="detail" class="sheet"><div id="problem" role="alert" hidden></div><div id="classinfo">
 <div class="row line"><span id="module" class="caps"></span><span id="evidence" class="meta"></span></div>
-<h2 id="title"></h2><div id="path"></div><div id="chain" class="hierarchy"></div><details id="kids"><summary></summary><div class="minor" id="childlist"></div></details>
+<h2 id="title"></h2><div id="path"></div><p id="type-summary" class="type-summary"></p><small id="type-summary-source" class="summary-source" hidden></small><div id="chain" class="hierarchy"></div><details id="kids"><summary></summary><div class="minor" id="childlist"></div></details>
 <p id="note"></p><div id="info" class="meta"></div>
-<div id="tabs" class="row" aria-label="Class members"></div>
+<div id="tabs" class="row" aria-label="Class members"></div><section id="class-glossary" class="type-glossary" hidden></section>
 <div id="tools"><input type="search" aria-label="Filter members" id="filter" placeholder="Filter this type"><label><input type="checkbox" id="inherit" checked>Show inherited members</label><label id="diflabel"><input type="checkbox" id="dif">Different offsets</label></div>
 <div id="count" class="meta" aria-live="polite"></div><div id="records"></div>
 <div id="recovery-status" class="meta" role="status"></div>
@@ -49,14 +51,23 @@ th{text-transform:uppercase;font-size:11px;letter-spacing:.06em;color:var(--dim)
 <script src="classes.js"></script>
 <script src="recovery.js"></script>
 <script src="recovery-renderer.js"></script>
+<script src="class-summaries.js"></script>
 
 <script>
 'use strict';
 const $=id=>document.getElementById(id),el=(tag,text,cls)=>{const v=document.createElement(tag);if(text!=null)v.textContent=text;if(cls)v.className=cls;return v};
 const link=(text,url)=>{const n=el('a',text);n.href=url;return n};
+const classSummaryData=window.MIA_CLASS_SUMMARIES?.classes||{};
 const label={runtime:'Older runtime snapshot',editor:'SDK editor',both:'Runtime snapshot and editor',cache:'Cache or header path only'};
 const listing=window.sdkClasses.map(a=>({path:a[0],name:a[0].split('.')[1],module:a[0].slice(8).split('.')[0],kind:a[1],source:a[2],key:a[3],fields:a[4],methods:a[5],entries:a[6],different:a[7],terms:[a[0],a[8],a[9],a[10]].join(' ').toLowerCase()}));
 const known=new Map(listing.map(r=>[r.path.toLowerCase(),r]));
+for(const [path,info] of Object.entries(classSummaryData)){
+ if(!info.displayName||known.has(path.toLowerCase()))continue;
+ const fields=Object.entries(info.fields||{}).map(([name,description])=>[name,'','Delegate field',null,null,null,null,null,[],null,null,description]);
+ const methods=Object.entries(info.methods||{}).map(([name,description])=>[name,null,null,[],[],null,null,description]);
+ const row={path,name:info.displayName,module:path.slice(8).split('.')[0],kind:'Delegate',source:'cache',key:null,fields:fields.length,methods:methods.length,entries:0,different:0,terms:[path,info.displayName,info.summary,...Object.keys(info.methods||{})].join(' ').toLowerCase(),syntheticSummary:true};
+ listing.push(row);known.set(path.toLowerCase(),row)
+}
 for(const [path,methods] of Object.entries(window.sdkRecovery||{})){
  let row=known.get(path.toLowerCase());
  if(!row){const full=path.slice(8).split('.');if(full.length!==2)continue;
@@ -130,6 +141,12 @@ function memberRows(kind){
  if(kind!=='entries'&&$('inherit').checked){for(const owner of ancestors)rows.push(...directMembers(owner,kind,true))}
  return rows;
 }
+function drawClassGlossary(path){
+ const target=$('class-glossary'),terms=window.MIA_CLASS_SUMMARIES?.glossary||{};target.replaceChildren();
+ const relevant=Object.entries(terms).filter(([term])=>/\b[A-Z]{2,8}\b/.test(term)&&new RegExp('\\b'+term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b').test(path.split('.').pop()));
+ if(!relevant.length){target.hidden=true;return}target.hidden=false;target.append(el('h3','Terms used by this type'));const dl=el('dl');
+ for(const [term,value]of relevant){const dt=el('dt',term+' — '+(value.expansion||''));const dd=el('dd',value.summary||value.evidence||'');dl.append(dt,dd)}target.append(dl)
+}
 function listEntry(x,tabName){const n=el('button',tabName+'  '+fmt(x));n.setAttribute('aria-pressed',tab===tabName.toLowerCase()?'true':'false');n.onclick=()=>{tab=tabName.toLowerCase();$('filter').value='';$('dif').checked=false;drawMembers()};$('tabs').append(n)}
 function drawMembers(){
  if(!record)return;
@@ -141,7 +158,7 @@ function drawMembers(){
  if(tab==='fields'){
   const add=table(['Field','Type','Snapshot offset','Editor offset'],[32,26,21,21]);
   for(const {value:[name,cpp,kind,ro,eo,mask,line,size,flags,binding,at,declaration],owner,inherited}of matches){
-   const title=el('div',null,'member-heading');title.append(inherited?sourceMember(owner.path,'fields',name):el('span',name));if(inherited)title.append(el('div','Inherited from '+(owner.alias||short(owner.path)),'declared-from'));const tiny=el('div',flags.filter(f=>['BlueprintVisible','BlueprintReadOnly','Net','RepNotify','Transient','Config'].includes(f)).join(' · '),'meta');
+   const title=el('div',null,'member-heading');title.append(inherited?sourceMember(owner.path,'fields',name):el('span',name));if(inherited)title.append(el('div','Inherited from '+(owner.alias||short(owner.path)),'declared-from'));const fieldText=classSummaryData[owner.path]?.fields?.[name];if(fieldText){const node=el('div',fieldText,'member-summary');const ev=classSummaryData[owner.path]?.field_evidence?.[name];if(ev)node.title='Summary source: '+ev;title.append(node);if(ev&&/infer/i.test(ev))title.append(el('small','Inferred from declaration','summary-source'))}const tiny=el('div',flags.filter(f=>['BlueprintVisible','BlueprintReadOnly','Net','RepNotify','Transient','Config'].includes(f)).join(' · '),'meta');
    if(binding){if(tiny.textContent)tiny.append(document.createElement('br'));tiny.append(link('Binding','index.html#'+encodeURIComponent(binding)))}
    const type=el('div');type.append(el('code',cpp||kind));if(cpp!==kind)type.append(el('div',kind,'meta'));
    if(declaration){const h=el('details');h.append(el('summary','SDK line '+at),el('pre',declaration));type.append(h)}
@@ -152,7 +169,7 @@ function drawMembers(){
   for(const {value:[name,line,sz,flags,parameters,binding,at,decl],owner,inherited,recoveryOnly}of matches){
    const box=el('article',null,inherited?'method inherited-member':'method'),bar=el('div',null,'row line member-heading');bar.append(inherited?sourceMember(owner.path,'methods',name):el('b',name));if(inherited)bar.append(el('span','Inherited from '+(owner.alias||short(owner.path)),'declared-from'));if(binding)bar.append(link('Script signature','index.html#'+encodeURIComponent(binding)));box.append(bar);
    const bits=[recoveryOnly?'From recovery catalog · absent from reflection survey':'',line?'Snapshot line '+fmt(line):'',sz!=null?'Editor parameter block '+sz+' B':'',...flags].filter(Boolean);box.append(el('div',bits.join(' · '),'meta'));
-   if(decl)box.append(el('pre',decl));
+   if(decl)box.append(el('pre',decl));const methodText=classSummaryData[owner.path]?.methods?.[name];if(methodText){const node=el('p',methodText,'member-summary');const ev=classSummaryData[owner.path]?.method_evidence?.[name];if(ev)node.title='Summary source: '+ev;box.append(node);if(ev&&/infer/i.test(ev))box.append(el('small','Inferred from declaration','summary-source'))}
    if(parameters.length){const ds=el('details');ds.append(el('summary','Parameters and return value ('+parameters.length+')'));for(const p of parameters){const row=el('div',null,'method-row');row.append(el('code',p[0]),el('code',p[1]),el('small',p[2]+(p[3]!=null?' · default '+p[3]:'')));ds.append(row)}box.append(ds)}if(window.renderRecoveryEvidence)window.renderRecoveryEvidence(box,owner.path,name);target.append(box)
   }
  }else{const add=table(['Entry','Snapshot','Editor','Source line'],[53,15,15,17]);for(const {value:[n,v,e,l]}of matches)add([el('code',n),hint(v),hint(e),hint(l)])}
@@ -163,8 +180,11 @@ async function openType(row,scroll){
  for(const a of $('list').children){if(a.dataset.id===row.path)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')}
  $('detail').setAttribute('aria-busy','true');$('problem').hidden=true;
  try{
-  const data=row.synthetic?{[row.path]:{path:row.path,kind:row.kind,source:'cache',alias:row.name,rtParent:null,edParent:null,fields:[],methods:[],entries:[],children:[],size:null,script:null,sdk:null,header:null,at:null}}:await load(row.key);if(id!==epoch)return;const r=data[row.path];if(!r)throw Error('Class record is unavailable: '+row.path);const parents=await loadParents(r,id);if(id!==epoch||!parents)return;record=r;ancestors=parents.chain;ancestryNotes=parents.notes;
-  $('module').textContent=row.module+' / '+r.kind;$('title').textContent=r.alias||short(r.path);$('path').textContent=r.path;$('evidence').textContent=label[r.source];
+  let data;
+  if(row.syntheticSummary){const summary=classSummaryData[row.path]||{};data={[row.path]:{path:row.path,kind:'Delegate',source:'cache',alias:row.name,rtParent:null,edParent:null,fields:row.fields?Object.entries(summary.fields||{}).map(([n,v])=>[n,'','Delegate field',null,null,null,null,null,[],null,null,v]):[],methods:row.methods?Object.entries(summary.methods||{}).map(([n,v])=>[n,null,null,[],[],null,null,v]):[],entries:[],children:[],size:null,script:null,sdk:null,header:null,at:null}}}
+  else data=row.synthetic?{[row.path]:{path:row.path,kind:row.kind,source:'cache',alias:row.name,rtParent:null,edParent:null,fields:[],methods:[],entries:[],children:[],size:null,script:null,sdk:null,header:null,at:null}}:await load(row.key);
+  if(id!==epoch)return;const r=data[row.path];if(!r)throw Error('Class record is unavailable: '+row.path);const parents=await loadParents(r,id);if(id!==epoch||!parents)return;record=r;ancestors=parents.chain;ancestryNotes=parents.notes;
+  $('module').textContent=row.module+' / '+r.kind;$('title').textContent=r.alias||short(r.path);$('path').textContent=r.path;$('evidence').textContent=label[r.source];const typeRecord=classSummaryData[r.path]||{};const typeText=typeRecord.summary||'';$('type-summary').textContent=typeText;$('type-summary').hidden=!typeText;const typeSource=$('type-summary-source');typeSource.textContent=typeRecord.evidence||'';typeSource.hidden=!typeSource.textContent;drawClassGlossary(r.path);
   drawHierarchy(r);$('kids').hidden=!r.children.length;$('kids').open=false;$('kids').firstElementChild.textContent=r.children.length+' derived types';family($('childlist'),r.children);
   const note=$('note');note.classList.toggle('warn',row.different>0);note.textContent=row.different?'Field offsets differ in '+row.different+' of '+row.fields+' declared rows. Use the field name and confirm the layout in the target build.':row.synthetic?'This class was found in a recovery catalog. Its reflection data and parent types are not yet available in the class survey.':r.source==='cache'?'No reflected declaration was available in either survey. See script bindings for the original cache records.':'Offsets are in bytes relative to the declaring object. The two surveys describe different builds.';
   const sub=$('info');sub.replaceChildren();

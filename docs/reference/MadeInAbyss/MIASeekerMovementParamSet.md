@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines seeker movement param set gameplay or editor data and behavior; extends data asset.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerMovementParamSet">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MovementSpeed
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MovementSpeed -->
+
+> **Summary.** Rate or multiplier for movement speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [FMIASeekerMovementParamSpeed](MIASeekerMovementParamSpeed.md).
 
 ### ParamDash
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParamDash -->
+
+> **Summary.** Stored param dash value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -48,7 +58,10 @@ Connected types: [FMIASeekerMovementParamSkilledSpeed](MIASeekerMovementParamSki
 
 ### ParamMiddleWaist
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParamMiddleWaist -->
+
+> **Summary.** Stored param middle waist value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -59,7 +72,10 @@ Connected types: [FMIASeekerMovementParamSkilledSpeed](MIASeekerMovementParamSki
 
 ### ParamGunAim
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParamGunAim -->
+
+> **Summary.** Stored param gun aim value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -70,7 +86,10 @@ Connected types: [FMIASeekerMovementParamSkilledSpeed](MIASeekerMovementParamSki
 
 ### ParamBowAim
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParamBowAim -->
+
+> **Summary.** Stored param bow aim value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -81,7 +100,10 @@ Connected types: [FMIASeekerMovementParamSkilledSpeed](MIASeekerMovementParamSki
 
 ### ParamBowAimOffset
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParamBowAimOffset -->
+
+> **Summary.** Spatial value for param bow aim offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -92,7 +114,10 @@ Connected types: [FMIASeekerMovementParamSkilledSpeed](MIASeekerMovementParamSki
 
 ### ClimbWall_AnimRate
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClimbWall_AnimRate -->
+
+> **Summary.** Rate or multiplier for climb wall anim rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -103,7 +128,10 @@ Connected types: [FMIASeekerClimbAnimRate](MIASeekerClimbAnimRate.md).
 
 ### Rope_AnimRate
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rope_AnimRate -->
+
+> **Summary.** Rate or multiplier for rope anim rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -114,7 +142,10 @@ Connected types: [FMIASeekerClimbAnimRate](MIASeekerClimbAnimRate.md).
 
 ### HalfHeight_MiddleWaist
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HalfHeight_MiddleWaist -->
+
+> **Summary.** Numeric value for half height middle waist.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -123,7 +154,10 @@ float HalfHeight_MiddleWaist;
 
 ### HalfHeight_Crouch
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HalfHeight_Crouch -->
+
+> **Summary.** Numeric value for half height crouch.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -132,7 +166,10 @@ float HalfHeight_Crouch;
 
 ### ParamJump
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParamJump -->
+
+> **Summary.** Stored param jump value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

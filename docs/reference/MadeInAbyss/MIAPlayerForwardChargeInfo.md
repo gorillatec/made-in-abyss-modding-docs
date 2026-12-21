@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured player forward charge info data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPlayerForwardChargeInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bValid
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bValid -->
+
+> **Summary.** Boolean flag for valid.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ bool bValid;
 
 ### bNeedCharge
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bNeedCharge -->
+
+> **Summary.** Boolean flag for need charge.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ bool bNeedCharge;
 
 ### bIsInAttackRange
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsInAttackRange -->
+
+> **Summary.** Indicates whether the object is marked in attack range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ bool bIsInAttackRange;
 
 ### Distance
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Distance -->
+
+> **Summary.** Spatial limit or size for distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ float Distance;
 
 ### TargetLoc
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetLoc -->
+
+> **Summary.** Vector value for target loc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ FVector TargetLoc;
 
 ### ModTargetLoc
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ModTargetLoc -->
+
+> **Summary.** Vector value for mod target loc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ FVector ModTargetLoc;
 
 ### EnemyLoc
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnemyLoc -->
+
+> **Summary.** Vector value for enemy loc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

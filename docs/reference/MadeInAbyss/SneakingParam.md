@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups sneaking param fields including b crouching, biological caste into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.SneakingParam">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bSmokeCandle
 
-Header line 9 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bSmokeCandle -->
+
+> **Summary.** Boolean flag for smoke candle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ bool bSmokeCandle;
 
 ### bCrouching
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCrouching -->
+
+> **Summary.** Boolean flag for crouching.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ bool bCrouching;
 
 ### bStopByFood
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bStopByFood -->
+
+> **Summary.** Boolean flag for stop by food.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ bool bStopByFood;
 
 ### bStopByLight
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bStopByLight -->
+
+> **Summary.** Boolean flag for stop by light.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ bool bStopByLight;
 
 ### CrouchingInvalidRadius
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CrouchingInvalidRadius -->
+
+> **Summary.** Spatial limit or size for crouching invalid radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ float CrouchingInvalidRadius;
 
 ### CrouchingInvalidOffset
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CrouchingInvalidOffset -->
+
+> **Summary.** Spatial value for crouching invalid offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ float CrouchingInvalidOffset;
 
 ### FoodSensingDistance
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FoodSensingDistance -->
+
+> **Summary.** Spatial limit or size for food sensing distance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -83,7 +108,10 @@ float FoodSensingDistance;
 
 ### FoodTerritoryOffset
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FoodTerritoryOffset -->
+
+> **Summary.** Spatial value for food territory offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -92,7 +120,10 @@ float FoodTerritoryOffset;
 
 ### ObsessedCount
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ObsessedCount -->
+
+> **Summary.** Number of obsessed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -101,7 +132,10 @@ int32 ObsessedCount;
 
 ### BiologicalCaste
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BiologicalCaste -->
+
+> **Summary.** Numeric value for biological caste.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -110,7 +144,10 @@ int32 BiologicalCaste;
 
 ### LostSightTime
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LostSightTime -->
+
+> **Summary.** Timing value for lost sight time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -119,7 +156,10 @@ float LostSightTime;
 
 ### FoodIgnoringTime
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FoodIgnoringTime -->
+
+> **Summary.** Timing value for food ignoring time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -128,7 +168,10 @@ float FoodIgnoringTime;
 
 ### bShowSneakingMark
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bShowSneakingMark -->
+
+> **Summary.** Boolean flag for show sneaking mark.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

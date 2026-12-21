@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds pulse generator behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPulseGeneratorComponent">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-getmixamplitude"></a>
 ### GetMixAmplitude
 
-Header line 16 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMixAmplitude -->
+
+> **Summary.** Returns mix amplitude.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getamplitude"></a>
 ### GetAmplitude
 
-Header line 19 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAmplitude -->
+
+> **Summary.** Returns amplitude.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -70,7 +80,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Generators
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Generators -->
+
+> **Summary.** Collection of generators values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages help base interface elements; extends convert keyboard widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.HelpBaseWidget">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-settexturekind"></a>
 ### SetTextureKind
 
-Header line 23 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetTextureKind -->
+
+> **Summary.** Stores the requested button texture kind and returns the native no-change result.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -56,7 +63,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-interprethelpiconmessage"></a>
 ### InterpretHelpIconMessage
 
-Header line 26 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InterpretHelpIconMessage -->
+
+> **Summary.** Handles interpret help icon message.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-clearhelp"></a>
 ### ClearHelp
 
-Header line 29 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:ClearHelp -->
+
+> **Summary.** Clears help data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -95,7 +108,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addiconmessagehelp"></a>
 ### AddIconMessageHelp
 
-Header line 32 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:AddIconMessageHelp -->
+
+> **Summary.** Adds icon message help to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -118,7 +134,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addhelptext"></a>
 ### AddHelpText
 
-Header line 35 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:AddHelpText -->
+
+> **Summary.** Adds help text to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -138,7 +157,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addhelpspacer"></a>
 ### AddHelpSpacer
 
-Header line 38 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:AddHelpSpacer -->
+
+> **Summary.** Adds help spacer to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -158,7 +180,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addhelpcontent"></a>
 ### AddHelpContent
 
-Header line 41 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:AddHelpContent -->
+
+> **Summary.** Adds help content to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -179,7 +204,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addhelpbuttoninteger"></a>
 ### AddHelpButtonInteger
 
-Header line 44 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:AddHelpButtonInteger -->
+
+> **Summary.** Adds help button integer to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -201,7 +229,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addhelpbutton"></a>
 ### AddHelpButton
 
-Header line 47 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:AddHelpButton -->
+
+> **Summary.** Adds help button to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -225,7 +256,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bMainScreen
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bMainScreen -->
+
+> **Summary.** Boolean flag for main screen.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -234,7 +268,10 @@ bool bMainScreen;
 
 ### TextureKind
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TextureKind -->
+
+> **Summary.** Category or mode used for texture kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

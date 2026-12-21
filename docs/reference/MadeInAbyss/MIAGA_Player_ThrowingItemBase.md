@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player throwing item behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_ThrowingItemBase">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 53 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 56 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** Handles the play montage completed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -68,7 +78,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bViewingMode
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bViewingMode -->
+
+> **Summary.** Boolean flag for viewing mode.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -77,7 +90,10 @@ bool bViewingMode;
 
 ### GrenadeArc
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GrenadeArc -->
+
+> **Summary.** Numeric value for grenade arc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -86,7 +102,10 @@ float GrenadeArc;
 
 ### MotionInfos
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MotionInfos -->
+
+> **Summary.** Lookup table for motion infos.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -97,7 +116,10 @@ Connected types: [FMIAPlayerThrowingItemMotionInfo](MIAPlayerThrowingItemMotionI
 
 ### MotionSimilarInfos
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MotionSimilarInfos -->
+
+> **Summary.** Lookup table for motion similar infos.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -108,7 +130,10 @@ Connected types: [FMIASeekerSimilarInfo](MIASeekerSimilarInfo.md).
 
 ### RefWeapon
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefWeapon -->
+
+> **Summary.** Reference to the ref weapon object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -119,7 +144,10 @@ Connected types: [AMIAHoldingItem_GrenadeWeaponBase](MIAHoldingItem_GrenadeWeapo
 
 ### PlayMontageIdle
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontageIdle -->
+
+> **Summary.** Reference to the play montage idle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -128,7 +156,10 @@ UAnimMontage* PlayMontageIdle;
 
 ### PlayMontageShot
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontageShot -->
+
+> **Summary.** Reference to the play montage shot object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -137,7 +168,10 @@ UAnimMontage* PlayMontageShot;
 
 ### PlayingMontage
 
-Header line 40 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayingMontage -->
+
+> **Summary.** Reference to the playing montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -146,7 +180,10 @@ UAnimMontage* PlayingMontage;
 
 ### PlayMontageQueue
 
-Header line 43 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontageQueue -->
+
+> **Summary.** Collection of play montage queue values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -155,7 +192,10 @@ TArray<UAnimMontage*> PlayMontageQueue;
 
 ### CurrentTask
 
-Header line 46 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentTask -->
+
+> **Summary.** Reference to the current task object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

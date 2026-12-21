@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured foot ikplacement data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.FootIKPlacement">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### EffectorPos
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectorPos -->
+
+> **Summary.** Numeric value for effector pos.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ float EffectorPos;
 
 ### JointLoc
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:JointLoc -->
+
+> **Summary.** Vector value for joint loc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ FVector JointLoc;
 
 ### Rotation
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rotation -->
+
+> **Summary.** Spatial value for rotation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ FRotator Rotation;
 
 ### SocketName
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SocketName -->
+
+> **Summary.** Stored socket name value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

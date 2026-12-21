@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines ability task play montage gameplay or editor data and behavior; extends ability task.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAbilityTask_PlayMontage">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-playmontageandwaitforevent"></a>
 ### PlayMontageAndWaitForEvent
 
-Header line 57 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:PlayMontageAndWaitForEvent -->
+
+> **Summary.** Starts montage and wait for event playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -56,7 +63,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnCompleted
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnCompleted -->
+
+> **Summary.** Callback invoked when completed occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -67,7 +77,10 @@ Connected types: [FMIAPlayMontageAndWaitForEventDelegate](MIAPlayMontageAndWaitF
 
 ### OnBlendOut
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnBlendOut -->
+
+> **Summary.** Callback invoked when blend out occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -78,7 +91,10 @@ Connected types: [FMIAPlayMontageAndWaitForEventDelegate](MIAPlayMontageAndWaitF
 
 ### OnInterrupted
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnInterrupted -->
+
+> **Summary.** Callback invoked when interrupted occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +105,10 @@ Connected types: [FMIAPlayMontageAndWaitForEventDelegate](MIAPlayMontageAndWaitF
 
 ### OnCancelled
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnCancelled -->
+
+> **Summary.** Callback invoked when cancelled occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -100,7 +119,10 @@ Connected types: [FMIAPlayMontageAndWaitForEventDelegate](MIAPlayMontageAndWaitF
 
 ### EventReceived
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EventReceived -->
+
+> **Summary.** Callback for event received.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -111,7 +133,10 @@ Connected types: [FMIAPlayMontageAndWaitForEventDelegate](MIAPlayMontageAndWaitF
 
 ### OnTick
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnTick -->
+
+> **Summary.** Callback invoked when tick occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -122,7 +147,10 @@ Connected types: [FMIAMontageTickDelegate](MIAMontageTickDelegateDelegate.md).
 
 ### MontageToPlay
 
-Header line 36 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageToPlay -->
+
+> **Summary.** Reference to the montage to play object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -131,7 +159,10 @@ UAnimMontage* MontageToPlay;
 
 ### EventTags
 
-Header line 39 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:EventTags -->
+
+> **Summary.** Gameplay tag for event tags.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -140,7 +171,10 @@ FGameplayTagContainer EventTags;
 
 ### Rate
 
-Header line 42 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rate -->
+
+> **Summary.** Rate or multiplier for rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -149,7 +183,10 @@ float Rate;
 
 ### StartSection
 
-Header line 45 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartSection -->
+
+> **Summary.** Stored start section value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -158,7 +195,10 @@ FName StartSection;
 
 ### AnimRootMotionTranslationScale
 
-Header line 48 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnimRootMotionTranslationScale -->
+
+> **Summary.** Rate or multiplier for anim root motion translation scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -167,7 +207,10 @@ float AnimRootMotionTranslationScale;
 
 ### bStopWhenAbilityEnds
 
-Header line 51 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:bStopWhenAbilityEnds -->
+
+> **Summary.** Boolean flag for stop when ability ends.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared holding item fishing rod behavior and data; extends holding item base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItem_FishingRodBase">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onentrywatersurface"></a>
 ### OnEntryWaterSurface
 
-Header line 73 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnEntryWaterSurface -->
+
+> **Summary.** Handles the entry water surface event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onclosedringmenu"></a>
 ### OnClosedRingMenu
 
-Header line 77 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnClosedRingMenu -->
+
+> **Summary.** Handles the closed ring menu event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -68,7 +78,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enabled"></a>
 ### Enabled
 
-Header line 81 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Enabled -->
+
+> **Summary.** Enables d behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disabled"></a>
 ### Disabled
 
-Header line 84 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Disabled -->
+
+> **Summary.** Disables d behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### FishingLineTopHand
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishingLineTopHand -->
+
+> **Summary.** Reference to the fishing line top hand object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -118,7 +137,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### FishingLineHandFloat
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishingLineHandFloat -->
+
+> **Summary.** Reference to the fishing line hand float object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -129,7 +151,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### FishingLineFloatHook
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishingLineFloatHook -->
+
+> **Summary.** Reference to the fishing line float hook object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -140,7 +165,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### FishingLineTopFloat
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishingLineTopFloat -->
+
+> **Summary.** Reference to the fishing line top float object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -151,7 +179,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### FishingLineForPiranha
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishingLineForPiranha -->
+
+> **Summary.** Reference to the fishing line for piranha object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -162,7 +193,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### FishingLineForPiranhaFloat
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishingLineForPiranhaFloat -->
+
+> **Summary.** Reference to the fishing line for piranha float object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -173,7 +207,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### FloatActorClass
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FloatActorClass -->
+
+> **Summary.** Stored float actor class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -182,7 +219,10 @@ TSubclassOf<AActor> FloatActorClass;
 
 ### HookActorClass
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HookActorClass -->
+
+> **Summary.** Stored hook actor class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -191,7 +231,10 @@ TSubclassOf<AActor> HookActorClass;
 
 ### HookedFishActorClass
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HookedFishActorClass -->
+
+> **Summary.** Stored hooked fish actor class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -200,7 +243,10 @@ TSubclassOf<AActor> HookedFishActorClass;
 
 ### FloatActor
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FloatActor -->
+
+> **Summary.** Reference to the float actor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -211,7 +257,10 @@ Connected types: [AMIAFishingFloatBase](MIAFishingFloatBase.md).
 
 ### OnPulledHookSuccessDelegate
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnPulledHookSuccessDelegate -->
+
+> **Summary.** Callback invoked when pulled hook success delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -222,7 +271,10 @@ Connected types: [FMIAFishingRodVoidDelegate](MIAFishingRodVoidDelegateDelegate.
 
 ### OnPulledHookFailDelegate
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnPulledHookFailDelegate -->
+
+> **Summary.** Callback invoked when pulled hook fail delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -233,7 +285,10 @@ Connected types: [FMIAFishingRodVoidDelegate](MIAFishingRodVoidDelegateDelegate.
 
 ### HookActor
 
-Header line 57 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:HookActor -->
+
+> **Summary.** Reference to the hook actor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -242,7 +297,10 @@ AActor* HookActor;
 
 ### HookedFishActor
 
-Header line 60 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:HookedFishActor -->
+
+> **Summary.** Reference to the hooked fish actor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -251,7 +309,10 @@ AActor* HookedFishActor;
 
 ### TmpHookedAIFishActor
 
-Header line 63 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:TmpHookedAIFishActor -->
+
+> **Summary.** Reference to the tmp hooked artificial intelligence fish actor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -260,7 +321,10 @@ AActor* TmpHookedAIFishActor;
 
 ### RefSpawner
 
-Header line 66 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefSpawner -->
+
+> **Summary.** Reference to the ref spawner object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

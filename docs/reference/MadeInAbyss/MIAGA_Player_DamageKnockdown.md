@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player damage knockdown.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_DamageKnockdown">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 33 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 36 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** Handles the play montage completed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -65,7 +75,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpireddelay"></a>
 ### OnExpiredDelay
 
-Header line 39 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnExpiredDelay -->
+
+> **Summary.** Handles the expired delay event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +99,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MidiumKnockdownDurationTime
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MidiumKnockdownDurationTime -->
+
+> **Summary.** Timing value for midium knockdown duration time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -95,7 +111,10 @@ float MidiumKnockdownDurationTime;
 
 ### LargeKnockdownDurationTime
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LargeKnockdownDurationTime -->
+
+> **Summary.** Timing value for large knockdown duration time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -104,7 +123,10 @@ float LargeKnockdownDurationTime;
 
 ### ExLargeKnockdownDurationTime
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ExLargeKnockdownDurationTime -->
+
+> **Summary.** Timing value for ex large knockdown duration time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -113,7 +135,10 @@ float ExLargeKnockdownDurationTime;
 
 ### PlayingMontage
 
-Header line 23 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayingMontage -->
+
+> **Summary.** Reference to the playing montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -122,7 +147,10 @@ UAnimMontage* PlayingMontage;
 
 ### CurrentTask
 
-Header line 26 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentTask -->
+
+> **Summary.** Reference to the current task object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

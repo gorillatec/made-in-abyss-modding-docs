@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga character behavior and data; extends gameplay ability.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_CharacterBase">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-startspecificationmovementmode"></a>
 ### StartSpecificationMovementMode
 
-Header line 32 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StartSpecificationMovementMode -->
+
+> **Summary.** Starts specification movement mode behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -55,7 +62,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getarrowlocationandrotation"></a>
 ### GetArrowLocationAndRotation
 
-Header line 35 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetArrowLocationAndRotation -->
+
+> **Summary.** Writes out location, out rotation output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-endspecificationmovementmode"></a>
 ### EndSpecificationMovementMode
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EndSpecificationMovementMode -->
+
+> **Summary.** Performs end specification movement mode using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -93,7 +106,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_setargument"></a>
 ### BP_SetArgument
 
-Header line 41 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_SetArgument -->
+
+> **Summary.** Performs Blueprint set argument using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -114,7 +130,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onprecommitability"></a>
 ### BP_OnPreCommitAbility
 
-Header line 44 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnPreCommitAbility -->
+
+> **Summary.** Performs Blueprint on pre commit ability using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -134,7 +153,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onpostcommitability"></a>
 ### BP_OnPostCommitAbility
 
-Header line 47 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnPostCommitAbility -->
+
+> **Summary.** Performs Blueprint on post commit ability using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -154,7 +176,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_finalizeability"></a>
 ### BP_FinalizeAbility
 
-Header line 50 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_FinalizeAbility -->
+
+> **Summary.** Performs Blueprint finalize ability using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -177,7 +202,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefCharacter
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefCharacter -->
+
+> **Summary.** Reference to the ref character object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -188,7 +216,10 @@ Connected types: [AMIACharacterBase](MIACharacterBase.md).
 
 ### bDisableFootIK
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bDisableFootIK -->
+
+> **Summary.** Boolean flag for disable foot item kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -197,7 +228,10 @@ bool bDisableFootIK;
 
 ### OnReceivedTagsNotifyDelegate
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnReceivedTagsNotifyDelegate -->
+
+> **Summary.** Callback invoked when received tags notify delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

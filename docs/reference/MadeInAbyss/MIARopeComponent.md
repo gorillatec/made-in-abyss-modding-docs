@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds rope behavior to its owning actor; extends mesh component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIARopeComponent">Open this type in the interactive class reference</a>
@@ -40,7 +44,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-settetherposition"></a>
 ### SetTetherPosition
 
-Header line 40 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTetherPosition -->
+
+> **Summary.** Sets or updates tether position.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -59,7 +66,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setattachcomponent"></a>
 ### SetAttachComponent
 
-Header line 43 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAttachComponent -->
+
+> **Summary.** Sets or updates attach component.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -79,7 +89,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setattachanchorcharacter"></a>
 ### SetAttachAnchorCharacter
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAttachAnchorCharacter -->
+
+> **Summary.** Sets or updates attach anchor character.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -97,7 +110,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setattachanchoractor"></a>
 ### SetAttachAnchorActor
 
-Header line 49 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAttachAnchorActor -->
+
+> **Summary.** Sets or updates attach anchor actor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -115,7 +131,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setattachactor"></a>
 ### SetAttachActor
 
-Header line 52 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAttachActor -->
+
+> **Summary.** Sets or updates attach actor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -136,7 +155,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setanchorposition"></a>
 ### SetAnchorPosition
 
-Header line 55 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetAnchorPosition -->
+
+> **Summary.** Sets or updates anchor position.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -154,7 +176,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettetherlocation"></a>
 ### GetTetherLocation
 
-Header line 58 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTetherLocation -->
+
+> **Summary.** Returns tether location data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -173,7 +198,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettetherindex"></a>
 ### GetTetherIndex
 
-Header line 61 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTetherIndex -->
+
+> **Summary.** Returns tether index data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -192,7 +220,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstartlocation"></a>
 ### GetStartLocation
 
-Header line 64 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetStartLocation -->
+
+> **Summary.** Returns start location data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -210,7 +241,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getattachedcomponent"></a>
 ### GetAttachedComponent
 
-Header line 67 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAttachedComponent -->
+
+> **Summary.** Returns attached component data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -228,7 +262,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getattachedanchoractor"></a>
 ### GetAttachedAnchorActor
 
-Header line 70 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAttachedAnchorActor -->
+
+> **Summary.** Returns attached anchor actor data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -246,7 +283,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getattachedactor"></a>
 ### GetAttachedActor
 
-Header line 73 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAttachedActor -->
+
+> **Summary.** Returns attached actor data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -264,7 +304,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getattachcomponentlocation"></a>
 ### GetAttachComponentLocation
 
-Header line 76 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAttachComponentLocation -->
+
+> **Summary.** Returns attach component location data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -283,7 +326,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getanchorlocation"></a>
 ### GetAnchorLocation
 
-Header line 79 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAnchorLocation -->
+
+> **Summary.** Returns anchor location data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -304,7 +350,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ropeLength
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ropeLength -->
+
+> **Summary.** Number or size of rope length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -313,7 +362,10 @@ float ropeLength;
 
 ### RopeWidth
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RopeWidth -->
+
+> **Summary.** Spatial limit or size for rope width.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -322,7 +374,10 @@ float RopeWidth;
 
 ### NumSegments
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NumSegments -->
+
+> **Summary.** Numeric value for num segments.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -331,7 +386,10 @@ int32 NumSegments;
 
 ### NumSubsteps
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NumSubsteps -->
+
+> **Summary.** Numeric value for num substeps.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -340,7 +398,10 @@ int32 NumSubsteps;
 
 ### TileMaterial
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TileMaterial -->
+
+> **Summary.** Numeric value for tile material.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -349,7 +410,10 @@ float TileMaterial;
 
 ### SolverIterations
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SolverIterations -->
+
+> **Summary.** Numeric value for solver iterations.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -358,7 +422,10 @@ int32 SolverIterations;
 
 ### AnchorCapsule
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnchorCapsule -->
+
+> **Summary.** Reference to the anchor capsule object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Coordinates weather objects and lifecycle; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAWeatherManagerComponent">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updateactiveweatherparams"></a>
 ### UpdateActiveWeatherParams
 
-Header line 25 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateActiveWeatherParams -->
+
+> **Summary.** Updates active weather params.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializeweathervolumes"></a>
 ### InitializeWeatherVolumes
 
-Header line 28 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitializeWeatherVolumes -->
+
+> **Summary.** Initializes weather volumes.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializeweatherstate"></a>
 ### InitializeWeatherState
 
-Header line 31 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitializeWeatherState -->
+
+> **Summary.** Initializes weather state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -85,7 +98,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getnumberofweathervolumes"></a>
 ### GetNumberOfWeatherVolumes
 
-Header line 34 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetNumberOfWeatherVolumes -->
+
+> **Summary.** Returns number of weather volumes data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -103,7 +119,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getactiveweathervolumeinfo"></a>
 ### GetActiveWeatherVolumeInfo
 
-Header line 37 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetActiveWeatherVolumeInfo -->
+
+> **Summary.** Writes the out weather params, out volume index, out weather params.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -125,7 +144,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### WeatherVolumes
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeatherVolumes -->
+
+> **Summary.** Collection of weather volumes values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -136,7 +158,10 @@ Connected types: [AMIAWeatherVolume](MIAWeatherVolume.md).
 
 ### WeatherForecast
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeatherForecast -->
+
+> **Summary.** Category or mode used for weather forecast.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -147,7 +172,10 @@ Connected types: [EWeatherType](EWeatherType.md).
 
 ### ForecastTime
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForecastTime -->
+
+> **Summary.** Timing value for forecast time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

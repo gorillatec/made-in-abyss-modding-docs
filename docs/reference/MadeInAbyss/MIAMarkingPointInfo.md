@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups marking point information fields including b undiscovered, gimmick into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAMarkingPointInfo">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MappingPointType
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MappingPointType -->
+
+> **Summary.** Category or mode used for mapping point type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -31,7 +38,10 @@ Connected types: [EMappingPointType](EMappingPointType.md).
 
 ### PointIndex
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PointIndex -->
+
+> **Summary.** Position of point in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -40,7 +50,10 @@ int32 PointIndex;
 
 ### Location
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Location -->
+
+> **Summary.** Spatial value for location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -49,7 +62,10 @@ FVector Location;
 
 ### bUndiscovered
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUndiscovered -->
+
+> **Summary.** Boolean flag for undiscovered.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -58,7 +74,10 @@ bool bUndiscovered;
 
 ### GoToMapId
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GoToMapId -->
+
+> **Summary.** Identifier for go to map.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -67,7 +86,10 @@ int32 GoToMapId;
 
 ### GoToMapPoint
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GoToMapPoint -->
+
+> **Summary.** Numeric value for go to map point.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -76,7 +98,10 @@ int32 GoToMapPoint;
 
 ### Gimmick
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Gimmick -->
+
+> **Summary.** Reference to the gimmick object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -87,7 +112,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md).
 
 ### StampType
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StampType -->
+
+> **Summary.** Category or mode used for stamp type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +126,10 @@ Connected types: [EMappingStampType](EMappingStampType.md).
 
 ### QuestId
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:QuestId -->
+
+> **Summary.** Identifier for quest.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

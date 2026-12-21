@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured camera delay param data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACameraDelayParam">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### DelayTime
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DelayTime -->
+
+> **Summary.** Timing value for delay time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ float DelayTime;
 
 ### InterpTime
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InterpTime -->
+
+> **Summary.** Timing value for interp time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ float InterpTime;
 
 ### EasingFunc
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EasingFunc -->
+
+> **Summary.** Stored easing func value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -49,7 +62,10 @@ Connected types: [Type](../CascadeExtensionPlugin/ESpaceAxis.md).
 
 ### bEnableStateStart
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEnableStateStart -->
+
+> **Summary.** Controls whether state start is enabled.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -58,7 +74,10 @@ bool bEnableStateStart;
 
 ### bEnableStateEnd
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEnableStateEnd -->
+
+> **Summary.** Controls whether state end is enabled.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

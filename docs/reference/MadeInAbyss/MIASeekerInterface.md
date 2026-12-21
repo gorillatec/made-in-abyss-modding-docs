@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines seeker interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerInterface">Open this type in the interactive class reference</a>
@@ -46,7 +50,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-tostandonground"></a>
 ### ToStandOnGround
 
-Header line 25 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ToStandOnGround -->
+
+> **Summary.** Performs to stand on ground using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -66,7 +73,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ongot"></a>
 ### OnGot
 
-Header line 28 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnGot -->
+
+> **Summary.** Handles the got event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -86,7 +96,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getweightrate"></a>
 ### GetWeightRate
 
-Header line 31 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetWeightRate -->
+
+> **Summary.** Returns weight rate data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -106,7 +119,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getwalkblendspaceweightrate"></a>
 ### GetWalkBlendSpaceWeightRate
 
-Header line 34 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetWalkBlendSpaceWeightRate -->
+
+> **Summary.** Returns walk blend space weight rate data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -126,7 +142,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmovevectorscale"></a>
 ### GetMoveVectorScale
 
-Header line 37 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetMoveVectorScale -->
+
+> **Summary.** Writes out for lock on, out for roping lr output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -148,7 +167,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmeleeattackparamfromtag"></a>
 ### GetMeleeAttackParamFromTag
 
-Header line 40 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetMeleeAttackParamFromTag -->
+
+> **Summary.** Returns melee attack param from tag data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -169,7 +191,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getloadedlayeredblend"></a>
 ### GetLoadedLayeredBlend
 
-Header line 43 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GetLoadedLayeredBlend -->
+
+> **Summary.** Returns loaded layered blend data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -190,7 +215,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getinputmovevector"></a>
 ### GetInputMoveVector
 
-Header line 46 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetInputMoveVector -->
+
+> **Summary.** Returns input move vector data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -210,7 +238,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getinputmoveaxis"></a>
 ### GetInputMoveAxis
 
-Header line 49 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetInputMoveAxis -->
+
+> **Summary.** Returns input move axis data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -230,7 +261,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getgender"></a>
 ### GetGender
 
-Header line 52 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetGender -->
+
+> **Summary.** Returns gender data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -250,7 +284,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentmeleeattackparam"></a>
 ### GetCurrentMeleeAttackParam
 
-Header line 55 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCurrentMeleeAttackParam -->
+
+> **Summary.** Returns current melee attack param data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -270,7 +307,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentmaxweight"></a>
 ### GetCurrentMaxWeight
 
-Header line 58 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCurrentMaxWeight -->
+
+> **Summary.** Returns current max weight data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -291,7 +331,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentloadedlayeredblend"></a>
 ### GetCurrentLoadedLayeredBlend
 
-Header line 61 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GetCurrentLoadedLayeredBlend -->
+
+> **Summary.** Returns current loaded layered blend data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -311,7 +354,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentidleblendspace"></a>
 ### GetCurrentIdleBlendSpace
 
-Header line 64 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:GetCurrentIdleBlendSpace -->
+
+> **Summary.** Returns current idle blend space data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -331,7 +377,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrenthitstopparam"></a>
 ### GetCurrentHitStopParam
 
-Header line 67 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCurrentHitStopParam -->
+
+> **Summary.** Returns current hit stop param data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -351,7 +400,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentattackid"></a>
 ### GetCurrentAttackId
 
-Header line 70 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCurrentAttackId -->
+
+> **Summary.** Returns current attack identifier data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -371,7 +423,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcharacterattribute"></a>
 ### GetCharacterAttribute
 
-Header line 73 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCharacterAttribute -->
+
+> **Summary.** Returns character attribute data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -391,7 +446,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getanimplayrate"></a>
 ### GetAnimPlayRate
 
-Header line 76 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetAnimPlayRate -->
+
+> **Summary.** Returns anim play rate data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

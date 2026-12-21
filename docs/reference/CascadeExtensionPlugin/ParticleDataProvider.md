@@ -4,6 +4,10 @@
 
 **Interface · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Interface for constructing and updating particle property values.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleDataProvider">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updateparticle"></a>
 ### UpdateParticle
 
-Header line 15 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:UpdateParticle -->
+
+> **Summary.** Adjusts property values for an existing particle.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-spawnparticle"></a>
 ### SpawnParticle
 
-Header line 18 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:SpawnParticle -->
+
+> **Summary.** Supplies initial values for a new particle.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores menu item list infomation information used by game systems.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAMenuItemListInfomation">Open this type in the interactive class reference</a>
@@ -109,7 +113,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatesettingitem"></a>
 ### UpdateSettingItem
 
-Header line 74 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateSettingItem -->
+
+> **Summary.** Updates setting item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -129,7 +136,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatecursor"></a>
 ### UpdateCursor
 
-Header line 77 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateCursor -->
+
+> **Summary.** Updates cursor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -148,7 +158,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatecarryslot"></a>
 ### UpdateCarrySlot
 
-Header line 80 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateCarrySlot -->
+
+> **Summary.** Updates carry slot.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -168,7 +181,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-throwawaycarryitem"></a>
 ### ThrowAwayCarryItem
 
-Header line 83 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ThrowAwayCarryItem -->
+
+> **Summary.** Handles throw away carry item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -187,7 +203,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-synthesizeitem"></a>
 ### SynthesizeItem
 
-Header line 86 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SynthesizeItem -->
+
+> **Summary.** Handles synthesize item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -206,7 +225,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setworkvalue"></a>
 ### SetWorkValue
 
-Header line 89 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetWorkValue -->
+
+> **Summary.** Sets work value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -224,7 +246,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setrelicexp"></a>
 ### SetRelicExp
 
-Header line 92 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetRelicExp -->
+
+> **Summary.** Sets relic exp.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -243,7 +268,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-sellitem"></a>
 ### SellItem
 
-Header line 95 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SellItem -->
+
+> **Summary.** Handles sell item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -264,7 +292,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetworkvalue"></a>
 ### ResetWorkValue
 
-Header line 98 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ResetWorkValue -->
+
+> **Summary.** Resets work value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -282,7 +313,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removecarryitem"></a>
 ### RemoveCarryItem
 
-Header line 101 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveCarryItem -->
+
+> **Summary.** Removes carry item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -300,7 +334,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removeaccessory"></a>
 ### RemoveAccessory
 
-Header line 104 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveAccessory -->
+
+> **Summary.** Removes accessory.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -319,7 +356,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-reflectorthparamater"></a>
 ### ReflectOrthParamater
 
-Header line 107 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ReflectOrthParamater -->
+
+> **Summary.** Handles reflect orth paramater.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -337,7 +377,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-newsynthesizecategoryoff"></a>
 ### NewSynthesizeCategoryOff
 
-Header line 110 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NewSynthesizeCategoryOff -->
+
+> **Summary.** Handles new synthesize category off.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -355,7 +398,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-movecarryitem"></a>
 ### MoveCarryItem
 
-Header line 113 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MoveCarryItem -->
+
+> **Summary.** Decrements the carry item, refreshes equipment, and re-creates a default-work item for the box.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -374,7 +420,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-makesyntheticinfo"></a>
 ### MakeSyntheticInfo
 
-Header line 116 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MakeSyntheticInfo -->
+
+> **Summary.** Builds synthetic info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -393,7 +442,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isthrowawayitem"></a>
 ### IsThrowAwayItem
 
-Header line 119 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsThrowAwayItem -->
+
+> **Summary.** Protects reserved accessories and the final equipped garment.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -412,7 +464,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isremoveaccessory"></a>
 ### IsRemoveAccessory
 
-Header line 122 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsRemoveAccessory -->
+
+> **Summary.** Checks whether an accessory occupies the requested slot.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -432,7 +487,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isreadytoequip"></a>
 ### IsReadyToEquip
 
-Header line 125 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReadyToEquip -->
+
+> **Summary.** Checks whether the player can equip an item in the current world state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -450,7 +508,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewsynthesizeitem"></a>
 ### IsNewSynthesizeItem
 
-Header line 128 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewSynthesizeItem -->
+
+> **Summary.** Checks whether the synthesis entry is marked new.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -470,7 +531,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewedsyntheticcategory"></a>
 ### IsNewedSyntheticCategory
 
-Header line 131 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewedSyntheticCategory -->
+
+> **Summary.** Checks whether the record is marked new synthetic category.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -489,7 +553,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewedsyntheticall"></a>
 ### IsNewedSyntheticAll
 
-Header line 134 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewedSyntheticAll -->
+
+> **Summary.** Checks whether the record is marked new synthetic all.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -507,7 +574,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isnewdisplay"></a>
 ### IsNewDisplay
 
-Header line 137 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsNewDisplay -->
+
+> **Summary.** Checks whether the item’s new-display flag is set.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -526,7 +596,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ismoveitem"></a>
 ### IsMoveItem
 
-Header line 140 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsMoveItem -->
+
+> **Summary.** Box-to-pack rejects backpacks.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -547,7 +620,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isitemequipcostume"></a>
 ### IsItemEquipCostume
 
-Header line 143 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsItemEquipCostume -->
+
+> **Summary.** Always returns true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -568,7 +644,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isitemequipcarry"></a>
 ### IsItemEquipCarry
 
-Header line 146 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsItemEquipCarry -->
+
+> **Summary.** Checks whether the selected carried item matches the requested equipment slot.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -589,7 +668,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isitemequipaccessory"></a>
 ### IsItemEquipAccessory
 
-Header line 149 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsItemEquipAccessory -->
+
+> **Summary.** Always returns true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -611,7 +693,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isequipitem"></a>
 ### IsEquipItem
 
-Header line 152 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:IsEquipItem -->
+
+> **Summary.** Checks whether the selected item can be equipped in the requested slot.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -632,7 +717,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iscarrythrowaway"></a>
 ### IsCarryThrowAway
 
-Header line 155 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsCarryThrowAway -->
+
+> **Summary.** Checks whether a carried item can be discarded and is not important.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -651,7 +739,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iscarryremove"></a>
 ### IsCarryRemove
 
-Header line 158 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsCarryRemove -->
+
+> **Summary.** Checks whether the selected carried item can be removed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -670,7 +761,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initnewdisplay"></a>
 ### InitNewDisplay
 
-Header line 161 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitNewDisplay -->
+
+> **Summary.** Initializes new display.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -688,7 +782,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initmovevolume"></a>
 ### InitMoveVolume
 
-Header line 164 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:InitMoveVolume -->
+
+> **Summary.** Initializes move volume.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -706,7 +803,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 167 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Initializes the menu item list infomation state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -729,7 +829,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getweight"></a>
 ### GetWeight
 
-Header line 170 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetWeight -->
+
+> **Summary.** Writes the kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -748,7 +851,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettradeitemmax"></a>
 ### GetTradeItemMax
 
-Header line 173 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTradeItemMax -->
+
+> **Summary.** Returns trade item max.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -769,7 +875,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettotalnum"></a>
 ### GetTotalNum
 
-Header line 176 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTotalNum -->
+
+> **Summary.** Returns total num.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -788,7 +897,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getthrowawaynummax"></a>
 ### GetThrowAwayNumMax
 
-Header line 179 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetThrowAwayNumMax -->
+
+> **Summary.** Returns throw away num max.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -807,7 +919,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-gettargetitem"></a>
 ### GetTargetItem
 
-Header line 182 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetTargetItem -->
+
+> **Summary.** Writes the kind, kind, kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -828,7 +943,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsyntheticerror"></a>
 ### GetSyntheticError
 
-Header line 185 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSyntheticError -->
+
+> **Summary.** Writes the information.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -847,7 +965,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsyntheticcategoryindex"></a>
 ### GetSyntheticCategoryIndex
 
-Header line 188 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSyntheticCategoryIndex -->
+
+> **Summary.** Returns synthetic category index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -866,7 +987,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsyntheticcategory"></a>
 ### GetSyntheticCategory
 
-Header line 191 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSyntheticCategory -->
+
+> **Summary.** Returns synthetic category.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -885,7 +1009,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsynthesizeitemmax"></a>
 ### GetSynthesizeItemMax
 
-Header line 194 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSynthesizeItemMax -->
+
+> **Summary.** Returns synthesize item max.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -904,7 +1031,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsynthesizebackpackweight"></a>
 ### GetSynthesizeBackpackWeight
 
-Header line 197 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSynthesizeBackpackWeight -->
+
+> **Summary.** Returns weight.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -924,7 +1054,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstoragenum"></a>
 ### GetStorageNum
 
-Header line 200 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetStorageNum -->
+
+> **Summary.** Returns storage num.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -943,7 +1076,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getoriginequipcostume"></a>
 ### GetOriginEquipCostume
 
-Header line 203 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetOriginEquipCostume -->
+
+> **Summary.** Copies both original arrays without substituting the current backpack.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -961,7 +1097,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmovevolume"></a>
 ### GetMoveVolume
 
-Header line 206 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMoveVolume -->
+
+> **Summary.** Writes the kind, kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -984,7 +1123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmoveitemmax"></a>
 ### GetMoveItemMax
 
-Header line 209 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMoveItemMax -->
+
+> **Summary.** Writes the kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1004,7 +1146,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmiaitem"></a>
 ### GetMIAItem
 
-Header line 212 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMIAItem -->
+
+> **Summary.** The conversion helper carries ID, entire count, work and native equipment reservation.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1024,7 +1169,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmaxcapacity"></a>
 ### GetMaxCapacity
 
-Header line 215 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetMaxCapacity -->
+
+> **Summary.** Returns max capacity.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1043,7 +1191,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getlimitweight"></a>
 ### GetLimitWeight
 
-Header line 218 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetLimitWeight -->
+
+> **Summary.** Returns limit weight.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1062,7 +1213,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitems"></a>
 ### GetItems
 
-Header line 221 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetItems -->
+
+> **Summary.** Applies SubRefine first, then ORs the selected refine mask.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1083,7 +1237,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemlistmenuinfo"></a>
 ### GetItemListMenuInfo
 
-Header line 224 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetItemListMenuInfo -->
+
+> **Summary.** Writes the kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1104,7 +1261,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitemequipkind"></a>
 ### GetItemEquipKind
 
-Header line 227 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetItemEquipKind -->
+
+> **Summary.** Writes the kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1123,7 +1283,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getitem"></a>
 ### GetItem
 
-Header line 230 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetItem -->
+
+> **Summary.** Writes the index, kind, kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1143,7 +1306,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipitemid"></a>
 ### GetEquipItemId
 
-Header line 233 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetEquipItemId -->
+
+> **Summary.** Returns equip item id.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1162,7 +1328,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipitem"></a>
 ### GetEquipItem
 
-Header line 236 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetEquipItem -->
+
+> **Summary.** Returns equip item.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1181,7 +1350,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipdetail"></a>
 ### GetEquipDetail
 
-Header line 239 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetEquipDetail -->
+
+> **Summary.** Writes the index, kind, kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1201,7 +1373,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipcostumeinfo"></a>
 ### GetEquipCostumeInfo
 
-Header line 242 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetEquipCostumeInfo -->
+
+> **Summary.** Writes the index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1221,7 +1396,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipcostumeid"></a>
 ### GetEquipCostumeId
 
-Header line 245 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetEquipCostumeId -->
+
+> **Summary.** Uses the unmodified costume array from current status or game data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1240,7 +1418,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipcostume"></a>
 ### GetEquipCostume
 
-Header line 248 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetEquipCostume -->
+
+> **Summary.** Returns out.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1258,7 +1439,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcostumepartfromid"></a>
 ### GetCostumePartFromId
 
-Header line 251 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCostumePartFromId -->
+
+> **Summary.** Writes the kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1277,7 +1461,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getchangecostumeselectbit"></a>
 ### GetChangeCostumeSelectBit
 
-Header line 254 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetChangeCostumeSelectBit -->
+
+> **Summary.** Returns change costume select bit.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1295,7 +1482,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcarrythrowawaymax"></a>
 ### GetCarryThrowAwayMax
 
-Header line 257 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCarryThrowAwayMax -->
+
+> **Summary.** Returns carry throw away max.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1314,7 +1504,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcarrymovemax"></a>
 ### GetCarryMoveMax
 
-Header line 260 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCarryMoveMax -->
+
+> **Summary.** Limits the query to 99 units and counts available partial and new stacks.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1333,7 +1526,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcapacity"></a>
 ### GetCapacity
 
-Header line 263 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCapacity -->
+
+> **Summary.** Returns capacity.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1352,7 +1548,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getaccessoryslot"></a>
 ### GetAccessorySlot
 
-Header line 266 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAccessorySlot -->
+
+> **Summary.** Writes the index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1371,7 +1570,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getaccessoryid"></a>
 ### GetAccessoryId
 
-Header line 269 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetAccessoryId -->
+
+> **Summary.** Writes the index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1391,7 +1593,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-forcedadditem"></a>
 ### ForcedAddItem
 
-Header line 272 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ForcedAddItem -->
+
+> **Summary.** Retains incoming work and reservation values when appending.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1411,7 +1616,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-extractmenutabkinds"></a>
 ### ExtractMenuTabKinds
 
-Header line 275 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:ExtractMenuTabKinds -->
+
+> **Summary.** Handles extract menu tab kinds.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1430,7 +1638,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-equipitem"></a>
 ### EquipItem
 
-Header line 278 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:EquipItem -->
+
+> **Summary.** Handles equip item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1453,7 +1664,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-deleteitem"></a>
 ### DeleteItem
 
-Header line 281 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DeleteItem -->
+
+> **Summary.** Deletes item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1474,7 +1688,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-createsynthetictabinfo"></a>
 ### CreateSyntheticTabInfo
 
-Header line 284 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CreateSyntheticTabInfo -->
+
+> **Summary.** Creates synthetic tab info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1494,7 +1711,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-createshoptabinfo"></a>
 ### CreateShopTabInfo
 
-Header line 287 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CreateShopTabInfo -->
+
+> **Summary.** Creates shop tab info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1517,7 +1737,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-createmenutabinfos"></a>
 ### CreateMenuTabInfos
 
-Header line 290 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CreateMenuTabInfos -->
+
+> **Summary.** Creates menu tab infos.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1541,7 +1764,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkitemequiperror"></a>
 ### CheckItemEquipError
 
-Header line 293 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CheckItemEquipError -->
+
+> **Summary.** Checks item equip error.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1561,7 +1787,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changetabinfo"></a>
 ### ChangeTabInfo
 
-Header line 296 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangeTabInfo -->
+
+> **Summary.** Changes tab info.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1581,7 +1810,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cantradeitem"></a>
 ### CanTradeItem
 
-Header line 299 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CanTradeItem -->
+
+> **Summary.** Checks whether trade item is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1602,7 +1834,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cansynthesizemenuitem"></a>
 ### CanSynthesizeMenuItem
 
-Header line 302 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanSynthesizeMenuItem -->
+
+> **Summary.** Checks whether synthesize menu item is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1621,7 +1856,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cansynthesizeitem"></a>
 ### CanSynthesizeItem
 
-Header line 305 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanSynthesizeItem -->
+
+> **Summary.** Checks whether synthesize item is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1641,7 +1879,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-canselectcarryitems"></a>
 ### CanSelectCarryItems
 
-Header line 308 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CanSelectCarryItems -->
+
+> **Summary.** Checks whether select carry items is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -1661,7 +1902,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-buyitem"></a>
 ### BuyItem
 
-Header line 311 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:BuyItem -->
+
+> **Summary.** Handles buy item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1681,7 +1925,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-alldeleteitem"></a>
 ### AllDeleteItem
 
-Header line 314 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AllDeleteItem -->
+
+> **Summary.** Only tabs 0 and 2 clear.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1699,7 +1946,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addmiaitem"></a>
 ### AddMIAItem
 
-Header line 317 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddMIAItem -->
+
+> **Summary.** Adds mia item.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1719,7 +1969,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-additem"></a>
 ### AddItem
 
-Header line 320 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddItem -->
+
+> **Summary.** The scalar add returns true when no new slot was created.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -1744,7 +1997,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Status
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Status -->
+
+> **Summary.** Reference to the status object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1755,7 +2011,10 @@ Connected types: [UMIACharacterStatus](MIACharacterStatus.md).
 
 ### Rucksack
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rucksack -->
+
+> **Summary.** Reference to the rucksack object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1764,7 +2023,10 @@ TWeakObjectPtr<UObject> Rucksack;
 
 ### bIsAbys
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsAbys -->
+
+> **Summary.** Indicates whether the object is marked abys.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1773,7 +2035,10 @@ bool bIsAbys;
 
 ### bCtlBox
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCtlBox -->
+
+> **Summary.** Boolean flag for ctl box.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1782,7 +2047,10 @@ bool bCtlBox;
 
 ### bSafeHouse
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bSafeHouse -->
+
+> **Summary.** Boolean flag for safe house.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1791,7 +2059,10 @@ bool bSafeHouse;
 
 ### WorkValue
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WorkValue -->
+
+> **Summary.** Numeric value for work value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1800,7 +2071,10 @@ int32 WorkValue;
 
 ### RefineBits
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefineBits -->
+
+> **Summary.** Collection of refine bits values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1809,7 +2083,10 @@ TArray<uint8> RefineBits;
 
 ### RefineKind
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefineKind -->
+
+> **Summary.** Category or mode used for refine kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1820,7 +2097,10 @@ Connected types: [EItemRefineKind](EItemRefineKind.md).
 
 ### SortKind
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortKind -->
+
+> **Summary.** Category or mode used for sort kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1831,7 +2111,10 @@ Connected types: [EItemSortKind](EItemSortKind.md).
 
 ### SortOrder
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortOrder -->
+
+> **Summary.** Category or mode used for sort order.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1842,7 +2125,10 @@ Connected types: [EItemSortOrder](EItemSortOrder.md).
 
 ### SubRefine
 
-Header line 61 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SubRefine -->
+
+> **Summary.** Category or mode used for sub refine.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1853,7 +2139,10 @@ Connected types: [EItemRefineKind](EItemRefineKind.md).
 
 ### SyntheticCategories
 
-Header line 65 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SyntheticCategories -->
+
+> **Summary.** Collection of synthetic categories values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -1864,7 +2153,10 @@ Connected types: [ESyntheticCategory](ESyntheticCategory.md).
 
 ### ItemDisplayFlags
 
-Header line 68 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:ItemDisplayFlags -->
+
+> **Summary.** Collection of item display flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

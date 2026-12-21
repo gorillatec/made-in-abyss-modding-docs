@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds action voice behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAActionVoiceComponent">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stopvoice"></a>
 ### StopVoice
 
-Header line 26 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopVoice -->
+
+> **Summary.** Stops voice playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playvoice2d"></a>
 ### PlayVoice2D
 
-Header line 29 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayVoice2D -->
+
+> **Summary.** Plays a 2D voice cue.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playvoice"></a>
 ### PlayVoice
 
-Header line 32 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayVoice -->
+
+> **Summary.** Plays voice.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playlotvoice"></a>
 ### PlayLotVoice
 
-Header line 35 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayLotVoice -->
+
+> **Summary.** Plays lot voice.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-load"></a>
 ### Load
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Load -->
+
+> **Summary.** Loads the voice-bank sound asset for the selected voice language.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -125,7 +144,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsupportvoice"></a>
 ### GetSupportVoice
 
-Header line 42 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:GetSupportVoice -->
+
+> **Summary.** Weighted selection excludes used voices and immediate repeats.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -148,7 +170,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### VoiceBank
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VoiceBank -->
+
+> **Summary.** Numeric value for voice bank.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -157,7 +182,10 @@ int32 VoiceBank;
 
 ### VoiceSoundAsset
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VoiceSoundAsset -->
+
+> **Summary.** Reference to the voice sound asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -166,7 +194,10 @@ USoundCue* VoiceSoundAsset;
 
 ### VoiceStack
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VoiceStack -->
+
+> **Summary.** Collection of voice stack values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

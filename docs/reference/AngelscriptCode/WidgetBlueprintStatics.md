@@ -4,6 +4,10 @@
 
 **Class · AngelscriptCode** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Factory for creating widgets with a world context and optional owner.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FAngelscriptCode.WidgetBlueprintStatics">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-createwidget"></a>
 ### CreateWidget
 
-Header line 16 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:CreateWidget -->
+
+> **Summary.** Creates a widget for a world context and optional owning player.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))

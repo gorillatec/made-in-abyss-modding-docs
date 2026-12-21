@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups mapping area information fields including direction, left top into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAMappingAreaInfo">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MapNo
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MapNo -->
+
+> **Summary.** Numeric value for map no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 MapNo;
 
 ### LeftTop
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LeftTop -->
+
+> **Summary.** Vector value for left top.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ FVector LeftTop;
 
 ### Direction
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Direction -->
+
+> **Summary.** Spatial value for direction.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ FVector Direction;
 
 ### RightBottom
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RightBottom -->
+
+> **Summary.** Vector value for right bottom.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

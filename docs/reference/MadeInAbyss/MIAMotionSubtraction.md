@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups motion subtraction fields including base value, b is triggered into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAMotionSubtraction">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Motion
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Motion -->
+
+> **Summary.** Category or mode used for motion.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [ESubtractionMotionKind](ESubtractionMotionKind.md).
 
 ### bIsTriggered
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsTriggered -->
+
+> **Summary.** Indicates whether the object is marked triggered.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -46,7 +56,10 @@ bool bIsTriggered;
 
 ### Value
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Value -->
+
+> **Summary.** Numeric value for value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -55,7 +68,10 @@ float Value;
 
 ### WeightCoefficients
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeightCoefficients -->
+
+> **Summary.** Collection of weight coefficients values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ TArray<float> WeightCoefficients;
 
 ### BaseValue
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BaseValue -->
+
+> **Summary.** Numeric value for base value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

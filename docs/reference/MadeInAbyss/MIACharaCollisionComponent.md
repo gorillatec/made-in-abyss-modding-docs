@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds chara collision behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACharaCollisionComponent">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-oncomponentendoverlap"></a>
 ### OnComponentEndOverlap
 
-Header line 32 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnComponentEndOverlap -->
+
+> **Summary.** Handles the component end overlap event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oncomponentbeginoverlap"></a>
 ### OnComponentBeginOverlap
 
-Header line 35 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnComponentBeginOverlap -->
+
+> **Summary.** Handles the component begin overlap event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -75,7 +85,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bEnableSystem
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEnableSystem -->
+
+> **Summary.** Controls whether system is enabled.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -84,7 +97,10 @@ bool bEnableSystem;
 
 ### bIgnoredCollision
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIgnoredCollision -->
+
+> **Summary.** Boolean flag for ignored collision.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -93,7 +109,10 @@ bool bIgnoredCollision;
 
 ### UpVector
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UpVector -->
+
+> **Summary.** Vector value for up vector.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -102,7 +121,10 @@ FVector UpVector;
 
 ### OverlappingComponents
 
-Header line 25 · C++ `protected` · no Blueprint read/write flag
+
+<!-- auto-summary:fields:OverlappingComponents -->
+
+> **Summary.** Collection of overlapping components values.
 
 ```cpp
 UPROPERTY(EditAnywhere, Export, meta=(AllowPrivateAccess=true))

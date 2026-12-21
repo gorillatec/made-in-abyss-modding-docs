@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared fishing float behavior and data; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAFishingFloatBase">Open this type in the interactive class reference</a>
@@ -32,7 +36,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stopfloathook"></a>
 ### StopFloatHook
 
-Header line 35 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopFloatHook -->
+
+> **Summary.** Stops float hook playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enabled"></a>
 ### Enabled
 
-Header line 38 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Enabled -->
+
+> **Summary.** Enables d behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -68,7 +78,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disabled"></a>
 ### Disabled
 
-Header line 41 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Disabled -->
+
+> **Summary.** Disables d behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-castfloathook"></a>
 ### CastFloatHook
 
-Header line 44 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CastFloatHook -->
+
+> **Summary.** Performs cast float hook using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -106,7 +122,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playfailed"></a>
 ### BP_PlayFailed
 
-Header line 47 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_PlayFailed -->
+
+> **Summary.** Performs Blueprint play failed using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -126,7 +145,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onentrywatersurface"></a>
 ### BP_OnEntryWaterSurface
 
-Header line 50 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnEntryWaterSurface -->
+
+> **Summary.** Performs Blueprint on entry water surface using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -150,7 +172,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Root
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Root -->
+
+> **Summary.** Reference to the root object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -159,7 +184,10 @@ USceneComponent* Root;
 
 ### FloatMesh
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FloatMesh -->
+
+> **Summary.** Reference to the float mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -168,7 +196,10 @@ USkeletalMeshComponent* FloatMesh;
 
 ### ProjectileMovement
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ProjectileMovement -->
+
+> **Summary.** Reference to the projectile movement object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -177,7 +208,10 @@ UProjectileMovementComponent* ProjectileMovement;
 
 ### CollisionComp
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CollisionComp -->
+
+> **Summary.** Reference to the collision comp object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -186,7 +220,10 @@ USphereComponent* CollisionComp;
 
 ### OnEntryWaterSurfaceDelegate
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnEntryWaterSurfaceDelegate -->
+
+> **Summary.** Callback invoked when entry water surface delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

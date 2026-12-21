@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines ga player cooking gameplay or editor data and behavior; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_Cooking">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 73 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -53,7 +60,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagefailed"></a>
 ### OnPlayMontageFailed
 
-Header line 76 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnPlayMontageFailed -->
+
+> **Summary.** Handles the play montage failed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 79 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** Handles the play montage completed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpiredfadeinwait"></a>
 ### OnExpiredFadeInWait
 
-Header line 82 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnExpiredFadeInWait -->
+
+> **Summary.** Handles the expired fade in wait event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpiredcookingtime"></a>
 ### OnExpiredCookingTime
 
-Header line 85 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnExpiredCookingTime -->
+
+> **Summary.** Handles the expired cooking time event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -125,7 +144,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentfoodid"></a>
 ### GetCurrentFoodId
 
-Header line 89 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCurrentFoodId -->
+
+> **Summary.** Returns current food identifier data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -143,7 +165,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrenteffecttype"></a>
 ### GetCurrentEffectType
 
-Header line 92 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCurrentEffectType -->
+
+> **Summary.** Returns current effect type data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -161,7 +186,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playcutscene"></a>
 ### BP_PlayCutscene
 
-Header line 95 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_PlayCutscene -->
+
+> **Summary.** Performs Blueprint play cutscene using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -181,7 +209,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onendcutscene"></a>
 ### BP_OnEndCutscene
 
-Header line 98 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnEndCutscene -->
+
+> **Summary.** Performs Blueprint on end cutscene using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -204,7 +235,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Montage
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Montage -->
+
+> **Summary.** Reference to the montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -213,7 +247,10 @@ UAnimMontage* Montage;
 
 ### StoveClass
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StoveClass -->
+
+> **Summary.** Stored stove class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -222,7 +259,10 @@ TSubclassOf<AActor> StoveClass;
 
 ### CookedFoodInfoSet
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CookedFoodInfoSet -->
+
+> **Summary.** Reference to the cooked food information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -233,7 +273,10 @@ Connected types: [UMIACookedFoodInfoSet](MIACookedFoodInfoSet.md).
 
 ### CookingTime
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CookingTime -->
+
+> **Summary.** Timing value for cooking time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -242,7 +285,10 @@ float CookingTime;
 
 ### CookedItemId
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CookedItemId -->
+
+> **Summary.** Identifier for cooked item.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -251,7 +297,10 @@ int32 CookedItemId;
 
 ### SpawnStoveOffsetLocation
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnStoveOffsetLocation -->
+
+> **Summary.** Spatial value for spawn stove offset location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -260,7 +309,10 @@ FVector SpawnStoveOffsetLocation;
 
 ### SpawnStoveOffsetRotation
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnStoveOffsetRotation -->
+
+> **Summary.** Spatial value for spawn stove offset rotation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -269,7 +321,10 @@ FRotator SpawnStoveOffsetRotation;
 
 ### RefCamera
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefCamera -->
+
+> **Summary.** Reference to the ref camera object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -280,7 +335,10 @@ Connected types: [AMIATPSCameraBase](MIATPSCameraBase.md).
 
 ### RefCutsceneCamera
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefCutsceneCamera -->
+
+> **Summary.** Reference to the ref cutscene camera object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -289,7 +347,10 @@ ACineCameraActor* RefCutsceneCamera;
 
 ### RefCookingCamera
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefCookingCamera -->
+
+> **Summary.** Reference to the ref cooking camera object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -298,7 +359,10 @@ ACameraActor* RefCookingCamera;
 
 ### LoadObjectPath
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LoadObjectPath -->
+
+> **Summary.** Stored load object path value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -307,7 +371,10 @@ FSoftObjectPath LoadObjectPath;
 
 ### SpawnedStove
 
-Header line 57 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedStove -->
+
+> **Summary.** Reference to the spawned stove object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -316,7 +383,10 @@ AActor* SpawnedStove;
 
 ### SpawnedCookedFood
 
-Header line 60 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedCookedFood -->
+
+> **Summary.** Reference to the spawned cooked food object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -325,7 +395,10 @@ AActor* SpawnedCookedFood;
 
 ### SpawnedCineCamera
 
-Header line 63 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedCineCamera -->
+
+> **Summary.** Reference to the spawned cine camera object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -334,7 +407,10 @@ ACineCameraActor* SpawnedCineCamera;
 
 ### CurrentPlayMontageTask
 
-Header line 66 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentPlayMontageTask -->
+
+> **Summary.** Reference to the current play montage task object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

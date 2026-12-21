@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared state queue component behavior and data; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.StateQueueComponentBase">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-switchstate"></a>
 ### SwitchState
 
-Header line 25 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SwitchState -->
+
+> **Summary.** Performs switch state using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -51,7 +58,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-startqueue"></a>
 ### StartQueue
 
-Header line 28 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StartQueue -->
+
+> **Summary.** Starts queue behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-pushstate"></a>
 ### PushState
 
-Header line 31 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PushState -->
+
+> **Summary.** Performs push state using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +100,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-popstate"></a>
 ### PopState
 
-Header line 34 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PopState -->
+
+> **Summary.** Performs pop state using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -105,7 +121,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isidle"></a>
 ### IsIdle
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:IsIdle -->
+
+> **Summary.** Reports whether idle is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -123,7 +142,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdebugstring"></a>
 ### GetDebugString
 
-Header line 40 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetDebugString -->
+
+> **Summary.** Returns debug string data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -144,7 +166,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### CurrentState
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentState -->
+
+> **Summary.** Reference to the current state object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -155,7 +180,10 @@ Connected types: [UStateBase](StateBase.md).
 
 ### SlotId
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SlotId -->
+
+> **Summary.** Identifier for slot.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -164,7 +192,10 @@ int32 SlotId;
 
 ### RefManager
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefManager -->
+
+> **Summary.** Reference to the ref manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

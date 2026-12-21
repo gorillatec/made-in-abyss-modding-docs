@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages icon base interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.IconBaseWidget">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-seticon"></a>
 ### SetIcon
 
-Header line 36 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetIcon -->
+
+> **Summary.** Sets icon.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-geticonposition"></a>
 ### GetIconPosition
 
-Header line 39 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetIconPosition -->
+
+> **Summary.** Returns icon position data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -71,7 +81,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### TextureSize
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TextureSize -->
+
+> **Summary.** Number or size of texture size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +93,10 @@ FVector2D TextureSize;
 
 ### StartPosition
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StartPosition -->
+
+> **Summary.** Spatial value for start position.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +105,10 @@ FVector2D StartPosition;
 
 ### MoveAmount
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoveAmount -->
+
+> **Summary.** Vector value for move amount.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +117,10 @@ FVector2D MoveAmount;
 
 ### IsHorizontal
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IsHorizontal -->
+
+> **Summary.** Boolean value for is horizontal.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -107,7 +129,10 @@ bool IsHorizontal;
 
 ### LineIcons
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LineIcons -->
+
+> **Summary.** Numeric value for line icons.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -116,7 +141,10 @@ int32 LineIcons;
 
 ### ImageRef
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ImageRef -->
+
+> **Summary.** Reference to the image ref object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -125,7 +153,10 @@ UImage* ImageRef;
 
 ### ParameterName
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParameterName -->
+
+> **Summary.** Stored parameter name value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

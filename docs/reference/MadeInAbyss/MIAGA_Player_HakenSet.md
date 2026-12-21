@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player haken set.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_HakenSet">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onplaymontagecompleted"></a>
 ### OnPlayMontageCompleted
 
-Header line 32 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnPlayMontageCompleted -->
+
+> **Summary.** Handles the play montage completed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmovetofinished"></a>
 ### OnMoveToFinished
 
-Header line 35 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnMoveToFinished -->
+
+> **Summary.** Handles the move to finished event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -65,7 +75,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmovetofailed"></a>
 ### OnMoveToFailed
 
-Header line 38 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnMoveToFailed -->
+
+> **Summary.** Handles the move to failed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +99,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefGimmick
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefGimmick -->
+
+> **Summary.** Reference to the ref gimmick object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -97,7 +113,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md).
 
 ### PlayMontage
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PlayMontage -->
+
+> **Summary.** Reference to the play montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -106,7 +125,10 @@ UAnimMontage* PlayMontage;
 
 ### NormalHakenSetMontage
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NormalHakenSetMontage -->
+
+> **Summary.** Reference to the normal haken set montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -115,7 +137,10 @@ UAnimMontage* NormalHakenSetMontage;
 
 ### HakenSetLocArrow
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HakenSetLocArrow -->
+
+> **Summary.** Reference to the haken set loc arrow object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -124,7 +149,10 @@ UArrowComponent* HakenSetLocArrow;
 
 ### bInterrupted
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInterrupted -->
+
+> **Summary.** Boolean flag for interrupted.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

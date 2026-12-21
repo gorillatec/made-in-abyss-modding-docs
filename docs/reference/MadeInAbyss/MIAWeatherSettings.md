@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups weather settings fields including b room, climate no into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAWeatherSettings">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MapNo
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MapNo -->
+
+> **Summary.** Numeric value for map no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 MapNo;
 
 ### CylinderNo
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CylinderNo -->
+
+> **Summary.** Numeric value for cylinder no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 CylinderNo;
 
 ### ClimateNo
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ClimateNo -->
+
+> **Summary.** Numeric value for climate no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ int32 ClimateNo;
 
 ### CylinderPriority
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CylinderPriority -->
+
+> **Summary.** Numeric value for cylinder priority.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ int32 CylinderPriority;
 
 ### WeatherDuration
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeatherDuration -->
+
+> **Summary.** Timing value for weather duration.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ int32 WeatherDuration;
 
 ### TransitionDuration
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TransitionDuration -->
+
+> **Summary.** Timing value for transition duration.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ int32 TransitionDuration;
 
 ### WeatherType
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeatherType -->
+
+> **Summary.** Category or mode used for weather type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -91,7 +116,10 @@ Connected types: [EWeatherType](EWeatherType.md).
 
 ### Temperature
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Temperature -->
+
+> **Summary.** Numeric value for temperature.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -100,7 +128,10 @@ int32 Temperature;
 
 ### Humidity
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Humidity -->
+
+> **Summary.** Numeric value for humidity.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -109,7 +140,10 @@ int32 Humidity;
 
 ### WindPower
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WindPower -->
+
+> **Summary.** Numeric value for wind power.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -118,7 +152,10 @@ int32 WindPower;
 
 ### WindDirection
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WindDirection -->
+
+> **Summary.** Spatial value for wind direction.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -129,7 +166,10 @@ Connected types: [EWindDirection](EWindDirection.md).
 
 ### WindDirectionYaw
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WindDirectionYaw -->
+
+> **Summary.** Numeric value for wind direction yaw.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -138,7 +178,10 @@ int32 WindDirectionYaw;
 
 ### WindDirectionPitch
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WindDirectionPitch -->
+
+> **Summary.** Numeric value for wind direction pitch.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -147,7 +190,10 @@ int32 WindDirectionPitch;
 
 ### PriorityOverride
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PriorityOverride -->
+
+> **Summary.** Numeric value for priority override.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -156,7 +202,10 @@ int32 PriorityOverride;
 
 ### bRoom
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bRoom -->
+
+> **Summary.** Boolean flag for room.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

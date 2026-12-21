@@ -4,6 +4,10 @@
 
 **Class · AngelscriptCode** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Helpers for editing action and axis mappings, querying keys and setting mouse sensitivity.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FAngelscriptCode.PlayerInputScriptMixinLibrary">Open this type in the interactive class reference</a>
@@ -39,7 +43,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setmousesensitivity"></a>
 ### SetMouseSensitivity
 
-Header line 16 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetMouseSensitivity -->
+
+> **Summary.** Sets mouse sensitivity for both axes.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -58,7 +65,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removeaxismapping"></a>
 ### RemoveAxisMapping
 
-Header line 19 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:RemoveAxisMapping -->
+
+> **Summary.** Removes a key mapping from an axis.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -77,7 +87,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removeactionmapping"></a>
 ### RemoveActionMapping
 
-Header line 22 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:RemoveActionMapping -->
+
+> **Summary.** Removes a key mapping from an action.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -96,7 +109,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-invertaxis"></a>
 ### InvertAxis
 
-Header line 25 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:InvertAxis -->
+
+> **Summary.** Toggles inversion for a named axis.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -115,7 +131,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmousesensitivityy"></a>
 ### GetMouseSensitivityY
 
-Header line 28 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMouseSensitivityY -->
+
+> **Summary.** Returns vertical mouse sensitivity.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -134,7 +153,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmousesensitivityx"></a>
 ### GetMouseSensitivityX
 
-Header line 31 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetMouseSensitivityX -->
+
+> **Summary.** Returns horizontal mouse sensitivity.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -153,7 +175,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getkeysforaxis"></a>
 ### GetKeysForAxis
 
-Header line 34 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetKeysForAxis -->
+
+> **Summary.** Returns current key mappings for an axis.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -173,7 +198,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getkeysforaction"></a>
 ### GetKeysForAction
 
-Header line 37 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetKeysForAction -->
+
+> **Summary.** Returns current key mappings for an action.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -193,7 +221,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getenginedefinedaxismappings"></a>
 ### GetEngineDefinedAxisMappings
 
-Header line 40 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetEngineDefinedAxisMappings -->
+
+> **Summary.** Returns engine-default mappings matching an axis name.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -213,7 +244,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getenginedefinedactionmappings"></a>
 ### GetEngineDefinedActionMappings
 
-Header line 43 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetEngineDefinedActionMappings -->
+
+> **Summary.** Returns engine-default mappings matching an action name.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -233,7 +267,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-forcerebuildingkeymaps"></a>
 ### ForceRebuildingKeyMaps
 
-Header line 46 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ForceRebuildingKeyMaps -->
+
+> **Summary.** Rebuilds key maps, optionally restoring engine defaults.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -252,7 +289,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addaxismapping"></a>
 ### AddAxisMapping
 
-Header line 49 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:AddAxisMapping -->
+
+> **Summary.** Adds a key mapping to an input axis.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -271,7 +311,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addactionmapping"></a>
 ### AddActionMapping
 
-Header line 52 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:AddActionMapping -->
+
+> **Summary.** Adds a key mapping to an input action.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups supporter information fields including adjust defensive, adjust life into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASupporterInfo">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ID
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ID -->
+
+> **Summary.** Identifier for the associated record.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ID;
 
 ### CharaID
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CharaID -->
+
+> **Summary.** Identifier for chara.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ int32 CharaID;
 
 ### Gender
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Gender -->
+
+> **Summary.** Category or mode used for gender.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -55,7 +68,10 @@ Connected types: [EGender](EGender.md).
 
 ### Whistle
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Whistle -->
+
+> **Summary.** Category or mode used for whistle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -66,7 +82,10 @@ Connected types: [EWhistleRank](EWhistleRank.md).
 
 ### ExplorerLevel
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ExplorerLevel -->
+
+> **Summary.** Numeric value for explorer level.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -75,7 +94,10 @@ int32 ExplorerLevel;
 
 ### WeaponInfo
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeaponInfo -->
+
+> **Summary.** Stored weapon information value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -86,7 +108,10 @@ Connected types: [FMIASupporterWeaponInfo](MIASupporterWeaponInfo.md).
 
 ### AdjustLife
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AdjustLife -->
+
+> **Summary.** Numeric value for adjust life.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -95,7 +120,10 @@ float AdjustLife;
 
 ### AdjustOffensive
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AdjustOffensive -->
+
+> **Summary.** Numeric value for adjust offensive.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -104,7 +132,10 @@ float AdjustOffensive;
 
 ### AdjustDefensive
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AdjustDefensive -->
+
+> **Summary.** Numeric value for adjust defensive.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -113,7 +144,10 @@ float AdjustDefensive;
 
 ### Agility
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Agility -->
+
+> **Summary.** Numeric value for agility.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -122,7 +156,10 @@ float Agility;
 
 ### AttackTimer
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackTimer -->
+
+> **Summary.** Collection of attack timer values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -131,7 +168,10 @@ TArray<int32> AttackTimer;
 
 ### EnemyAttackWaitRate
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnemyAttackWaitRate -->
+
+> **Summary.** Rate or multiplier for enemy attack wait rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -140,7 +180,10 @@ int32 EnemyAttackWaitRate;
 
 ### AvoidancePriority
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AvoidancePriority -->
+
+> **Summary.** Numeric value for avoidance priority.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -149,7 +192,10 @@ int32 AvoidancePriority;
 
 ### ComboInfo
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ComboInfo -->
+
+> **Summary.** Collection of combo information values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, EditFixedSize, meta=(AllowPrivateAccess=true))
@@ -160,7 +206,10 @@ Connected types: [FMIASupporterComboAttackInfo](MIASupporterComboAttackInfo.md).
 
 ### Fires
 
-Header line 56 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Fires -->
+
+> **Summary.** Numeric value for fires.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -169,7 +218,10 @@ int32 Fires;
 
 ### BlurRadius
 
-Header line 59 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BlurRadius -->
+
+> **Summary.** Spatial limit or size for blur radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -178,7 +230,10 @@ float BlurRadius;
 
 ### bWeaknessAim
 
-Header line 62 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bWeaknessAim -->
+
+> **Summary.** Boolean flag for weakness aim.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared holding item gas ball behavior and data.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItem_GasBallBase">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-reattachparticle"></a>
 ### ReattachParticle
 
-Header line 29 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:ReattachParticle -->
+
+> **Summary.** Performs reattach particle using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onparticlefinished"></a>
 ### OnParticleFinished
 
-Header line 32 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnParticleFinished -->
+
+> **Summary.** Handles the particle finished event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onchangedvisibilityparts"></a>
 ### OnChangedVisibilityParts
 
-Header line 35 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnChangedVisibilityParts -->
+
+> **Summary.** Handles the changed visibility parts event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onused"></a>
 ### BP_OnUsed
 
-Header line 39 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnUsed -->
+
+> **Summary.** Performs Blueprint on used using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -106,7 +122,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onexpired"></a>
 ### BP_OnExpired
 
-Header line 42 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnExpired -->
+
+> **Summary.** Performs Blueprint on expired using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -129,7 +148,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ParticleTemplate
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ParticleTemplate -->
+
+> **Summary.** Reference to the particle template object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -138,7 +160,10 @@ UParticleSystem* ParticleTemplate;
 
 ### RefAudioComp
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefAudioComp -->
+
+> **Summary.** Reference to the ref audio comp object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -147,7 +172,10 @@ UAudioComponent* RefAudioComp;
 
 ### SpawnedParticle
 
-Header line 22 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedParticle -->
+
+> **Summary.** Reference to the spawned particle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))

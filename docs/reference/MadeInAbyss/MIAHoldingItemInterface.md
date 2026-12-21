@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines holding item interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItemInterface">Open this type in the interactive class reference</a>
@@ -40,7 +44,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-storeholdingitemid"></a>
 ### StoreHoldingItemId
 
-Header line 19 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:StoreHoldingItemId -->
+
+> **Summary.** Performs store holding item identifier using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -60,7 +67,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-restoreholdingitemtemporary"></a>
 ### RestoreHoldingItemTemporary
 
-Header line 22 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:RestoreHoldingItemTemporary -->
+
+> **Summary.** Performs restore holding item temporary using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -81,7 +91,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-restoreholdingitemid"></a>
 ### RestoreHoldingItemId
 
-Header line 25 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:RestoreHoldingItemId -->
+
+> **Summary.** Performs restore holding item identifier using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -103,7 +116,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getholdingitemmanagercomponent"></a>
 ### GetHoldingItemManagerComponent
 
-Header line 28 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetHoldingItemManagerComponent -->
+
+> **Summary.** Returns holding item manager component data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -123,7 +139,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getholdingiteminfo"></a>
 ### GetHoldingItemInfo
 
-Header line 31 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetHoldingItemInfo -->
+
+> **Summary.** Returns holding item information data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -144,7 +163,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getholdingitemequipmontage"></a>
 ### GetHoldingItemEquipMontage
 
-Header line 34 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetHoldingItemEquipMontage -->
+
+> **Summary.** Returns holding item equip montage data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -166,7 +188,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentholdingiteminfo"></a>
 ### GetCurrentHoldingItemInfo
 
-Header line 37 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCurrentHoldingItemInfo -->
+
+> **Summary.** Returns current holding item information data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -186,7 +211,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentholdingitem"></a>
 ### GetCurrentHoldingItem
 
-Header line 40 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetCurrentHoldingItem -->
+
+> **Summary.** Returns current holding item data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -206,7 +234,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changeholdingitemtemporary"></a>
 ### ChangeHoldingItemTemporary
 
-Header line 43 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ChangeHoldingItemTemporary -->
+
+> **Summary.** Changes holding item temporary from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -227,7 +258,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changeholdingitem"></a>
 ### ChangeHoldingItem
 
-Header line 46 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ChangeHoldingItem -->
+
+> **Summary.** Changes holding item from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -248,7 +282,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changeheadlightitem"></a>
 ### ChangeHeadLightItem
 
-Header line 49 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:ChangeHeadLightItem -->
+
+> **Summary.** Changes head light item from supplied input.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -268,7 +305,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addandchangeholdingitem"></a>
 ### AddAndChangeHoldingItem
 
-Header line 52 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:AddAndChangeHoldingItem -->
+
+> **Summary.** Adds and change holding item to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

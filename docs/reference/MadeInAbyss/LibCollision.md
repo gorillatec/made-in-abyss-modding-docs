@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable lib collision helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.LibCollision">Open this type in the interactive class reference</a>
@@ -33,7 +37,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-sphereexplosionhitcheck"></a>
 ### SphereExplosionHitCheck
 
-Header line 17 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SphereExplosionHitCheck -->
+
+> **Summary.** Handles sphere explosion hit check.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -56,7 +63,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setshapecollisionenabled"></a>
 ### SetShapeCollisionEnabled
 
-Header line 20 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetShapeCollisionEnabled -->
+
+> **Summary.** Sets shape collision enabled.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -76,7 +86,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ringexplosionhitcheck"></a>
 ### RingExplosionHitCheck
 
-Header line 23 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:RingExplosionHitCheck -->
+
+> **Summary.** Handles ring explosion hit check.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -102,7 +115,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsurfacetypefromlocation"></a>
 ### GetSurfaceTypeFromLocation
 
-Header line 26 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetSurfaceTypeFromLocation -->
+
+> **Summary.** Visibility trace extends 50 units above and below the point.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -123,7 +139,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsurfacetypefrom2points"></a>
 ### GetSurfaceTypeFrom2Points
 
-Header line 29 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetSurfaceTypeFrom2Points -->
+
+> **Summary.** Returns index none.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -144,7 +163,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsurfacetype"></a>
 ### GetSurfaceType
 
-Header line 32 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetSurfaceType -->
+
+> **Summary.** Returns surface type.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -164,7 +186,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-applyexplosionpointdamage"></a>
 ### ApplyExplosionPointDamage
 
-Header line 35 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:ApplyExplosionPointDamage -->
+
+> **Summary.** Applies explosion point damage.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))

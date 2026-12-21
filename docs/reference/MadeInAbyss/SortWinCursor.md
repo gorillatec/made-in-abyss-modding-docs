@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages sort win cursor interface elements.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.SortWinCursor">Open this type in the interactive class reference</a>
@@ -36,7 +40,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-upcsr"></a>
 ### UpCsr
 
-Header line 18 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpCsr -->
+
+> **Summary.** Handles up csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -55,7 +62,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-rightcsr"></a>
 ### RightCsr
 
-Header line 21 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RightCsr -->
+
+> **Summary.** Handles right csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -74,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-leftcsr"></a>
 ### LeftCsr
 
-Header line 24 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:LeftCsr -->
+
+> **Summary.** Handles left csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -93,7 +106,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 27 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Initializes the sort win cursor state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -115,7 +131,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsortkindlistindex"></a>
 ### GetSortKindListIndex
 
-Header line 30 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSortKindListIndex -->
+
+> **Summary.** Returns sort kind list index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -134,7 +153,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getsortkindlist"></a>
 ### GetSortKindList
 
-Header line 33 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSortKindList -->
+
+> **Summary.** Returns sort kind list.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -152,7 +174,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfocussortkind"></a>
 ### GetFocusSortKind
 
-Header line 36 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetFocusSortKind -->
+
+> **Summary.** Returns focus sort kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -170,7 +195,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfocusrefinekind"></a>
 ### GetFocusRefineKind
 
-Header line 39 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetFocusRefineKind -->
+
+> **Summary.** Returns focus refine kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -188,7 +216,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfocus"></a>
 ### GetFocus
 
-Header line 42 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetFocus -->
+
+> **Summary.** Writes the out cate, accessory slot index.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -207,7 +238,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-downcsr"></a>
 ### DownCsr
 
-Header line 45 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DownCsr -->
+
+> **Summary.** Handles down csr.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -229,7 +263,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SortKindList
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SortKindList -->
+
+> **Summary.** Collection of sort kind list values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

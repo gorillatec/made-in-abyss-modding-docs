@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable lib utilities helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.LibUtilities">Open this type in the interactive class reference</a>
@@ -46,7 +50,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-unlockachievement"></a>
 ### UnlockAchievement
 
-Header line 23 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:UnlockAchievement -->
+
+> **Summary.** Handles unlock achievement.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -64,7 +71,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stringtogameplaytag"></a>
 ### StringToGameplayTag
 
-Header line 26 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:StringToGameplayTag -->
+
+> **Summary.** FName lookup requests an error for unregistered tags.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -83,7 +93,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stringtabletoindex"></a>
 ### StringTableToIndex
 
-Header line 29 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:StringTableToIndex -->
+
+> **Summary.** First case-insensitive match, failure pin and index -1 on miss.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -104,7 +117,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setbitarray"></a>
 ### SetBitArray
 
-Header line 32 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SetBitArray -->
+
+> **Summary.** Sets bit array.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -125,7 +141,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-rinterptoquaternion"></a>
 ### RInterpToQuaternion
 
-Header line 35 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:RInterpToQuaternion -->
+
+> **Summary.** Interpolate quaternions before converting back to a rotator.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -147,7 +166,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-resetcurvetableinterpmode"></a>
 ### ResetCurveTableInterpMode
 
-Header line 38 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ResetCurveTableInterpMode -->
+
+> **Summary.** Resets curve table interp mode to its default state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -166,7 +188,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-makebitmaskbyshift"></a>
 ### MakeBitMaskByShift
 
-Header line 41 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:MakeBitMaskByShift -->
+
+> **Summary.** Builds bit mask by shift.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -185,7 +210,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ispcplatform"></a>
 ### IsPCPlatform
 
-Header line 44 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsPCPlatform -->
+
+> **Summary.** Checks whether the current platform is a PC.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -203,7 +231,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-ishiddened"></a>
 ### IsHiddenEd
 
-Header line 47 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsHiddenEd -->
+
+> **Summary.** Always returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -222,7 +253,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isgamepadbackkey"></a>
 ### IsGamepadBackKey
 
-Header line 50 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsGamepadBackKey -->
+
+> **Summary.** Non-gamepad keys pass.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -241,7 +275,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isgamepadacceptkey"></a>
 ### IsGamepadAcceptKey
 
-Header line 53 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:IsGamepadAcceptKey -->
+
+> **Summary.** Non-gamepad keys pass.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -260,7 +297,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-inttabletoindex"></a>
 ### IntTableToIndex
 
-Header line 56 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:IntTableToIndex -->
+
+> **Summary.** Handles int table to index.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -281,7 +321,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfixedmessage"></a>
 ### GetFixedMessage
 
-Header line 59 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetFixedMessage -->
+
+> **Summary.** The shipping table path and FindOrLoad policy come from the body.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -300,7 +343,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdamagetype"></a>
 ### GetDamageType
 
-Header line 62 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:GetDamageType -->
+
+> **Summary.** 15 StaticClass calls verified by their registered names.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -320,7 +366,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getallactorsofgameplaytags"></a>
 ### GetAllActorsOfGameplayTags
 
-Header line 65 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:GetAllActorsOfGameplayTags -->
+
+> **Summary.** Returns all actors of gameplay tags.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -342,7 +391,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkbitmask"></a>
 ### CheckBitMask
 
-Header line 68 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:CheckBitMask -->
+
+> **Summary.** The Win64 game uses a 32-bit bit test, so the index wraps modulo 32.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -362,7 +414,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkbitarray"></a>
 ### CheckBitArray
 
-Header line 71 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:CheckBitArray -->
+
+> **Summary.** Checks bit array.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -382,7 +437,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-atoi"></a>
 ### Atoi
 
-Header line 74 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:Atoi -->
+
+> **Summary.** Converts the display string to an integer.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -401,7 +459,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-actorisalive"></a>
 ### ActorIsAlive
 
-Header line 77 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ActorIsAlive -->
+
+> **Summary.** Checks whether the supplied actor is valid and alive.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -420,7 +481,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-actorhastags"></a>
 ### ActorHasTags
 
-Header line 80 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:ActorHasTags -->
+
+> **Summary.** First matching name succeeds.
 
 ```cpp
 UFUNCTION(BlueprintCallable)

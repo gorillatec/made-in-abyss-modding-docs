@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared fish behavior and data; extends character.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAFishBase">Open this type in the interactive class reference</a>
@@ -36,7 +40,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-subclasstofishid"></a>
 ### SubclassToFishID
 
-Header line 83 · C++ access: `public` · callable; static
+
+<!-- auto-summary:methods:SubclassToFishID -->
+
+> **Summary.** Parses the four-character substring starting at index 3 as a decimal ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -55,7 +62,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-startedeat"></a>
 ### StartedEat
 
-Header line 86 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StartedEat -->
+
+> **Summary.** Handles started eat.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -73,7 +83,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-settargetpoint"></a>
 ### SetTargetPoint
 
-Header line 89 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetTargetPoint -->
+
+> **Summary.** Sets target point.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -93,7 +106,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setapproachspeed"></a>
 ### SetApproachSpeed
 
-Header line 92 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetApproachSpeed -->
+
+> **Summary.** Sets approach speed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -111,7 +127,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-rotatetofishhook"></a>
 ### RotateToFishhook
 
-Header line 95 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RotateToFishhook -->
+
+> **Summary.** Handles rotate to fishhook.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -130,7 +149,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-overwriteanimspeed"></a>
 ### OverwriteAnimSpeed
 
-Header line 98 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OverwriteAnimSpeed -->
+
+> **Summary.** Handles overwrite anim speed.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -148,7 +170,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-movetofishhook"></a>
 ### MoveToFishhook
 
-Header line 101 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MoveToFishhook -->
+
+> **Summary.** Moves to fishhook.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -166,7 +191,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-movestopandreset"></a>
 ### MoveStopAndReset
 
-Header line 104 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MoveStopAndReset -->
+
+> **Summary.** Moves stop and reset.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -184,7 +212,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbitingtime"></a>
 ### GetBitingTime
 
-Header line 107 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetBitingTime -->
+
+> **Summary.** Returns biting time.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -202,7 +233,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-fishhookthrown"></a>
 ### FishhookThrown
 
-Header line 110 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FishhookThrown -->
+
+> **Summary.** Handles fishhook thrown.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -224,7 +258,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### BTAsset
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BTAsset -->
+
+> **Summary.** Reference to the bt asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -233,7 +270,10 @@ UBehaviorTree* BTAsset;
 
 ### BBAsset
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BBAsset -->
+
+> **Summary.** Reference to the bb asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -242,7 +282,10 @@ UBlackboardData* BBAsset;
 
 ### IdleSwimAsset
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleSwimAsset -->
+
+> **Summary.** Reference to the idle swim asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -251,7 +294,10 @@ UBlendSpaceBase* IdleSwimAsset;
 
 ### MontageSprint
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageSprint -->
+
+> **Summary.** Reference to the montage sprint object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -260,7 +306,10 @@ UAnimMontage* MontageSprint;
 
 ### AnimPeck
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnimPeck -->
+
+> **Summary.** Reference to the anim peck object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -269,7 +318,10 @@ UAnimSequence* AnimPeck;
 
 ### AnimEat
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnimEat -->
+
+> **Summary.** Reference to the anim eat object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -278,7 +330,10 @@ UAnimSequence* AnimEat;
 
 ### AnimTumble
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnimTumble -->
+
+> **Summary.** Reference to the anim tumble object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -287,7 +342,10 @@ UAnimSequence* AnimTumble;
 
 ### AnimFishedUp
 
-Header line 45 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AnimFishedUp -->
+
+> **Summary.** Reference to the anim fished up object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -296,7 +354,10 @@ UAnimationAsset* AnimFishedUp;
 
 ### FishID
 
-Header line 48 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishID -->
+
+> **Summary.** Identifier for fish.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -305,7 +366,10 @@ int32 FishID;
 
 ### bEating
 
-Header line 51 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEating -->
+
+> **Summary.** Boolean flag for eating.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -314,7 +378,10 @@ bool bEating;
 
 ### bCaught
 
-Header line 54 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCaught -->
+
+> **Summary.** Boolean flag for caught.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -323,7 +390,10 @@ bool bCaught;
 
 ### RefAnim
 
-Header line 57 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefAnim -->
+
+> **Summary.** Reference to the ref anim object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -334,7 +404,10 @@ Connected types: [UMIAFishAnimBase](MIAFishAnimBase.md).
 
 ### DefaultSwimSpeed
 
-Header line 60 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DefaultSwimSpeed -->
+
+> **Summary.** Rate or multiplier for default swim speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -343,7 +416,10 @@ float DefaultSwimSpeed;
 
 ### bOverwriteSpeed
 
-Header line 63 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bOverwriteSpeed -->
+
+> **Summary.** Boolean flag for overwrite speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -352,7 +428,10 @@ bool bOverwriteSpeed;
 
 ### ApproachRate
 
-Header line 66 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ApproachRate -->
+
+> **Summary.** Rate or multiplier for approach rate.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -361,7 +440,10 @@ float ApproachRate;
 
 ### ApproachSpeedScale
 
-Header line 69 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ApproachSpeedScale -->
+
+> **Summary.** Rate or multiplier for approach speed scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -370,7 +452,10 @@ float ApproachSpeedScale;
 
 ### AIController
 
-Header line 72 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AIController -->
+
+> **Summary.** Reference to the artificial intelligence controller object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -381,7 +466,10 @@ Connected types: [AMIAFishControllerBase](MIAFishControllerBase.md).
 
 ### HookPoint
 
-Header line 75 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HookPoint -->
+
+> **Summary.** Reference to the hook point object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -390,7 +478,10 @@ USceneComponent* HookPoint;
 
 ### HookPointSocketName
 
-Header line 78 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HookPointSocketName -->
+
+> **Summary.** Stored hook point socket name value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

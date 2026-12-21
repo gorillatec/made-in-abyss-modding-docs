@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared gimmick behavior and data; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGimmickBase">Open this type in the interactive class reference</a>
@@ -59,7 +63,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatebuttonhelp"></a>
 ### UpdateButtonHelp
 
-Header line 70 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:UpdateButtonHelp -->
+
+> **Summary.** Updates button help from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -80,7 +87,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-turnactortoselfwhilemoving"></a>
 ### TurnActorToSelfWhileMoving
 
-Header line 73 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:TurnActorToSelfWhileMoving -->
+
+> **Summary.** Handles turn actor to self while moving.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -102,7 +112,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-turnactortoself"></a>
 ### TurnActorToSelf
 
-Header line 76 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:TurnActorToSelf -->
+
+> **Summary.** Handles turn actor to self.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -123,7 +136,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stop"></a>
 ### Stop
 
-Header line 79 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:Stop -->
+
+> **Summary.** Always returns false.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -144,7 +160,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-sethide"></a>
 ### SetHide
 
-Header line 82 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetHide -->
+
+> **Summary.** Combines requested hide with disabled state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -162,7 +181,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setdisable"></a>
 ### SetDisable
 
-Header line 85 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetDisable -->
+
+> **Summary.** Stores disabled state then replaces the effective hidden state with the new disabled value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -180,7 +202,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setbusy"></a>
 ### SetBusy
 
-Header line 88 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetBusy -->
+
+> **Summary.** Sets busy.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -198,7 +223,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removegameplaytags"></a>
 ### RemoveGameplayTags
 
-Header line 91 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveGameplayTags -->
+
+> **Summary.** Removes gameplay tags from the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -216,7 +244,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-removegameplaytag"></a>
 ### RemoveGameplayTag
 
-Header line 94 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:RemoveGameplayTag -->
+
+> **Summary.** Removes gameplay tag from the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -234,7 +265,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onturnactor"></a>
 ### OnTurnActor
 
-Header line 97 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnTurnActor -->
+
+> **Summary.** Handles the turn actor event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -258,7 +292,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmoveactor"></a>
 ### OnMoveActor
 
-Header line 100 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnMoveActor -->
+
+> **Summary.** Handles the move actor event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -281,7 +318,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onhiddeningame"></a>
 ### OnHiddenInGame
 
-Header line 103 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:OnHiddenInGame -->
+
+> **Summary.** Handles the hidden in game event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -301,7 +341,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onchangesignificance"></a>
 ### OnChangeSignificance
 
-Header line 106 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:OnChangeSignificance -->
+
+> **Summary.** Handles the change significance event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -321,7 +364,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-moveactor"></a>
 ### MoveActor
 
-Header line 109 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MoveActor -->
+
+> **Summary.** Moves actor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -343,7 +389,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isinteractablenow"></a>
 ### IsInteractableNow
 
-Header line 112 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:IsInteractableNow -->
+
+> **Summary.** Reports whether interactable now is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -365,7 +414,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isinteractable"></a>
 ### IsInteractable
 
-Header line 115 · C++ access: `public` · overridable native event; pure
+
+<!-- auto-summary:methods:IsInteractable -->
+
+> **Summary.** Checks whether it is interactable.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent, BlueprintPure)
@@ -386,7 +438,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isbusy"></a>
 ### IsBusy
 
-Header line 118 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsBusy -->
+
+> **Summary.** Reports whether a gimmick interaction is in progress.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -404,7 +459,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-interact"></a>
 ### Interact
 
-Header line 121 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:Interact -->
+
+> **Summary.** Performs interact using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -426,7 +484,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initializeonloaded"></a>
 ### InitializeOnLoaded
 
-Header line 124 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:InitializeOnLoaded -->
+
+> **Summary.** Initializes on loaded data.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -446,7 +507,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasrequireditem"></a>
 ### HasRequiredItem
 
-Header line 127 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:HasRequiredItem -->
+
+> **Summary.** Checks whether it has required item.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -468,7 +532,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getownedgameplaytags"></a>
 ### GetOwnedGameplayTags
 
-Header line 130 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetOwnedGameplayTags -->
+
+> **Summary.** Writes tag container output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -486,7 +553,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getmappingpointtype"></a>
 ### GetMappingPointType
 
-Header line 133 · C++ access: `public` · overridable native event; pure
+
+<!-- auto-summary:methods:GetMappingPointType -->
+
+> **Summary.** Returns mapping point type data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent, BlueprintPure)
@@ -506,7 +576,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getgimmickparameter"></a>
 ### GetGimmickParameter
 
-Header line 136 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetGimmickParameter -->
+
+> **Summary.** Returns gimmick parameter data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -527,7 +600,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disableinteraction"></a>
 ### DisableInteraction
 
-Header line 139 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DisableInteraction -->
+
+> **Summary.** Disables interaction with this gimmick.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -545,7 +621,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkautodestroy"></a>
 ### CheckAutoDestroy
 
-Header line 142 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:CheckAutoDestroy -->
+
+> **Summary.** Checks auto destroy against current state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -567,7 +646,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-cancelhold"></a>
 ### CancelHold
 
-Header line 145 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:CancelHold -->
+
+> **Summary.** Checks whether cel hold is allowed.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -589,7 +671,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addgameplaytags"></a>
 ### AddGameplayTags
 
-Header line 148 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddGameplayTags -->
+
+> **Summary.** Adds gameplay tags to the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -607,7 +692,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addgameplaytag"></a>
 ### AddGameplayTag
 
-Header line 151 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddGameplayTag -->
+
+> **Summary.** Adds gameplay tag.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -625,7 +713,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasmatchinggameplaytag"></a>
 ### HasMatchingGameplayTag
 
-Header line 156 · C++ access: `public` · pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:HasMatchingGameplayTag -->
+
+> **Summary.** Reports whether matching gameplay tag is present or available.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -644,7 +735,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasanymatchinggameplaytags"></a>
 ### HasAnyMatchingGameplayTags
 
-Header line 159 · C++ access: `public` · pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:HasAnyMatchingGameplayTags -->
+
+> **Summary.** Reports whether any matching gameplay tags is present or available.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -663,7 +757,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hasallmatchinggameplaytags"></a>
 ### HasAllMatchingGameplayTags
 
-Header line 162 · C++ access: `public` · pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:HasAllMatchingGameplayTags -->
+
+> **Summary.** Reports whether all matching gameplay tags is present or available.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -685,7 +782,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### GimmickId
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GimmickId -->
+
+> **Summary.** Identifier for gimmick.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -694,7 +794,10 @@ int32 GimmickId;
 
 ### bInteractable
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInteractable -->
+
+> **Summary.** Boolean flag for interactable.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -703,7 +806,10 @@ bool bInteractable;
 
 ### bUseActivate
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseActivate -->
+
+> **Summary.** Controls whether activate is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -712,7 +818,10 @@ bool bUseActivate;
 
 ### bUseAltAction
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseAltAction -->
+
+> **Summary.** Controls whether alt action is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -721,7 +830,10 @@ bool bUseAltAction;
 
 ### bUseSpAction
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseSpAction -->
+
+> **Summary.** Controls whether sp action is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -730,7 +842,10 @@ bool bUseSpAction;
 
 ### bAllowAutoDestroy
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bAllowAutoDestroy -->
+
+> **Summary.** Boolean flag for allow auto destroy.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -739,7 +854,10 @@ bool bAllowAutoDestroy;
 
 ### bGimmickSerializable
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bGimmickSerializable -->
+
+> **Summary.** Boolean flag for gimmick serializable.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -748,7 +866,10 @@ bool bGimmickSerializable;
 
 ### bGimmickMarkable
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bGimmickMarkable -->
+
+> **Summary.** Boolean flag for gimmick markable.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -757,7 +878,10 @@ bool bGimmickMarkable;
 
 ### MappingPointType
 
-Header line 47 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MappingPointType -->
+
+> **Summary.** Category or mode used for mapping point type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -768,7 +892,10 @@ Connected types: [EMappingPointType](EMappingPointType.md).
 
 ### GimmickIndex
 
-Header line 50 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GimmickIndex -->
+
+> **Summary.** Position of gimmick in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -777,7 +904,10 @@ int32 GimmickIndex;
 
 ### LureItemID
 
-Header line 53 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:LureItemID -->
+
+> **Summary.** Identifier for lure item.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -786,7 +916,10 @@ int32 LureItemID;
 
 ### InvitationTime
 
-Header line 56 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InvitationTime -->
+
+> **Summary.** Timing value for invitation time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -795,7 +928,10 @@ float InvitationTime;
 
 ### IgnoreBusyCheckTags
 
-Header line 59 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IgnoreBusyCheckTags -->
+
+> **Summary.** Gameplay tag for ignore busy check tags.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -804,7 +940,10 @@ FGameplayTagContainer IgnoreBusyCheckTags;
 
 ### bUseSignificance
 
-Header line 62 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseSignificance -->
+
+> **Summary.** Controls whether significance is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -813,7 +952,10 @@ bool bUseSignificance;
 
 ### DefaultSignificance
 
-Header line 65 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DefaultSignificance -->
+
+> **Summary.** Category or mode used for default significance.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

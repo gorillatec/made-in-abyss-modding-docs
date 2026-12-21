@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds turbulent acceleration to particle velocity.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleModuleVelocityTurbulence">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Intensity
 
-Header line 12 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Intensity -->
+
+> **Summary.** Turbulence direction and strength.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FVector Intensity;
 
 ### LengthScale
 
-Header line 15 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:LengthScale -->
+
+> **Summary.** Spatial scale of turbulence changes.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float LengthScale;
 
 ### Tightness
 
-Header line 18 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Tightness -->
+
+> **Summary.** How quickly turbulent forces vary over space.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float Tightness;
 
 ### MaxAcceleration
 
-Header line 21 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxAcceleration -->
+
+> **Summary.** Maximum turbulence acceleration.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float MaxAcceleration;
 
 ### MaxVelocity
 
-Header line 24 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxVelocity -->
+
+> **Summary.** Maximum speed after turbulence.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

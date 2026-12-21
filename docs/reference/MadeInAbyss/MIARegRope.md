@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines reg rope gameplay or editor data and behavior; extends seeker base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIARegRope">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### IdleMoveBS
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:IdleMoveBS -->
+
+> **Summary.** Reference to the idle move bs object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ UBlendSpace1D* IdleMoveBS;
 
 ### ArmMeshPivot
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmMeshPivot -->
+
+> **Summary.** Reference to the arm mesh pivot object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ USceneComponent* ArmMeshPivot;
 
 ### ArmMesh
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmMesh -->
+
+> **Summary.** Reference to the arm mesh object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ USkeletalMeshComponent* ArmMesh;
 
 ### Wire
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Wire -->
+
+> **Summary.** Reference to the wire object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -64,7 +80,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### ArmOffsetLoc
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmOffsetLoc -->
+
+> **Summary.** Vector value for arm offset loc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -73,7 +92,10 @@ FVector ArmOffsetLoc;
 
 ### ArmOffsetRot
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ArmOffsetRot -->
+
+> **Summary.** Rotation value for arm offset rot.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -82,7 +104,10 @@ FRotator ArmOffsetRot;
 
 ### PerWireMaterialLength
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PerWireMaterialLength -->
+
+> **Summary.** Number or size of per wire material length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

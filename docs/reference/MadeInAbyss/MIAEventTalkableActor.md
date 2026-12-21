@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines event talkable actor gameplay or editor data and behavior; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAEventTalkableActor">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-sethide"></a>
 ### SetHide
 
-Header line 18 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetHide -->
+
+> **Summary.** Sets hide.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -50,7 +57,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### UUID
 
-Header line 10 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:UUID -->
+
+> **Summary.** Identifier for uu.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -59,7 +69,10 @@ int32 UUID;
 
 ### bIsHided
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsHided -->
+
+> **Summary.** Indicates whether the object is marked hided.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

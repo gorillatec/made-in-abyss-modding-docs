@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages skill tree interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASkillTreeWidget">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-getskilliconwidget"></a>
 ### GetSkillIconWidget
 
-Header line 26 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetSkillIconWidget -->
+
+> **Summary.** Returns skill icon widget data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-collectskillicons"></a>
 ### CollectSkillIcons
 
-Header line 29 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:CollectSkillIcons -->
+
+> **Summary.** Handles collect skill icons.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SubCategory
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SubCategory -->
+
+> **Summary.** Category or mode used for sub category.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +93,10 @@ Connected types: [ESkillSubCategory](ESkillSubCategory.md).
 
 ### SkillIcons
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SkillIcons -->
+
+> **Summary.** Lookup table for skill icons.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -91,7 +107,10 @@ Connected types: [UMIASkillIconWidget](MIASkillIconWidget.md).
 
 ### SkillLinks
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SkillLinks -->
+
+> **Summary.** Collection of skill links values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

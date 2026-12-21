@@ -4,6 +4,10 @@
 
 **Class · CascadeExtensionPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Decal component with particle-specific appearance and lifetime data.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FCascadeExtensionPlugin.ParticleDecalComponent">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ModuleID
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ModuleID -->
+
+> **Summary.** Identifier of the particle module that owns this decal.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ int32 ModuleID;
 
 ### TimeLeftUntilDestruction
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TimeLeftUntilDestruction -->
+
+> **Summary.** Remaining lifetime before this component is destroyed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float TimeLeftUntilDestruction;
 
 ### BaseScale
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BaseScale -->
+
+> **Summary.** Base size multiplier for the decal.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga player fishing behavior and data; extends ga player base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_FishingBase">Open this type in the interactive class reference</a>
@@ -51,7 +55,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onpulledhooksuccess"></a>
 ### OnPulledHookSuccess
 
-Header line 50 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnPulledHookSuccess -->
+
+> **Summary.** Handles the pulled hook success event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +76,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onpulledhookfail"></a>
 ### OnPulledHookFail
 
-Header line 53 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnPulledHookFail -->
+
+> **Summary.** Handles the pulled hook fail event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -87,7 +97,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onitembroken"></a>
 ### OnItemBroken
 
-Header line 56 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:OnItemBroken -->
+
+> **Summary.** Handles the item broken event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -105,7 +118,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onentrywatersurface"></a>
 ### OnEntryWaterSurface
 
-Header line 60 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnEntryWaterSurface -->
+
+> **Summary.** Handles the entry water surface event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -124,7 +140,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onendplaygotfish"></a>
 ### OnEndPlayGotFish
 
-Header line 63 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnEndPlayGotFish -->
+
+> **Summary.** Uses an explicit fishing-point context and the SDK cable attachment API.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -142,7 +161,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onendplayfishon"></a>
 ### OnEndPlayFishOn
 
-Header line 66 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnEndPlayFishOn -->
+
+> **Summary.** Has no local gameplay work; the reviewed native body only releases its value arguments.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -160,7 +182,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onendplayfailed"></a>
 ### OnEndPlayFailed
 
-Header line 69 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnEndPlayFailed -->
+
+> **Summary.** Replays the mapped fishing transitions.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -178,7 +203,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onendplaycatchfish"></a>
 ### OnEndPlayCatchFish
 
-Header line 72 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnEndPlayCatchFish -->
+
+> **Summary.** Replays the mapped fishing transitions.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -196,7 +224,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onendplaycasthookfailed"></a>
 ### OnEndPlayCastHookFailed
 
-Header line 75 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnEndPlayCastHookFailed -->
+
+> **Summary.** Handles the end play cast hook failed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -214,7 +245,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onendplaycasthook"></a>
 ### OnEndPlayCastHook
 
-Header line 78 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnEndPlayCastHook -->
+
+> **Summary.** Replays the mapped fishing transitions.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -232,7 +266,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onendmovetofishingpoint"></a>
 ### OnEndMoveToFishingPoint
 
-Header line 81 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnEndMoveToFishingPoint -->
+
+> **Summary.** Replays the mapped fishing transitions.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -250,7 +287,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcaststartlocationandrotation"></a>
 ### GetCastStartLocationAndRotation
 
-Header line 84 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCastStartLocationAndRotation -->
+
+> **Summary.** Writes the out location, out rotation.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -269,7 +309,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playpiranhasequence"></a>
 ### BP_PlayPiranhaSequence
 
-Header line 87 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_PlayPiranhaSequence -->
+
+> **Summary.** Performs Blueprint play piranha sequence using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -289,7 +332,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playgotfish"></a>
 ### BP_PlayGotFish
 
-Header line 90 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_PlayGotFish -->
+
+> **Summary.** Performs Blueprint play got fish using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -309,7 +355,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playfishon"></a>
 ### BP_PlayFishOn
 
-Header line 93 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_PlayFishOn -->
+
+> **Summary.** Performs Blueprint play fish on using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -329,7 +378,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playfailed"></a>
 ### BP_PlayFailed
 
-Header line 96 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_PlayFailed -->
+
+> **Summary.** Performs Blueprint play failed using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -349,7 +401,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playcatchfish"></a>
 ### BP_PlayCatchFish
 
-Header line 99 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_PlayCatchFish -->
+
+> **Summary.** Performs Blueprint play catch fish using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -369,7 +424,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playcasthookfailed"></a>
 ### BP_PlayCastHookFailed
 
-Header line 102 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_PlayCastHookFailed -->
+
+> **Summary.** Performs Blueprint play cast hook failed using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -389,7 +447,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_playcasthook"></a>
 ### BP_PlayCastHook
 
-Header line 105 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_PlayCastHook -->
+
+> **Summary.** Performs Blueprint play cast hook using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -409,7 +470,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onhitwatersurface"></a>
 ### BP_OnHitWaterSurface
 
-Header line 108 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnHitWaterSurface -->
+
+> **Summary.** Performs Blueprint on hit water surface using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -430,7 +494,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onexitwatersurface"></a>
 ### BP_OnExitWaterSurface
 
-Header line 111 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnExitWaterSurface -->
+
+> **Summary.** Performs Blueprint on exit water surface using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -452,7 +519,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onentrywatersurface"></a>
 ### BP_OnEntryWaterSurface
 
-Header line 114 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnEntryWaterSurface -->
+
+> **Summary.** Performs Blueprint on entry water surface using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -473,7 +543,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onendpiranhasequence"></a>
 ### BP_OnEndPiranhaSequence
 
-Header line 117 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnEndPiranhaSequence -->
+
+> **Summary.** Performs Blueprint on end piranha sequence using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -493,7 +566,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onendcutscene"></a>
 ### BP_OnEndCutscene
 
-Header line 120 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnEndCutscene -->
+
+> **Summary.** Performs Blueprint on end cutscene using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -513,7 +589,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_movetofishingpoint"></a>
 ### BP_MoveToFishingPoint
 
-Header line 123 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_MoveToFishingPoint -->
+
+> **Summary.** Performs Blueprint move to fishing point using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -536,7 +615,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefGimmick
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefGimmick -->
+
+> **Summary.** Reference to the ref gimmick object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -547,7 +629,10 @@ Connected types: [AMIAGimmickBase](MIAGimmickBase.md).
 
 ### RefFishingArea
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefFishingArea -->
+
+> **Summary.** Reference to the ref fishing area object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -558,7 +643,10 @@ Connected types: [AMIAFishingArea](MIAFishingArea.md).
 
 ### RefSpawner
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefSpawner -->
+
+> **Summary.** Reference to the ref spawner object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -569,7 +657,10 @@ Connected types: [AMIAFishSpawn](MIAFishSpawn.md).
 
 ### RefFishingRod
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefFishingRod -->
+
+> **Summary.** Reference to the ref fishing rod object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -580,7 +671,10 @@ Connected types: [AMIAHoldingItem_FishingRodBase](MIAHoldingItem_FishingRodBase.
 
 ### CastPointLocation
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CastPointLocation -->
+
+> **Summary.** Spatial value for cast point location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -589,7 +683,10 @@ FVector CastPointLocation;
 
 ### FilletPointLocation
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FilletPointLocation -->
+
+> **Summary.** Spatial value for fillet point location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -598,7 +695,10 @@ FVector FilletPointLocation;
 
 ### FishOnGroundActorClass
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FishOnGroundActorClass -->
+
+> **Summary.** Stored fish on ground actor class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -607,7 +707,10 @@ TSubclassOf<AActor> FishOnGroundActorClass;
 
 ### FFB_FishOn
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FFB_FishOn -->
+
+> **Summary.** Reference to the ffb fish on object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -616,7 +719,10 @@ UForceFeedbackEffect* FFB_FishOn;
 
 ### FFB_Fighting
 
-Header line 44 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FFB_Fighting -->
+
+> **Summary.** Reference to the ffb fighting object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

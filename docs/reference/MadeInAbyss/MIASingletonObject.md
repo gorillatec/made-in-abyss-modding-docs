@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines singleton object gameplay or editor data and behavior.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASingletonObject">Open this type in the interactive class reference</a>
@@ -39,7 +43,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setvoicevolume"></a>
 ### SetVoiceVolume
 
-Header line 48 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetVoiceVolume -->
+
+> **Summary.** Sets or updates voice volume.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -59,7 +66,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setsevolume"></a>
 ### SetSeVolume
 
-Header line 51 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetSeVolume -->
+
+> **Summary.** Sets or updates se volume.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -79,7 +89,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setmastervolume"></a>
 ### SetMasterVolume
 
-Header line 54 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetMasterVolume -->
+
+> **Summary.** Sets or updates master volume.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -99,7 +112,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setenvsevolume"></a>
 ### SetEnvSeVolume
 
-Header line 57 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetEnvSeVolume -->
+
+> **Summary.** Sets or updates env se volume.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -119,7 +135,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setenvmutevolume"></a>
 ### SetEnvMuteVolume
 
-Header line 60 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetEnvMuteVolume -->
+
+> **Summary.** Sets or updates env mute volume.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -139,7 +158,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playsystemse"></a>
 ### PlaySystemSe
 
-Header line 63 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlaySystemSe -->
+
+> **Summary.** Starts system se playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -158,7 +180,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playenemyse"></a>
 ### PlayEnemySe
 
-Header line 66 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayEnemySe -->
+
+> **Summary.** Starts enemy se.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -180,7 +205,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playcharacterfootstep"></a>
 ### PlayCharacterFootStep
 
-Header line 69 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayCharacterFootStep -->
+
+> **Summary.** World types 2 and 4 allow a missing surface.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -201,7 +229,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playadvse"></a>
 ### PlayAdvSe
 
-Header line 72 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayAdvSe -->
+
+> **Summary.** Replays observed cue parameters using UE audio.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -221,7 +252,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playactionse"></a>
 ### PlayActionSe
 
-Header line 75 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayActionSe -->
+
+> **Summary.** Starts action se.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -243,7 +277,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getinstance"></a>
 ### GetInstance
 
-Header line 78 · C++ access: `public` · pure; static
+
+<!-- auto-summary:methods:GetInstance -->
+
+> **Summary.** Returns instance.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -261,7 +298,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getgamebuilddate"></a>
 ### GetGameBuildDate
 
-Header line 81 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetGameBuildDate -->
+
+> **Summary.** Returns game build date.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -279,7 +319,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-deathevent"></a>
 ### DeathEvent
 
-Header line 84 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DeathEvent -->
+
+> **Summary.** Handles death event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -300,7 +343,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SystemSoundAsset
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SystemSoundAsset -->
+
+> **Summary.** Reference to the system sound asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -309,7 +355,10 @@ USoundCue* SystemSoundAsset;
 
 ### ActionSoundAsset
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ActionSoundAsset -->
+
+> **Summary.** Reference to the action sound asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -318,7 +367,10 @@ USoundCue* ActionSoundAsset;
 
 ### FootstepSoundAsset
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FootstepSoundAsset -->
+
+> **Summary.** Reference to the footstep sound asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -327,7 +379,10 @@ USoundCue* FootstepSoundAsset;
 
 ### AdvSoundAsset
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AdvSoundAsset -->
+
+> **Summary.** Reference to the adv sound asset object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -336,7 +391,10 @@ USoundCue* AdvSoundAsset;
 
 ### AngelScriptLevel
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AngelScriptLevel -->
+
+> **Summary.** Reference to the angel script level object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -347,7 +405,10 @@ Connected types: [AMIAAngelScriptLevel](MIAAngelScriptLevel.md).
 
 ### GameoverLevelCommon
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GameoverLevelCommon -->
+
+> **Summary.** Reference to the gameover level common object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -358,7 +419,10 @@ Connected types: [AMIAGameoverLevelCommon](MIAGameoverLevelCommon.md).
 
 ### GameoverLevelUnique
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GameoverLevelUnique -->
+
+> **Summary.** Reference to the gameover level unique object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -369,7 +433,10 @@ Connected types: [AMIAGameoverLevelUnique](MIAGameoverLevelUnique.md).
 
 ### bSoundfxMuted
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bSoundfxMuted -->
+
+> **Summary.** Boolean flag for soundfx muted.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -378,7 +445,10 @@ bool bSoundfxMuted;
 
 ### DebugFlag
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DebugFlag -->
+
+> **Summary.** Stored debug flag value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

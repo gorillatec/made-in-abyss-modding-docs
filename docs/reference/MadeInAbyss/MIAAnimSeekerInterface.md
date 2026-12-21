@@ -4,6 +4,10 @@
 
 **Interface · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines anim seeker interface gameplay or editor data and behavior; extends interface.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAnimSeekerInterface">Open this type in the interactive class reference</a>
@@ -37,7 +41,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stopnormalidlewalkruninterp"></a>
 ### StopNormalIdleWalkRunInterp
 
-Header line 20 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:StopNormalIdleWalkRunInterp -->
+
+> **Summary.** Stops normal idle walk run interp playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -57,7 +64,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stoplayeredblendmontage"></a>
 ### StopLayeredBlendMontage
 
-Header line 23 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:StopLayeredBlendMontage -->
+
+> **Summary.** Stops layered blend montage playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -77,7 +87,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setslidingroll"></a>
 ### SetSlidingRoll
 
-Header line 26 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetSlidingRoll -->
+
+> **Summary.** Sets or updates sliding roll.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -97,7 +110,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setropeairratio"></a>
 ### SetRopeAirRatio
 
-Header line 29 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetRopeAirRatio -->
+
+> **Summary.** Sets or updates rope air ratio.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -117,7 +133,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setaimvectorandrotator"></a>
 ### SetAimVectorAndRotator
 
-Header line 32 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetAimVectorAndRotator -->
+
+> **Summary.** Sets or updates aim vector and rotator.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -138,7 +157,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setaimoffset"></a>
 ### SetAimOffset
 
-Header line 35 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetAimOffset -->
+
+> **Summary.** Sets or updates aim offset.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -158,7 +180,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getaimingoffsetyaw"></a>
 ### GetAimingOffsetYaw
 
-Header line 38 · C++ access: `public` · overridable native event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:GetAimingOffsetYaw -->
+
+> **Summary.** Returns aiming offset yaw data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -179,7 +204,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enablelayer"></a>
 ### EnableLayer
 
-Header line 41 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:EnableLayer -->
+
+> **Summary.** Enables layer behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -200,7 +228,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disablelayer"></a>
 ### DisableLayer
 
-Header line 44 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:DisableLayer -->
+
+> **Summary.** Disables layer behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)

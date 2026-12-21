@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines gameover level unique gameplay or editor data and behavior; extends level script actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGameoverLevelUnique">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-gimmickdeath"></a>
 ### GimmickDeath
 
-Header line 12 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:GimmickDeath -->
+
+> **Summary.** Performs gimmick death using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enemydeath"></a>
 ### EnemyDeath
 
-Header line 15 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EnemyDeath -->
+
+> **Summary.** Performs enemy death using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)

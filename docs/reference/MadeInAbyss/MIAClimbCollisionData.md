@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups climb collision data fields including collision actor, collision comp into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAClimbCollisionData">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### CollisionActor
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CollisionActor -->
+
+> **Summary.** Reference to the collision actor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ AActor* CollisionActor;
 
 ### CollisionComp
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CollisionComp -->
+
+> **Summary.** Reference to the collision comp object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ UPrimitiveComponent* CollisionComp;
 
 ### Type
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Type -->
+
+> **Summary.** Category or mode used for type.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared ga reg rope behavior and data; extends ga artificial intelligence supporter base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_RegRopeBase">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-ontick"></a>
 ### OnTick
 
-Header line 33 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnTick -->
+
+> **Summary.** Handles the tick event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstatestarted"></a>
 ### OnStateStarted
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateStarted -->
+
+> **Summary.** Handles the state started event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateended"></a>
 ### OnStateEnded
 
-Header line 40 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateEnded -->
+
+> **Summary.** Handles the state ended event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onexpiredtime"></a>
 ### OnExpiredTime
 
-Header line 44 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnExpiredTime -->
+
+> **Summary.** Handles the expired time event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefGimmick
 
-Header line 17 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefGimmick -->
+
+> **Summary.** Reference to the ref gimmick object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -116,7 +135,10 @@ AActor* RefGimmick;
 
 ### RefHelper
 
-Header line 20 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefHelper -->
+
+> **Summary.** Reference to the ref helper object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -127,7 +149,10 @@ Connected types: [UMIARegRopeHelperComponent](MIARegRopeHelperComponent.md).
 
 ### RefPlayer
 
-Header line 23 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefPlayer -->
+
+> **Summary.** Reference to the ref player object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))
@@ -138,7 +163,10 @@ Connected types: [AMIAPlayerBase](MIAPlayerBase.md).
 
 ### RefHookPointArrow
 
-Header line 26 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefHookPointArrow -->
+
+> **Summary.** Reference to the ref hook point arrow object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))

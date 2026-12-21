@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Stores structured aihuman damage montages data for game functions.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAIHumanDamageMontages">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### Small
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Small -->
+
+> **Summary.** Collection of small values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ TArray<UAnimMontage*> Small;
 
 ### Midium
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Midium -->
+
+> **Summary.** Collection of midium values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ TArray<UAnimMontage*> Midium;
 
 ### Large
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Large -->
+
+> **Summary.** Reference to the large object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ UAnimMontage* Large;
 
 ### KnockdownLoop
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KnockdownLoop -->
+
+> **Summary.** Reference to the knockdown loop object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ UAnimMontage* KnockdownLoop;
 
 ### KnockdownToStandup
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KnockdownToStandup -->
+
+> **Summary.** Reference to the knockdown to standup object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ UAnimMontage* KnockdownToStandup;
 
 ### KnockdownToDead
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KnockdownToDead -->
+
+> **Summary.** Reference to the knockdown to dead object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ UAnimMontage* KnockdownToDead;
 
 ### StandingToDead
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StandingToDead -->
+
+> **Summary.** Reference to the standing to dead object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups exec ability argument fields including instigator, integer0 into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAExecAbilityArgument">Open this type in the interactive class reference</a>
@@ -20,7 +24,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### NotifyTag
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NotifyTag -->
+
+> **Summary.** Gameplay tag for notify tag.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -29,7 +36,10 @@ FGameplayTag NotifyTag;
 
 ### Integer0
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Integer0 -->
+
+> **Summary.** Numeric value for integer0.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -38,7 +48,10 @@ int32 Integer0;
 
 ### Integer1
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Integer1 -->
+
+> **Summary.** Numeric value for integer1.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -47,7 +60,10 @@ int32 Integer1;
 
 ### Vector
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Vector -->
+
+> **Summary.** Vector value for vector.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -56,7 +72,10 @@ FVector Vector;
 
 ### Location
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Location -->
+
+> **Summary.** Spatial value for location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -65,7 +84,10 @@ FVector Location;
 
 ### Rotation
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Rotation -->
+
+> **Summary.** Spatial value for rotation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -74,7 +96,10 @@ FRotator Rotation;
 
 ### Instigator
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Instigator -->
+
+> **Summary.** Reference to the instigator object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -83,7 +108,10 @@ AActor* Instigator;
 
 ### Target
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Target -->
+
+> **Summary.** Reference to the target object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -92,7 +120,10 @@ AActor* Target;
 
 ### OptionalObject
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OptionalObject -->
+
+> **Summary.** Reference to the optional object object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

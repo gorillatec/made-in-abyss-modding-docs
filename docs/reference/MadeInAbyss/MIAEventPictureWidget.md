@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages event picture interface elements; extends pause user widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAEventPictureWidget">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-playanime"></a>
 ### PlayAnime
 
-Header line 25 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:PlayAnime -->
+
+> **Summary.** Starts anime playback or behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -53,7 +60,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-loadimage"></a>
 ### LoadImage
 
-Header line 28 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:LoadImage -->
+
+> **Summary.** Performs load image using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -73,7 +83,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-hideimage"></a>
 ### HideImage
 
-Header line 31 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:HideImage -->
+
+> **Summary.** Hides image from view.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -94,7 +107,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-fixedshowimage"></a>
 ### FixedShowImage
 
-Header line 34 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:FixedShowImage -->
+
+> **Summary.** Performs fixed show image using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -114,7 +130,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-animeinout"></a>
 ### AnimeInOut
 
-Header line 37 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:AnimeInOut -->
+
+> **Summary.** Performs anime in out using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -139,7 +158,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### OnLoadedPicture
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnLoadedPicture -->
+
+> **Summary.** Callback invoked when loaded picture occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintCallable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -150,7 +172,10 @@ Connected types: [FEventPictureWidgetDelegate](EventPictureWidgetDelegateDelegat
 
 ### OnEndedAnimation
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnEndedAnimation -->
+
+> **Summary.** Callback invoked when ended animation occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintCallable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -161,7 +186,10 @@ Connected types: [FEventPictureWidgetDelegate](EventPictureWidgetDelegateDelegat
 
 ### PictureId
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PictureId -->
+
+> **Summary.** Identifier for picture.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -170,7 +198,10 @@ int32 PictureId;
 
 ### bIsHided
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsHided -->
+
+> **Summary.** Indicates whether the object is marked hided.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

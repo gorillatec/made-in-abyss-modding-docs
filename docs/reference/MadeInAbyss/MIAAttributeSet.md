@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines attribute set gameplay or editor data and behavior; extends attribute set.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAAttributeSet">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MaxHealth
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MaxHealth -->
+
+> **Summary.** Stored max health value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ FGameplayAttributeData MaxHealth;
 
 ### Health
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Health -->
+
+> **Summary.** Stored health value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ FGameplayAttributeData Health;
 
 ### MoveSpeed
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MoveSpeed -->
+
+> **Summary.** Rate or multiplier for move speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ FGameplayAttributeData MoveSpeed;
 
 ### AttackPower
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackPower -->
+
+> **Summary.** Stored attack power value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ FGameplayAttributeData AttackPower;
 
 ### DefensePower
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DefensePower -->
+
+> **Summary.** Stored defense power value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ FGameplayAttributeData DefensePower;
 
 ### Damage
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Damage -->
+
+> **Summary.** Stored damage value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

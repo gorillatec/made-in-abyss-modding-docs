@@ -4,6 +4,10 @@
 
 **Class · AngelscriptCode** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Base for asynchronous automation steps with setup, cleanup, description and update hooks.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FAngelscriptCode.LatentAutomationCommand">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-update"></a>
 ### Update
 
-Header line 22 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:Update -->
+
+> **Summary.** Advances the command and reports completion.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-describe"></a>
 ### Describe
 
-Header line 25 · C++ access: `public` · Blueprint implementation event; pure (UE4 const/output rule)
+
+<!-- auto-summary:methods:Describe -->
+
+> **Summary.** Returns a description for the automation runner.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -70,7 +80,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-before"></a>
 ### Before
 
-Header line 28 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:Before -->
+
+> **Summary.** Runs setup before the latent test step.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -90,7 +103,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-after"></a>
 ### After
 
-Header line 31 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:After -->
+
+> **Summary.** Runs cleanup after the latent test step.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -113,7 +129,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### World
 
-Header line 13 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:World -->
+
+> **Summary.** World in which the latent command runs.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -122,7 +141,10 @@ UWorld* World;
 
 ### bAllowTimeout
 
-Header line 16 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:bAllowTimeout -->
+
+> **Summary.** Whether this test step may time out.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

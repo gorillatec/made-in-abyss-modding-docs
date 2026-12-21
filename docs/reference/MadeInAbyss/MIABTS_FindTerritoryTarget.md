@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines bts find territory target gameplay or editor data and behavior; extends bt service.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABTS_FindTerritoryTarget">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bPlayerOnly
 
-Header line 12 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPlayerOnly -->
+
+> **Summary.** Boolean flag for player only.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ bool bPlayerOnly;
 
 ### RadiusMin
 
-Header line 15 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RadiusMin -->
+
+> **Summary.** Numeric value for radius min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ float RadiusMin;
 
 ### RadiusMax
 
-Header line 18 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RadiusMax -->
+
+> **Summary.** Numeric value for radius max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float RadiusMax;
 
 ### HalfAngle
 
-Header line 21 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:HalfAngle -->
+
+> **Summary.** Numeric value for half angle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float HalfAngle;
 
 ### BackWeight
 
-Header line 24 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:BackWeight -->
+
+> **Summary.** Numeric value for back weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ float BackWeight;
 
 ### RetargetWeight
 
-Header line 27 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RetargetWeight -->
+
+> **Summary.** Numeric value for retarget weight.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ float RetargetWeight;
 
 ### RadiusOffset
 
-Header line 30 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RadiusOffset -->
+
+> **Summary.** Spatial value for radius offset.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +114,10 @@ float RadiusOffset;
 
 ### Observed
 
-Header line 33 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:Observed -->
+
+> **Summary.** Stored observed value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +126,10 @@ FBlackboardKeySelector Observed;
 
 ### ServiceIndex
 
-Header line 36 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:ServiceIndex -->
+
+> **Summary.** Position of service in its collection.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

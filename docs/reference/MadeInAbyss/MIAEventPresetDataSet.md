@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines event preset data set gameplay or editor data and behavior; extends data asset.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAEventPresetDataSet">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### PresetCamera
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PresetCamera -->
+
+> **Summary.** Collection of preset camera values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -37,7 +44,10 @@ Connected types: [FMIAPresetCameraStruct](MIAPresetCameraStruct.md).
 
 ### CinemaCamera
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CinemaCamera -->
+
+> **Summary.** Collection of cinema camera values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

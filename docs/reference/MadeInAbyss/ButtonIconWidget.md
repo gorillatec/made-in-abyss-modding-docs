@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Displays or manages button icon interface elements; extends icon base widget.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.ButtonIconWidget">Open this type in the interactive class reference</a>
@@ -36,7 +40,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-settexturekind"></a>
 ### SetTextureKind
 
-Header line 45 · C++ access: `public` · overridable native event; callable
+
+<!-- auto-summary:methods:SetTextureKind -->
+
+> **Summary.** Sets texture kind.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintNativeEvent)
@@ -57,7 +64,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setplatformpc"></a>
 ### SetPlatformPC
 
-Header line 48 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetPlatformPC -->
+
+> **Summary.** Records whether the current platform is PC for button icon selection.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -75,7 +85,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setpadbuttoniconwithconvflag"></a>
 ### SetPadButtonIconWithConvFlag
 
-Header line 51 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetPadButtonIconWithConvFlag -->
+
+> **Summary.** Sets or updates pad button icon with conv flag.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -97,7 +110,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setpadbuttonicon"></a>
 ### SetPadButtonIcon
 
-Header line 54 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetPadButtonIcon -->
+
+> **Summary.** Sets or updates pad button icon.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -118,7 +134,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setdecidedrr"></a>
 ### SetDecidedRR
 
-Header line 57 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetDecidedRR -->
+
+> **Summary.** Reads the current OK and Cancel button preference into the widget.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -136,7 +155,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setbuttoniconsize"></a>
 ### SetButtonIconSize
 
-Header line 60 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:SetButtonIconSize -->
+
+> **Summary.** Sets or updates button icon size.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -157,7 +179,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getbuttoniconwidth"></a>
 ### GetButtonIconWidth
 
-Header line 63 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:GetButtonIconWidth -->
+
+> **Summary.** Returns button icon width data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -178,7 +203,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-directiconid"></a>
 ### DirectIconId
 
-Header line 66 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:DirectIconId -->
+
+> **Summary.** Performs direct icon identifier using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -199,7 +227,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convertspriteidfrombuttonid"></a>
 ### ConvertSpriteIdFromButtonId
 
-Header line 69 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ConvertSpriteIdFromButtonId -->
+
+> **Summary.** Converts sprite id from button id.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -219,7 +250,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-convertcommonbuttonid"></a>
 ### ConvertCommonButtonId
 
-Header line 72 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ConvertCommonButtonId -->
+
+> **Summary.** Maps OK and Cancel between the selected confirm and cancel buttons.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -241,7 +275,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### ButtonIconId
 
-Header line 13 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ButtonIconId -->
+
+> **Summary.** Identifier for button icon.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -252,7 +289,10 @@ Connected types: [EButtonIconId](EButtonIconId.md).
 
 ### SprtIconId
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SprtIconId -->
+
+> **Summary.** Identifier for sprt icon.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -261,7 +301,10 @@ int32 SprtIconId;
 
 ### bIsDecideRR
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsDecideRR -->
+
+> **Summary.** Indicates whether the object is marked decide rr.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -270,7 +313,10 @@ bool bIsDecideRR;
 
 ### bPlatformPC
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPlatformPC -->
+
+> **Summary.** Boolean flag for platform pc.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -279,7 +325,10 @@ bool bPlatformPC;
 
 ### TextureKind
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TextureKind -->
+
+> **Summary.** Category or mode used for texture kind.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -290,7 +339,10 @@ Connected types: [EButtonTextureKind](EButtonTextureKind.md).
 
 ### ImageSize
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ImageSize -->
+
+> **Summary.** Number or size of image size.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -299,7 +351,10 @@ FVector2D ImageSize;
 
 ### bMainScreen
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bMainScreen -->
+
+> **Summary.** Boolean flag for main screen.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -308,7 +363,10 @@ bool bMainScreen;
 
 ### bNotConvert
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bNotConvert -->
+
+> **Summary.** Boolean flag for not convert.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -317,7 +375,10 @@ bool bNotConvert;
 
 ### bFixedButton
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bFixedButton -->
+
+> **Summary.** Boolean flag for fixed button.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -326,7 +387,10 @@ bool bFixedButton;
 
 ### bQTEButton
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bQTEButton -->
+
+> **Summary.** Boolean flag for Quick Time Event button.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for ga player climb wall.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGA_Player_ClimbWall">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onstartmantleup"></a>
 ### OnStartMantleUp
 
-Header line 19 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStartMantleUp -->
+
+> **Summary.** Handles the start mantle up event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -53,7 +60,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstartmantledown"></a>
 ### OnStartMantleDown
 
-Header line 22 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStartMantleDown -->
+
+> **Summary.** Handles the start mantle down event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onslipped"></a>
 ### OnSlipped
 
-Header line 25 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnSlipped -->
+
+> **Summary.** Handles the slipped event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +102,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreachedbottom"></a>
 ### OnReachedBottom
 
-Header line 28 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnReachedBottom -->
+
+> **Summary.** Handles the reached bottom event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +123,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmovetofinished"></a>
 ### OnMoveToFinished
 
-Header line 32 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnMoveToFinished -->
+
+> **Summary.** Handles the move to finished event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -125,7 +144,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onmovetoalmostarrived"></a>
 ### OnMoveToAlmostArrived
 
-Header line 35 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnMoveToAlmostArrived -->
+
+> **Summary.** Handles the move to almost arrived event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -143,7 +165,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onleftbottom"></a>
 ### OnLeftBottom
 
-Header line 39 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnLeftBottom -->
+
+> **Summary.** Handles the left bottom event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -161,7 +186,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onattachedholdingitem"></a>
 ### OnAttachedHoldingItem
 
-Header line 42 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnAttachedHoldingItem -->
+
+> **Summary.** Handles the attached holding item event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -180,7 +208,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onattachedholdingitem"></a>
 ### BP_OnAttachedHoldingItem
 
-Header line 45 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnAttachedHoldingItem -->
+
+> **Summary.** Performs Blueprint on attached holding item using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -203,7 +234,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### FallDamageCorrectNorm
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FallDamageCorrectNorm -->
+
+> **Summary.** Numeric value for fall damage correct norm.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -212,7 +246,10 @@ float FallDamageCorrectNorm;
 
 ### FallDamageCorrectExponent
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FallDamageCorrectExponent -->
+
+> **Summary.** Numeric value for fall damage correct exponent.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

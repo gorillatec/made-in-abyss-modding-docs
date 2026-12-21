@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines cooking control gameplay or editor data and behavior.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACookingControl">Open this type in the interactive class reference</a>
@@ -31,7 +35,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-isreleasedrecipe"></a>
 ### IsReleasedRecipe
 
-Header line 21 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsReleasedRecipe -->
+
+> **Summary.** Checks whether the record has been released recipe.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -50,7 +57,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initialize"></a>
 ### Initialize
 
-Header line 24 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Initialize -->
+
+> **Summary.** Initializes the cooking control state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrecoverysubgaugeinfo"></a>
 ### GetRecoverySubgaugeInfo
 
-Header line 27 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetRecoverySubgaugeInfo -->
+
+> **Summary.** Only satiety and stamina contribute subgauge recovery.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -91,7 +104,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrecoverylifeinfo"></a>
 ### GetRecoveryLifeInfo
 
-Header line 30 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetRecoveryLifeInfo -->
+
+> **Summary.** Writes the value, value, rate.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -113,7 +129,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getrecipetlist"></a>
 ### GetRecipetList
 
-Header line 33 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetRecipetList -->
+
+> **Summary.** Returns result.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -134,7 +153,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RecipeReleaseFlags
 
-Header line 15 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RecipeReleaseFlags -->
+
+> **Summary.** Collection of recipe release flags values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

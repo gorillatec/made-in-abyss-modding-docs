@@ -4,6 +4,10 @@
 
 **Class · USoundPlugin** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Declares interactive sound, voice, vowel and music test controls; SDK methods are stubs.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FUSoundPlugin.USoundTestActor">Open this type in the interactive class reference</a>
@@ -53,7 +57,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stopvowel"></a>
 ### StopVowel
 
-Header line 47 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopVowel -->
+
+> **Summary.** Stops the selected vowel test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +78,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopvoice"></a>
 ### StopVoice
 
-Header line 50 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopVoice -->
+
+> **Summary.** Stops the selected voice test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -89,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopusound"></a>
 ### StopUSound
 
-Header line 53 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopUSound -->
+
+> **Summary.** Stops the selected usound test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -107,7 +120,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopse"></a>
 ### StopSe
 
-Header line 56 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopSe -->
+
+> **Summary.** Stops the selected se test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -125,7 +141,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopmusicsoundcue"></a>
 ### StopMusicSoundCue
 
-Header line 59 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopMusicSoundCue -->
+
+> **Summary.** Stops the selected music sound cue test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -143,7 +162,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-stopmusic"></a>
 ### StopMusic
 
-Header line 62 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopMusic -->
+
+> **Summary.** Stops the selected music test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -161,7 +183,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevvowelid"></a>
 ### PrevVowelID
 
-Header line 65 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevVowelID -->
+
+> **Summary.** Selects the previous vowel cue ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -179,7 +204,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevvoiceid"></a>
 ### PrevVoiceID
 
-Header line 68 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevVoiceID -->
+
+> **Summary.** Selects the previous voice cue ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -197,7 +225,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevseid"></a>
 ### PrevSeID
 
-Header line 71 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevSeID -->
+
+> **Summary.** Selects the previous se cue ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -215,7 +246,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-prevmusicid"></a>
 ### PrevMusicID
 
-Header line 74 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PrevMusicID -->
+
+> **Summary.** Selects the previous music cue ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -233,7 +267,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playvowel"></a>
 ### PlayVowel
 
-Header line 77 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayVowel -->
+
+> **Summary.** Starts the selected vowel test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -251,7 +288,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playvoice"></a>
 ### PlayVoice
 
-Header line 80 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayVoice -->
+
+> **Summary.** Starts the selected voice test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -269,7 +309,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playusound"></a>
 ### PlayUSound
 
-Header line 83 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayUSound -->
+
+> **Summary.** Starts the selected usound test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -287,7 +330,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playse"></a>
 ### PlaySe
 
-Header line 86 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlaySe -->
+
+> **Summary.** Starts the selected se test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -305,7 +351,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playmusicsoundcue"></a>
 ### PlayMusicSoundCue
 
-Header line 89 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayMusicSoundCue -->
+
+> **Summary.** Starts the selected music sound cue test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -323,7 +372,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playmusic"></a>
 ### PlayMusic
 
-Header line 92 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayMusic -->
+
+> **Summary.** Starts the selected music test sound.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -341,7 +393,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextvowelid"></a>
 ### NextVowelID
 
-Header line 95 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextVowelID -->
+
+> **Summary.** Advances the selected vowel cue ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -359,7 +414,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextvoiceid"></a>
 ### NextVoiceID
 
-Header line 98 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextVoiceID -->
+
+> **Summary.** Advances the selected voice cue ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -377,7 +435,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextseid"></a>
 ### NextSeID
 
-Header line 101 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextSeID -->
+
+> **Summary.** Advances the selected se cue ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -395,7 +456,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-nextmusicid"></a>
 ### NextMusicID
 
-Header line 104 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:NextMusicID -->
+
+> **Summary.** Advances the selected music cue ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -413,7 +477,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menuup"></a>
 ### MenuUp
 
-Header line 107 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuUp -->
+
+> **Summary.** Moves focus to the previous option.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -431,7 +498,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menuright"></a>
 ### MenuRight
 
-Header line 110 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuRight -->
+
+> **Summary.** Selects the next value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -449,7 +519,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menuon"></a>
 ### MenuOn
 
-Header line 113 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuOn -->
+
+> **Summary.** Opens the sound test menu.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -467,7 +540,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menuok"></a>
 ### MenuOk
 
-Header line 116 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuOk -->
+
+> **Summary.** Confirms the focused sound-test option.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -485,7 +561,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menuleft"></a>
 ### MenuLeft
 
-Header line 119 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuLeft -->
+
+> **Summary.** Selects the previous value.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -503,7 +582,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menudown"></a>
 ### MenuDown
 
-Header line 122 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuDown -->
+
+> **Summary.** Moves focus to the next option.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -521,7 +603,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-menucancel"></a>
 ### MenuCancel
 
-Header line 125 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:MenuCancel -->
+
+> **Summary.** Cancels the current menu action.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -542,7 +627,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MusicId
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MusicId -->
+
+> **Summary.** Current music cue identifier.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -551,7 +639,10 @@ int32 MusicId;
 
 ### VoiceId
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VoiceId -->
+
+> **Summary.** Current voice cue identifier.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -560,7 +651,10 @@ int32 VoiceId;
 
 ### SeBank
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SeBank -->
+
+> **Summary.** Current sound-effect bank identifier.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -569,7 +663,10 @@ int32 SeBank;
 
 ### SeId
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SeId -->
+
+> **Summary.** Current sound-effect cue identifier.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -578,7 +675,10 @@ int32 SeId;
 
 ### VowelId
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VowelId -->
+
+> **Summary.** Current vowel cue identifier.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -587,7 +687,10 @@ int32 VowelId;
 
 ### SoundCueId
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SoundCueId -->
+
+> **Summary.** Current standalone sound-cue identifier.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -596,7 +699,10 @@ int32 SoundCueId;
 
 ### MusicSoundWaveName
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MusicSoundWaveName -->
+
+> **Summary.** Optional sound-wave name for the music test.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -605,7 +711,10 @@ FString MusicSoundWaveName;
 
 ### VowelSoundWaveName
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VowelSoundWaveName -->
+
+> **Summary.** Optional sound-wave name for the vowel test.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -614,7 +723,10 @@ FString VowelSoundWaveName;
 
 ### MusicSoundCueBase
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MusicSoundCueBase -->
+
+> **Summary.** Optional sound cue for the music test.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -623,7 +735,10 @@ USoundCue* MusicSoundCueBase;
 
 ### VowelSoundCueBase
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:VowelSoundCueBase -->
+
+> **Summary.** Optional sound cue for the vowel test.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -632,7 +747,10 @@ USoundCue* VowelSoundCueBase;
 
 ### FaceActor
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FaceActor -->
+
+> **Summary.** Actor whose face can receive vowel morph updates.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

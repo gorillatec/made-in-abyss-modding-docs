@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds water surface effect behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAWaterSurfaceEffectComponent">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onownerlanded"></a>
 ### OnOwnerLanded
 
-Header line 34 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnOwnerLanded -->
+
+> **Summary.** Handles the owner landed event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onownerjumped"></a>
 ### OnOwnerJumped
 
-Header line 37 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnOwnerJumped -->
+
+> **Summary.** Handles the owner jumped event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### EffectDataSet
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EffectDataSet -->
+
+> **Summary.** Reference to the effect data set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +93,10 @@ Connected types: [UMIAWaterSurfaceEffectDataSet](MIAWaterSurfaceEffectDataSet.md
 
 ### OnDeepWaterSurfaceInDelegate
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnDeepWaterSurfaceInDelegate -->
+
+> **Summary.** Callback invoked when deep water surface in delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -91,7 +107,10 @@ Connected types: [FMIAWaterSurfaceInDelegate](MIAWaterSurfaceInDelegateDelegate.
 
 ### OnDeepWaterSurfaceOutDelegate
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnDeepWaterSurfaceOutDelegate -->
+
+> **Summary.** Callback invoked when deep water surface out delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -102,7 +121,10 @@ Connected types: [FMIAWaterSurfaceOutDelegate](MIAWaterSurfaceOutDelegateDelegat
 
 ### RefOwnerChara
 
-Header line 28 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefOwnerChara -->
+
+> **Summary.** Reference to the ref owner chara object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for seeker melee attack info set.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASeekerMeleeAttackInfoSet">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-execimport"></a>
 ### ExecImport
 
-Header line 23 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ExecImport -->
+
+> **Summary.** Performs exec import using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -49,7 +56,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### FirstChargeTime
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FirstChargeTime -->
+
+> **Summary.** Timing value for first charge time.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -58,7 +68,10 @@ float FirstChargeTime;
 
 ### ForwardChargeLimitHeight
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForwardChargeLimitHeight -->
+
+> **Summary.** Spatial limit or size for forward charge limit height.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -67,7 +80,10 @@ float ForwardChargeLimitHeight;
 
 ### Infos
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Infos -->
+
+> **Summary.** Collection of infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

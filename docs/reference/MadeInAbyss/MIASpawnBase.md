@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared spawn behavior and data; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASpawnBase">Open this type in the interactive class reference</a>
@@ -35,7 +39,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-killenemy"></a>
 ### KillEnemy
 
-Header line 89 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:KillEnemy -->
+
+> **Summary.** Performs kill enemy using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -53,7 +60,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isterritoryinside"></a>
 ### IsTerritoryInside
 
-Header line 92 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsTerritoryInside -->
+
+> **Summary.** Checks whether it is territory inside.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -73,7 +83,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isconditionmatch"></a>
 ### IsConditionMatch
 
-Header line 96 · C++ access: `protected` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:IsConditionMatch -->
+
+> **Summary.** Reports whether condition match is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -93,7 +106,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getspawnednum"></a>
 ### GetSpawnedNum
 
-Header line 100 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetSpawnedNum -->
+
+> **Summary.** Returns spawned num data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -111,7 +127,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-foundplayer"></a>
 ### FoundPlayer
 
-Header line 103 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:FoundPlayer -->
+
+> **Summary.** Handles found player.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -129,7 +148,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-eventspawnenemyactor"></a>
 ### EventSpawnEnemyActor
 
-Header line 107 · C++ access: `protected` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:EventSpawnEnemyActor -->
+
+> **Summary.** Handles the spawn enemy actor event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -149,7 +171,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-drawoutlinetransform"></a>
 ### DrawOutlineTransform
 
-Header line 111 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DrawOutlineTransform -->
+
+> **Summary.** Draws outline transform in the current view.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -168,7 +193,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-drawoutline"></a>
 ### DrawOutline
 
-Header line 114 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DrawOutline -->
+
+> **Summary.** Has no local gameplay work; the reviewed native body only releases its value arguments.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -186,7 +214,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkisonnavmesh"></a>
 ### CheckIsOnNavMesh
 
-Header line 118 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:CheckIsOnNavMesh -->
+
+> **Summary.** Projects a spawn point onto navmesh using the first enemy type agent size.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -209,7 +240,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SpawnEnemies
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnEnemies -->
+
+> **Summary.** Collection of spawn enemies values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -220,7 +254,10 @@ Connected types: [AMIAEnemyBase](MIAEnemyBase.md).
 
 ### StatusID
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:StatusID -->
+
+> **Summary.** Identifier for status.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -229,7 +266,10 @@ int32 StatusID;
 
 ### bRandomSpawnLocation
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bRandomSpawnLocation -->
+
+> **Summary.** Boolean flag for random spawn location.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -238,7 +278,10 @@ bool bRandomSpawnLocation;
 
 ### SpawnTargets
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnTargets -->
+
+> **Summary.** Collection of spawn targets values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -247,7 +290,10 @@ TArray<ATargetPoint*> SpawnTargets;
 
 ### SafeSpawnTargets
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SafeSpawnTargets -->
+
+> **Summary.** Collection of safe spawn targets values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -258,7 +304,10 @@ Connected types: [FSafeSpawnTarget](SafeSpawnTarget.md).
 
 ### CheckPoints
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CheckPoints -->
+
+> **Summary.** Collection of check points values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -267,7 +316,10 @@ TArray<ATargetPoint*> CheckPoints;
 
 ### EnemySizeInfos
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:EnemySizeInfos -->
+
+> **Summary.** Collection of enemy size infos values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -278,7 +330,10 @@ Connected types: [FEnemySizeInfo](EnemySizeInfo.md).
 
 ### TerritoryRadius
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TerritoryRadius -->
+
+> **Summary.** Spatial limit or size for territory radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -287,7 +342,10 @@ float TerritoryRadius;
 
 ### TerritoryHeight
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TerritoryHeight -->
+
+> **Summary.** Spatial limit or size for territory height.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -296,7 +354,10 @@ float TerritoryHeight;
 
 ### bPlayerIsInside
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPlayerIsInside -->
+
+> **Summary.** Boolean flag for player is inside.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -305,7 +366,10 @@ bool bPlayerIsInside;
 
 ### bSleeping
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bSleeping -->
+
+> **Summary.** Boolean flag for sleeping.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -314,7 +378,10 @@ bool bSleeping;
 
 ### bCheckNavMesh
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCheckNavMesh -->
+
+> **Summary.** Boolean flag for check nav mesh.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -323,7 +390,10 @@ bool bCheckNavMesh;
 
 ### bCheckCharacter
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCheckCharacter -->
+
+> **Summary.** Boolean flag for check character.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -332,7 +402,10 @@ bool bCheckCharacter;
 
 ### bInvokeEvent
 
-Header line 58 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInvokeEvent -->
+
+> **Summary.** Boolean flag for invoke event.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -341,7 +414,10 @@ bool bInvokeEvent;
 
 ### bEventBattle
 
-Header line 61 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEventBattle -->
+
+> **Summary.** Boolean flag for event battle.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -350,7 +426,10 @@ bool bEventBattle;
 
 ### bUseGroundingDirection
 
-Header line 64 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseGroundingDirection -->
+
+> **Summary.** Controls whether grounding direction is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -359,7 +438,10 @@ bool bUseGroundingDirection;
 
 ### AppearDelayMin
 
-Header line 67 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AppearDelayMin -->
+
+> **Summary.** Numeric value for appear delay min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -368,7 +450,10 @@ float AppearDelayMin;
 
 ### AppearDelayMax
 
-Header line 70 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AppearDelayMax -->
+
+> **Summary.** Numeric value for appear delay max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -377,7 +462,10 @@ float AppearDelayMax;
 
 ### bUseBoxTerritory
 
-Header line 73 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseBoxTerritory -->
+
+> **Summary.** Controls whether box territory is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -386,7 +474,10 @@ bool bUseBoxTerritory;
 
 ### bInsideBoxTerritory
 
-Header line 76 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bInsideBoxTerritory -->
+
+> **Summary.** Boolean flag for inside box territory.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -395,7 +486,10 @@ bool bInsideBoxTerritory;
 
 ### SpawnedList
 
-Header line 80 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedList -->
+
+> **Summary.** Collection of spawned list values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -406,7 +500,10 @@ Connected types: [AMIAEnemyBase](MIAEnemyBase.md).
 
 ### SpawnStack
 
-Header line 83 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnStack -->
+
+> **Summary.** Collection of spawn stack values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

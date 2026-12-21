@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides reusable lib fade helper functions; extends blueprint function library.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.LibFade">Open this type in the interactive class reference</a>
@@ -36,7 +40,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setwhiteout"></a>
 ### SetWhiteOut
 
-Header line 15 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetWhiteOut -->
+
+> **Summary.** Sets white out.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -55,7 +62,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setfadein"></a>
 ### SetFadeIn
 
-Header line 18 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetFadeIn -->
+
+> **Summary.** Sets fade in.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -74,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setblackout"></a>
 ### SetBlackOut
 
-Header line 21 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:SetBlackOut -->
+
+> **Summary.** Sets black out.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -93,7 +106,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-iswhiteout"></a>
 ### IsWhiteOut
 
-Header line 24 · C++ access: `public` · pure; static; world context
+
+<!-- auto-summary:methods:IsWhiteOut -->
+
+> **Summary.** Reports whether white out is true.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure, meta=(WorldContext="WorldContextObject"))
@@ -112,7 +128,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfadeout"></a>
 ### IsFadeOut
 
-Header line 27 · C++ access: `public` · pure; static; world context
+
+<!-- auto-summary:methods:IsFadeOut -->
+
+> **Summary.** Checks whether the viewport is currently fading out.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure, meta=(WorldContext="WorldContextObject"))
@@ -131,7 +150,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isfaded"></a>
 ### IsFaded
 
-Header line 30 · C++ access: `public` · pure; static; world context
+
+<!-- auto-summary:methods:IsFaded -->
+
+> **Summary.** Checks whether the fade widget is currently visible or active.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure, meta=(WorldContext="WorldContextObject"))
@@ -150,7 +172,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isblackout"></a>
 ### IsBlackOut
 
-Header line 33 · C++ access: `public` · pure; static; world context
+
+<!-- auto-summary:methods:IsBlackOut -->
+
+> **Summary.** Checks whether the viewport is fully blacked out.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure, meta=(WorldContext="WorldContextObject"))
@@ -169,7 +194,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initfade_whiteout"></a>
 ### InitFade_WhiteOut
 
-Header line 36 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:InitFade_WhiteOut -->
+
+> **Summary.** Initializes fade white out.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -187,7 +215,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-initfade_blackout"></a>
 ### InitFade_BlackOut
 
-Header line 39 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:InitFade_BlackOut -->
+
+> **Summary.** Initializes fade black out.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))
@@ -205,7 +236,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bindendedfadeevent"></a>
 ### BindEndedFadeEvent
 
-Header line 42 · C++ access: `public` · callable; static; world context
+
+<!-- auto-summary:methods:BindEndedFadeEvent -->
+
+> **Summary.** Handles bind ended fade event.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContextObject"))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Coordinates holding item objects and lifecycle; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItemManagerComponent">Open this type in the interactive class reference</a>
@@ -36,7 +40,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-settargetskeletalmeshcomponent"></a>
 ### SetTargetSkeletalMeshComponent
 
-Header line 62 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetTargetSkeletalMeshComponent -->
+
+> **Summary.** Stores the target component directly, including null.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -54,7 +61,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setoverrideattachsocket"></a>
 ### SetOverrideAttachSocket
 
-Header line 65 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetOverrideAttachSocket -->
+
+> **Summary.** Stores all three native attachment overrides.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -74,7 +84,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-sethide"></a>
 ### SetHide
 
-Header line 68 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetHide -->
+
+> **Summary.** Sets or updates hide.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -92,7 +105,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getequipmontage"></a>
 ### GetEquipMontage
 
-Header line 71 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetEquipMontage -->
+
+> **Summary.** Native cached item ID lookup uses SDK row arrays and aliases.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -113,7 +129,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getcurrentheadlightitem"></a>
 ### GetCurrentHeadLightItem
 
-Header line 74 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetCurrentHeadLightItem -->
+
+> **Summary.** Returns current head light item.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -131,7 +150,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disableitem"></a>
 ### DisableItem
 
-Header line 77 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DisableItem -->
+
+> **Summary.** Disables item behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -150,7 +172,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-copy"></a>
 ### Copy
 
-Header line 80 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Copy -->
+
+> **Summary.** The source item supplies its ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -169,7 +194,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-changeholdingitem"></a>
 ### ChangeHoldingItem
 
-Header line 83 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:ChangeHoldingItem -->
+
+> **Summary.** Switches the active held item and updates its associated item record.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -190,7 +218,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### InfoSet
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:InfoSet -->
+
+> **Summary.** Reference to the information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -201,7 +232,10 @@ Connected types: [UMIAHoldingItemInfoSet](MIAHoldingItemInfoSet.md).
 
 ### MontageInfoSet
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MontageInfoSet -->
+
+> **Summary.** Reference to the montage information set object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -212,7 +246,10 @@ Connected types: [UMIAHoldingItemMontageInfoSet](MIAHoldingItemMontageInfoSet.md
 
 ### SpawnedItems
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpawnedItems -->
+
+> **Summary.** Lookup table for spawned items.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -223,7 +260,10 @@ Connected types: [AMIAHoldingItemBase](MIAHoldingItemBase.md).
 
 ### KeepEquippedItems
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KeepEquippedItems -->
+
+> **Summary.** Lookup table for keep equipped items.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -234,7 +274,10 @@ Connected types: [AMIAHoldingItemBase](MIAHoldingItemBase.md).
 
 ### CurrentHoldingItem
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentHoldingItem -->
+
+> **Summary.** Reference to the current holding item object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -245,7 +288,10 @@ Connected types: [AMIAHoldingItemBase](MIAHoldingItemBase.md).
 
 ### CurrentHeadLightItem
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentHeadLightItem -->
+
+> **Summary.** Reference to the current head light item object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -256,7 +302,10 @@ Connected types: [AMIAHoldingItemBase](MIAHoldingItemBase.md).
 
 ### CurrentWhistleItem
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CurrentWhistleItem -->
+
+> **Summary.** Reference to the current whistle item object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -267,7 +316,10 @@ Connected types: [AMIAHoldingItemBase](MIAHoldingItemBase.md).
 
 ### OnAttachedDelegate
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnAttachedDelegate -->
+
+> **Summary.** Callback invoked when attached delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -278,7 +330,10 @@ Connected types: [FMIAHoldingItemManagerComponentDelegate](MIAHoldingItemManager
 
 ### OnDetachedDelegate
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnDetachedDelegate -->
+
+> **Summary.** Callback invoked when detached delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -289,7 +344,10 @@ Connected types: [FMIAHoldingItemManagerDetachDelegate](MIAHoldingItemManagerDet
 
 ### PassiveItems
 
-Header line 53 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:PassiveItems -->
+
+> **Summary.** Collection of passive items values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -300,7 +358,10 @@ Connected types: [AMIAHoldingItemBase](MIAHoldingItemBase.md).
 
 ### TargetSkeletalMeshComp
 
-Header line 56 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetSkeletalMeshComp -->
+
+> **Summary.** Reference to the target skeletal mesh comp object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

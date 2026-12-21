@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds change map helper behavior to its owning actor; extends gimmick helper component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAChangeMapHelperComponent">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-movedecided"></a>
 ### MoveDecided
 
-Header line 47 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:MoveDecided -->
+
+> **Summary.** Moves decided.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-checkenteredcollision"></a>
 ### CheckEnteredCollision
 
-Header line 50 · C++ access: `protected` · callable
+
+<!-- auto-summary:methods:CheckEnteredCollision -->
+
+> **Summary.** Slot zero receives input enum 1.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -69,7 +79,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### HelpText_NextMap
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpText_NextMap -->
+
+> **Summary.** Text used for help text next map.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -78,7 +91,10 @@ FText HelpText_NextMap;
 
 ### HelpText_MoveInMap
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HelpText_MoveInMap -->
+
+> **Summary.** Text used for help text move in map.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -87,7 +103,10 @@ FText HelpText_MoveInMap;
 
 ### GotoMapNo
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GotoMapNo -->
+
+> **Summary.** Numeric value for goto map no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -96,7 +115,10 @@ int32 GotoMapNo;
 
 ### GoToMapPoint
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GoToMapPoint -->
+
+> **Summary.** Numeric value for go to map point.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -105,7 +127,10 @@ int32 GoToMapPoint;
 
 ### bUseMapName
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseMapName -->
+
+> **Summary.** Controls whether map name is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -114,7 +139,10 @@ bool bUseMapName;
 
 ### NextMapNo
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NextMapNo -->
+
+> **Summary.** Numeric value for next map no.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -123,7 +151,10 @@ int32 NextMapNo;
 
 ### NextMapPoint
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:NextMapPoint -->
+
+> **Summary.** Numeric value for next map point.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -132,7 +163,10 @@ int32 NextMapPoint;
 
 ### bIsDecided
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsDecided -->
+
+> **Summary.** Indicates whether the object is marked decided.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -141,7 +175,10 @@ bool bIsDecided;
 
 ### bIsTravel
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsTravel -->
+
+> **Summary.** Indicates whether the object is marked travel.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -150,7 +187,10 @@ bool bIsTravel;
 
 ### MapChangeCost
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MapChangeCost -->
+
+> **Summary.** Stored map change cost value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared holding item head light behavior and data; extends holding item device base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItem_HeadLightBase">Open this type in the interactive class reference</a>
@@ -30,7 +34,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onstateclimbing_start"></a>
 ### OnStateClimbing_Start
 
-Header line 36 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateClimbing_Start -->
+
+> **Summary.** Handles the state climbing start event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onstateclimbing_end"></a>
 ### OnStateClimbing_End
 
-Header line 39 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnStateClimbing_End -->
+
+> **Summary.** Handles the state climbing end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -66,7 +76,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onstateclimbing_start"></a>
 ### BP_OnStateClimbing_Start
 
-Header line 42 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnStateClimbing_Start -->
+
+> **Summary.** Performs Blueprint on state climbing start using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -86,7 +99,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-bp_onstateclimbing_end"></a>
 ### BP_OnStateClimbing_End
 
-Header line 45 · C++ access: `public` · Blueprint implementation event; callable
+
+<!-- auto-summary:methods:BP_OnStateClimbing_End -->
+
+> **Summary.** Performs Blueprint on state climbing end using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintImplementableEvent)
@@ -109,7 +125,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SpotLightLimitAngleMin
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpotLightLimitAngleMin -->
+
+> **Summary.** Numeric value for spot light limit angle min.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -118,7 +137,10 @@ float SpotLightLimitAngleMin;
 
 ### SpotLightLimitAngleMax
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:SpotLightLimitAngleMax -->
+
+> **Summary.** Numeric value for spot light limit angle max.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -127,7 +149,10 @@ float SpotLightLimitAngleMax;
 
 ### RefSpotLightNormal
 
-Header line 21 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefSpotLightNormal -->
+
+> **Summary.** Reference to the ref spot light normal object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -136,7 +161,10 @@ USpotLightComponent* RefSpotLightNormal;
 
 ### RefSpotLightClimbing
 
-Header line 24 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefSpotLightClimbing -->
+
+> **Summary.** Reference to the ref spot light climbing object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -145,7 +173,10 @@ USpotLightComponent* RefSpotLightClimbing;
 
 ### RefPointLight
 
-Header line 27 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefPointLight -->
+
+> **Summary.** Reference to the ref point light object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -154,7 +185,10 @@ UPointLightComponent* RefPointLight;
 
 ### RefUCelEnvLightActor
 
-Header line 30 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefUCelEnvLightActor -->
+
+> **Summary.** Reference to the ref u cel env light actor object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines btd is attack gameplay or editor data and behavior; extends bt decorator.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIABTD_IsAttack">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bUseTarget
 
-Header line 12 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseTarget -->
+
+> **Summary.** Controls whether target is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ bool bUseTarget;
 
 ### TargetKey
 
-Header line 15 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:TargetKey -->
+
+> **Summary.** Stored target key value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ FBlackboardKeySelector TargetKey;
 
 ### bSetAttacker
 
-Header line 18 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bSetAttacker -->
+
+> **Summary.** Boolean flag for set attacker.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ bool bSetAttacker;
 
 ### AttackerKey
 
-Header line 21 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackerKey -->
+
+> **Summary.** Stored attacker key value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ FBlackboardKeySelector AttackerKey;
 
 ### bPlayerOnly
 
-Header line 24 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bPlayerOnly -->
+
+> **Summary.** Boolean flag for player only.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ bool bPlayerOnly;
 
 ### bFirstAttackOnly
 
-Header line 27 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bFirstAttackOnly -->
+
+> **Summary.** Boolean flag for first attack only.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ bool bFirstAttackOnly;
 
 ### bUseEvadeRate
 
-Header line 30 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUseEvadeRate -->
+
+> **Summary.** Controls whether evade rate is used.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

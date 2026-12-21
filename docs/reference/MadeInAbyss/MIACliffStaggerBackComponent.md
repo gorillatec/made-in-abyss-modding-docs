@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Adds cliff stagger back behavior to its owning actor; extends actor component.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIACliffStaggerBackComponent">Open this type in the interactive class reference</a>
@@ -27,7 +31,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-checkfloor"></a>
 ### CheckFloor
 
-Header line 65 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:CheckFloor -->
+
+> **Summary.** Checks floor against current state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -48,7 +55,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bCliffEdge
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bCliffEdge -->
+
+> **Summary.** Boolean flag for cliff edge.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -57,7 +67,10 @@ bool bCliffEdge;
 
 ### bEnableStaggerBack
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bEnableStaggerBack -->
+
+> **Summary.** Controls whether stagger back is enabled.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -66,7 +79,10 @@ bool bEnableStaggerBack;
 
 ### OnEnterCliffEdgeDelegate
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnEnterCliffEdgeDelegate -->
+
+> **Summary.** Callback invoked when enter cliff edge delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -77,7 +93,10 @@ Connected types: [FMIACliffStaggerBackEnterCliffEdgeDelegate](MIACliffStaggerBac
 
 ### OnLeaveCliffEdgeDelegate
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnLeaveCliffEdgeDelegate -->
+
+> **Summary.** Callback invoked when leave cliff edge delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -88,7 +107,10 @@ Connected types: [FMIACliffStaggerBackVoidDelegate](MIACliffStaggerBackVoidDeleg
 
 ### DetectCliffEdge_ForwardLength1
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DetectCliffEdge_ForwardLength1 -->
+
+> **Summary.** Numeric value for detect cliff edge forward length1.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -97,7 +119,10 @@ float DetectCliffEdge_ForwardLength1;
 
 ### DetectCliffEdge_ForwardLength2
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DetectCliffEdge_ForwardLength2 -->
+
+> **Summary.** Numeric value for detect cliff edge forward length2.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -106,7 +131,10 @@ float DetectCliffEdge_ForwardLength2;
 
 ### DetectCliffEdge_DownwardLength
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DetectCliffEdge_DownwardLength -->
+
+> **Summary.** Number or size of detect cliff edge downward length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -115,7 +143,10 @@ float DetectCliffEdge_DownwardLength;
 
 ### ForwardMove_ForwardLength
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForwardMove_ForwardLength -->
+
+> **Summary.** Number or size of forward move forward length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -124,7 +155,10 @@ float ForwardMove_ForwardLength;
 
 ### ForwardMove_Radius
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForwardMove_Radius -->
+
+> **Summary.** Spatial limit or size for forward move radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -133,7 +167,10 @@ float ForwardMove_Radius;
 
 ### DetectWall_ForwardLength
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DetectWall_ForwardLength -->
+
+> **Summary.** Number or size of detect wall forward length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -142,7 +179,10 @@ float DetectWall_ForwardLength;
 
 ### DetectWall_DownwardLength
 
-Header line 46 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DetectWall_DownwardLength -->
+
+> **Summary.** Number or size of detect wall downward length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -151,7 +191,10 @@ float DetectWall_DownwardLength;
 
 ### DetectWall_Radius
 
-Header line 49 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:DetectWall_Radius -->
+
+> **Summary.** Spatial limit or size for detect wall radius.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -160,7 +203,10 @@ float DetectWall_Radius;
 
 ### ForwardVectorUsedForCheck
 
-Header line 52 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForwardVectorUsedForCheck -->
+
+> **Summary.** Vector value for forward vector used for check.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -169,7 +215,10 @@ FVector ForwardVectorUsedForCheck;
 
 ### RotationUsedForCheck
 
-Header line 55 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:RotationUsedForCheck -->
+
+> **Summary.** Rotation value for rotation used for check.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -178,7 +227,10 @@ FRotator RotationUsedForCheck;
 
 ### RefClimbWallComponent
 
-Header line 59 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefClimbWallComponent -->
+
+> **Summary.** Reference to the ref climb wall component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))

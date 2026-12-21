@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared game mode behavior and data; extends game mode base.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAGameModeBase">Open this type in the interactive class reference</a>
@@ -34,7 +38,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-stoppartyvoice"></a>
 ### StopPartyVoice
 
-Header line 44 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:StopPartyVoice -->
+
+> **Summary.** All valid party slots, including the player, call StopVoice.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -52,7 +59,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-playreactionvoice"></a>
 ### PlayReactionVoice
 
-Header line 47 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:PlayReactionVoice -->
+
+> **Summary.** Performs the play reaction voice operation.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -71,7 +81,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getunconditionalparty"></a>
 ### GetUnconditionalParty
 
-Header line 50 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetUnconditionalParty -->
+
+> **Summary.** Clears the output and includes every valid party member in slot order.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -90,7 +103,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getpartymember"></a>
 ### GetPartyMember
 
-Header line 53 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetPartyMember -->
+
+> **Summary.** Returns the first valid party supporter whose CharaID matches the requested identifier.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -109,7 +125,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getparty"></a>
 ### GetParty
 
-Header line 56 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetParty -->
+
+> **Summary.** Returns party.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -129,7 +148,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getdefaultplayerstart"></a>
 ### GetDefaultPlayerStart
 
-Header line 59 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:GetDefaultPlayerStart -->
+
+> **Summary.** Returns start actor.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -148,7 +170,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-deletepartyfromid"></a>
 ### DeletePartyFromID
 
-Header line 62 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DeletePartyFromID -->
+
+> **Summary.** Destroys the first party supporter whose SupporterID matches the requested ID.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -166,7 +191,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-addparty"></a>
 ### AddParty
 
-Header line 65 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AddParty -->
+
+> **Summary.** Adds party.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -188,7 +216,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### SignificanceManager
 
-Header line 20 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:SignificanceManager -->
+
+> **Summary.** Reference to the significance manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -199,7 +230,10 @@ Connected types: [UMIASignificanceManagerComponent](MIASignificanceManagerCompon
 
 ### GimmickManager
 
-Header line 23 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:GimmickManager -->
+
+> **Summary.** Reference to the gimmick manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -210,7 +244,10 @@ Connected types: [UMIAGimmickManagerComponent](MIAGimmickManagerComponent.md).
 
 ### WeatherManager
 
-Header line 26 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:WeatherManager -->
+
+> **Summary.** Reference to the weather manager object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -221,7 +258,10 @@ Connected types: [UMIAWeatherManagerComponent](MIAWeatherManagerComponent.md).
 
 ### Party
 
-Header line 29 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:Party -->
+
+> **Summary.** Collection of party values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -232,7 +272,10 @@ Connected types: [AMIACharacterBase](MIACharacterBase.md).
 
 ### BattleCalcSettings
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BattleCalcSettings -->
+
+> **Summary.** Reference to the battle calc settings object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -243,7 +286,10 @@ Connected types: [UMIABattleCalcSettings](MIABattleCalcSettings.md).
 
 ### OnAddPartyDelegate
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnAddPartyDelegate -->
+
+> **Summary.** Callback invoked when add party delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -254,7 +300,10 @@ Connected types: [FMIAGameModePartyInOutDelegate](MIAGameModePartyInOutDelegateD
 
 ### OnDeletePartyDelegate
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:OnDeletePartyDelegate -->
+
+> **Summary.** Callback invoked when delete party delegate occurs.
 
 ```cpp
 UPROPERTY(BlueprintAssignable, BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

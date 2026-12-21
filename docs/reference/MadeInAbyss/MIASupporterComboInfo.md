@@ -4,6 +4,10 @@
 
 **Struct · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Groups supporter combo information fields including attack damage, attack range into a game value.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIASupporterComboInfo">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### MotionID
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MotionID -->
+
+> **Summary.** Identifier for motion.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ uint8 MotionID;
 
 ### Montage
 
-Header line 15 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:Montage -->
+
+> **Summary.** Reference to the montage object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -44,7 +54,10 @@ UAnimMontage* Montage;
 
 ### AttackDamage
 
-Header line 18 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackDamage -->
+
+> **Summary.** Numeric value for attack damage.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -53,7 +66,10 @@ float AttackDamage;
 
 ### AttackRange
 
-Header line 21 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttackRange -->
+
+> **Summary.** Spatial limit or size for attack range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -62,7 +78,10 @@ float AttackRange;
 
 ### ForwardChargeRange
 
-Header line 24 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForwardChargeRange -->
+
+> **Summary.** Spatial limit or size for forward charge range.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -71,7 +90,10 @@ float ForwardChargeRange;
 
 ### ForwardChargeSpeed
 
-Header line 27 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:ForwardChargeSpeed -->
+
+> **Summary.** Rate or multiplier for forward charge speed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -80,7 +102,10 @@ float ForwardChargeSpeed;
 
 ### KnockbackDirV
 
-Header line 30 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KnockbackDirV -->
+
+> **Summary.** Numeric value for knockback dir v.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +114,10 @@ float KnockbackDirV;
 
 ### KnockbackDirH
 
-Header line 33 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KnockbackDirH -->
+
+> **Summary.** Numeric value for knockback dir h.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -98,7 +126,10 @@ float KnockbackDirH;
 
 ### KnockbackScale
 
-Header line 36 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:KnockbackScale -->
+
+> **Summary.** Rate or multiplier for knockback scale.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -107,7 +138,10 @@ float KnockbackScale;
 
 ### HitStopTimeDilation
 
-Header line 39 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HitStopTimeDilation -->
+
+> **Summary.** Numeric value for hit stop time dilation.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -116,7 +150,10 @@ float HitStopTimeDilation;
 
 ### HitStopDuration
 
-Header line 42 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HitStopDuration -->
+
+> **Summary.** Timing value for hit stop duration.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

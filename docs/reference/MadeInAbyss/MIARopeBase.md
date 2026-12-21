@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared rope behavior and data; extends actor.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIARopeBase">Open this type in the interactive class reference</a>
@@ -40,7 +44,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-updatetilematerial"></a>
 ### UpdateTileMaterial
 
-Header line 48 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateTileMaterial -->
+
+> **Summary.** Updates tile material from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -58,7 +65,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-updatecablelocationandlength"></a>
 ### UpdateCableLocationAndLength
 
-Header line 51 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:UpdateCableLocationAndLength -->
+
+> **Summary.** Updates cable location and length from current game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -76,7 +86,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setup"></a>
 ### Setup
 
-Header line 54 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Setup -->
+
+> **Summary.** Sets or updates up.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -94,7 +107,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setunusedrope"></a>
 ### SetUnusedRope
 
-Header line 57 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetUnusedRope -->
+
+> **Summary.** Sets or updates unused rope.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -112,7 +128,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setproperlength"></a>
 ### SetProperLength
 
-Header line 60 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetProperLength -->
+
+> **Summary.** Sets or updates proper length.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -130,7 +149,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-remove"></a>
 ### Remove
 
-Header line 63 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Remove -->
+
+> **Summary.** Removes from the relevant state or collection.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -148,7 +170,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onreleaserope"></a>
 ### OnReleaseRope
 
-Header line 66 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnReleaseRope -->
+
+> **Summary.** Handles the release rope event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -166,7 +191,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-oncatchrope"></a>
 ### OnCatchRope
 
-Header line 69 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:OnCatchRope -->
+
+> **Summary.** Handles the catch rope event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -184,7 +212,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getstartendlocation"></a>
 ### GetStartEndLocation
 
-Header line 72 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetStartEndLocation -->
+
+> **Summary.** Writes out start loc, out end loc output values.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -204,7 +235,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-getfirstropelength"></a>
 ### GetFirstRopeLength
 
-Header line 75 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:GetFirstRopeLength -->
+
+> **Summary.** Returns first rope length data or state.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -222,7 +256,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-enabled"></a>
 ### Enabled
 
-Header line 78 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Enabled -->
+
+> **Summary.** Enables d behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -240,7 +277,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-disabled"></a>
 ### Disabled
 
-Header line 81 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:Disabled -->
+
+> **Summary.** Disables d behavior.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -258,7 +298,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-detachfrom"></a>
 ### DetachFrom
 
-Header line 84 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DetachFrom -->
+
+> **Summary.** Performs detach from using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -276,7 +319,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-attachto"></a>
 ### AttachTo
 
-Header line 87 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AttachTo -->
+
+> **Summary.** Performs attach to using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -297,7 +343,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### CableFirst
 
-Header line 16 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CableFirst -->
+
+> **Summary.** Reference to the cable first object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -308,7 +357,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### CableMiddle
 
-Header line 19 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CableMiddle -->
+
+> **Summary.** Reference to the cable middle object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -319,7 +371,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### CableSecond
 
-Header line 22 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:CableSecond -->
+
+> **Summary.** Reference to the cable second object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -330,7 +385,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### bGrabbed
 
-Header line 25 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bGrabbed -->
+
+> **Summary.** Boolean flag for grabbed.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -339,7 +397,10 @@ bool bGrabbed;
 
 ### bUpdatedCableLocAndLen
 
-Header line 28 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:bUpdatedCableLocAndLen -->
+
+> **Summary.** Boolean flag for updated cable loc and len.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -348,7 +409,10 @@ bool bUpdatedCableLocAndLen;
 
 ### AttachComponent
 
-Header line 31 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttachComponent -->
+
+> **Summary.** Reference to the attach component object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -357,7 +421,10 @@ USceneComponent* AttachComponent;
 
 ### AttachDummyRope
 
-Header line 34 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:AttachDummyRope -->
+
+> **Summary.** Reference to the attach dummy rope object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, meta=(AllowPrivateAccess=true))
@@ -368,7 +435,10 @@ Connected types: [UMIACableComponent](MIACableComponent.md).
 
 ### PerMaterialLength
 
-Header line 37 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PerMaterialLength -->
+
+> **Summary.** Number or size of per material length.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -377,7 +447,10 @@ float PerMaterialLength;
 
 ### PullRopeClass
 
-Header line 40 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PullRopeClass -->
+
+> **Summary.** Stored pull rope class value.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -388,7 +461,10 @@ Connected types: [AMIAPullRope](MIAPullRope.md).
 
 ### PullRope
 
-Header line 43 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:PullRope -->
+
+> **Summary.** Reference to the pull rope object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

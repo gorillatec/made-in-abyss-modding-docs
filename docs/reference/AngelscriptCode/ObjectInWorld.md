@@ -4,6 +4,10 @@
 
 **Class · AngelscriptCode** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Object helper that stores a world context and can destroy itself.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FAngelscriptCode.ObjectInWorld">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-setworldcontext"></a>
 ### SetWorldContext
 
-Header line 17 · C++ access: `public` · callable; world context
+
+<!-- auto-summary:methods:SetWorldContext -->
+
+> **Summary.** Resolves and stores a world from another object.
 
 ```cpp
 UFUNCTION(BlueprintCallable, meta=(WorldContext="WorldContext"))
@@ -47,7 +54,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-setworld"></a>
 ### SetWorld
 
-Header line 20 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:SetWorld -->
+
+> **Summary.** Associates the object with a specific world.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -65,7 +75,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-destroyobject"></a>
 ### DestroyObject
 
-Header line 23 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:DestroyObject -->
+
+> **Summary.** Destroys this helper object.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -86,7 +99,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### World
 
-Header line 12 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:World -->
+
+> **Summary.** World associated with this helper object.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

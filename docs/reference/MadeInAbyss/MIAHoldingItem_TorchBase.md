@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Provides shared holding item torch behavior and data.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAHoldingItem_TorchBase">Open this type in the interactive class reference</a>
@@ -26,7 +30,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### RefPointLightComp
 
-Header line 14 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefPointLightComp -->
+
+> **Summary.** Reference to the ref point light comp object or class.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Instanced, Transient, meta=(AllowPrivateAccess=true))
@@ -35,7 +42,10 @@ UPointLightComponent* RefPointLightComp;
 
 ### RefEnvLightActors
 
-Header line 17 · C++ `private` · read/write in Blueprint
+
+<!-- auto-summary:fields:RefEnvLightActors -->
+
+> **Summary.** Collection of ref env light actors values.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, Transient, meta=(AllowPrivateAccess=true))

@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines wall territory gameplay or editor data and behavior; extends trigger box.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAWallTerritory">Open this type in the interactive class reference</a>
@@ -29,7 +33,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-onactoroverlapend"></a>
 ### OnActorOverlapEnd
 
-Header line 20 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnActorOverlapEnd -->
+
+> **Summary.** Handles the actor overlap end event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -48,7 +55,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-onactoroverlapbegin"></a>
 ### OnActorOverlapBegin
 
-Header line 23 · C++ access: `private` · callable
+
+<!-- auto-summary:methods:OnActorOverlapBegin -->
+
+> **Summary.** Handles the actor overlap begin event.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-isplayerinside"></a>
 ### IsPlayerInside
 
-Header line 27 · C++ access: `public` · pure
+
+<!-- auto-summary:methods:IsPlayerInside -->
+
+> **Summary.** Checks whether the player is within the wall territory.
 
 ```cpp
 UFUNCTION(BlueprintCallable, BlueprintPure)
@@ -88,7 +101,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### bIsPlayerInside
 
-Header line 13 · C++ `protected` · read/write in Blueprint
+
+<!-- auto-summary:fields:bIsPlayerInside -->
+
+> **Summary.** Indicates whether the object is marked player inside.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))

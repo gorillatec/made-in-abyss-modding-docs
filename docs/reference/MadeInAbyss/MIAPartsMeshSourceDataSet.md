@@ -4,6 +4,10 @@
 
 **Class · MadeInAbyss** · Source header
 
+<!-- auto-summary:class -->
+
+> **Summary.** Defines named options for parts mesh source data set.
+
 This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
 
 <a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.MIAPartsMeshSourceDataSet">Open this type in the interactive class reference</a>
@@ -28,7 +32,10 @@ Members below are declared in this header. Follow the parent links for inherited
 <a id="fn-autogenerate_namedcharacter"></a>
 ### AutoGenerate_NamedCharacter
 
-Header line 46 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AutoGenerate_NamedCharacter -->
+
+> **Summary.** Performs auto generate named character using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -46,7 +53,10 @@ Pin directions follow the declaration (`const` references are inputs; ordinary n
 <a id="fn-autogenerate_genericcharacter"></a>
 ### AutoGenerate_GenericCharacter
 
-Header line 49 · C++ access: `public` · callable
+
+<!-- auto-summary:methods:AutoGenerate_GenericCharacter -->
+
+> **Summary.** Performs auto generate generic character using supplied game state.
 
 ```cpp
 UFUNCTION(BlueprintCallable)
@@ -67,7 +77,10 @@ These are declared fields, not proof of live ownership or a guarantee that a ref
 
 ### BodyDatas
 
-Header line 11 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BodyDatas -->
+
+> **Summary.** Lookup table for body datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -78,7 +91,10 @@ Connected types: [FMIAPartsMeshSourceData](MIAPartsMeshSourceData.md).
 
 ### FaceDatas
 
-Header line 14 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:FaceDatas -->
+
+> **Summary.** Lookup table for face datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -89,7 +105,10 @@ Connected types: [FMIAPartsMeshSourceData](MIAPartsMeshSourceData.md).
 
 ### HairDatas
 
-Header line 17 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HairDatas -->
+
+> **Summary.** Lookup table for hair datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -100,7 +119,10 @@ Connected types: [FMIAPartsMeshSourceData](MIAPartsMeshSourceData.md).
 
 ### HatDatas
 
-Header line 20 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:HatDatas -->
+
+> **Summary.** Lookup table for hat datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -111,7 +133,10 @@ Connected types: [FMIAPartsMeshSourceData](MIAPartsMeshSourceData.md).
 
 ### TopsDatas
 
-Header line 23 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:TopsDatas -->
+
+> **Summary.** Lookup table for tops datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -122,7 +147,10 @@ Connected types: [FMIAPartsMeshSourceData](MIAPartsMeshSourceData.md).
 
 ### BottomsDatas
 
-Header line 26 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BottomsDatas -->
+
+> **Summary.** Lookup table for bottoms datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -133,7 +161,10 @@ Connected types: [FMIAPartsMeshSourceData](MIAPartsMeshSourceData.md).
 
 ### GloveDatas
 
-Header line 29 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:GloveDatas -->
+
+> **Summary.** Lookup table for glove datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -144,7 +175,10 @@ Connected types: [FMIAPartsMeshSourceData](MIAPartsMeshSourceData.md).
 
 ### BootsDatas
 
-Header line 32 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BootsDatas -->
+
+> **Summary.** Lookup table for boots datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -155,7 +189,10 @@ Connected types: [FMIAPartsMeshSourceData](MIAPartsMeshSourceData.md).
 
 ### BackpackDatas
 
-Header line 35 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:BackpackDatas -->
+
+> **Summary.** Lookup table for backpack datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -166,7 +203,10 @@ Connected types: [FMIAPartsMeshSourceData](MIAPartsMeshSourceData.md).
 
 ### WhistleDatas
 
-Header line 38 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:WhistleDatas -->
+
+> **Summary.** Lookup table for whistle datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
@@ -177,7 +217,10 @@ Connected types: [FMIAPartsMeshSourceData](MIAPartsMeshSourceData.md).
 
 ### MiscDatas
 
-Header line 41 · C++ `public` · read/write in Blueprint
+
+<!-- auto-summary:fields:MiscDatas -->
+
+> **Summary.** Lookup table for misc datas.
 
 ```cpp
 UPROPERTY(BlueprintReadWrite, EditAnywhere, meta=(AllowPrivateAccess=true))
