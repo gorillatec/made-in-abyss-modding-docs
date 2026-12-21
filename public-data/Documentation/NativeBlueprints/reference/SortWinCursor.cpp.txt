@@ -1,0 +1,492 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// SortWinCursor:DownCsr   [reconstructed]
+// bool DownCsr(const bool IsLoop)
+// Source/MadeInAbyss/Private/SortWinCursor.cpp line 53
+// Body RVA 0xDF3920   Wrapper RVA 0xEF0130
+// Translated from static evidence. Execution in the retail game is unverified.
+bool SortWinCursor__DownCsr(SortWinCursor *self,bool IsLoop)
+
+{
+  char cVar1;
+  undefined1 uVar2;
+  int iVar3;
+  undefined1 *puVar4;
+  ulonglong uVar5;
+  
+  cVar1 = self->field_0x38;
+  if (cVar1 == '\0') {
+    iVar3 = func_0x000140d27650(&self->field_0x40);
+    if (iVar3 != *(int *)&self->field_0x60 + -1) {
+      uVar2 = FUN_140d279c0(&self->field_0x40,IsLoop);
+      return (bool)uVar2;
+    }
+    self->field_0x38 = 1;
+    uVar5 = (ulonglong)(5 < *(int *)&self->field_0x54 % *(int *)&self->field_0x4c);
+  }
+  else {
+    if (cVar1 == '\x01') {
+      iVar3 = func_0x000140d27650(&self->field_0x68);
+      if (iVar3 != *(int *)&self->field_0x88 + -1) {
+        uVar2 = FUN_140d279c0(&self->field_0x68,IsLoop);
+        return (bool)uVar2;
+      }
+      puVar4 = &self->field_0x90;
+      self->field_0x38 = 2;
+      uVar5 = (longlong)*(int *)&self->field_0x7c % (longlong)*(int *)&self->field_0x74 & 0xffffffff
+      ;
+      goto LAB_140df3a69;
+    }
+    if (cVar1 == '\x02') {
+      self->field_0x38 = 3;
+      return true;
+    }
+    if (cVar1 != '\x03') {
+      return false;
+    }
+    if (!IsLoop) {
+      return false;
+    }
+    if (self->field_0xb8 == '\0') {
+      self->field_0x38 = 0;
+      iVar3 = func_0x000140d27650(&self->field_0x40);
+      if (iVar3 == 0) {
+        return true;
+      }
+      puVar4 = &self->field_0x40;
+      uVar5 = (longlong)*(int *)&self->field_0x54 % (longlong)*(int *)&self->field_0x4c & 0xffffffff
+      ;
+      goto LAB_140df3a69;
+    }
+    self->field_0x38 = 1;
+    iVar3 = func_0x000140d27650(&self->field_0x68);
+    if (iVar3 == 0) {
+      return true;
+    }
+    uVar5 = (longlong)*(int *)&self->field_0x7c % (longlong)*(int *)&self->field_0x74 & 0xffffffff;
+  }
+  puVar4 = &self->field_0x68;
+LAB_140df3a69:
+  FUN_140d27d30(puVar4,uVar5);
+  return true;
+}
+
+// SortWinCursor:GetFocus   [reconstructed]
+// void GetFocus(ESortWinCategory& OutCate, int32& OutIndex)
+// Source/MadeInAbyss/Private/SortWinCursor.cpp line 48
+// Body RVA 0xDF3A90   Wrapper RVA 0xEF01C0
+// Translated from static evidence. Execution in the retail game is unverified.
+void SortWinCursor__GetFocus(SortWinCursor *self,uchar *OutCate,int *OutIndex)
+
+{
+  char cVar1;
+  
+  *OutCate = self->field_0x38;
+  *OutIndex = 0;
+  cVar1 = self->field_0x38;
+  if (cVar1 == '\0') {
+    *OutIndex = *(int *)&self->field_0x54;
+  }
+  else {
+    if (cVar1 == '\x01') {
+      *OutIndex = *(int *)&self->field_0x7c;
+      return;
+    }
+    if (cVar1 == '\x02') {
+      *OutIndex = *(int *)&self->field_0xa4;
+      return;
+    }
+  }
+  return;
+}
+
+// SortWinCursor:GetFocusRefineKind   [reconstructed]
+// int32 GetFocusRefineKind() const
+// Source/MadeInAbyss/Private/SortWinCursor.cpp line 44
+// Body RVA 0xDF3AD0   Wrapper RVA 0xEF02A0
+// Translated from static evidence. Execution in the retail game is unverified.
+int SortWinCursor__GetFocusRefineKind(SortWinCursor *self)
+
+{
+  if (self->field_0x38 == '\0') {
+    return *(int *)&self->field_0x54;
+  }
+  return -1;
+}
+
+// SortWinCursor:GetFocusSortKind   [reconstructed]
+// EItemSortKind GetFocusSortKind() const
+// Source/MadeInAbyss/Private/SortWinCursor.cpp line 40
+// Body RVA 0xDF3AE0   Wrapper RVA 0xEF02D0
+// Translated from static evidence. Execution in the retail game is unverified.
+uchar SortWinCursor__GetFocusSortKind(SortWinCursor *self)
+
+{
+  if (*(int *)&self->field_0x7c < *(int *)&self->field_0x30) {
+    return *(uchar *)((longlong)*(int *)&self->field_0x7c + *(longlong *)&self->field_0x28);
+  }
+  return '\0';
+}
+
+// SortWinCursor:GetSortKindList   [reconstructed]
+// TArray<EItemSortKind> GetSortKindList()
+// Source/MadeInAbyss/Private/SortWinCursor.cpp line 36
+// Body RVA 0xEEFBA0   Wrapper RVA 0xEF0300
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void * SortWinCursor__GetSortKindList(SortWinCursor *self,void *resultBuffer)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  *(undefined8 *)resultBuffer = 0;
+  iVar1 = *(int *)&self->field_0x30;
+  uVar2 = *(undefined8 *)&self->field_0x28;
+  *(int *)((longlong)resultBuffer + 8) = iVar1;
+  if (iVar1 == 0) {
+    *(undefined4 *)((longlong)resultBuffer + 0xc) = 0;
+    return resultBuffer;
+  }
+  FUN_140660380(resultBuffer,iVar1,0);
+  func_0x000143281ac9(*(undefined8 *)resultBuffer,uVar2,(longlong)iVar1);
+  return resultBuffer;
+}
+
+// SortWinCursor:GetSortKindListIndex   [reconstructed]
+// int32 GetSortKindListIndex(const EItemSortKind InSortKind) const
+// Source/MadeInAbyss/Private/SortWinCursor.cpp line 32
+// Body RVA 0xDF3B00   Wrapper RVA 0xEF03C0
+// Translated from static evidence. Execution in the retail game is unverified.
+int SortWinCursor__GetSortKindListIndex(SortWinCursor *self,uchar InSortKind)
+
+{
+  longlong lVar1;
+  int iVar2;
+  
+  iVar2 = 0;
+  if (0 < *(int *)&self->field_0x30) {
+    lVar1 = 0;
+    do {
+      if (*(uchar *)(*(longlong *)&self->field_0x28 + lVar1) == InSortKind) {
+        return iVar2;
+      }
+      iVar2 = iVar2 + 1;
+      lVar1 = lVar1 + 1;
+    } while (lVar1 < *(int *)&self->field_0x30);
+  }
+  return -1;
+}
+
+// SortWinCursor:Initialize   [reconstructed]
+// void Initialize(const TArray<uint8>& InRefineBits, const EItemSortKind InSortKind, const EItemSortOrder InSortOrder, const bool bInIsSelect, const bool bInShopBuy)
+// Source/MadeInAbyss/Private/SortWinCursor.cpp line 18
+// Body RVA 0xDF3B30   Wrapper RVA 0xEF0450
+// Translated from static evidence. Execution in the retail game is unverified.
+void SortWinCursor__Initialize
+               (SortWinCursor *self,void *InRefineBits,uchar InSortKind,uchar InSortOrder,
+               bool bInIsSelect,bool bInShopBuy)
+
+{
+  uint uVar1;
+  int iVar2;
+  uchar *puVar3;
+  int iVar4;
+  longlong lVar5;
+  int iVar6;
+  
+  iVar6 = 0;
+  self->field_0xb8 = bInIsSelect;
+  self->field_0x38 = bInIsSelect;
+  if (0 < (longlong)*(int *)((longlong)InRefineBits + 8)) {
+    lVar5 = 0;
+    do {
+      uVar1 = 0;
+      do {
+        if ((*(byte *)(*(longlong *)InRefineBits + lVar5) >> (uVar1 & 0x1f) & 1) != 0) {
+          iVar6 = uVar1 + iVar6 * 8;
+          goto LAB_140df3b94;
+        }
+        uVar1 = uVar1 + 1;
+      } while ((int)uVar1 < 8);
+      iVar6 = iVar6 + 1;
+      lVar5 = lVar5 + 1;
+    } while (lVar5 < *(int *)((longlong)InRefineBits + 8));
+  }
+  iVar6 = 0;
+LAB_140df3b94:
+  iVar4 = 0;
+  if ((!bInIsSelect) && (-1 < iVar6 + -1)) {
+    iVar4 = iVar6 + -1;
+  }
+  FUN_140d27800(&self->field_0x40,0x18,0xc,0x18,iVar4);
+  iVar6 = 0;
+  *(undefined4 *)&self->field_0x30 = 0;
+  iVar4 = 0;
+  if (*(int *)&self->field_0x34 != 0) {
+    FUN_140660e70(&self->field_0x28,0);
+    iVar4 = *(int *)&self->field_0x34;
+    iVar6 = *(int *)&self->field_0x30;
+  }
+  if (!bInShopBuy) {
+    *(int *)&self->field_0x30 = iVar6 + 1;
+    if (iVar4 < iVar6 + 1) {
+      FUN_1406605d0(&self->field_0x28,iVar6);
+    }
+    *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 0;
+  }
+  iVar6 = *(int *)&self->field_0x30;
+  *(int *)&self->field_0x30 = iVar6 + 1;
+  if (*(int *)&self->field_0x34 < iVar6 + 1) {
+    FUN_1406605d0(&self->field_0x28,iVar6);
+  }
+  *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 1;
+  iVar6 = *(int *)&self->field_0x30;
+  *(int *)&self->field_0x30 = iVar6 + 1;
+  if (*(int *)&self->field_0x34 < iVar6 + 1) {
+    FUN_1406605d0(&self->field_0x28,iVar6);
+  }
+  *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 2;
+  iVar6 = *(int *)&self->field_0x30;
+  *(int *)&self->field_0x30 = iVar6 + 1;
+  if (*(int *)&self->field_0x34 < iVar6 + 1) {
+    FUN_1406605d0(&self->field_0x28,iVar6);
+  }
+  *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 3;
+  iVar6 = *(int *)&self->field_0x30;
+  *(int *)&self->field_0x30 = iVar6 + 1;
+  if (*(int *)&self->field_0x34 < iVar6 + 1) {
+    FUN_1406605d0(&self->field_0x28,iVar6);
+  }
+  *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 4;
+  iVar6 = *(int *)&self->field_0x30;
+  *(int *)&self->field_0x30 = iVar6 + 1;
+  if (*(int *)&self->field_0x34 < iVar6 + 1) {
+    FUN_1406605d0(&self->field_0x28,iVar6);
+  }
+  *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 5;
+  iVar6 = *(int *)&self->field_0x30;
+  *(int *)&self->field_0x30 = iVar6 + 1;
+  if (*(int *)&self->field_0x34 < iVar6 + 1) {
+    FUN_1406605d0(&self->field_0x28,iVar6);
+  }
+  *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 6;
+  iVar6 = *(int *)&self->field_0x30;
+  *(int *)&self->field_0x30 = iVar6 + 1;
+  if (*(int *)&self->field_0x34 < iVar6 + 1) {
+    FUN_1406605d0(&self->field_0x28,iVar6);
+  }
+  *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 7;
+  iVar6 = *(int *)&self->field_0x30;
+  *(int *)&self->field_0x30 = iVar6 + 1;
+  if (*(int *)&self->field_0x34 < iVar6 + 1) {
+    FUN_1406605d0(&self->field_0x28,iVar6);
+  }
+  *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 8;
+  iVar6 = *(int *)&self->field_0x30;
+  *(int *)&self->field_0x30 = iVar6 + 1;
+  if (*(int *)&self->field_0x34 < iVar6 + 1) {
+    FUN_1406605d0(&self->field_0x28,iVar6);
+  }
+  *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 9;
+  iVar6 = *(int *)&self->field_0x30;
+  *(int *)&self->field_0x30 = iVar6 + 1;
+  if (*(int *)&self->field_0x34 < iVar6 + 1) {
+    FUN_1406605d0(&self->field_0x28,iVar6);
+  }
+  iVar4 = 0;
+  *(undefined1 *)((longlong)iVar6 + *(longlong *)&self->field_0x28) = 10;
+  iVar6 = *(int *)&self->field_0x30;
+  if (0 < iVar6) {
+    puVar3 = *(uchar **)&self->field_0x28;
+    do {
+      if (*puVar3 == InSortKind) goto LAB_140df3d76;
+      iVar4 = iVar4 + 1;
+      puVar3 = puVar3 + 1;
+    } while (iVar4 < iVar6);
+  }
+  iVar4 = -1;
+LAB_140df3d76:
+  iVar2 = 0;
+  if (-1 < iVar4) {
+    iVar2 = iVar4;
+  }
+  FUN_140d27800(&self->field_0x68,iVar6,2,iVar6,iVar2);
+  *(undefined4 *)&self->field_0xa4 = 0;
+  *(undefined4 *)&self->field_0x98 = 2;
+  *(undefined8 *)&self->field_0xa8 = 0;
+  *(undefined4 *)&self->field_0x9c = 2;
+  *(undefined4 *)&self->field_0xa0 = 2;
+  (**(code **)(*(longlong *)&self->field_0x90 + 8))();
+  *(undefined4 *)&self->field_0xb0 = 1;
+  return;
+}
+
+// SortWinCursor:LeftCsr   [reconstructed]
+// bool LeftCsr(const bool IsLoop)
+// Source/MadeInAbyss/Private/SortWinCursor.cpp line 14
+// Body RVA 0xDF3DD0   Wrapper RVA 0xEF0620
+// Translated from static evidence. Execution in the retail game is unverified.
+bool SortWinCursor__LeftCsr(SortWinCursor *self,bool IsLoop)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  longlong *plVar5;
+  int iVar6;
+  
+  cVar1 = self->field_0x38;
+  if (cVar1 == '\0') {
+    plVar5 = (longlong *)&self->field_0x40;
+  }
+  else if (cVar1 == '\x01') {
+    plVar5 = (longlong *)&self->field_0x68;
+  }
+  else {
+    if (cVar1 != '\x02') {
+      return false;
+    }
+    plVar5 = (longlong *)&self->field_0x90;
+  }
+  iVar2 = *(int *)((longlong)plVar5 + 0xc);
+  iVar3 = *(int *)((longlong)plVar5 + 0x14) / iVar2;
+  iVar6 = *(int *)((longlong)plVar5 + 0x14) % iVar2;
+  if ((1 < (int)plVar5[1]) && ((IsLoop || (0 < iVar6)))) {
+    iVar6 = iVar6 + -1;
+    if (iVar6 < 0) {
+      iVar4 = (int)plVar5[1] + -1;
+      iVar6 = iVar4 % iVar2;
+      if (iVar3 != iVar4 / iVar2) {
+        iVar6 = iVar2 + -1;
+      }
+    }
+    *(int *)((longlong)plVar5 + 0x14) = iVar2 * iVar3 + iVar6;
+    (**(code **)(*plVar5 + 8))(plVar5);
+    return true;
+  }
+  return false;
+}
+
+// SortWinCursor:RightCsr   [reconstructed]
+// bool RightCsr(const bool IsLoop)
+// Source/MadeInAbyss/Private/SortWinCursor.cpp line 10
+// Body RVA 0xDF3E10   Wrapper RVA 0xEF06B0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool SortWinCursor__RightCsr(SortWinCursor *self,bool IsLoop)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  longlong *plVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  
+  cVar1 = self->field_0x38;
+  if (cVar1 == '\0') {
+    plVar4 = (longlong *)&self->field_0x40;
+  }
+  else if (cVar1 == '\x01') {
+    plVar4 = (longlong *)&self->field_0x68;
+  }
+  else {
+    if (cVar1 != '\x02') {
+      return false;
+    }
+    plVar4 = (longlong *)&self->field_0x90;
+  }
+  iVar2 = *(int *)((longlong)plVar4 + 0xc);
+  iVar6 = *(int *)((longlong)plVar4 + 0x14) / iVar2;
+  iVar7 = *(int *)((longlong)plVar4 + 0x14) % iVar2;
+  iVar3 = (int)plVar4[1] + -1;
+  iVar5 = iVar3 % iVar2;
+  if (iVar6 != iVar3 / iVar2) {
+    iVar5 = iVar2 + -1;
+  }
+  if ((1 < (int)plVar4[1]) && ((IsLoop || (iVar7 < iVar5)))) {
+    iVar7 = iVar7 + 1;
+    iVar3 = 0;
+    if (iVar7 <= iVar5) {
+      iVar3 = iVar7;
+    }
+    *(int *)((longlong)plVar4 + 0x14) = iVar3 + iVar6 * iVar2;
+    (**(code **)(*plVar4 + 8))(plVar4);
+    return true;
+  }
+  return false;
+}
+
+// SortWinCursor:UpCsr   [reconstructed]
+// bool UpCsr(const bool IsLoop)
+// Source/MadeInAbyss/Private/SortWinCursor.cpp line 6
+// Body RVA 0xDF3E50   Wrapper RVA 0xEF0740
+// Translated from static evidence. Execution in the retail game is unverified.
+bool SortWinCursor__UpCsr(SortWinCursor *self,bool IsLoop)
+
+{
+  char cVar1;
+  undefined1 uVar2;
+  int iVar3;
+  
+  uVar2 = 0;
+  cVar1 = self->field_0x38;
+  if (cVar1 == '\0') {
+    iVar3 = func_0x000140d27650(&self->field_0x40);
+    if (iVar3 == 0) {
+      if (IsLoop) {
+        self->field_0x38 = 3;
+        uVar2 = 1;
+        FUN_140d27d30(&self->field_0x90,5 < *(int *)&self->field_0x54 % *(int *)&self->field_0x4c);
+      }
+    }
+    else {
+      uVar2 = FUN_140d27be0(&self->field_0x40,IsLoop);
+    }
+  }
+  else {
+    if (cVar1 == '\x01') {
+      iVar3 = func_0x000140d27650(&self->field_0x68);
+      if (iVar3 != 0) {
+        uVar2 = FUN_140d27be0(&self->field_0x68,IsLoop);
+        return (bool)uVar2;
+      }
+      if (self->field_0xb8 != '\0') {
+        if (IsLoop) {
+          self->field_0x38 = 3;
+          FUN_140d27d30(&self->field_0x90,
+                        (longlong)*(int *)&self->field_0x7c % (longlong)*(int *)&self->field_0x74 &
+                        0xffffffff);
+        }
+        return true;
+      }
+      self->field_0x38 = 0;
+      iVar3 = *(int *)&self->field_0x54 % *(int *)&self->field_0x4c;
+      if (*(int *)&self->field_0x7c % *(int *)&self->field_0x74 == 0) {
+        if (5 < iVar3) {
+          iVar3 = 5;
+        }
+      }
+      else if (iVar3 < 6) {
+        iVar3 = 6;
+      }
+      FUN_140d27d30(&self->field_0x40,
+                    (*(int *)&self->field_0x60 + -1) * *(int *)&self->field_0x4c + iVar3);
+      return true;
+    }
+    if (cVar1 == '\x02') {
+      self->field_0x38 = 1;
+      FUN_140d27d30(&self->field_0x68,
+                    (*(int *)&self->field_0x88 + -1) * *(int *)&self->field_0x74 +
+                    *(int *)&self->field_0xa4);
+      return true;
+    }
+    if (cVar1 == '\x03') {
+      self->field_0x38 = 2;
+      return true;
+    }
+  }
+  return (bool)uVar2;
+}

@@ -1,0 +1,36 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAChangeMapHelperComponent:MoveDecided   [reconstructed]
+// void MoveDecided()
+// Source/MadeInAbyss/Private/MIAChangeMapHelperComponent.cpp line 16
+// Body RVA 0xD96590   Wrapper RVA 0xE2FF10
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output. The multiplayer update uses the available ability set. Retail ability activation is unverified.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAChangeMapHelperComponent__MoveDecided(MIAChangeMapHelperComponent *self)
+
+{
+  longlong lVar1;
+  MIACharacterBase *self_00;
+  
+  lVar1 = *(longlong *)&self->field_0xa8;
+  if (lVar1 == 0) {
+    lVar1 = FUN_142397c20(self);
+  }
+  self_00 = (MIACharacterBase *)FUN_1424f3900(lVar1,0);
+  if (self_00 != (MIACharacterBase *)0x0) {
+    lVar1 = FUN_140eb5be0();
+    if ((*(int *)(lVar1 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+         (longlong)*(int *)(lVar1 + 0x38) * 8) == lVar1 + 0x30)) goto LAB_140d965e5;
+  }
+  self_00 = (MIACharacterBase *)0x0;
+LAB_140d965e5:
+  MIACharacterBase__TryActivateAbilityByTag(self_00,_DAT_14466c000);
+  self->NextMapNo = self->GotoMapNo;
+  self->NextMapPoint = self->GoToMapPoint;
+  self->bIsDecided = true;
+  return;
+}

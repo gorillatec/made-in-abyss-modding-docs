@@ -1,0 +1,1195 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAAIControllerBase:CircleMove   [adapter]
+// FVector CircleMove(const float deltaTime)
+// Source/MadeInAbyss/Private/MIAAIControllerBase.cpp line 136
+// Body RVA 0xC82270   Wrapper RVA 0xE154B0
+// Uses UE navigation and movement input in place of the private steering and obstacle avoidance helpers. Requires a possessed pawn and a navigation system. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIAAIControllerBase__CircleMove(MIAAIControllerBase *self,void *resultBuffer,float deltaTime)
+
+{
+  longlong lVar1;
+  float fVar2;
+  undefined8 uVar3;
+  float *pfVar4;
+  undefined8 *puVar5;
+  longlong *plVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  float fStack_c8;
+  float fStack_c4;
+  float fStack_c0;
+  float fStack_b8;
+  float fStack_b4;
+  float fStack_b0;
+  undefined8 uStack_a8;
+  float fStack_a0;
+  undefined1 auStack_98 [4];
+  float fStack_94;
+  undefined1 auStack_88 [128];
+  
+  fVar9 = _DAT_144755ed0;
+  if (self->OwnerPawn == (longlong *)0x0) {
+    *(undefined8 *)resultBuffer = _DAT_144755ec8;
+    *(float *)((longlong)resultBuffer + 8) = fVar9;
+  }
+  else {
+    fVar7 = (float)(**(code **)(*(longlong *)self->OwnerPawn + 0x930))();
+    fVar2 = _DAT_143359040;
+    fVar9 = *(float *)&self->field_0x3e0;
+    lVar1 = *(longlong *)((longlong)self->OwnerPawn + 0x130);
+    fVar8 = *(float *)&self->field_0x3e8;
+    if (lVar1 == 0) {
+      fStack_a0 = _DAT_144755ed0;
+      pfVar4 = (float *)&uStack_a8;
+      uStack_a8 = _DAT_144755ec8;
+    }
+    else {
+      pfVar4 = &fStack_c8;
+      fStack_c8 = *(float *)(lVar1 + 0x1d0);
+      fStack_c0 = (float)*(undefined4 *)(lVar1 + 0x1d8);
+      fStack_c4 = (float)*(undefined4 *)(lVar1 + 0x1d4);
+    }
+    uStack_a8 = *(longlong *)pfVar4;
+    fStack_a0 = pfVar4[2];
+    fStack_c8 = (float)uStack_a8 - *(float *)&self->field_0x3d0;
+    fStack_c4 = (float)((ulonglong)uStack_a8 >> 0x20) - *(float *)&self->field_0x3d4;
+    fStack_c0 = fStack_a0 - *(float *)&self->field_0x3d8;
+    uVar3 = FUN_140fba6a0(auStack_88,&fStack_c8);
+    FUN_140fbf600(uVar3,auStack_98);
+    if (*(float *)&self->field_0x3ec != 0.0) {
+      fVar2 = _DAT_143359060;
+    }
+    fStack_b8 = *(float *)&self->field_0x3dc;
+    fStack_b4 = 0.0;
+    fStack_b0 = 0.0;
+    fStack_a0 = 0.0;
+    uStack_a8 = (ulonglong)(uint)(fStack_94 + (fVar7 * deltaTime * fVar8 * fVar2) / fVar9) << 0x20;
+    pfVar4 = (float *)FUN_140fbf4c0(&uStack_a8,auStack_98,&fStack_b8);
+    fStack_c8 = *pfVar4 + *(float *)&self->field_0x3d0;
+    fStack_c4 = pfVar4[1] + *(float *)&self->field_0x3d4;
+    fStack_c0 = pfVar4[2] + *(float *)&self->field_0x3d8;
+    lVar1 = *(longlong *)((longlong)self->OwnerPawn + 0x130);
+    if (lVar1 == 0) {
+      uStack_a8 = _DAT_144755ec8;
+      fStack_a0 = _DAT_144755ed0;
+    }
+    else {
+      uStack_a8 = *(undefined8 *)(lVar1 + 0x1d0);
+      fStack_a0 = *(float *)(lVar1 + 0x1d8);
+    }
+    fStack_b8 = (float)uStack_a8;
+    fStack_b4 = (float)((ulonglong)uStack_a8 >> 0x20);
+    fStack_b0 = fStack_a0;
+    fStack_a0 = fStack_c0 - fStack_a0;
+    uStack_a8 = CONCAT44(fStack_c4 - fStack_b4,fStack_c8 - fStack_b8);
+    uVar3 = FUN_140fba6a0(auStack_88,&uStack_a8);
+    FUN_140fbf600(uVar3,&fStack_b8);
+    uStack_a8 = CONCAT44(fStack_b4,fStack_b8);
+    fStack_a0 = fStack_b0;
+    FUN_1422a22c0(self->OwnerPawn,&uStack_a8,0);
+    plVar6 = self->OwnerPawn;
+    if (plVar6[0x26] == 0) {
+      fStack_a0 = _DAT_1442c93c0;
+      puVar5 = &uStack_a8;
+      uStack_a8 = _DAT_1442c93b8;
+    }
+    else {
+      puVar5 = (undefined8 *)FUN_1423dd5a0(plVar6[0x26],auStack_98);
+      plVar6 = self->OwnerPawn;
+    }
+    uVar3 = *puVar5;
+    fStack_b0 = *(float *)(puVar5 + 1);
+    fStack_b8 = (float)uVar3;
+    fStack_b4 = (float)((ulonglong)uVar3 >> 0x20);
+    (**(code **)(*plVar6 + 0x728))(uVar3,&fStack_b8,*(undefined4 *)&self->field_0x3e8,0);
+    lVar1 = *(longlong *)((longlong)self->OwnerPawn + 0x7a8);
+    if (lVar1 != 0) {
+      fVar9 = *(float *)&self->field_0x3e4;
+      if (*(float *)&self->field_0x3ec == 0.0) {
+        fVar9 = (float)((uint)fVar9 ^ _DAT_143343d80);
+      }
+      fVar8 = *(float *)(lVar1 + 0x390);
+      if (*(float *)(lVar1 + 0x390) <= fVar9) {
+        fVar8 = fVar9;
+      }
+      if (*(float *)(lVar1 + 0x394) <= fVar8) {
+        fVar8 = *(float *)(lVar1 + 0x394);
+      }
+      *(float *)(lVar1 + 0x398) = fVar8;
+    }
+    *(ulonglong *)resultBuffer = CONCAT44(fStack_c4,fStack_c8);
+    *(float *)((longlong)resultBuffer + 8) = fStack_c0;
+  }
+  return resultBuffer;
+}
+
+// MIAAIControllerBase:CircleMoveSetup   [adapter]
+// void CircleMoveSetup(const float Radius, const float HeadAim, const float SpeedScale)
+// Source/MadeInAbyss/Private/MIAAIControllerBase.cpp line 129
+// Body RVA 0xC82610   Wrapper RVA 0xE15550
+// Uses UE navigation and movement input in place of the private steering and obstacle avoidance helpers. Requires a possessed pawn and a navigation system. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAIControllerBase__CircleMoveSetup
+               (MIAAIControllerBase *self,float Radius,float HeadAim,float SpeedScale)
+
+{
+  longlong lVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  undefined8 *puVar5;
+  float fVar6;
+  float fVar7;
+  undefined8 uStack_28;
+  float fStack_20;
+  
+  if (self->OwnerPawn != (void *)0x0) {
+    *(float *)&self->field_0x3dc = Radius;
+    fVar6 = Radius * _DAT_143343b80;
+    *(float *)&self->field_0x3e4 = HeadAim;
+    *(float *)&self->field_0x3e8 = SpeedScale;
+    *(float *)&self->field_0x3e0 = fVar6;
+    iVar3 = rand();
+    iVar4 = (int)((float)iVar3 * _DAT_1433474fc + (float)iVar3 * _DAT_1433474fc);
+    iVar3 = 1;
+    if (iVar4 < 2) {
+      iVar3 = iVar4;
+    }
+    fVar6 = (float)(iVar3 == 1);
+    *(float *)&self->field_0x3ec = fVar6;
+    lVar1 = *(longlong *)((longlong)self->OwnerPawn + 0x130);
+    if (lVar1 == 0) {
+      fStack_20 = (float)_DAT_1442c93e0;
+      puVar5 = &uStack_28;
+      uStack_28 = _DAT_1442c93d8;
+    }
+    else {
+      puVar5 = (undefined8 *)FUN_1424075f0(lVar1,&uStack_28);
+      fVar6 = *(float *)&self->field_0x3ec;
+    }
+    *(undefined8 *)&self->field_0x3d0 = *puVar5;
+    *(undefined4 *)&self->field_0x3d8 = *(undefined4 *)(puVar5 + 1);
+    uVar2 = _DAT_143343d80;
+    if (fVar6 != 0.0) {
+      *(uint *)&self->field_0x3d0 = *(uint *)&self->field_0x3d0 ^ _DAT_143343d80;
+      *(uint *)&self->field_0x3d8 = *(uint *)&self->field_0x3d8 ^ uVar2;
+      *(uint *)&self->field_0x3d4 = *(uint *)&self->field_0x3d4 ^ uVar2;
+    }
+    fVar6 = Radius * *(float *)&self->field_0x3d0;
+    fVar7 = Radius * *(float *)&self->field_0x3d8;
+    *(float *)&self->field_0x3d0 = fVar6;
+    *(float *)&self->field_0x3d4 = Radius * *(float *)&self->field_0x3d4;
+    *(float *)&self->field_0x3d8 = fVar7;
+    lVar1 = *(longlong *)((longlong)self->OwnerPawn + 0x130);
+    if (lVar1 == 0) {
+      uStack_28 = _DAT_144755ec8;
+      fStack_20 = _DAT_144755ed0;
+    }
+    else {
+      uStack_28 = *(undefined8 *)(lVar1 + 0x1d0);
+      fStack_20 = *(float *)(lVar1 + 0x1d8);
+    }
+    *(float *)&self->field_0x3d0 = fVar6 + (float)uStack_28;
+    *(float *)&self->field_0x3d4 =
+         (float)((ulonglong)uStack_28 >> 0x20) + *(float *)&self->field_0x3d4;
+    *(float *)&self->field_0x3d8 = fStack_20 + fVar7;
+  }
+  return;
+}
+
+// MIAAIControllerBase:FindEvacuationLocation   [adapter]
+// bool FindEvacuationLocation(const FBlackboardKeySelector& Observed, const FBlackboardKeySelector& CenterKey, const float Length)
+// Source/MadeInAbyss/Private/MIAAIControllerBase.cpp line 79
+// Body RVA 0xC82E70   Wrapper RVA 0xE159E0
+// Uses UE navigation and movement input in place of the private steering and obstacle avoidance helpers. Requires a possessed pawn and a navigation system. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAAIControllerBase__FindEvacuationLocation
+               (MIAAIControllerBase *self,void *Observed,void *CenterKey,float Length)
+
+{
+  float AcceptableRadius;
+  float fVar1;
+  undefined1 uVar2;
+  int iVar3;
+  longlong lVar4;
+  float *pfVar5;
+  MIAAIControllerBase *pMVar6;
+  longlong lVar7;
+  float fVar8;
+  float fVar9;
+  float fVar10;
+  float fVar11;
+  float fVar12;
+  undefined1 auVar13 [16];
+  undefined1 auStackY_178 [32];
+  undefined8 uStack_148;
+  undefined8 uStack_138;
+  float fStack_130;
+  float fStack_12c;
+  undefined8 uStack_128;
+  float fStack_120;
+  undefined8 uStack_118;
+  float fStack_110;
+  float fStack_108;
+  float fStack_104;
+  float fStack_100;
+  undefined4 uStack_f8;
+  undefined4 uStack_f4;
+  undefined4 uStack_f0;
+  float fStack_e8;
+  float fStack_e4;
+  undefined8 uStack_d8;
+  float fStack_d0;
+  undefined1 auStack_c8 [16];
+  undefined8 uStack_b8;
+  undefined8 uStack_b0;
+  undefined4 uStack_a8;
+  ulonglong uStack_a0;
+  
+  uStack_a0 = _DAT_14463b1c8 ^ (ulonglong)auStackY_178;
+  if (self->OwnerPawn != (void *)0x0) {
+    MIAAIBlackboard__GetBlackboardValueAsVectorEx((MIAAIBlackboard *)self,&fStack_e8,CenterKey);
+    lVar7 = *(longlong *)((longlong)self->OwnerPawn + 0x130);
+    if (lVar7 == 0) {
+      uStack_138 = CONCAT44(_DAT_144755ecc,_DAT_144755ec8);
+      fStack_130 = _DAT_144755ed0;
+    }
+    else {
+      uStack_138 = *(undefined8 *)(lVar7 + 0x1d0);
+      fStack_130 = *(float *)(lVar7 + 0x1d8);
+    }
+    fVar8 = (float)((ulonglong)uStack_138 >> 0x20);
+    fStack_100 = 0.0;
+    uStack_148._0_4_ = (float)uStack_138;
+    fVar1 = (float)uStack_148;
+    uStack_148._0_4_ = (float)uStack_148 - fStack_e8;
+    fStack_e4 = fVar8 - fStack_e4;
+    fVar9 = (float)uStack_148 * (float)uStack_148 + fStack_e4 * fStack_e4;
+    if (fVar9 != _DAT_143343b74) {
+      if (_DAT_143358f60 <= fVar9) {
+        auVar13 = rsqrtss(ZEXT416((uint)fVar9),ZEXT416((uint)fVar9));
+        fVar12 = auVar13._0_4_;
+        fVar12 = fVar12 + fVar12 * (_DAT_143343b70 - fVar9 * _DAT_143343b70 * fVar12 * fVar12);
+        fVar12 = fVar12 + fVar12 * (_DAT_143343b70 - fVar9 * _DAT_143343b70 * fVar12 * fVar12);
+        uStack_148._0_4_ = (float)uStack_148 * fVar12;
+        fStack_e4 = fVar12 * fStack_e4;
+      }
+      else {
+        uStack_148._0_4_ = _DAT_144755ec8;
+        fStack_e4 = _DAT_144755ecc;
+        fStack_100 = _DAT_144755ed0;
+      }
+    }
+    fStack_100 = fStack_100 * Length;
+    lVar7 = 0;
+    fStack_104 = fStack_e4 * Length;
+    fStack_108 = (float)uStack_148 * Length;
+    if (*(char *)((longlong)self->OwnerPawn + 0x758) == '\0') {
+      fVar9 = fStack_12c;
+      fVar12 = _DAT_143453fe0;
+    }
+    else {
+      lVar4 = FUN_140e4c240();
+      if ((*(int *)(*(longlong *)&self->field_0x10 + 0x38) < *(int *)(lVar4 + 0x38)) ||
+         (pMVar6 = self,
+         *(longlong *)
+          (*(longlong *)(*(longlong *)&self->field_0x10 + 0x30) +
+          (longlong)*(int *)(lVar4 + 0x38) * 8) != lVar4 + 0x30)) {
+        pMVar6 = (MIAAIControllerBase *)0x0;
+      }
+      fStack_110 = *(float *)&pMVar6[1].field_0xc;
+      uStack_118 = *(undefined8 *)&pMVar6[1].field_0x4;
+      fStack_12c = (float)((ulonglong)uStack_118 >> 0x20);
+      lVar4 = *(longlong *)((longlong)self->OwnerPawn + 0x290);
+      fVar12 = *(float *)(lVar4 + 0x1e4);
+      if (*(float *)(lVar4 + 0x1e0) <= *(float *)(lVar4 + 0x1e4)) {
+        fVar12 = *(float *)(lVar4 + 0x1e0);
+      }
+      fVar9 = (float)uStack_118;
+      fVar12 = *(float *)&pMVar6[1].field_0x10 - fVar12 * *(float *)(lVar4 + 0x424);
+    }
+    AcceptableRadius = _DAT_143347530;
+    uStack_b8 = _DAT_1434c3860;
+    uStack_b0 = _UNK_1434c3868;
+    uStack_a8 = _DAT_1433ed030;
+    do {
+      uStack_f4 = *(undefined4 *)(auStack_c8 + lVar7 * 4 + 0x10);
+      uStack_f8 = 0;
+      uStack_f0 = 0;
+      pfVar5 = (float *)FUN_140fbf4c0(&uStack_f8,auStack_c8,&fStack_108);
+      fVar10 = fVar8 + pfVar5[1];
+      uStack_148 = CONCAT44(fVar10,fVar1 + *pfVar5);
+      if ((self->OwnerPawn->bIsEnemy == false) ||
+         (fVar10 = fVar10 - fStack_12c, fVar11 = (fVar1 + *pfVar5) - fVar9,
+         SQRT(fVar10 * fVar10 + fVar11 * fVar11) <= fVar12)) {
+        uStack_d8 = uStack_148;
+        uStack_128 = uStack_138;
+        fStack_120 = fStack_130;
+        fStack_d0 = fStack_130 + pfVar5[2];
+        iVar3 = MIAAICharacterBase__CheckNavMeshMove
+                          (self->OwnerPawn,&uStack_128,&uStack_d8,&uStack_118,AcceptableRadius);
+        if (iVar3 != 0) {
+          uStack_128 = uStack_118;
+          fStack_120 = fStack_110;
+          FUN_140c7b850(self->BlackboardComponent,*(undefined1 *)((longlong)Observed + 0x20),
+                        &uStack_128);
+          break;
+        }
+      }
+      lVar7 = lVar7 + 1;
+    } while (lVar7 < 5);
+  }
+  uVar2 = FUN_14327c220(uStack_a0 ^ (ulonglong)auStackY_178);
+  return (bool)uVar2;
+}
+
+// MIAAIControllerBase:FlyMoveTo   [adapter]
+// bool FlyMoveTo(const FVector& TargetLoc, const float GoalRadius, const bool bMove2D)
+// Source/MadeInAbyss/Private/MIAAIControllerBase.cpp line 69
+// Body RVA 0xC83250   Wrapper RVA 0xE15B60
+// Uses UE navigation and movement input in place of the private steering and obstacle avoidance helpers. Requires a possessed pawn and a navigation system. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAAIControllerBase__FlyMoveTo
+               (MIAAIControllerBase *self,void *TargetLoc,float GoalRadius,bool bMove2D)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  undefined8 *puVar3;
+  float fVar4;
+  float fVar5;
+  float fVar7;
+  undefined1 auVar6 [16];
+  float fVar8;
+  float fVar9;
+  float fVar10;
+  undefined1 auVar11 [16];
+  float fVar12;
+  float fVar13;
+  undefined1 auVar14 [16];
+  undefined8 uStack_b8;
+  float fStack_b0;
+  undefined8 uStack_a8;
+  float fStack_a0;
+  undefined1 auStack_98 [16];
+  undefined1 auStack_88 [128];
+  
+  if (self->OwnerPawn != (void *)0x0) {
+    lVar1 = *(longlong *)((longlong)self->OwnerPawn + 0x130);
+    if (lVar1 == 0) {
+      fStack_a0 = (float)_DAT_144755ed0;
+      puVar3 = &uStack_a8;
+      uStack_a8 = _DAT_144755ec8;
+    }
+    else {
+      puVar3 = &uStack_b8;
+      fStack_b0 = (float)*(undefined4 *)(lVar1 + 0x1d8);
+      uStack_b8 = *(undefined8 *)(lVar1 + 0x1d0);
+    }
+    uVar2 = *puVar3;
+    fStack_b0 = *(float *)(puVar3 + 1);
+    fVar5 = (float)uVar2 - *(float *)TargetLoc;
+    uStack_b8._4_4_ = (float)((ulonglong)uVar2 >> 0x20);
+    fVar8 = uStack_b8._4_4_ - *(float *)((longlong)TargetLoc + 4);
+    fVar4 = fStack_b0 - *(float *)((longlong)TargetLoc + 8);
+    if (GoalRadius < SQRT(fVar8 * fVar8 + fVar5 * fVar5 + fVar4 * fVar4)) {
+      fStack_a0 = *(float *)((longlong)TargetLoc + 8) - fStack_b0;
+      uStack_a8 = CONCAT44(*(float *)((longlong)TargetLoc + 4) - uStack_b8._4_4_,
+                           *(float *)TargetLoc - (float)uVar2);
+      uStack_b8 = uVar2;
+      uVar2 = FUN_140fba6a0(auStack_88,&uStack_a8);
+      FUN_140fbf600(uVar2,&uStack_b8);
+      if (bMove2D) {
+        fVar4 = (float)DAT_14465f6f0;
+        fVar5 = DAT_14465f6f0._4_4_;
+        fVar8 = DAT_14465f6f0._8_4_;
+        fVar13 = (float)(uRam000000014465f6dc & (uint)DAT_14465f6f0._12_4_);
+        auVar11 = divps(ZEXT416((uint)uStack_b8._4_4_) << 0x20,_DAT_14465f6f0);
+        fVar9 = auVar11._0_4_;
+        fVar10 = auVar11._4_4_;
+        fVar7 = auVar11._8_4_;
+        fVar12 = auVar11._12_4_;
+        auVar6._0_4_ = 0.0 - (float)(_DAT_14465f6d0 & (uint)fVar4);
+        auVar6._4_4_ = 0.0 - (float)(uRam000000014465f6d4 & (uint)fVar5);
+        auVar6._8_4_ = 0.0 - (float)(uRam000000014465f6d8 & (uint)fVar8);
+        auVar6._12_4_ = 0.0 - fVar13;
+        auVar14._0_4_ =
+             0.0 - (float)(-(uint)(_DAT_14465f700 <= (float)((uint)fVar9 & _DAT_14465f6d0)) &
+                           ((uint)(float)(int)fVar9 ^ (uint)fVar9) ^ (uint)(float)(int)fVar9) *
+                   fVar4;
+        auVar14._4_4_ =
+             uStack_b8._4_4_ -
+             (float)(-(uint)(fRam000000014465f704 <= (float)((uint)fVar10 & uRam000000014465f6d4)) &
+                     ((uint)(float)(int)fVar10 ^ (uint)fVar10) ^ (uint)(float)(int)fVar10) * fVar5;
+        auVar14._8_4_ =
+             0.0 - (float)(-(uint)(fRam000000014465f708 <=
+                                  (float)((uint)fVar7 & uRam000000014465f6d8)) &
+                           ((uint)(float)(int)fVar7 ^ (uint)fVar7) ^ (uint)(float)(int)fVar7) *
+                   fVar8;
+        auVar14._12_4_ =
+             0.0 - (float)(-(uint)(fRam000000014465f70c <=
+                                  (float)((uint)fVar12 & uRam000000014465f6dc)) &
+                           ((uint)(float)(int)fVar12 ^ (uint)fVar12) ^ (uint)(float)(int)fVar12) *
+                   DAT_14465f6f0._12_4_;
+        auVar11._4_4_ = uRam000000014465f6d4 & (uint)fVar5;
+        auVar11._0_4_ = _DAT_14465f6d0 & (uint)fVar4;
+        auVar11._8_4_ = uRam000000014465f6d8 & (uint)fVar8;
+        auVar11._12_4_ = fVar13;
+        auVar11 = minps(auVar14,auVar11);
+        auVar11 = maxps(auVar6,auVar11);
+        fVar9 = auVar11._0_4_;
+        fVar10 = auVar11._4_4_;
+        fVar7 = auVar11._8_4_;
+        fVar9 = (float)(((uint)(fVar9 + fVar4) ^ (uint)fVar9) & -(uint)(0.0 <= fVar9) ^
+                       (uint)(fVar9 + fVar4));
+        fVar10 = (float)(((uint)(fVar10 + fVar5) ^ (uint)fVar10) & -(uint)(0.0 <= fVar10) ^
+                        (uint)(fVar10 + fVar5));
+        fStack_b0 = (float)(((uint)(fVar7 + fVar8) ^ (uint)fVar7) & -(uint)(0.0 <= fVar7) ^
+                           (uint)(fVar7 + fVar8));
+        fStack_b0 = (float)(((uint)(fStack_b0 - fVar8) ^ (uint)fStack_b0) &
+                            -(uint)(fRam000000014465f6e8 < fStack_b0) ^ (uint)fStack_b0);
+        uStack_b8 = CONCAT44(((uint)(fVar10 - fVar5) ^ (uint)fVar10) &
+                             -(uint)(fRam000000014465f6e4 < fVar10) ^ (uint)fVar10,
+                             ((uint)(fVar9 - fVar4) ^ (uint)fVar9) & -(uint)(_DAT_14465f6e0 < fVar9)
+                             ^ (uint)fVar9);
+      }
+      puVar3 = (undefined8 *)FUN_140fbf4c0(&uStack_b8,auStack_98,&DAT_1442c93b8);
+      uStack_a8 = *puVar3;
+      fStack_a0 = *(float *)(puVar3 + 1);
+      (**(code **)(*(longlong *)self->OwnerPawn + 0x728))
+                (self->OwnerPawn,&uStack_a8,_DAT_143343b74,0);
+      return false;
+    }
+  }
+  return true;
+}
+
+// MIAAIControllerBase:NavFindPath   [adapter]
+// bool NavFindPath()
+// Source/MadeInAbyss/Private/MIAAIControllerBase.cpp line 54
+// Body RVA 0xC83860   Wrapper RVA 0xE15C80
+// Uses UE navigation and movement input in place of the private steering and obstacle avoidance helpers. Requires a possessed pawn and a navigation system. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAAIControllerBase__NavFindPath(MIAAIControllerBase *self)
+
+{
+  undefined1 *puVar1;
+  undefined1 *puVar2;
+  byte bVar3;
+  void *pvVar4;
+  longlong lVar5;
+  float fVar6;
+  float fVar7;
+  bool bVar8;
+  int iVar9;
+  longlong lVar10;
+  longlong lVar11;
+  undefined8 *puVar12;
+  float *pfVar13;
+  undefined8 uVar14;
+  byte bVar15;
+  undefined1 *puVar16;
+  longlong lVar17;
+  int iVar18;
+  ulonglong uVar19;
+  float fVar20;
+  undefined1 auVar21 [16];
+  float fVar22;
+  float fVar23;
+  float fVar24;
+  float fVar25;
+  float fVar26;
+  float fVar27;
+  undefined8 uStack_148;
+  float fStack_140;
+  undefined8 uStack_138;
+  float fStack_130;
+  float fStack_128;
+  float fStack_124;
+  float fStack_120;
+  undefined4 uStack_118;
+  float fStack_114;
+  undefined4 uStack_110;
+  float fStack_108;
+  float fStack_104;
+  float afStack_100 [2];
+  undefined8 uStack_f8;
+  float fStack_f0;
+  undefined8 uStack_e8;
+  float fStack_e0;
+  undefined1 auStack_d8 [176];
+  
+  puVar1 = &self->field_0x340;
+  lVar17 = 0;
+  *(undefined4 *)&self->field_0x348 = 0;
+  if (*(int *)&self->field_0x34c != 0) {
+    FUN_140707500(puVar1,0);
+  }
+  *(undefined4 *)&self->field_0x370 = 0;
+  *(undefined4 *)&self->field_0x374 = 1;
+  *(undefined4 *)&self->field_0x378 = 0x47435000;
+  if (self->OwnerPawn == (void *)0x0) {
+    return false;
+  }
+  MIAAIBlackboard__GetBlackboardValueAsVectorEx
+            ((MIAAIBlackboard *)self,&uStack_148,&self->field_0x380);
+  if (NAN((float)uStack_148)) {
+    return false;
+  }
+  FUN_140e31e30(self->OwnerPawn,&fStack_128);
+  fVar7 = _DAT_143358f60;
+  fVar6 = _DAT_143343b74;
+  if (0.0 < *(float *)&self->field_0x3bc) {
+    pvVar4 = self->BlackboardComponent;
+    bVar3 = self->field_0x3a0;
+    uVar19 = (ulonglong)bVar3;
+    if (((*(longlong *)((longlong)pvVar4 + 0xc0) == 0) ||
+        (lVar10 = func_0x000142c4f910(*(longlong *)((longlong)pvVar4 + 0xc0),uVar19), lVar10 == 0))
+       || (*(longlong *)(lVar10 + 8) == 0)) {
+LAB_140c839f1:
+      lVar10 = _DAT_143c49c80;
+    }
+    else {
+      lVar11 = FUN_142ccc540();
+      lVar10 = *(longlong *)(lVar10 + 8);
+      if (*(longlong *)(lVar10 + 0x10) != lVar11) goto LAB_140c839f1;
+      bVar15 = *(byte *)(lVar10 + 0x2b) >> 1 & 1;
+      if (bVar15 != 0) {
+        lVar10 = *(longlong *)(*(longlong *)((longlong)pvVar4 + 0xe8) + uVar19 * 8);
+      }
+      if ((*(int *)((longlong)pvVar4 + 0xd0) == 0) ||
+         (*(int *)((longlong)pvVar4 + 0xe0) <= (int)(uint)bVar3)) {
+        lVar11 = 0;
+      }
+      else {
+        lVar11 = (ulonglong)*(ushort *)(*(longlong *)((longlong)pvVar4 + 0xd8) + uVar19 * 2) +
+                 *(longlong *)((longlong)pvVar4 + 200);
+      }
+      if (lVar11 + (ulonglong)bVar15 * 4 == 0) goto LAB_140c839f1;
+      lVar10 = FUN_142c51600(lVar10);
+    }
+    if (lVar10 != 0) {
+      lVar11 = FUN_14291ae70();
+      if ((*(int *)(lVar11 + 0x38) <= *(int *)(*(longlong *)(lVar10 + 0x10) + 0x38)) &&
+         (*(longlong *)
+           (*(longlong *)(*(longlong *)(lVar10 + 0x10) + 0x30) +
+           (longlong)*(int *)(lVar11 + 0x38) * 8) == lVar11 + 0x30)) {
+        if (*(longlong *)(lVar10 + 0x130) == 0) {
+          fStack_e0 = _DAT_1442c93c0;
+          puVar12 = &uStack_e8;
+          uStack_e8 = _DAT_1442c93b8;
+        }
+        else {
+          puVar12 = (undefined8 *)FUN_1423dd5a0(*(longlong *)(lVar10 + 0x130),&uStack_e8);
+        }
+        uStack_138 = *puVar12;
+        fStack_130 = 0.0;
+        iVar9 = rand();
+        fVar20 = uStack_138._4_4_ * uStack_138._4_4_ + (float)uStack_138 * (float)uStack_138 +
+                 fStack_130 * fStack_130;
+        if (fVar20 != fVar6) {
+          if (fVar7 <= fVar20) {
+            auVar21 = rsqrtss(ZEXT416((uint)fVar20),ZEXT416((uint)fVar20));
+            fVar23 = auVar21._0_4_;
+            fVar23 = fVar23 + fVar23 * (_DAT_143343b70 - fVar20 * _DAT_143343b70 * fVar23 * fVar23);
+            fVar23 = fVar23 + fVar23 * (_DAT_143343b70 - fVar20 * _DAT_143343b70 * fVar23 * fVar23);
+            uStack_138._0_4_ = (float)uStack_138 * fVar23;
+            uStack_138._4_4_ = uStack_138._4_4_ * fVar23;
+            fStack_130 = fVar23 * fStack_130;
+          }
+          else {
+            uStack_138._0_4_ = _DAT_144755ec8;
+            uStack_138._4_4_ = _DAT_144755ecc;
+            fStack_130 = _DAT_144755ed0;
+          }
+        }
+        fVar20 = ((float)iVar9 * _DAT_143454bf8 - _DAT_1434716e4) * *(float *)&self->field_0x3bc;
+        fStack_130 = fStack_130 * fVar20;
+        uStack_138 = CONCAT44(uStack_138._4_4_ * fVar20,(float)uStack_138 * fVar20);
+        iVar9 = rand();
+        uStack_118 = 0;
+        uStack_110 = 0;
+        fVar20 = (float)iVar9 * _DAT_1434c3854 - _DAT_143347534;
+        fStack_114 = fVar20;
+        pfVar13 = (float *)FUN_140fbf4c0(&uStack_118,&uStack_e8,&uStack_138);
+        fVar26 = (float)uStack_148 + *pfVar13;
+        fVar27 = uStack_148._4_4_ + pfVar13[1];
+        fVar23 = fStack_140 + pfVar13[2];
+        uStack_118 = 0;
+        fStack_114 = fVar20 + _DAT_1434a0a98;
+        uStack_110 = 0;
+        fStack_108 = fVar26;
+        fStack_104 = fVar27;
+        afStack_100[0] = fVar23;
+        pfVar13 = (float *)FUN_140fbf4c0(&uStack_118,&uStack_e8,&uStack_138);
+        fVar24 = (float)uStack_148 + *pfVar13;
+        fVar25 = uStack_148._4_4_ + pfVar13[1];
+        fVar22 = fStack_140 + pfVar13[2];
+        fStack_114 = fVar20 - _DAT_1434a0a98;
+        uStack_118 = 0;
+        uStack_110 = 0;
+        uStack_f8._0_4_ = fVar24;
+        uStack_f8._4_4_ = fVar25;
+        fStack_f0 = fVar22;
+        pfVar13 = (float *)FUN_140fbf4c0(&uStack_118,auStack_d8,&uStack_138);
+        fVar26 = fVar26 - fStack_128;
+        fVar27 = fVar27 - fStack_124;
+        fVar23 = fVar23 - fStack_120;
+        fVar24 = fVar24 - fStack_128;
+        fVar25 = fVar25 - fStack_124;
+        fVar22 = fVar22 - fStack_120;
+        uStack_e8 = CONCAT44(uStack_148._4_4_ + pfVar13[1],(float)uStack_148 + *pfVar13);
+        fStack_e0 = fStack_140 + pfVar13[2];
+        fVar27 = SQRT(fVar27 * fVar27 + fVar26 * fVar26 + fVar23 * fVar23);
+        fVar26 = (uStack_148._4_4_ + pfVar13[1]) - fStack_124;
+        fVar20 = (fStack_140 + pfVar13[2]) - fStack_120;
+        fVar23 = ((float)uStack_148 + *pfVar13) - fStack_128;
+        fVar22 = SQRT(fVar25 * fVar25 + fVar24 * fVar24 + fVar22 * fVar22);
+        fVar20 = SQRT(fVar26 * fVar26 + fVar23 * fVar23 + fVar20 * fVar20);
+        if ((fVar22 < fVar27) || (fVar20 < fVar27)) {
+          pfVar13 = (float *)&uStack_f8;
+          if (fVar20 < fVar22) {
+            pfVar13 = (float *)&uStack_e8;
+          }
+        }
+        else {
+          pfVar13 = &fStack_108;
+        }
+        uStack_148 = *(undefined8 *)pfVar13;
+        fStack_140 = pfVar13[2];
+      }
+    }
+  }
+  uVar14 = (**(code **)(*(longlong *)self + 0x150))(self);
+  FUN_142bf4e70(uVar14);
+  lVar10 = FUN_142bf1100(uVar14,&fStack_128,&uStack_148,self->OwnerPawn,0);
+  if ((lVar10 == 0) || (iVar9 = *(int *)(lVar10 + 0x40), iVar9 < 2)) {
+    fStack_e0 = fStack_120;
+    bVar8 = MIAAIControllerBase__CheckIsOnNavMesh(self,&uStack_e8,&uStack_f8);
+    if (!bVar8) {
+      uStack_e8 = uStack_148;
+      fStack_e0 = fStack_140;
+      bVar8 = MIAAIControllerBase__CheckIsOnNavMesh(self,&uStack_e8,&uStack_f8);
+      if (bVar8) {
+        iVar18 = 0;
+        *(undefined4 *)(lVar10 + 0x40) = 0;
+        iVar9 = 0;
+        if (*(int *)(lVar10 + 0x44) != 0) {
+          FUN_140707500(lVar10 + 0x38,0);
+          iVar9 = *(int *)(lVar10 + 0x44);
+          iVar18 = *(int *)(lVar10 + 0x40);
+        }
+        *(int *)(lVar10 + 0x40) = iVar18 + 1;
+        if (iVar9 < iVar18 + 1) {
+          FUN_140707020(lVar10 + 0x38,iVar18);
+        }
+        lVar11 = *(longlong *)(lVar10 + 0x38);
+        *(ulonglong *)(lVar11 + (longlong)iVar18 * 0xc) = CONCAT44(fStack_124,fStack_128);
+        *(float *)(lVar11 + 8 + (longlong)iVar18 * 0xc) = fStack_120;
+        iVar9 = *(int *)(lVar10 + 0x40);
+        *(int *)(lVar10 + 0x40) = iVar9 + 1;
+        if (*(int *)(lVar10 + 0x44) < iVar9 + 1) {
+          FUN_140707020(lVar10 + 0x38,iVar9);
+        }
+        lVar11 = *(longlong *)(lVar10 + 0x38);
+        *(undefined8 *)(lVar11 + (longlong)iVar9 * 0xc) = uStack_148;
+        *(float *)(lVar11 + 8 + (longlong)iVar9 * 0xc) = fStack_140;
+        iVar9 = *(int *)(lVar10 + 0x40);
+        goto LAB_140c83f09;
+      }
+    }
+    return false;
+  }
+LAB_140c83f09:
+  if ((undefined8 *)puVar1 != (undefined8 *)(lVar10 + 0x38)) {
+    iVar18 = *(int *)(lVar10 + 0x40);
+    uVar14 = *(undefined8 *)(lVar10 + 0x38);
+    *(int *)&self->field_0x348 = iVar18;
+    if ((iVar18 == 0) && (*(int *)&self->field_0x34c == 0)) {
+      *(undefined4 *)&self->field_0x34c = 0;
+    }
+    else {
+      FUN_1407739d0(puVar1,iVar18);
+      func_0x000143281ac9(*(undefined8 *)puVar1,uVar14,(longlong)iVar18 * 0xc);
+    }
+  }
+  puVar2 = &self->field_0x350;
+  iVar18 = *(int *)&self->field_0x358;
+  iVar9 = iVar9 + -1;
+  if (iVar18 < iVar9) {
+    *(int *)&self->field_0x358 = iVar9;
+    if (*(int *)&self->field_0x35c < iVar9) {
+      FUN_1405eda70(puVar2,iVar18);
+    }
+    func_0x000143281ad5(*(longlong *)puVar2 + (longlong)iVar18 * 4,0,(longlong)(iVar9 - iVar18) << 2
+                       );
+  }
+  else if ((iVar9 < iVar18) && (iVar9 != iVar18)) {
+    *(int *)&self->field_0x358 = iVar9;
+    FUN_1406c6520(puVar2);
+  }
+  puVar16 = &self->field_0x360;
+  iVar18 = *(int *)&self->field_0x368;
+  if (iVar18 < iVar9) {
+    *(int *)&self->field_0x368 = iVar9;
+    if (*(int *)&self->field_0x36c < iVar9) {
+      FUN_140707020(puVar16,iVar18);
+    }
+  }
+  else if ((iVar9 < iVar18) && (iVar9 != iVar18)) {
+    *(int *)&self->field_0x368 = iVar9;
+    FUN_14088a2a0(puVar16);
+  }
+  if (0 < iVar9) {
+    lVar10 = 0;
+    do {
+      lVar11 = *(longlong *)puVar1;
+      lVar5 = *(longlong *)puVar16;
+      fVar20 = *(float *)(lVar11 + 0x14 + lVar10);
+      fVar23 = *(float *)(lVar11 + 8 + lVar10);
+      *(ulonglong *)(lVar10 + lVar5) =
+           CONCAT44(*(float *)(lVar11 + 0x10 + lVar10) - *(float *)(lVar11 + 4 + lVar10),
+                    *(float *)(lVar11 + 0xc + lVar10) - *(float *)(lVar11 + lVar10));
+      *(float *)(lVar10 + 8 + lVar5) = fVar20 - fVar23;
+      fVar20 = *(float *)(lVar10 + 4 + *(longlong *)puVar16);
+      fVar23 = *(float *)(lVar10 + *(longlong *)puVar16);
+      *(float *)(*(longlong *)puVar2 + lVar17 * 4) = SQRT(fVar23 * fVar23 + fVar20 * fVar20);
+      lVar11 = *(longlong *)puVar16;
+      fVar20 = *(float *)(lVar10 + 4 + lVar11);
+      fVar23 = *(float *)(lVar10 + lVar11);
+      fStack_130 = *(float *)(lVar10 + 8 + lVar11);
+      fVar26 = fVar23 * fVar23 + fVar20 * fVar20 + fStack_130 * fStack_130;
+      if (fVar26 == fVar6) {
+        uStack_138 = *(undefined8 *)(lVar10 + lVar11);
+        fStack_130 = *(float *)(lVar10 + 8 + lVar11);
+      }
+      else if (fVar7 <= fVar26) {
+        auVar21 = rsqrtss(ZEXT416((uint)fVar26),ZEXT416((uint)fVar26));
+        fVar27 = auVar21._0_4_;
+        fVar27 = fVar27 + fVar27 * (_DAT_143343b70 - fVar26 * _DAT_143343b70 * fVar27 * fVar27);
+        fVar27 = fVar27 + fVar27 * (_DAT_143343b70 - fVar26 * _DAT_143343b70 * fVar27 * fVar27);
+        fStack_130 = fStack_130 * fVar27;
+        uStack_138 = CONCAT44(fVar20 * fVar27,fVar23 * fVar27);
+      }
+      else {
+        fStack_130 = _DAT_144755ed0;
+        uStack_138 = CONCAT44(_DAT_144755ecc,_DAT_144755ec8);
+      }
+      lVar17 = lVar17 + 1;
+      *(undefined8 *)(lVar10 + lVar11) = uStack_138;
+      *(float *)(lVar10 + 8 + lVar11) = fStack_130;
+      lVar10 = lVar10 + 0xc;
+    } while (lVar17 < iVar9);
+  }
+  return true;
+}
+
+// MIAAIControllerBase:NavSetup   [adapter]
+// void NavSetup(const FBlackboardKeySelector& TargetKey, float AcceptableRadius, float RerootInterval, float SpeedScale, float RotateInterpSpeed, float OrbitRadius)
+// Source/MadeInAbyss/Private/MIAAIControllerBase.cpp line 35
+// Body RVA 0xE14D60   Wrapper RVA 0xE15CE0
+// Uses UE navigation and movement input in place of the private steering and obstacle avoidance helpers. Requires a possessed pawn and a navigation system.
+void MIAAIControllerBase__NavSetup
+               (MIAAIControllerBase *self,void *TargetKey,float AcceptableRadius,
+               float RerootInterval,float SpeedScale,float RotateInterpSpeed,float OrbitRadius)
+
+{
+  FUN_140e14a50(&self->field_0x380);
+  *(float *)&self->field_0x3b4 = SpeedScale;
+  *(float *)&self->field_0x3a8 = AcceptableRadius;
+  *(float *)&self->field_0x3b0 = RerootInterval;
+  *(float *)&self->field_0x3bc = OrbitRadius;
+  *(float *)&self->field_0x3b8 = RotateInterpSpeed;
+  *(undefined4 *)&self->field_0x3ac = 0;
+  *(undefined4 *)&self->field_0x3c8 = 0;
+  return;
+}
+
+// MIAAIControllerBase:NavSmoothMove   [adapter]
+// bool NavSmoothMove()
+// Source/MadeInAbyss/Private/MIAAIControllerBase.cpp line 23
+// Body RVA 0xC842C0   Wrapper RVA 0xE15EE0
+// Uses UE navigation and movement input in place of the private steering and obstacle avoidance helpers. Requires a possessed pawn and a navigation system. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAAIControllerBase__NavSmoothMove(MIAAIControllerBase *self)
+
+{
+  MIAAICharacterBase *self_00;
+  float fVar1;
+  float fVar2;
+  undefined1 auVar3 [16];
+  float fVar4;
+  bool bVar5;
+  char cVar6;
+  undefined4 uVar7;
+  int iVar8;
+  longlong lVar9;
+  undefined8 uVar10;
+  undefined8 *puVar11;
+  longlong lVar12;
+  void *pvVar13;
+  longlong *plVar14;
+  int iVar15;
+  float *pfVar16;
+  char cVar17;
+  longlong lVar18;
+  float fVar19;
+  float fVar20;
+  float fVar21;
+  undefined1 auVar22 [16];
+  float fVar23;
+  float fVar24;
+  float fVar27;
+  float fVar28;
+  undefined1 auVar25 [16];
+  undefined1 auVar26 [16];
+  float fVar29;
+  float fVar30;
+  undefined1 auVar31 [16];
+  float fVar32;
+  undefined8 uStack_128;
+  float fStack_120;
+  float fStack_11c;
+  undefined8 uStack_118;
+  float fStack_110;
+  undefined8 uStack_108;
+  float fStack_100;
+  uint uStack_f8;
+  uint uStack_f4;
+  uint uStack_f0;
+  undefined8 uStack_e8;
+  float fStack_e0;
+  undefined1 auStack_d8 [4];
+  float fStack_d4;
+  undefined1 auStack_c8 [192];
+  
+  if (self->OwnerPawn == (void *)0x0) {
+    return true;
+  }
+  lVar9 = (**(code **)(*(longlong *)self + 0x150))();
+  fVar19 = *(float *)(lVar9 + 0x530) + *(float *)&self->field_0x3ac;
+  *(float *)&self->field_0x3ac = fVar19;
+  if (*(float *)&self->field_0x3b0 <= fVar19) {
+    *(undefined4 *)&self->field_0x3ac = 0;
+    MIAAIControllerBase__NavFindPath(self);
+  }
+  pvVar13 = self->OwnerPawn;
+  if (pvVar13 == (void *)0x0) {
+    return true;
+  }
+  iVar8 = *(int *)&self->field_0x348;
+  lVar9 = *(longlong *)((longlong)pvVar13 + 0x7a8);
+  if (iVar8 < 2) {
+LAB_140c8436e:
+    if (lVar9 != 0) {
+      fVar19 = *(float *)(lVar9 + 0x390);
+      if (fVar19 <= 0.0) {
+        fVar19 = 0.0;
+      }
+      if (*(float *)(lVar9 + 0x394) <= fVar19) {
+        fVar19 = *(float *)(lVar9 + 0x394);
+      }
+      *(float *)(lVar9 + 0x398) = fVar19;
+    }
+    return true;
+  }
+  lVar18 = *(longlong *)((longlong)pvVar13 + 0x130);
+  if (lVar18 == 0) {
+    uStack_118 = _DAT_144755ec8;
+    fStack_110 = _DAT_144755ed0;
+  }
+  else {
+    uStack_118 = *(undefined8 *)(lVar18 + 0x1d0);
+    fStack_110 = *(float *)(lVar18 + 0x1d8);
+  }
+  lVar12 = *(longlong *)&self->field_0x340;
+  fStack_100 = fStack_110;
+  fVar24 = *(float *)(lVar12 + -0xc + (longlong)iVar8 * 0xc) - (float)uStack_118;
+  fVar19 = *(float *)(lVar12 + -8 + (longlong)iVar8 * 0xc) - (float)((ulonglong)uStack_118 >> 0x20);
+  uStack_108 = uStack_118;
+  fVar19 = SQRT(fVar19 * fVar19 + fVar24 * fVar24);
+  if (fVar19 < *(float *)&self->field_0x3a8 || fVar19 == *(float *)&self->field_0x3a8)
+  goto LAB_140c8436e;
+  if (lVar18 == 0) {
+    uStack_118 = _DAT_144755ec8;
+    fStack_110 = _DAT_144755ed0;
+  }
+  else {
+    uStack_118 = *(undefined8 *)(lVar18 + 0x1d0);
+    fStack_110 = *(float *)(lVar18 + 0x1d8);
+  }
+  fVar32 = (float)uStack_118;
+  iVar15 = *(int *)&self->field_0x374;
+  fVar19 = uStack_118._4_4_;
+  fVar24 = uStack_118._4_4_ - *(float *)(lVar12 + 4 + (longlong)iVar15 * 0xc);
+  fVar20 = fVar32 - *(float *)(lVar12 + (longlong)iVar15 * 0xc);
+  fVar24 = SQRT(fVar24 * fVar24 + fVar20 * fVar20);
+  if ((fVar24 < *(float *)&self->field_0x378) ||
+     (*(float *)&self->field_0x3a8 <= fVar24 && fVar24 != *(float *)&self->field_0x3a8)) {
+    *(float *)&self->field_0x378 = fVar24;
+  }
+  else {
+    iVar15 = iVar15 + 1;
+    *(int *)&self->field_0x374 = iVar15;
+    if (iVar8 <= iVar15) {
+      lVar9 = *(longlong *)((longlong)self->OwnerPawn + 0x7a8);
+      if (lVar9 == 0) {
+        return true;
+      }
+      fVar19 = *(float *)(lVar9 + 0x390);
+      if (fVar19 <= 0.0) {
+        fVar19 = 0.0;
+      }
+      if (*(float *)(lVar9 + 0x394) <= fVar19) {
+        fVar19 = *(float *)(lVar9 + 0x394);
+      }
+      *(float *)(lVar9 + 0x398) = fVar19;
+      return true;
+    }
+    *(undefined4 *)&self->field_0x378 = 0x47435000;
+  }
+  lVar9 = (longlong)iVar15;
+  fStack_120 = *(float *)(lVar12 + 8 + lVar9 * 0xc) - fStack_110;
+  uStack_128 = CONCAT44(*(float *)(lVar12 + 4 + lVar9 * 0xc) - uStack_118._4_4_,
+                        *(float *)(lVar12 + lVar9 * 0xc) - fVar32);
+  uVar10 = FUN_140fba6a0(auStack_c8,&uStack_128);
+  uVar7 = FUN_140fbf600(uVar10,auStack_d8);
+  pvVar13 = self->OwnerPawn;
+  lVar9 = *(longlong *)((longlong)pvVar13 + 0x130);
+  if (lVar9 == 0) {
+    fVar24 = (float)_DAT_144755ed8;
+    fVar20 = (float)((ulonglong)_DAT_144755ed8 >> 0x20);
+    fStack_120 = _DAT_144755ee0;
+  }
+  else {
+    fVar24 = *(float *)(lVar9 + 0x1c0);
+    uStack_128 = *(undefined8 *)(lVar9 + 0x1c0);
+    fStack_120 = *(float *)(lVar9 + 0x1c8);
+    fStack_11c = *(float *)(lVar9 + 0x1cc);
+    auVar26._4_4_ = -(uint)(*(float *)(lVar9 + 0x184) != *(float *)(lVar9 + 0x1c4));
+    auVar26._0_4_ = -(uint)(*(float *)(lVar9 + 0x180) != fVar24);
+    auVar26._8_4_ = -(uint)(*(float *)(lVar9 + 0x188) != fStack_120);
+    auVar26._12_4_ = -(uint)(*(float *)(lVar9 + 0x18c) != fStack_11c);
+    iVar8 = movmskps(uVar7,auVar26);
+    if (iVar8 != 0) {
+      *(float *)(lVar9 + 0x180) = fVar24;
+      *(float *)(lVar9 + 0x184) = *(float *)(lVar9 + 0x1c4);
+      *(float *)(lVar9 + 0x188) = fStack_120;
+      *(float *)(lVar9 + 0x18c) = fStack_11c;
+      puVar11 = (undefined8 *)FUN_140fbf790(&uStack_128,&uStack_108);
+      *(undefined8 *)(lVar9 + 400) = *puVar11;
+      *(undefined4 *)(lVar9 + 0x198) = *(undefined4 *)(puVar11 + 1);
+      pvVar13 = self->OwnerPawn;
+    }
+    fVar24 = (float)*(undefined8 *)(lVar9 + 400);
+    fVar20 = (float)((ulonglong)*(undefined8 *)(lVar9 + 400) >> 0x20);
+    fStack_120 = *(float *)(lVar9 + 0x198);
+  }
+  fVar4 = _DAT_14335905c;
+  uStack_128 = CONCAT44(fVar20,fVar24);
+  if (*(char *)((longlong)pvVar13 + 0x741) != '\0') {
+    fVar20 = fStack_d4 - fVar20;
+    if (fVar20 <= _DAT_143343b88) {
+      if (fVar20 < _DAT_14335905c) {
+        fVar20 = fVar20 + _DAT_143359040;
+      }
+    }
+    else {
+      fVar20 = fVar20 + _DAT_143359060;
+    }
+    if (*(longlong *)((longlong)pvVar13 + 0x7a8) != 0) {
+      *(bool *)(*(longlong *)((longlong)pvVar13 + 0x7a8) + 0x38c) =
+           _DAT_1434a0a98 <= (float)((uint)fVar20 & _DAT_143343d70);
+      pvVar13 = self->OwnerPawn;
+    }
+  }
+  if (*(longlong *)((longlong)pvVar13 + 0x7a8) == 0) {
+    cVar17 = '\0';
+  }
+  else {
+    cVar17 = *(char *)(*(longlong *)((longlong)pvVar13 + 0x7a8) + 0x38c);
+    if (cVar17 != '\0') {
+      fVar20 = fVar4;
+      goto LAB_140c846fe;
+    }
+  }
+  fVar20 = 0.0;
+LAB_140c846fe:
+  fVar1 = (float)DAT_14465f6f0;
+  fVar21 = DAT_14465f6f0._4_4_;
+  fVar2 = DAT_14465f6f0._8_4_;
+  fVar30 = (float)(uRam000000014465f6dc & (uint)DAT_14465f6f0._12_4_);
+  auVar25._4_4_ = fStack_d4 - fVar20;
+  auVar25._0_4_ = fVar24;
+  auVar25._8_4_ = fStack_120;
+  auVar25._12_4_ = 0;
+  auVar26 = divps(auVar25,_DAT_14465f6f0);
+  fVar23 = auVar26._0_4_;
+  fVar27 = auVar26._4_4_;
+  fVar28 = auVar26._8_4_;
+  fVar29 = auVar26._12_4_;
+  auVar22._0_4_ = 0.0 - (float)(_DAT_14465f6d0 & (uint)fVar1);
+  auVar22._4_4_ = 0.0 - (float)(uRam000000014465f6d4 & (uint)fVar21);
+  auVar22._8_4_ = 0.0 - (float)(uRam000000014465f6d8 & (uint)fVar2);
+  auVar22._12_4_ = 0.0 - fVar30;
+  auVar31._0_4_ =
+       fVar24 - (float)(-(uint)(_DAT_14465f700 <= (float)((uint)fVar23 & _DAT_14465f6d0)) &
+                        ((uint)(float)(int)fVar23 ^ (uint)fVar23) ^ (uint)(float)(int)fVar23) *
+                fVar1;
+  auVar31._4_4_ =
+       (fStack_d4 - fVar20) -
+       (float)(-(uint)(fRam000000014465f704 <= (float)((uint)fVar27 & uRam000000014465f6d4)) &
+               ((uint)(float)(int)fVar27 ^ (uint)fVar27) ^ (uint)(float)(int)fVar27) * fVar21;
+  auVar31._8_4_ =
+       fStack_120 -
+       (float)(-(uint)(fRam000000014465f708 <= (float)((uint)fVar28 & uRam000000014465f6d8)) &
+               ((uint)(float)(int)fVar28 ^ (uint)fVar28) ^ (uint)(float)(int)fVar28) * fVar2;
+  auVar31._12_4_ =
+       0.0 - (float)(-(uint)(fRam000000014465f70c <= (float)((uint)fVar29 & uRam000000014465f6dc)) &
+                     ((uint)(float)(int)fVar29 ^ (uint)fVar29) ^ (uint)(float)(int)fVar29) *
+             DAT_14465f6f0._12_4_;
+  auVar3._4_4_ = uRam000000014465f6d4 & (uint)fVar21;
+  auVar3._0_4_ = _DAT_14465f6d0 & (uint)fVar1;
+  auVar3._8_4_ = uRam000000014465f6d8 & (uint)fVar2;
+  auVar3._12_4_ = fVar30;
+  auVar26 = minps(auVar31,auVar3);
+  auVar26 = maxps(auVar22,auVar26);
+  fVar24 = auVar26._0_4_;
+  fVar20 = auVar26._4_4_;
+  fVar23 = auVar26._8_4_;
+  fVar24 = (float)(((uint)(fVar24 + fVar1) ^ (uint)fVar24) & -(uint)(0.0 <= fVar24) ^
+                  (uint)(fVar24 + fVar1));
+  fVar20 = (float)(((uint)(fVar20 + fVar21) ^ (uint)fVar20) & -(uint)(0.0 <= fVar20) ^
+                  (uint)(fVar20 + fVar21));
+  fVar23 = (float)(((uint)(fVar23 + fVar2) ^ (uint)fVar23) & -(uint)(0.0 <= fVar23) ^
+                  (uint)(fVar23 + fVar2));
+  uStack_f8 = ((uint)(fVar24 - fVar1) ^ (uint)fVar24) & -(uint)(_DAT_14465f6e0 < fVar24) ^
+              (uint)fVar24;
+  uStack_f4 = ((uint)(fVar20 - fVar21) ^ (uint)fVar20) & -(uint)(fRam000000014465f6e4 < fVar20) ^
+              (uint)fVar20;
+  uStack_f0 = ((uint)(fVar23 - fVar2) ^ (uint)fVar23) & -(uint)(fRam000000014465f6e8 < fVar23) ^
+              (uint)fVar23;
+  fVar24 = *(float *)&self->field_0x3b8;
+  if (fVar24 == 0.0) {
+    fVar24 = *(float *)((longlong)pvVar13 + 0x728);
+  }
+  uStack_e8 = uStack_128;
+  fStack_e0 = fStack_120;
+  puVar11 = (undefined8 *)FUN_140fbef80(&uStack_108,&uStack_e8,&uStack_f8);
+  uStack_128 = *puVar11;
+  fStack_120 = *(float *)(puVar11 + 1);
+  FUN_1422a22c0(self->OwnerPawn,&uStack_128,0);
+  self_00 = self->OwnerPawn;
+  if (((self_00 != (MIAAICharacterBase *)0x0) && (self_00->bUseGroundingDirection != false)) &&
+     (bVar5 = MIAAICharacterBase__GetGroundingDirection(self_00,&uStack_f8), bVar5)) {
+    uStack_128 = CONCAT44(uStack_f4,uStack_f8);
+    fStack_120 = (float)uStack_f0;
+    FUN_1422a22c0(self->OwnerPawn,&uStack_128,0);
+  }
+  fVar1 = _DAT_143343b90;
+  fVar20 = _DAT_143343b74;
+  if (cVar17 == '\0') {
+    fVar21 = _DAT_143343b74;
+  }
+  else {
+    fVar21 = _DAT_143343b90;
+  }
+  plVar14 = self->OwnerPawn;
+  if (plVar14[0x26] == 0) {
+    fStack_120 = (float)_DAT_1442c93c0;
+    puVar11 = &uStack_128;
+    uStack_128 = _DAT_1442c93b8;
+  }
+  else {
+    puVar11 = (undefined8 *)FUN_1423dd5a0(plVar14[0x26],&uStack_108);
+    plVar14 = self->OwnerPawn;
+  }
+  uStack_108 = *puVar11;
+  fStack_100 = *(float *)(puVar11 + 1);
+  fStack_120 = fStack_100 * fVar21;
+  uStack_128 = CONCAT44((float)((ulonglong)uStack_108 >> 0x20) * fVar21,(float)uStack_108 * fVar21);
+  (**(code **)(*plVar14 + 0x728))(fStack_120,&uStack_128,*(undefined4 *)&self->field_0x3b4,0,fVar24)
+  ;
+  cVar6 = FUN_140c834b0(self);
+  if (cVar6 != '\0') {
+    return true;
+  }
+  lVar9 = *(longlong *)((longlong)self->OwnerPawn + 0x7a8);
+  if ((lVar9 != 0) && (*(char *)(lVar9 + 0x38d) != '\0')) {
+    lVar9 = *(longlong *)&self->field_0x340;
+    iVar8 = *(int *)&self->field_0x348;
+    uVar10 = *(undefined8 *)(lVar9 + -0xc + (longlong)iVar8 * 0xc);
+    fStack_120 = *(float *)(lVar9 + -4 + (longlong)iVar8 * 0xc);
+    iVar15 = *(int *)&self->field_0x374 + -1;
+    lVar18 = (longlong)iVar15;
+    fVar24 = fVar19 - *(float *)(lVar9 + 4 + lVar18 * 0xc);
+    fVar21 = fVar32 - *(float *)(lVar9 + lVar18 * 0xc);
+    fVar24 = SQRT(fVar24 * fVar24 + fVar21 * fVar21) + *(float *)((longlong)self->OwnerPawn + 0x72c)
+    ;
+    if (iVar15 < iVar8 + -1) {
+      pfVar16 = (float *)(*(longlong *)&self->field_0x350 + lVar18 * 4);
+      do {
+        if (fVar24 <= *pfVar16) {
+          lVar12 = (longlong)iVar15;
+          lVar18 = *(longlong *)&self->field_0x360;
+          uStack_128._0_4_ =
+               fVar24 * *(float *)(lVar18 + lVar12 * 0xc) + *(float *)(lVar9 + lVar12 * 0xc);
+          uStack_128._4_4_ =
+               fVar24 * *(float *)(lVar18 + 4 + lVar12 * 0xc) + *(float *)(lVar9 + 4 + lVar12 * 0xc)
+          ;
+          fStack_120 = fVar24 * *(float *)(lVar18 + 8 + lVar12 * 0xc) +
+                       *(float *)(lVar9 + 8 + lVar12 * 0xc);
+          goto LAB_140c84a0e;
+        }
+        iVar15 = iVar15 + 1;
+        fVar24 = fVar24 - *pfVar16;
+        pfVar16 = pfVar16 + 1;
+      } while (iVar15 < iVar8 + -1);
+    }
+    uStack_128._0_4_ = (float)uVar10;
+    uStack_128._4_4_ = (float)((ulonglong)uVar10 >> 0x20);
+LAB_140c84a0e:
+    fStack_120 = fStack_120 - fStack_110;
+    uStack_128 = CONCAT44(uStack_128._4_4_ - fVar19,(float)uStack_128 - fVar32);
+    uVar10 = FUN_140fba6a0(auStack_c8,&uStack_128);
+    FUN_140fbf600(uVar10,&uStack_108);
+    fVar19 = 0.0;
+    if (cVar17 != '\0') {
+      fVar19 = fVar4;
+    }
+    uStack_108._4_4_ = uStack_108._4_4_ - (uStack_e8._4_4_ - fVar19);
+    if (uStack_108._4_4_ <= _DAT_143343b88) {
+      if (uStack_108._4_4_ < fVar4) {
+        uStack_108._4_4_ = uStack_108._4_4_ + _DAT_143359040;
+      }
+    }
+    else {
+      uStack_108._4_4_ = uStack_108._4_4_ + _DAT_143359060;
+    }
+    lVar9 = *(longlong *)((longlong)self->OwnerPawn + 0x7a8);
+    if (lVar9 != 0) {
+      if (cVar17 == '\0') {
+        fVar20 = fVar1;
+      }
+      fVar19 = uStack_108._4_4_ * fVar20;
+      if (uStack_108._4_4_ * fVar20 <= *(float *)(lVar9 + 0x390)) {
+        fVar19 = *(float *)(lVar9 + 0x390);
+      }
+      if (*(float *)(lVar9 + 0x394) <= fVar19) {
+        fVar19 = *(float *)(lVar9 + 0x394);
+      }
+      *(float *)(lVar9 + 0x398) = fVar19;
+    }
+  }
+  return false;
+}

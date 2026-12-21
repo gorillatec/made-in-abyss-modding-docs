@@ -1,0 +1,114 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAAsyncLoadModularCharacter:AsyncChangeCostumeById   [adapter]
+// static UMIAAsyncLoadModularCharacter* AsyncChangeCostumeById(UObject* WorldContextObject, UMIAModularCharacterComponent* modCharaComp, const ECostumePart costumePart, int32 PartsId)
+// Source/MadeInAbyss/Private/MIAAsyncLoadModularCharacter.cpp line 27
+// Body RVA 0xCEA0A0   Wrapper RVA 0xEA5DD0
+// UE async proxy retains arguments until activation. The SDK mesh loader completes synchronously on the game thread.
+void * MIAAsyncLoadModularCharacter__AsyncChangeCostumeById
+                 (void *WorldContextObject,void *modCharaComp,uchar costumePart,int PartsId)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  longlong *plVar3;
+  
+  uVar1 = func_0x0001411bf550();
+  FUN_1411f1300(uVar1,&UNK_143344b70);
+  uVar2 = FUN_140ea4c50();
+  plVar3 = (longlong *)FUN_141206070(uVar2,uVar1,0,0,0,0,0,0,0);
+  FUN_141212650(plVar3 + 8,modCharaComp);
+  *(uchar *)((longlong)plVar3 + 0x9c) = costumePart;
+  *(int *)(plVar3 + 0x14) = PartsId;
+  *(undefined4 *)((longlong)plVar3 + 0xa4) = 1;
+  (**(code **)(*plVar3 + 0x270))(plVar3,WorldContextObject);
+  return plVar3;
+}
+
+// MIAAsyncLoadModularCharacter:AsyncChangePartsMesh   [adapter]
+// static UMIAAsyncLoadModularCharacter* AsyncChangePartsMesh(UObject* WorldContextObject, UMIAModularCharacterComponent* modCharaComp, const FMIACharacterAppearance Appearance, FMIAEquipCostume Costume, TArray<int32> miscAdditionalParts, bool inbNamed, bool inbRoomwear, EWhistleRank whistleRank, bool bSecondWhistle)
+// Source/MadeInAbyss/Private/MIAAsyncLoadModularCharacter.cpp line 17
+// Body RVA 0xCEA170   Wrapper RVA 0xEA5F00
+// UE async proxy retains arguments until activation. The SDK mesh loader completes synchronously on the game thread.
+void * MIAAsyncLoadModularCharacter__AsyncChangePartsMesh
+                 (void *WorldContextObject,void *modCharaComp,void *Appearance,void *Costume,
+                 void *miscAdditionalParts,bool inbNamed,bool inbRoomwear,uchar whistleRank,
+                 bool bSecondWhistle)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined8 uVar8;
+  undefined8 uVar9;
+  longlong *plVar10;
+  
+  uVar8 = func_0x0001411bf550();
+  FUN_1411f1300(uVar8,&UNK_143344b70);
+  uVar9 = FUN_140ea4c50();
+  plVar10 = (longlong *)FUN_141206070(uVar9,uVar8,0,0,0,0,0,0,0);
+  FUN_141212650(plVar10 + 8,modCharaComp);
+  uVar1 = *(undefined4 *)((longlong)Appearance + 4);
+  uVar2 = *(undefined4 *)((longlong)Appearance + 8);
+  uVar3 = *(undefined4 *)((longlong)Appearance + 0xc);
+  uVar4 = *(undefined4 *)((longlong)Appearance + 0x10);
+  uVar5 = *(undefined4 *)((longlong)Appearance + 0x14);
+  uVar6 = *(undefined4 *)((longlong)Appearance + 0x18);
+  uVar7 = *(undefined4 *)((longlong)Appearance + 0x1c);
+  *(undefined4 *)(plVar10 + 9) = *(undefined4 *)Appearance;
+  *(undefined4 *)((longlong)plVar10 + 0x4c) = uVar1;
+  *(undefined4 *)(plVar10 + 10) = uVar2;
+  *(undefined4 *)((longlong)plVar10 + 0x54) = uVar3;
+  *(undefined4 *)(plVar10 + 0xb) = uVar4;
+  *(undefined4 *)((longlong)plVar10 + 0x5c) = uVar5;
+  *(undefined4 *)(plVar10 + 0xc) = uVar6;
+  *(undefined4 *)((longlong)plVar10 + 100) = uVar7;
+  FUN_140ce9630(plVar10 + 0xd,Costume);
+  FUN_14097dd90(plVar10 + 0x11,miscAdditionalParts);
+  *(bool *)(plVar10 + 0x13) = inbNamed;
+  *(bool *)((longlong)plVar10 + 0x99) = inbRoomwear;
+  *(uchar *)((longlong)plVar10 + 0x9a) = whistleRank;
+  *(bool *)((longlong)plVar10 + 0x9b) = bSecondWhistle;
+  *(undefined4 *)((longlong)plVar10 + 0xa4) = 0;
+  (**(code **)(*plVar10 + 0x270))(plVar10,WorldContextObject);
+  if (*(longlong *)((longlong)Costume + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)Costume != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)miscAdditionalParts != 0) {
+    FUN_140f3d0b0();
+  }
+  return plVar10;
+}
+
+// MIAAsyncLoadModularCharacter:AsyncChangeWhistle   [adapter]
+// static UMIAAsyncLoadModularCharacter* AsyncChangeWhistle(UObject* WorldContextObject, UMIAModularCharacterComponent* modCharaComp, EWhistleRank whistleRank, bool bSecondWhistle)
+// Source/MadeInAbyss/Private/MIAAsyncLoadModularCharacter.cpp line 7
+// Body RVA 0xCEA2C0   Wrapper RVA 0xEA6240
+// UE async proxy retains arguments until activation. The SDK mesh loader completes synchronously on the game thread.
+void * MIAAsyncLoadModularCharacter__AsyncChangeWhistle
+                 (void *WorldContextObject,void *modCharaComp,uchar whistleRank,bool bSecondWhistle)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  longlong *plVar3;
+  
+  uVar1 = func_0x0001411bf550();
+  FUN_1411f1300(uVar1,&UNK_143344b70);
+  uVar2 = FUN_140ea4c50();
+  plVar3 = (longlong *)FUN_141206070(uVar2,uVar1,0,0,0,0,0,0,0);
+  FUN_141212650(plVar3 + 8,modCharaComp);
+  *(uchar *)((longlong)plVar3 + 0x9a) = whistleRank;
+  *(bool *)((longlong)plVar3 + 0x9b) = bSecondWhistle;
+  *(undefined4 *)((longlong)plVar3 + 0xa4) = 2;
+  (**(code **)(*plVar3 + 0x270))(plVar3,WorldContextObject);
+  return plVar3;
+}

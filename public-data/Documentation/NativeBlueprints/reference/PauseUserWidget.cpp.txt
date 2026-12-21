@@ -1,0 +1,598 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// PauseUserWidget:GetCurrentAnimFrame   [reconstructed]
+// float GetCurrentAnimFrame(UUMGSequencePlayer* seqPlayer) const
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 225
+// Body RVA 0xD6BCC0   Wrapper RVA 0xEEE070
+// 
+float PauseUserWidget__GetCurrentAnimFrame(PauseUserWidget *self,void *seqPlayer)
+
+{
+  int iVar1;
+  float fStackX_14;
+  
+  if (seqPlayer == (void *)0x0) {
+    return 0.0;
+  }
+  iVar1 = (int)((ulonglong)*(undefined8 *)((longlong)seqPlayer + 0x738) >> 0x20);
+  fStackX_14 = (float)((ulonglong)*(undefined8 *)((longlong)seqPlayer + 0x744) >> 0x20);
+  return ((float)((longlong)iVar1 * (longlong)(int)*(undefined8 *)((longlong)seqPlayer + 0x744)) +
+         (float)iVar1 * fStackX_14) / (float)(int)*(undefined8 *)((longlong)seqPlayer + 0x738);
+}
+
+// PauseUserWidget:GetDPadRepeateCount   [adapter]
+// int32 GetDPadRepeateCount(const EDPadAssign Assign, const bool bForced)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 218
+// Body RVA 0xD6BD20   Wrapper RVA 0xEEE110
+// Retail key buffers are private. SetWidgetInputState supplies one frame for authoring. No repeat timer or device polling is simulated.
+int PauseUserWidget__GetDPadRepeateCount(PauseUserWidget *self,uchar Assign,bool bForced)
+
+{
+  char cVar1;
+  longlong lVar2;
+  longlong lVar3;
+  
+  if (!bForced) {
+    cVar1 = FUN_14205bfd0();
+    if (cVar1 == '\0') {
+      return 0;
+    }
+    if ((self->field_0x238 & 1) == 0) {
+      return 0;
+    }
+    if ((self->field_0x238 & 2) == 0) {
+      return 0;
+    }
+  }
+  lVar2 = (**(code **)(*(longlong *)self + 0x288))(self);
+  if (lVar2 != 0) {
+    lVar3 = FUN_140ebb4b0();
+    if (((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)(lVar2 + 0x10) + 0x38)) &&
+        (*(longlong *)
+          (*(longlong *)(*(longlong *)(lVar2 + 0x10) + 0x30) + (longlong)*(int *)(lVar3 + 0x38) * 8)
+         == lVar3 + 0x30)) && (*(longlong *)(lVar2 + 0x5b0) != 0)) {
+      return (int)*(byte *)(*(longlong *)(*(longlong *)(lVar2 + 0x5b0) + 0x20) + 8 +
+                           (ulonglong)Assign * 0xc);
+    }
+  }
+  return 0;
+}
+
+// PauseUserWidget:GetTickableWhenPaused   [reconstructed]
+// bool GetTickableWhenPaused() const
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 197
+// Body RVA 0xD6BE30   Wrapper RVA 0xEEE260
+// 
+bool PauseUserWidget__GetTickableWhenPaused(PauseUserWidget *self)
+
+{
+  return self->bTickEvenWhenPaused;
+}
+
+// PauseUserWidget:GetWidgetPadEnabled   [reconstructed]
+// bool GetWidgetPadEnabled() const
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 189
+// Body RVA 0xD6BE50   Wrapper RVA 0xEEE2C0
+// 
+bool PauseUserWidget__GetWidgetPadEnabled(PauseUserWidget *self)
+
+{
+  return (bool)(self->field_0x238 & 1);
+}
+
+// PauseUserWidget:GetWidgetStartWithTickEnabled   [reconstructed]
+// bool GetWidgetStartWithTickEnabled() const
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 185
+// Body RVA 0xD6BE60   Wrapper RVA 0xE7D6D0
+// 
+bool PauseUserWidget__GetWidgetStartWithTickEnabled(PauseUserWidget *self)
+
+{
+  return self->bWidgetStartWithTickEnabled;
+}
+
+// PauseUserWidget:IsButtonEnabled   [adapter]
+// bool IsButtonEnabled(const EButtonAssign Assign, const bool bForced)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 167
+// Body RVA 0xD6BF10   Wrapper RVA 0xEEE2F0
+// Retail key buffers are private. SetWidgetInputState supplies one frame for authoring. No repeat timer or device polling is simulated.
+bool PauseUserWidget__IsButtonEnabled(PauseUserWidget *self,uchar Assign,bool bForced)
+
+{
+  char cVar1;
+  bool bVar2;
+  uchar Assign_00;
+  MIAPlayerController *self_00;
+  longlong lVar3;
+  uchar *puVar4;
+  
+  if (!bForced) {
+    cVar1 = FUN_14205bfd0();
+    if (cVar1 == '\0') {
+      return false;
+    }
+    if ((self->field_0x238 & 1) == 0) {
+      return false;
+    }
+    if ((self->field_0x238 & 2) == 0) {
+      return false;
+    }
+  }
+  if ((self->bConvertSpecialButton == false) && (bVar2 = MIAUIFunctionLibrary__IsDecideRR(), bVar2))
+  {
+    if (Assign == '\x01') {
+      Assign = '\x02';
+    }
+    else if (Assign == '\x02') {
+      Assign = '\x01';
+    }
+  }
+  self_00 = (MIAPlayerController *)(**(code **)(*(longlong *)self + 0x288))();
+  if (self_00 != (MIAPlayerController *)0x0) {
+    lVar3 = FUN_140ebb4b0();
+    if ((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+         (longlong)*(int *)(lVar3 + 0x38) * 8) == lVar3 + 0x30)) {
+      Assign_00 = func_0x000140d5cd70(Assign);
+      bVar2 = MIAPlayerController__IsButtonEnabled(self_00,Assign_00);
+      if (bVar2) {
+        return true;
+      }
+    }
+  }
+  if (((self->field_0x238 & 2) != 0) && (0 < *(int *)&self->field_0x258)) {
+    lVar3 = 0;
+    puVar4 = (uchar *)(*(longlong *)&self->field_0x250 + 0x18);
+    do {
+      if (((puVar4[1] != '\0') && (*puVar4 == Assign)) && (puVar4[4] != '\0')) {
+        return true;
+      }
+      lVar3 = lVar3 + 1;
+      puVar4 = puVar4 + 0x28;
+    } while (lVar3 < *(int *)&self->field_0x258);
+  }
+  return false;
+}
+
+// PauseUserWidget:IsDPadEnabled   [adapter]
+// bool IsDPadEnabled(const EDPadAssign Assign, const bool bForced)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 147
+// Body RVA 0xD6C150   Wrapper RVA 0xEEE490
+// Retail key buffers are private. SetWidgetInputState supplies one frame for authoring. No repeat timer or device polling is simulated.
+bool PauseUserWidget__IsDPadEnabled(PauseUserWidget *self,uchar Assign,bool bForced)
+
+{
+  char cVar1;
+  byte bVar2;
+  longlong lVar3;
+  longlong lVar4;
+  
+  if (!bForced) {
+    cVar1 = FUN_14205bfd0();
+    if (cVar1 == '\0') {
+      return false;
+    }
+    if ((self->field_0x238 & 1) == 0) {
+      return false;
+    }
+    if ((self->field_0x238 & 2) == 0) {
+      return false;
+    }
+  }
+  lVar3 = (**(code **)(*(longlong *)self + 0x288))(self);
+  if (lVar3 != 0) {
+    lVar4 = FUN_140ebb4b0();
+    if ((*(int *)(lVar4 + 0x38) <= *(int *)(*(longlong *)(lVar3 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)(lVar3 + 0x10) + 0x30) + (longlong)*(int *)(lVar4 + 0x38) * 8)
+        == lVar4 + 0x30)) {
+      bVar2 = func_0x000140d5ce10(Assign);
+      if (*(longlong *)(lVar3 + 0x5b0) == 0) {
+        return false;
+      }
+      return (*(uint *)(*(longlong *)(lVar3 + 0x5b0) + 0x84) >> (bVar2 & 0x1f) & 1) != 0;
+    }
+  }
+  return false;
+}
+
+// PauseUserWidget:IsDPadRepeated   [adapter]
+// bool IsDPadRepeated(const EDPadAssign Assign, const bool bForced)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 140
+// Body RVA 0xD6C1E0   Wrapper RVA 0xEEE560
+// Retail key buffers are private. SetWidgetInputState supplies one frame for authoring. No repeat timer or device polling is simulated.
+bool PauseUserWidget__IsDPadRepeated(PauseUserWidget *self,uchar Assign,bool bForced)
+
+{
+  char cVar1;
+  longlong lVar2;
+  longlong lVar3;
+  
+  if (!bForced) {
+    cVar1 = FUN_14205bfd0();
+    if (cVar1 == '\0') {
+      return false;
+    }
+    if ((self->field_0x238 & 1) == 0) {
+      return false;
+    }
+    if ((self->field_0x238 & 2) == 0) {
+      return false;
+    }
+  }
+  lVar2 = (**(code **)(*(longlong *)self + 0x288))(self);
+  if (lVar2 != 0) {
+    lVar3 = FUN_140ebb4b0();
+    if (((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)(lVar2 + 0x10) + 0x38)) &&
+        (*(longlong *)
+          (*(longlong *)(*(longlong *)(lVar2 + 0x10) + 0x30) + (longlong)*(int *)(lVar3 + 0x38) * 8)
+         == lVar3 + 0x30)) && (*(longlong *)(lVar2 + 0x5b0) != 0)) {
+      return *(char *)(*(longlong *)(*(longlong *)(lVar2 + 0x5b0) + 0x20) + 1 +
+                      (ulonglong)Assign * 0xc) != '\0';
+    }
+  }
+  return false;
+}
+
+// PauseUserWidget:IsRegisterKey   [reconstructed]
+// bool IsRegisterKey(const FKeyEvent InKeyEvent) const
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 129
+// Body RVA 0xD6C650   Wrapper RVA 0xEEE660
+// 
+bool PauseUserWidget__IsRegisterKey(PauseUserWidget *self,void *InKeyEvent)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  longlong *plVar3;
+  longlong lVar4;
+  longlong lVar5;
+  int iVar6;
+  longlong lVar7;
+  
+  iVar6 = 0;
+  if (0 < *(int *)&self->field_0x258) {
+    lVar7 = 0;
+    do {
+      lVar5 = *(longlong *)&self->field_0x250;
+      if (*(char *)(lVar7 + 0x19 + lVar5) != '\0') {
+        plVar3 = *(longlong **)((longlong)InKeyEvent + 0x28);
+        lVar4 = *(longlong *)((longlong)InKeyEvent + 0x18);
+        if (plVar3 != (longlong *)0x0) {
+          *(int *)(plVar3 + 1) = (int)plVar3[1] + 1;
+          lVar5 = *(longlong *)&self->field_0x250;
+        }
+        lVar5 = *(longlong *)(lVar7 + lVar5);
+        if (plVar3 != (longlong *)0x0) {
+          plVar1 = plVar3 + 1;
+          *(int *)plVar1 = (int)*plVar1 + -1;
+          if ((int)*plVar1 == 0) {
+            (**(code **)*plVar3)(plVar3);
+            piVar2 = (int *)((longlong)plVar3 + 0xc);
+            *piVar2 = *piVar2 + -1;
+            if (*piVar2 == 0) {
+              (**(code **)(*plVar3 + 8))(plVar3,1);
+            }
+          }
+        }
+        if (lVar5 == lVar4) {
+          FUN_140d6baf0(InKeyEvent);
+          return true;
+        }
+      }
+      iVar6 = iVar6 + 1;
+      lVar7 = lVar7 + 0x28;
+    } while (iVar6 < *(int *)&self->field_0x258);
+  }
+  FUN_140d6baf0(InKeyEvent);
+  return false;
+}
+
+// PauseUserWidget:SetRegisterKeyJudgeFlag   [reconstructed]
+// void SetRegisterKeyJudgeFlag(const int32 Index, const bool bFlag)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 94
+// Body RVA 0xD6DA20   Wrapper RVA 0xEEE990
+// 
+void PauseUserWidget__SetRegisterKeyJudgeFlag(PauseUserWidget *self,int Index,bool bFlag)
+
+{
+  if ((-1 < Index) && (Index < *(int *)&self->field_0x258)) {
+    *(bool *)(*(longlong *)&self->field_0x250 + 0x19 + (longlong)Index * 0x28) = bFlag;
+  }
+  return;
+}
+
+// PauseUserWidget:SetTickableWhenPaused   [reconstructed]
+// void SetTickableWhenPaused(bool bTickableWhenPaused)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 90
+// Body RVA 0xD6DA40   Wrapper RVA 0xEEEA50
+// 
+void PauseUserWidget__SetTickableWhenPaused(PauseUserWidget *self,bool bTickableWhenPaused)
+
+{
+  self->bTickEvenWhenPaused = bTickableWhenPaused;
+  return;
+}
+
+// PauseUserWidget:SetWidgetAnalogEnabled   [reconstructed]
+// void SetWidgetAnalogEnabled(const bool bFlag)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 86
+// Body RVA 0xD6DA50   Wrapper RVA 0xEEEAE0
+// 
+void PauseUserWidget__SetWidgetAnalogEnabled(PauseUserWidget *self,bool bFlag)
+
+{
+  self->bWidgetAnalogEnabled = (bool)(self->bWidgetAnalogEnabled & 0xfe);
+  self->bWidgetAnalogEnabled = (bool)(self->bWidgetAnalogEnabled | bFlag);
+  return;
+}
+
+// PauseUserWidget:SetWidgetMouseEnabled   [reconstructed]
+// void SetWidgetMouseEnabled(bool bFlag)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 82
+// Body RVA 0xD6DC10   Wrapper RVA 0xEEEB70
+// 
+void PauseUserWidget__SetWidgetMouseEnabled(PauseUserWidget *self,bool bFlag)
+
+{
+  self->bWidgetMouseEnabled = (bool)(self->bWidgetMouseEnabled & 0xfe);
+  self->bWidgetMouseEnabled = (bool)(self->bWidgetMouseEnabled | bFlag);
+  return;
+}
+
+// PauseUserWidget:SetWidgetStartWithTickEnabled   [reconstructed]
+// void SetWidgetStartWithTickEnabled(bool bInWidgetStartWithTickEnabled)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 63
+// Body RVA 0xD6DD70   Wrapper RVA 0xEEED80
+// 
+void PauseUserWidget__SetWidgetStartWithTickEnabled
+               (PauseUserWidget *self,bool bInWidgetStartWithTickEnabled)
+
+{
+  self->bWidgetStartWithTickEnabled = bInWidgetStartWithTickEnabled;
+  if ((bool)(self->bSupportsKeyboardFocus >> 3 & 1U) != bInWidgetStartWithTickEnabled) {
+    self->bSupportsKeyboardFocus =
+         (bool)(self->bSupportsKeyboardFocus & 0xf7U | bInWidgetStartWithTickEnabled << 3);
+  }
+  return;
+}
+
+// PauseUserWidget:WidgetPadEnabled   [state]
+// void WidgetPadEnabled(const bool bInEnabled)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 58
+// Body RVA 0xD6DDA0   Wrapper RVA 0xEEEE10
+// Tracks the pad flag and tick delta. Transient retail per-key repeat buffers are unavailable.
+void PauseUserWidget__WidgetPadEnabled(PauseUserWidget *self,bool bInEnabled)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  int iVar3;
+  byte bStack_15;
+  uint uStack_10;
+  
+  self->field_0x238 = self->field_0x238 & 0xfe;
+  self->field_0x238 = self->field_0x238 | bInEnabled;
+  if (bInEnabled) {
+    return;
+  }
+  if ((self->field_0x238 & 2) != 0) {
+    iVar3 = 0;
+    self->TickDeltaTime = 0.0;
+    self->field_0x238 = self->field_0x238 & 0xfb;
+    if (0 < *(int *)&self->field_0x258) {
+      lVar2 = 0;
+      do {
+        lVar1 = *(longlong *)&self->field_0x250;
+        lVar2 = lVar2 + 0x28;
+        iVar3 = iVar3 + 1;
+        *(ulonglong *)(lVar1 + -0xc + lVar2) = CONCAT44(0xbf800000,(uint)bStack_15 << 0x18);
+        uStack_10 = uStack_10 & 0xffffff00;
+        *(uint *)(lVar1 + -4 + lVar2) = uStack_10;
+      } while (iVar3 < *(int *)&self->field_0x258);
+    }
+    self->field_0x260 = 0;
+    *(undefined8 *)&self->field_0x264 = 0;
+    self->field_0x247 = 0;
+  }
+  return;
+}
+
+// PauseUserWidget:WidgetPressedButtonAssign   [adapter]
+// void WidgetPressedButtonAssign(const FKeyEvent InKeyEvent, const int32 MaskFlag, const bool bForced, EButtonAssign& ButtonAssign)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 42
+// Body RVA 0xD6DDC0   Wrapper RVA 0xEEEEA0
+// Uses UE action mappings in the open project. Retail configuration, device remaps and confirmation-key preference are not supplied. Retail key buffers are private. SetWidgetInputState supplies one frame for authoring. No repeat timer or device polling is simulated.
+void PauseUserWidget__WidgetPressedButtonAssign
+               (PauseUserWidget *self,void *InKeyEvent,int MaskFlag,bool bForced,uchar *ButtonAssign
+               )
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  longlong *plVar3;
+  char cVar4;
+  bool bVar5;
+  longlong lVar6;
+  longlong lVar7;
+  byte *pbVar8;
+  byte bVar9;
+  undefined *puStack_48;
+  undefined2 uStack_40;
+  undefined1 uStack_3e;
+  undefined4 uStack_3c;
+  undefined8 uStack_38;
+  undefined *puStack_30;
+  undefined8 uStack_28;
+  longlong lStack_20;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uStack_40 = *(undefined2 *)((longlong)InKeyEvent + 8);
+  uStack_3e = *(undefined1 *)((longlong)InKeyEvent + 10);
+  uStack_3c = *(undefined4 *)((longlong)InKeyEvent + 0xc);
+  uStack_38 = *(undefined8 *)((longlong)InKeyEvent + 0x10);
+  puStack_48 = &UNK_143516290;
+  puStack_30 = *(undefined **)((longlong)InKeyEvent + 0x18);
+  uStack_28 = *(undefined8 *)((longlong)InKeyEvent + 0x20);
+  lStack_20 = *(longlong *)((longlong)InKeyEvent + 0x28);
+  if (lStack_20 != 0) {
+    *(int *)(lStack_20 + 8) = *(int *)(lStack_20 + 8) + 1;
+  }
+  uStack_18 = *(undefined4 *)((longlong)InKeyEvent + 0x30);
+  uStack_14 = *(undefined4 *)((longlong)InKeyEvent + 0x34);
+  PauseUserWidget__WidgetSelectButtonAssignWithMask(self,&puStack_48,MaskFlag,ButtonAssign);
+  bVar9 = *ButtonAssign;
+  if ((bVar9 != 0) &&
+     ((bForced ||
+      (((cVar4 = FUN_14205bfd0(self), cVar4 != '\0' && ((self->field_0x238 & 1) != 0)) &&
+       ((self->field_0x238 & 2) != 0)))))) {
+    if ((self->bConvertSpecialButton == false) &&
+       (bVar5 = MIAUIFunctionLibrary__IsDecideRR(), bVar5)) {
+      if (bVar9 == 1) {
+        bVar9 = 2;
+      }
+      else if (bVar9 == 2) {
+        bVar9 = 1;
+      }
+    }
+    lVar6 = (**(code **)(*(longlong *)self + 0x288))();
+    if (lVar6 != 0) {
+      lVar7 = FUN_140ebb4b0();
+      if (((*(int *)(lVar7 + 0x38) <= *(int *)(*(longlong *)(lVar6 + 0x10) + 0x38)) &&
+          (*(longlong *)
+            (*(longlong *)(*(longlong *)(lVar6 + 0x10) + 0x30) +
+            (longlong)*(int *)(lVar7 + 0x38) * 8) == lVar7 + 0x30)) &&
+         ((*(longlong *)(lVar6 + 0x5b0) != 0 &&
+          (*(char *)(*(longlong *)(*(longlong *)(lVar6 + 0x5b0) + 0x10) + 1 + (ulonglong)bVar9 * 0xc
+                    ) != '\0')))) {
+LAB_140d6df4e:
+        *ButtonAssign = '\0';
+        goto FUN_140d6baf0;
+      }
+    }
+    if (((self->field_0x238 & 2) != 0) && (0 < *(int *)&self->field_0x258)) {
+      lVar6 = 0;
+      pbVar8 = (byte *)(*(longlong *)&self->field_0x250 + 0x18);
+      do {
+        if (((pbVar8[1] != 0) && (*pbVar8 == bVar9)) && (pbVar8[5] != 0)) goto LAB_140d6df4e;
+        lVar6 = lVar6 + 1;
+        pbVar8 = pbVar8 + 0x28;
+      } while (lVar6 < *(int *)&self->field_0x258);
+    }
+  }
+FUN_140d6baf0:
+  plVar3 = *(longlong **)((longlong)InKeyEvent + 0x28);
+  if (plVar3 != (longlong *)0x0) {
+    plVar1 = plVar3 + 1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    if ((int)*plVar1 == 0) {
+      puStack_30 = &UNK_140d6bb14;
+      (**(code **)*plVar3)(plVar3);
+      piVar2 = (int *)((longlong)plVar3 + 0xc);
+      *piVar2 = *piVar2 + -1;
+      if (*piVar2 == 0) {
+        puStack_30 = &UNK_140d6bb28;
+        (**(code **)(*plVar3 + 8))(plVar3,1);
+      }
+      *(undefined **)InKeyEvent = &UNK_143516278;
+      return;
+    }
+  }
+  *(undefined **)InKeyEvent = &UNK_143516278;
+  return;
+}
+
+// PauseUserWidget:WidgetSelectButtonAssignWithMask   [adapter]
+// void WidgetSelectButtonAssignWithMask(const FKeyEvent InKeyEvent, const int32 MaskFlag, EButtonAssign& ButtonAssign)
+// Source/MadeInAbyss/Private/PauseUserWidget.cpp line 26
+// Body RVA 0xD6DF80   Wrapper RVA 0xEEF0A0
+// Uses UE action mappings in the open project. Retail configuration, device remaps and confirmation-key preference are not supplied.
+void PauseUserWidget__WidgetSelectButtonAssignWithMask
+               (PauseUserWidget *self,void *InKeyEvent,int MaskFlag,uchar *ButtonAssign)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  uchar uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  longlong lVar6;
+  int iVar7;
+  longlong *plVar8;
+  undefined8 uVar9;
+  longlong lVar10;
+  int iVar11;
+  
+  plVar8 = (longlong *)FUN_1429ac410();
+  if ((plVar8[0x2f] != 0) || ((**(code **)(*plVar8 + 0x3c0))(plVar8), plVar8[0x2f] != 0)) {
+    uVar9 = FUN_1410c0480();
+    lVar10 = FUN_141206f10(uVar9,0xffffffffffffffff,&UNK_14350e828,1);
+    if ((lVar10 != 0) && (iVar11 = 1, 1 < *(int *)(lVar10 + 0x48))) {
+      do {
+        if (((0 < iVar11) && (((uint)MaskFlag >> (iVar11 - 1U & 0x1f) & 1) != 0)) &&
+           (iVar7 = FUN_140d5ccf0(InKeyEvent,iVar11,lVar10,1,self->bConvertSpecialButton),
+           iVar7 != -1)) {
+          *ButtonAssign = (uchar)iVar11;
+          goto FUN_140d6baf0;
+        }
+        iVar11 = iVar11 + 1;
+      } while (iVar11 < *(int *)(lVar10 + 0x48));
+    }
+    iVar11 = 0;
+    if (0 < *(int *)&self->field_0x258) {
+      lVar10 = 0;
+      do {
+        lVar4 = *(longlong *)&self->field_0x250;
+        if (*(char *)(lVar4 + 0x19 + lVar10) != '\0') {
+          plVar8 = *(longlong **)((longlong)InKeyEvent + 0x28);
+          lVar5 = *(longlong *)((longlong)InKeyEvent + 0x18);
+          if (plVar8 != (longlong *)0x0) {
+            *(int *)(plVar8 + 1) = (int)plVar8[1] + 1;
+          }
+          lVar6 = *(longlong *)(lVar4 + lVar10);
+          if (plVar8 != (longlong *)0x0) {
+            plVar1 = plVar8 + 1;
+            *(int *)plVar1 = (int)*plVar1 + -1;
+            if ((int)*plVar1 == 0) {
+              (**(code **)*plVar8)(plVar8);
+              piVar2 = (int *)((longlong)plVar8 + 0xc);
+              *piVar2 = *piVar2 + -1;
+              if (*piVar2 == 0) {
+                (**(code **)(*plVar8 + 8))(plVar8,1);
+              }
+            }
+          }
+          if ((lVar6 == lVar5) &&
+             (uVar3 = *(uchar *)(lVar4 + 0x18 + lVar10),
+             ((uint)MaskFlag >> ((byte)(uVar3 - 1) & 0x1f) & 1) != 0)) {
+            *ButtonAssign = uVar3;
+            break;
+          }
+        }
+        iVar11 = iVar11 + 1;
+        lVar10 = lVar10 + 0x28;
+      } while (iVar11 < *(int *)&self->field_0x258);
+    }
+  }
+FUN_140d6baf0:
+  plVar8 = *(longlong **)((longlong)InKeyEvent + 0x28);
+  if (plVar8 != (longlong *)0x0) {
+    plVar1 = plVar8 + 1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    if ((int)*plVar1 == 0) {
+      (**(code **)*plVar8)(plVar8);
+      piVar2 = (int *)((longlong)plVar8 + 0xc);
+      *piVar2 = *piVar2 + -1;
+      if (*piVar2 == 0) {
+        (**(code **)(*plVar8 + 8))(plVar8,1);
+      }
+      *(undefined **)InKeyEvent = &UNK_143516278;
+      return;
+    }
+  }
+  *(undefined **)InKeyEvent = &UNK_143516278;
+  return;
+}

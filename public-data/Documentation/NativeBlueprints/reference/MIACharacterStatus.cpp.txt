@@ -1,0 +1,1255 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIACharacterStatus:ChangeSelectItemById   [adapter]
+// bool ChangeSelectItemById(const int32 ItemId)
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 875
+// Body RVA 0xDD55B0   Wrapper RVA 0xE3B190
+// Uses inventory context and equipment slots. Runtime status modifiers, damage effects and full status notifications are only partially represented.
+bool MIACharacterStatus__ChangeSelectItemById(MIACharacterStatus *self,int ItemId)
+
+{
+  bool bVar1;
+  int iVar2;
+  void *receiver;
+  undefined4 *puStack_18;
+  int iStack_10;
+  
+  FUN_140ddd2d0(&self->field_0x1b0,&puStack_18,ItemId);
+  if (0 < iStack_10) {
+    bVar1 = MIADatabaseFunctionLibrary__CanUseItem(ItemId);
+    if (bVar1) {
+      receiver = (void *)func_0x0001412147f0(&self->field_0x254);
+      if (receiver != (void *)0x0) {
+        iVar2 = MIABagInterface__event_GetHaveItemNum(receiver,ItemId);
+        if (0 < iVar2) {
+          FUN_140dda9d0(self,*puStack_18);
+          FUN_140601d80(&self->field_0xb8,0);
+          bVar1 = true;
+          goto LAB_140dd5627;
+        }
+      }
+    }
+  }
+  bVar1 = false;
+LAB_140dd5627:
+  if (puStack_18 != (undefined4 *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return bVar1;
+}
+
+// MIACharacterStatus:DecFastTravel   [reconstructed]
+// void DecFastTravel(const float InLife, const float InSatiety)
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 837
+// Body RVA 0xDD5D70   Wrapper RVA 0xE3B360
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIACharacterStatus__DecFastTravel(MIACharacterStatus *self,float InLife,float InSatiety)
+
+{
+  MIAGameInstance *self_00;
+  float fVar1;
+  
+  self_00 = MIAGameInstance__GetGameInstance();
+  if (self_00 != (MIAGameInstance *)0x0) {
+    MIAGameInstance__SetFastTravelParam
+              (self_00,self->Life,*(float *)&self->field_0x260 + *(float *)&self->field_0x210,InLife
+               ,self->Satiety,InSatiety);
+  }
+  fVar1 = self->Life - InLife;
+  if (fVar1 <= 0.0) {
+    fVar1 = 0.0;
+  }
+  self->Life = fVar1;
+  fVar1 = self->Satiety - InSatiety;
+  if (fVar1 <= 0.0) {
+    fVar1 = 0.0;
+  }
+  self->Satiety = fVar1;
+  return;
+}
+
+// MIACharacterStatus:GetItemIdByKind   [adapter]
+// int32 GetItemIdByKind(const EItemKind InKind)
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 710
+// Body RVA 0xDD6670   Wrapper RVA 0xE3B720
+// Selection order and predicates are native. Supply a populated bag and ring through SetInventoryContext.
+int MIACharacterStatus__GetItemIdByKind(MIACharacterStatus *self,uchar InKind)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  void *pvVar4;
+  int *piVar5;
+  int iVar6;
+  longlong lVar7;
+  int *piStack_18;
+  int iStack_10;
+  
+  FUN_140ddd360(&self->field_0x1b0,&piStack_18,InKind);
+  iVar2 = *(int *)&self->field_0x34c;
+  if (iVar2 != -1) {
+    for (piVar5 = piStack_18; piVar5 != piStack_18 + iStack_10; piVar5 = piVar5 + 1) {
+      if (*piVar5 == iVar2) {
+        if ((int)((longlong)piVar5 - (longlong)piStack_18 >> 2) != -1) {
+          iVar2 = func_0x000140ddd270(&self->field_0x1b0,iVar2);
+          bVar1 = MIADatabaseFunctionLibrary__CanUseItem(iVar2);
+          if (((bVar1) &&
+              (pvVar4 = (void *)FUN_1412147f0(&self->field_0x254), pvVar4 != (void *)0x0)) &&
+             (iVar6 = MIABagInterface__event_GetHaveItemNum(pvVar4,iVar2), 0 < iVar6))
+          goto LAB_140dd6802;
+        }
+        break;
+      }
+    }
+  }
+  if (*(int *)&self->field_0x350 != -1) {
+    for (piVar5 = piStack_18; piVar5 != piStack_18 + iStack_10; piVar5 = piVar5 + 1) {
+      if (*piVar5 == *(int *)&self->field_0x350) {
+        if ((int)((longlong)piVar5 - (longlong)piStack_18 >> 2) != -1) {
+          iVar2 = func_0x000140ddd270(&self->field_0x1b0);
+          bVar1 = MIADatabaseFunctionLibrary__CanUseItem(iVar2);
+          if (((bVar1) &&
+              (pvVar4 = (void *)FUN_1412147f0(&self->field_0x254), pvVar4 != (void *)0x0)) &&
+             (iVar6 = MIABagInterface__event_GetHaveItemNum(pvVar4,iVar2), 0 < iVar6))
+          goto LAB_140dd6802;
+        }
+        break;
+      }
+    }
+  }
+  iVar6 = 0;
+  if (0 < iStack_10) {
+    lVar7 = 0;
+    do {
+      iVar2 = func_0x000140ddd270(&self->field_0x1b0,*(undefined4 *)(lVar7 + (longlong)piStack_18));
+      bVar1 = MIADatabaseFunctionLibrary__CanUseItem(iVar2);
+      if (((bVar1) && (pvVar4 = (void *)FUN_1412147f0(&self->field_0x254), pvVar4 != (void *)0x0))
+         && (iVar3 = MIABagInterface__event_GetHaveItemNum(pvVar4,iVar2), 0 < iVar3))
+      goto LAB_140dd6802;
+      iVar6 = iVar6 + 1;
+      lVar7 = lVar7 + 4;
+    } while (iVar6 < iStack_10);
+  }
+  iVar2 = -1;
+LAB_140dd6802:
+  if (piStack_18 != (int *)0x0) {
+    FUN_140f3d0b0(piStack_18);
+  }
+  return iVar2;
+}
+
+// MIACharacterStatus:GetItemRingMenuInfo   [adapter]
+// FMIAItemRingMenuInfo GetItemRingMenuInfo()
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 690
+// Body RVA 0xDD6840   Wrapper RVA 0xE3B7B0
+// Uses inventory context and equipment slots. Runtime status modifiers, damage effects and full status notifications are only partially represented.
+void * MIACharacterStatus__GetItemRingMenuInfo(MIACharacterStatus *self,void *resultBuffer)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  bool bVar3;
+  undefined1 uVar4;
+  int iVar5;
+  int ID;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  void *pvVar9;
+  int iVar10;
+  longlong lVar11;
+  longlong lStackX_10;
+  int iStack_5c;
+  undefined1 auStack_58 [8];
+  int iStack_50;
+  
+  FUN_140de52f0(resultBuffer);
+  iVar5 = *(int *)&self->field_0x34c;
+  if (iVar5 == -1) {
+    iVar5 = *(int *)&self->field_0x350;
+  }
+  puVar1 = &self->field_0x254;
+  iVar10 = 0;
+  lVar11 = 0;
+  lStackX_10 = 0;
+  do {
+    if (lVar11 == iVar5) {
+      *(int *)resultBuffer = iVar10;
+    }
+    ID = func_0x000140ddd270(&self->field_0x1b0,iVar10);
+    pvVar9 = (void *)func_0x0001412147f0(puVar1);
+    if (pvVar9 == (void *)0x0) {
+      iVar6 = 0;
+LAB_140dd6914:
+      iVar7 = -1;
+    }
+    else {
+      iVar6 = MIABagInterface__event_GetHaveItemNum(pvVar9,ID);
+      if (iVar6 < 1) goto LAB_140dd6914;
+      bVar3 = MIADatabaseFunctionLibrary__IsDurableValue(ID);
+      if (!bVar3) goto LAB_140dd6914;
+      pvVar9 = (void *)func_0x0001412147f0(puVar1);
+      if (pvVar9 == (void *)0x0) goto LAB_140dd6914;
+      iVar7 = MIABagInterface__event_GetDurableItemIndex(pvVar9,ID);
+      if (iVar7 == -1) goto LAB_140dd6914;
+      FUN_140e20d30(auStack_58,pvVar9,iVar7);
+      iVar7 = iStack_50;
+    }
+    bVar3 = MIADatabaseFunctionLibrary__CanUseItem(ID);
+    if (bVar3) {
+      pvVar9 = (void *)func_0x0001412147f0(puVar1);
+      if (pvVar9 == (void *)0x0) goto LAB_140dd6943;
+      iVar8 = MIABagInterface__event_GetHaveItemNum(pvVar9,ID);
+      if (iVar8 < 1) goto LAB_140dd6943;
+      uVar4 = 1;
+    }
+    else {
+LAB_140dd6943:
+      uVar4 = 0;
+    }
+    iVar10 = iVar10 + 1;
+    iStack_5c = CONCAT31(iStack_5c._1_3_,uVar4);
+    lVar11 = lVar11 + 1;
+    piVar2 = (int *)(lStackX_10 + *(longlong *)((longlong)resultBuffer + 0x10));
+    *piVar2 = ID;
+    piVar2[1] = iVar6;
+    piVar2[2] = iVar7;
+    piVar2[3] = iStack_5c;
+    lStackX_10 = lStackX_10 + 0x10;
+    if (7 < iVar10) {
+      *(undefined4 *)((longlong)resultBuffer + 4) = *(undefined4 *)&self->field_0x34c;
+      *(undefined4 *)((longlong)resultBuffer + 8) = *(undefined4 *)&self->field_0x350;
+      FUN_1406076b0((longlong)resultBuffer + 0x20,&self->field_0x358);
+      FUN_1406076b0((longlong)resultBuffer + 0x30,&self->field_0x370);
+      FUN_1406076b0((longlong)resultBuffer + 0x40,&self->field_0x388);
+      return resultBuffer;
+    }
+  } while( true );
+}
+
+// MIACharacterStatus:GetMaxLife   [existing]
+// float GetMaxLife() const
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 682
+// Body RVA 0xDD69F0   Wrapper RVA 0xE3B950
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+float MIACharacterStatus__GetMaxLife(MIACharacterStatus *self)
+
+{
+  return *(float *)&self->field_0x260 + *(float *)&self->field_0x210;
+}
+
+// MIACharacterStatus:GetRisingLoadInfoToString   [adapter]
+// FString GetRisingLoadInfoToString() const
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 647
+// Body RVA 0xDD6BB0   Wrapper RVA 0xE3BCA0
+// Uses inventory context and equipment slots. Runtime status modifiers, damage effects and full status notifications are only partially represented. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIACharacterStatus__GetRisingLoadInfoToString(MIACharacterStatus *self,void *resultBuffer)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  longlong lVar6;
+  longlong lStack_58;
+  undefined8 uStack_50;
+  longlong lStack_48;
+  int iStack_40;
+  
+  FUN_140f12aa0(resultBuffer,&UNK_143539cc0,(double)self->RisingLoadGauge,
+                (double)*(float *)&self->field_0x304,
+                (double)((self->RisingLoadGauge * _DAT_143347540) / *(float *)&self->field_0x304),
+                (double)*(float *)&self->field_0x2d8,_DAT_14342bf30,
+                (double)self->RisingLoadReleaseTimer,(double)*(float *)&self->field_0x328);
+  if (*(int *)&self->field_0x2e8 < 1) {
+    return resultBuffer;
+  }
+  iVar2 = 0;
+  lStack_58 = 0;
+  uStack_50 = 0;
+  FUN_1405dd520(&lStack_58,5);
+  iVar3 = (int)uStack_50 + 5;
+  uStack_50 = CONCAT44(uStack_50._4_4_,iVar3);
+  if (uStack_50._4_4_ < iVar3) {
+    FUN_1405dd4a0(&lStack_58);
+    iVar3 = (int)uStack_50;
+  }
+  lVar6 = lStack_58;
+  FUN_140f302e0(lStack_58,&UNK_143539d20,10);
+  iVar4 = iVar3 + -1;
+  if (iVar3 == 0) {
+    iVar4 = 0;
+  }
+  FUN_140f03f20(resultBuffer,lVar6,iVar4);
+  if (lVar6 != 0) {
+    FUN_140f3d0b0(lVar6);
+  }
+  iVar3 = 0;
+  if (0 < *(int *)&self->field_0x2e8) {
+    lVar6 = 0;
+    do {
+      if (lVar6 != 0) {
+        lStack_58 = 0;
+        uStack_50 = 0;
+        FUN_1405dd520(&lStack_58,2);
+        iVar4 = (int)uStack_50 + 2;
+        uStack_50 = CONCAT44(uStack_50._4_4_,iVar4);
+        if (uStack_50._4_4_ < iVar4) {
+          FUN_1405dd4a0(&lStack_58);
+          iVar4 = (int)uStack_50;
+        }
+        lVar1 = lStack_58;
+        FUN_140f302e0(lStack_58,&UNK_1433589a0,4);
+        iVar5 = iVar4 + -1;
+        if (iVar4 == 0) {
+          iVar5 = 0;
+        }
+        FUN_140f03f20(resultBuffer,lVar1,iVar5);
+        if (lVar1 != 0) {
+          FUN_140f3d0b0(lVar1);
+        }
+      }
+      FUN_140f12aa0(&lStack_48,&UNK_143391720,
+                    (double)*(float *)(*(longlong *)&self->field_0x2e0 + lVar6 * 4));
+      if (iStack_40 == 0) {
+        iVar4 = 0;
+      }
+      else {
+        iVar4 = iStack_40 + -1;
+      }
+      FUN_140f03f20(resultBuffer,lStack_48,iVar4);
+      if (lStack_48 != 0) {
+        FUN_140f3d0b0();
+      }
+      iVar3 = iVar3 + 1;
+      lVar6 = lVar6 + 1;
+    } while (iVar3 < *(int *)&self->field_0x2e8);
+  }
+  lStack_58 = 0;
+  uStack_50 = 0;
+  FUN_1405dd520(&lStack_58,2);
+  iVar3 = (int)uStack_50 + 2;
+  uStack_50 = CONCAT44(uStack_50._4_4_,iVar3);
+  if (uStack_50._4_4_ < iVar3) {
+    FUN_1405dd4a0(&lStack_58);
+    iVar3 = (int)uStack_50;
+  }
+  lVar6 = lStack_58;
+  FUN_140f302e0(lStack_58,&UNK_1433636d0,4);
+  if (iVar3 != 0) {
+    iVar2 = iVar3 + -1;
+  }
+  FUN_140f03f20(resultBuffer,lVar6,iVar2);
+  if (lVar6 != 0) {
+    FUN_140f3d0b0(lVar6);
+  }
+  return resultBuffer;
+}
+
+// MIACharacterStatus:GetSelectOthers   [adapter]
+// FMIAItem GetSelectOthers()
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 643
+// Body RVA 0xDD6F40   Wrapper RVA 0xE3BD20
+// Uses inventory context and equipment slots. Runtime status modifiers, damage effects and full status notifications are only partially represented.
+void * MIACharacterStatus__GetSelectOthers(MIACharacterStatus *self,void *resultBuffer)
+
+{
+  bool bVar1;
+  int ID;
+  int iVar2;
+  void *pvVar3;
+  
+  if (*(int *)&self->field_0x350 != -1) {
+    ID = func_0x000140ddd270(&self->field_0x1b0);
+    bVar1 = MIADatabaseFunctionLibrary__CanUseItem(ID);
+    if (bVar1) {
+      pvVar3 = (void *)func_0x0001412147f0(&self->field_0x254);
+      if (pvVar3 != (void *)0x0) {
+        iVar2 = MIABagInterface__event_GetHaveItemNum(pvVar3,ID);
+        if (0 < iVar2) {
+          pvVar3 = (void *)func_0x0001412147f0(&self->field_0x254);
+          if (pvVar3 == (void *)0x0) {
+            *(int *)resultBuffer = ID;
+            *(undefined4 *)((longlong)resultBuffer + 4) = 0;
+          }
+          else {
+            iVar2 = MIABagInterface__event_GetHaveItemNum(pvVar3,ID);
+            *(int *)((longlong)resultBuffer + 4) = iVar2;
+            *(int *)resultBuffer = ID;
+          }
+          goto LAB_140dd6fca;
+        }
+      }
+    }
+  }
+  *(undefined8 *)resultBuffer = 0;
+LAB_140dd6fca:
+  *(undefined4 *)((longlong)resultBuffer + 0xc) = 0;
+  *(undefined4 *)((longlong)resultBuffer + 8) = 0xffffffff;
+  return resultBuffer;
+}
+
+// MIACharacterStatus:GetSelectWeapon   [adapter]
+// void GetSelectWeapon(FMIAItem& Item, FMIAItem& Setting)
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 631
+// Body RVA 0xDD6FF0   Wrapper RVA 0xE3BD60
+// Uses inventory context and equipment slots. Runtime status modifiers, damage effects and full status notifications are only partially represented. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIACharacterStatus__GetSelectWeapon(MIACharacterStatus *self,void *Item,void *Setting)
+
+{
+  undefined8 *puVar1;
+  bool bVar2;
+  char cVar3;
+  uint ID;
+  int iVar4;
+  undefined4 uVar5;
+  void *pvVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  undefined8 uVar9;
+  
+  uVar5 = 0xffffffff;
+  *(undefined8 *)Item = 0;
+  *(undefined4 *)((longlong)Item + 8) = 0xffffffff;
+  *(undefined4 *)((longlong)Item + 0xc) = 0;
+  *(undefined4 *)Setting = 0xffffffff;
+  *(undefined4 *)((longlong)Setting + 4) = 0;
+  *(undefined4 *)((longlong)Setting + 8) = 0xffffffff;
+  *(undefined4 *)((longlong)Setting + 0xc) = 0;
+  if (*(int *)&self->field_0x34c == -1) {
+    return;
+  }
+  ID = func_0x000140ddd270(&self->field_0x1b0);
+  bVar2 = MIADatabaseFunctionLibrary__CanUseItem(ID);
+  if (!bVar2) {
+    return;
+  }
+  pvVar6 = (void *)func_0x0001412147f0(&self->field_0x254);
+  if (pvVar6 == (void *)0x0) {
+    return;
+  }
+  iVar4 = MIABagInterface__event_GetHaveItemNum(pvVar6,ID);
+  if (iVar4 < 1) {
+    return;
+  }
+  pvVar6 = (void *)func_0x0001412147f0(&self->field_0x254);
+  if (pvVar6 == (void *)0x0) {
+    iVar4 = 0;
+  }
+  else {
+    iVar4 = MIABagInterface__event_GetHaveItemNum(pvVar6,ID);
+    if (0 < iVar4) {
+      uVar5 = FUN_140dd6ed0(self,ID);
+    }
+  }
+  *(uint *)Item = ID;
+  *(int *)((longlong)Item + 4) = iVar4;
+  *(undefined4 *)((longlong)Item + 8) = uVar5;
+  *(undefined4 *)((longlong)Item + 0xc) = 0;
+  if (ID == 0) {
+    return;
+  }
+  lVar7 = FUN_140d7c590((ulonglong)ID);
+  if (lVar7 == 0) {
+    return;
+  }
+  cVar3 = func_0x000140d82760(lVar7,0xe);
+  if (cVar3 == '\0') {
+    cVar3 = func_0x000140d82760(lVar7,0xf);
+    if (cVar3 == '\0') {
+      cVar3 = func_0x000140d82760(lVar7,0x17);
+      if (cVar3 == '\0') {
+        return;
+      }
+      iVar4 = *(int *)&self->field_0x380;
+      if ((-1 < iVar4) && (iVar4 < *(int *)&self->field_0x390)) {
+        puVar1 = (undefined8 *)(*(longlong *)&self->field_0x388 + (longlong)iVar4 * 0x10);
+        uVar8 = *puVar1;
+        uVar9 = puVar1[1];
+        goto LAB_140dd7191;
+      }
+    }
+    else {
+      iVar4 = *(int *)&self->field_0x354;
+      if ((-1 < iVar4) && (iVar4 < *(int *)&self->field_0x360)) {
+        puVar1 = (undefined8 *)(*(longlong *)&self->field_0x358 + (longlong)iVar4 * 0x10);
+        uVar8 = *puVar1;
+        uVar9 = puVar1[1];
+        goto LAB_140dd7191;
+      }
+    }
+  }
+  else {
+    iVar4 = *(int *)&self->field_0x368;
+    if ((-1 < iVar4) && (iVar4 < *(int *)&self->field_0x378)) {
+      puVar1 = (undefined8 *)(*(longlong *)&self->field_0x370 + (longlong)iVar4 * 0x10);
+      uVar8 = *puVar1;
+      uVar9 = puVar1[1];
+      goto LAB_140dd7191;
+    }
+  }
+  uVar8 = _DAT_1434c6820;
+  uVar9 = _UNK_1434c6828;
+LAB_140dd7191:
+  *(undefined8 *)Setting = uVar8;
+  *(undefined8 *)((longlong)Setting + 8) = uVar9;
+  return;
+}
+
+// MIACharacterStatus:GetSettingIndex   [reconstructed]
+// int32 GetSettingIndex(const EItemKind itemKind)
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 626
+// Body RVA 0xDD71C0   Wrapper RVA 0xE3BE60
+// 
+int MIACharacterStatus__GetSettingIndex(MIACharacterStatus *self,uchar itemKind)
+
+{
+  if (itemKind == '\x05') {
+    return *(int *)&self->field_0x354;
+  }
+  if (itemKind == '\x06') {
+    return *(int *)&self->field_0x368;
+  }
+  return *(int *)&self->field_0x380;
+}
+
+// MIACharacterStatus:GetSkillEffectValue   [reconstructed]
+// float GetSkillEffectValue(const ESkillKind Kind, const ESkillEffectKind Effect) const
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 607
+// Body RVA 0xDD7430   Wrapper RVA 0xE3C130
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+float MIACharacterStatus__GetSkillEffectValue(MIACharacterStatus *self,uchar Kind,uchar Effect)
+
+{
+  if ((Effect < 0x2b) && ((0x4101a0fd620U >> ((ulonglong)Effect & 0x3f) & 1) != 0)) {
+    return _DAT_143343b74;
+  }
+  if (Effect == '\x01') {
+    return _DAT_143347540;
+  }
+  return 0.0;
+}
+
+// MIACharacterStatus:GetSkillNewEffectValue   [reconstructed]
+// float GetSkillNewEffectValue(const ESkillEffectKind Effect, const ESkillSubCategory SubCate) const
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 597
+// Body RVA 0xDD7440   Wrapper RVA 0xE3C200
+// Translated from static evidence. Execution in the retail game is unverified.
+float MIACharacterStatus__GetSkillNewEffectValue
+                (MIACharacterStatus *self,uchar Effect,uchar SubCate)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  undefined7 in_register_00000011;
+  undefined7 in_register_00000081;
+  longlong *plVar5;
+  ulonglong uVar6;
+  float fVar7;
+  longlong *plStack_28;
+  uint uStack_20;
+  
+  fVar7 = (float)func_0x000140ddd640(Effect,CONCAT71(in_register_00000011,Effect),
+                                     CONCAT71(in_register_00000081,SubCate));
+  FUN_140d7fed0(&plStack_28,Effect,SubCate);
+  if (0 < (int)uStack_20) {
+    uVar6 = (ulonglong)uStack_20;
+    plVar5 = plStack_28;
+    do {
+      lVar1 = *plVar5;
+      if ((lVar1 != 0) && (iVar2 = *(int *)(lVar1 + 8), -1 < iVar2)) {
+        uVar4 = iVar2 >> 0x1f & 7;
+        iVar2 = iVar2 + uVar4;
+        iVar3 = iVar2 >> 3;
+        if ((iVar3 < *(int *)&self->field_0x1e8) &&
+           (((byte)(1 << (((byte)iVar2 & 7) - (char)uVar4 & 0x1f)) &
+            *(byte *)((longlong)iVar3 + *(longlong *)&self->field_0x1e0)) != 0)) {
+          fVar7 = *(float *)(lVar1 + 0x34);
+        }
+      }
+      plVar5 = plVar5 + 1;
+      uVar6 = uVar6 - 1;
+    } while (uVar6 != 0);
+  }
+  if (plStack_28 != (longlong *)0x0) {
+    FUN_140f3d0b0(plStack_28);
+  }
+  return fVar7;
+}
+
+// MIACharacterStatus:GetSubGaugeValue   [reconstructed]
+// float GetSubGaugeValue(const ECharaStatusKind InKind) const
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 558
+// Body RVA 0xDD75F0   Wrapper RVA 0xE3C5E0
+// 
+float MIACharacterStatus__GetSubGaugeValue(MIACharacterStatus *self,uchar InKind)
+
+{
+  if (InKind == '\0') {
+    return self->Satiety;
+  }
+  if (InKind == '\x01') {
+    return self->Stamina;
+  }
+  return 0.0;
+}
+
+// MIACharacterStatus:Initialize   [state]
+// void Initialize(const FMIACharacterAttribute& InAttribute, const int32 Floor, UMIAAbnormalState* State)
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 549
+// Body RVA 0xDD7740   Wrapper RVA 0xE3C740
+// Copies the inventory attribute for the recovered read paths. Abnormal states, leveling and callbacks still require retail initialization. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIACharacterStatus__Initialize
+               (MIACharacterStatus *self,void *InAttribute,int Floor,void *State)
+
+{
+  undefined4 *puVar1;
+  float *pfVar2;
+  longlong lVar3;
+  float fVar4;
+  ulonglong uVar5;
+  byte bVar6;
+  char cVar7;
+  int iVar8;
+  undefined8 uVar9;
+  longlong lVar10;
+  longlong lVar11;
+  MIACharacterStatus *pMVar12;
+  longlong lVar13;
+  int iVar14;
+  int iVar15;
+  undefined1 *puVar16;
+  undefined1 *puVar17;
+  int iVar18;
+  longlong *plVar19;
+  uint uVar20;
+  float fVar21;
+  undefined4 uVar22;
+  float fVar23;
+  float fVar24;
+  ulonglong uStackX_8;
+  undefined1 auStack_a8 [32];
+  undefined1 auStack_88 [24];
+  undefined1 *puStack_70;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  ulonglong uStack_38;
+  
+  puStack_70 = (undefined1 *)0x140dd7774;
+  FUN_140d54050(&self->field_0x138);
+  puStack_70 = (undefined1 *)0x140dd7786;
+  FUN_141212650(&self->field_0x248,State);
+  puStack_70 = (undefined1 *)0x140dd778e;
+  lVar10 = FUN_1412147f0(&self->field_0x248);
+  if (lVar10 != 0) {
+    puStack_70 = (undefined1 *)0x140dd77b8;
+    lVar11 = func_0x000143281ae1(&UNK_143539c20,&UNK_143363698);
+    lVar13 = 0;
+    while (lVar3 = lVar11, lVar3 != 0) {
+      puStack_70 = (undefined1 *)0x140dd77d3;
+      lVar11 = func_0x000143281ae1(lVar3 + 2,&UNK_143363698);
+      lVar13 = lVar3;
+    }
+    puStack_70 = (undefined1 *)0x140dd77e9;
+    FUN_141037de0(&uStackX_8,lVar13 + 4,1);
+    uVar5 = uStackX_8;
+    lVar13 = *(longlong *)(lVar10 + 0x28);
+    plVar19 = (longlong *)(lVar10 + 0x28);
+    iVar8 = *(int *)(lVar10 + 0x30);
+    for (lVar11 = lVar13; lVar11 != (longlong)iVar8 * 0x10 + lVar13; lVar11 = lVar11 + 0x10) {
+      if ((*(ulonglong *)(lVar11 + 8) == uVar5) && (self != (MIACharacterStatus *)0x0)) {
+        puStack_70 = (undefined1 *)0x140dd7823;
+        pMVar12 = (MIACharacterStatus *)FUN_141214bc0(lVar11);
+        if (self == pMVar12) {
+          iVar8 = (int)(lVar11 - lVar13 >> 4);
+          if (iVar8 != -1) {
+            iVar18 = *(int *)(lVar10 + 0x30);
+            iVar15 = (iVar18 - iVar8) + -1;
+            if (0 < iVar15) {
+              iVar15 = 1;
+            }
+            if (iVar15 != 0) {
+              puStack_70 = (undefined1 *)0x140dd7876;
+              func_0x000143281ac9((longlong)iVar8 * 0x10 + *plVar19,
+                                  (longlong)(iVar18 - iVar15) * 0x10 + *plVar19,
+                                  (longlong)iVar15 << 4);
+              iVar18 = *(int *)(lVar10 + 0x30);
+            }
+            *(int *)(lVar10 + 0x30) = iVar18 + -1;
+          }
+          break;
+        }
+      }
+    }
+    puStack_70 = (undefined1 *)0x140dd7889;
+    FUN_1406488d0(plVar19);
+    puStack_70 = (undefined1 *)0x140dd78a2;
+    lVar11 = func_0x000143281ae1(&UNK_143539c20,&UNK_143363698);
+    lVar13 = 0;
+    while (lVar3 = lVar11, lVar3 != 0) {
+      puStack_70 = (undefined1 *)0x140dd78c3;
+      lVar11 = func_0x000143281ae1(lVar3 + 2,&UNK_143363698);
+      lVar13 = lVar3;
+    }
+    puStack_70 = (undefined1 *)0x140dd78d9;
+    FUN_141037de0(&uStackX_8,lVar13 + 4,1);
+    puStack_70 = (undefined1 *)0x140dd78ea;
+    FUN_141212650(&uStack_48,0);
+    uStack_40 = 0;
+    puStack_70 = (undefined1 *)0x140dd78fc;
+    FUN_141212650(&uStack_48,self);
+    uStack_40 = uStackX_8;
+    puStack_70 = (undefined1 *)0x140dd790a;
+    cVar7 = func_0x00014103b690(uStackX_8 & 0xffffffff,0);
+    if (uStack_40._4_4_ != 0 || cVar7 == '\0') {
+      puStack_70 = (undefined1 *)0x140dd7925;
+      lVar13 = FUN_1412147f0(&uStack_48);
+      if (lVar13 != 0) {
+        puStack_70 = &LAB_140dd7937;
+        func_0x0001411f7cc0(lVar13,uStack_40);
+      }
+    }
+    puStack_70 = (undefined1 *)0x140dd793f;
+    FUN_1406488d0(plVar19);
+    iVar8 = *(int *)(lVar10 + 0x30);
+    *(int *)(lVar10 + 0x30) = iVar8 + 1;
+    if (*(int *)(lVar10 + 0x34) < iVar8 + 1) {
+      puStack_70 = &LAB_140dd795a;
+      FUN_1405edd10(plVar19,iVar8);
+    }
+    puVar1 = (undefined4 *)(*plVar19 + (longlong)iVar8 * 0x10);
+    *puVar1 = (undefined4)uStack_48;
+    puVar1[1] = uStack_48._4_4_;
+    puVar1[2] = (int)uStack_40;
+    puVar1[3] = uStack_40._4_4_;
+  }
+  puVar17 = &self->field_0x138;
+  puStack_70 = (undefined1 *)0x140dd7987;
+  lVar10 = FUN_140dd42a0(puVar17,&uStack_48);
+  *(undefined4 *)&self->field_0x210 = *(undefined4 *)(lVar10 + 8);
+  *(undefined4 *)&self->field_0x214 = *(undefined4 *)(lVar10 + 0xc);
+  *(undefined4 *)&self->field_0x218 = *(undefined4 *)(lVar10 + 0x10);
+  *(undefined4 *)&self->field_0x21c = *(undefined4 *)(lVar10 + 0x14);
+  *(undefined4 *)&self->field_0x220 = *(undefined4 *)(lVar10 + 0x18);
+  puStack_70 = (undefined1 *)0x140dd79be;
+  fVar21 = (float)func_0x000140dd42c0(puVar17,2);
+  *(float *)&self->field_0x260 = fVar21;
+  self->Satiety = 100.0;
+  self->Stamina = 100.0;
+  self->Life = fVar21 + *(float *)&self->field_0x210;
+  puStack_70 = (undefined1 *)0x140dd79f8;
+  FUN_140dd95e0(self,0,1);
+  *(undefined4 *)&self->field_0x27c = 0x3f800000;
+  puStack_70 = (undefined1 *)0x140dd7a0a;
+  lVar10 = FUN_1412147f0(&self->field_0x248);
+  if (lVar10 != 0) {
+    puStack_70 = (undefined1 *)0x140dd7a2a;
+    func_0x000140dd3700(lVar10,*(float *)&self->field_0x210 + *(float *)&self->field_0x260);
+    puStack_70 = &LAB_140dd7a32;
+    func_0x000140dd2f60(lVar10);
+  }
+  self->field_0x25c = 1;
+  puStack_70 = (undefined1 *)0x140dd7a3e;
+  lVar10 = FUN_140d56000();
+  if (lVar10 != 0) {
+    self->field_0x25c = *(char *)(lVar10 + 0x388) == '\0';
+  }
+  uVar20 = 1;
+  if ((0 < Floor) && (uVar20 = 5, Floor < 5)) {
+    uVar20 = Floor;
+  }
+  self->field_0x2c4 = (char)uVar20;
+  if (self->StatusInfo != (void *)0x0) {
+    puStack_70 = (undefined1 *)0x140dd7a86;
+    lVar10 = FUN_140ddbc70(self->StatusInfo,&uStack_48,uVar20 & 0xff);
+    *(undefined4 *)&self->field_0x300 = *(undefined4 *)(lVar10 + 8);
+    *(undefined4 *)&self->field_0x304 = *(undefined4 *)(lVar10 + 0xc);
+    *(undefined4 *)&self->field_0x308 = *(undefined4 *)(lVar10 + 0x10);
+    *(undefined4 *)&self->field_0x30c = *(undefined4 *)(lVar10 + 0x14);
+    *(undefined4 *)&self->field_0x310 = *(undefined4 *)(lVar10 + 0x18);
+    *(undefined4 *)&self->field_0x314 = *(undefined4 *)(lVar10 + 0x1c);
+  }
+  self->RisingLoadReleaseTimer = 10.0;
+  self->RisingLoadGauge = 0.0;
+  *(undefined4 *)&self->field_0x2c8 = 0x3f800000;
+  *(undefined4 *)&self->field_0x2e8 = 0;
+  if (*(int *)&self->field_0x2ec != 0) {
+    puStack_70 = &LAB_140dd7aef;
+    FUN_1406c6700(&self->field_0x2e0,0);
+  }
+  *(undefined4 *)&self->field_0x2f0 = 0x41200000;
+  *(undefined4 *)&self->field_0x31c = *(undefined4 *)&self->field_0x30c;
+  if (self->StatusInfo != (void *)0x0) {
+    puStack_70 = (undefined1 *)0x140dd7b25;
+    fVar21 = (float)func_0x000140ddbc10(self->StatusInfo,self->field_0x170,self->field_0x2c4);
+    *(float *)&self->field_0x328 = fVar21;
+    self->RisingLoadReleaseTimer = fVar21;
+  }
+  puVar1 = *(undefined4 **)&self->field_0x268;
+  puStack_70 = (undefined1 *)0x140dd7b46;
+  uVar22 = func_0x000140dd42c0(puVar17,10);
+  *puVar1 = uVar22;
+  lVar10 = *(longlong *)&self->field_0x268;
+  puStack_70 = (undefined1 *)0x140dd7b5b;
+  uVar22 = func_0x000140dd42c0(puVar17,9);
+  *(undefined4 *)(lVar10 + 4) = uVar22;
+  puStack_70 = (undefined1 *)0x140dd7b71;
+  uVar22 = FUN_140ddde70(&self->field_0x1c0,0xe,0);
+  *(undefined4 *)&self->field_0x3a0 = uVar22;
+  puStack_70 = (undefined1 *)0x140dd7b81;
+  FUN_140dd9150(self);
+  puStack_70 = (undefined1 *)0x140dd7b89;
+  FUN_140dd9240(self);
+  fVar4 = _DAT_14338ff98;
+  fVar21 = self->Satiety;
+  self->field_0x2a8 = 0;
+  *(undefined4 *)&self->field_0x2ac = 0x3f800000;
+  *(undefined4 *)&self->field_0x2b4 = 0x41200000;
+  if (fVar21 <= fVar4) {
+    fVar23 = _DAT_143347534;
+    if (_DAT_143347534 < fVar21) {
+      fVar23 = fVar4;
+    }
+  }
+  else {
+    fVar23 = _DAT_143347540;
+  }
+  if (fVar23 != *(float *)&self->field_0x2b0) {
+    *(float *)&self->field_0x2b0 = fVar23;
+  }
+  *(undefined2 *)&self->field_0x2b8 = 0;
+  *(undefined4 *)&self->field_0x2bc = 0xbf800000;
+  if (self->StatusInfo != (void *)0x0) {
+    puStack_70 = (undefined1 *)0x140dd7c0b;
+    uVar22 = func_0x000140ddbe40(self->StatusInfo,fVar21,0);
+    fVar21 = self->Satiety;
+    *(undefined4 *)&self->field_0x2c0 = uVar22;
+  }
+  fVar4 = _DAT_143358f7c;
+  fVar23 = 0.0;
+  if (0.0 < fVar21) {
+    fVar24 = fVar21 * _DAT_143358f7c;
+  }
+  else {
+    fVar24 = 0.0;
+  }
+  pfVar2 = *(float **)&self->field_0x330;
+  *pfVar2 = fVar24;
+  pfVar2[1] = fVar21;
+  fVar21 = self->Stamina;
+  if (0.0 < fVar21) {
+    fVar23 = fVar21 * fVar4;
+  }
+  lVar10 = *(longlong *)&self->field_0x330;
+  puVar17 = &self->field_0x28;
+  *(float *)(lVar10 + 8) = fVar23;
+  *(float *)(lVar10 + 0xc) = fVar21;
+  *(undefined8 *)&self->field_0x340 = 0;
+  *(undefined8 *)&self->field_0x348 = 0xffffffffffffffff;
+  *(undefined8 *)&self->field_0x350 = 0xffffffffffffffff;
+  *(undefined4 *)&self->field_0x368 = 0xffffffff;
+  *(undefined4 *)&self->field_0x380 = 0xffffffff;
+  self->bInitializeStatus = true;
+  uStack_38 = _DAT_14463b1c8 ^ (ulonglong)auStack_a8;
+  iVar8 = *(int *)&self->field_0x30;
+  if (0 < iVar8) {
+    iVar18 = 0;
+    uVar9 = *(undefined8 *)puVar17;
+    uStack_48 = (undefined1 *)0x0;
+    uStack_40 = CONCAT44(uStack_40._4_4_,iVar8);
+    if (iVar8 == 0) {
+      uStack_40 = 0x400000000;
+    }
+    else {
+      FUN_140660490(auStack_88,iVar8,0);
+      puVar16 = auStack_88;
+      if (uStack_48 != (undefined1 *)0x0) {
+        puVar16 = uStack_48;
+      }
+      func_0x000143281ac9(puVar16,uVar9,(longlong)iVar8 << 4);
+    }
+    while ((-1 < iVar18 && (iVar18 < (int)uStack_40))) {
+      lVar10 = (longlong)iVar18 * 0x10;
+      puVar16 = auStack_88;
+      if (uStack_48 != (undefined1 *)0x0) {
+        puVar16 = uStack_48;
+      }
+      puVar16 = puVar16 + lVar10;
+      cVar7 = func_0x00014103b690(*(undefined4 *)(puVar16 + 8),0);
+      if (((*(int *)(puVar16 + 0xc) == 0 && cVar7 != '\0') ||
+          (lVar13 = FUN_1412147f0(puVar16), lVar13 == 0)) ||
+         (lVar13 = func_0x0001411f7cc0(lVar13,*(undefined8 *)(puVar16 + 8)), lVar13 == 0)) {
+        puVar16 = auStack_88;
+        if (uStack_48 != (undefined1 *)0x0) {
+          puVar16 = uStack_48;
+        }
+        puVar16 = puVar16 + lVar10;
+        iVar8 = *(int *)(puVar16 + 0xc);
+        bVar6 = func_0x00014103b690(*(undefined4 *)(puVar16 + 8),0);
+        if (((iVar8 == 0 & bVar6) != 0) || (lVar10 = func_0x000141214850(puVar16), lVar10 == 0)) {
+          iVar8 = FUN_140650d70(puVar17);
+          if (iVar8 != -1) {
+            iVar15 = *(int *)&self->field_0x30;
+            iVar14 = (iVar15 - iVar8) + -1;
+            if (0 < iVar14) {
+              iVar14 = 1;
+            }
+            if (iVar14 != 0) {
+              func_0x000143281ac9((longlong)iVar8 * 0x10 + *(longlong *)puVar17,
+                                  (longlong)(iVar15 - iVar14) * 0x10 + *(longlong *)puVar17,
+                                  (longlong)iVar14 << 4);
+              iVar15 = *(int *)&self->field_0x30;
+            }
+            *(int *)&self->field_0x30 = iVar15 + -1;
+            FUN_1405edd90(puVar17);
+          }
+        }
+        iVar18 = iVar18 + 1;
+      }
+      else {
+        puVar16 = auStack_88;
+        if (uStack_48 != (undefined1 *)0x0) {
+          puVar16 = uStack_48;
+        }
+        plVar19 = (longlong *)FUN_1412147f0(puVar16 + lVar10);
+        uVar9 = FUN_1411f7cd0(plVar19,*(undefined8 *)(puVar16 + lVar10 + 8));
+        (**(code **)(*plVar19 + 0x210))(plVar19,uVar9,0);
+        iVar18 = iVar18 + 1;
+      }
+    }
+    if (uStack_48 != (undefined1 *)0x0) {
+      FUN_140f3d0b0();
+    }
+  }
+  FUN_14327c220(uStack_38 ^ (ulonglong)auStack_a8);
+  return;
+}
+
+// MIACharacterStatus:InitializeRisingLoadLocation   [existing]
+// void InitializeRisingLoadLocation(const FVector InLocation)
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 545
+// Body RVA 0xDD7CD0   Wrapper RVA 0xE3C900
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIACharacterStatus__InitializeRisingLoadLocation(MIACharacterStatus *self,void *InLocation)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = *(undefined4 *)((longlong)InLocation + 8);
+  *(undefined8 *)&self->field_0x2cc = *(undefined8 *)InLocation;
+  *(undefined4 *)&self->field_0x2d4 = uVar1;
+  return;
+}
+
+// MIACharacterStatus:IsRisingLoad   [reconstructed]
+// bool IsRisingLoad() const
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 541
+// Body RVA 0xDD7DA0   Wrapper RVA 0xE3C990
+// 
+bool MIACharacterStatus__IsRisingLoad(MIACharacterStatus *self)
+
+{
+  return 0 < *(int *)&self->field_0x2e8;
+}
+
+// MIACharacterStatus:SelectRingPoint   [adapter]
+// void SelectRingPoint(const int32 Index)
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 457
+// Body RVA 0xDD8B90   Wrapper RVA 0xE3CC10
+// Uses inventory context and equipment slots. Runtime status modifiers, damage effects and full status notifications are only partially represented.
+void MIACharacterStatus__SelectRingPoint(MIACharacterStatus *self,int Index)
+
+{
+  if ((uint)Index < 8) {
+    FUN_140601d80(&self->field_0xc8,0);
+    FUN_140dda9d0(self,Index);
+  }
+  return;
+}
+
+// MIACharacterStatus:SetOrthParameter   [verified]
+// void SetOrthParameter()
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 426
+// Body RVA 0x5DD580   Wrapper RVA 0x991F70
+// Win64 returns immediately. Shared implementation typed as LibDebug:MarkPackageDirty. Review this method’s own wrapper. This address serves 12 catalog entries.
+void LibDebug__MarkPackageDirty(void *Actor)
+
+{
+  return;
+}
+
+// MIACharacterStatus:SetSettingIndex   [reconstructed]
+// void SetSettingIndex(const int32 Index, const EItemKind itemKind)
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 404
+// Body RVA 0xDD9030   Wrapper RVA 0xE3D000
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIACharacterStatus__SetSettingIndex(MIACharacterStatus *self,int Index,uchar itemKind)
+
+{
+  undefined8 *puVar1;
+  int iVar2;
+  longlong lVar3;
+  undefined4 uVar4;
+  longlong lVar5;
+  longlong *plVar6;
+  undefined1 auStack_48 [32];
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined8 uStack_20;
+  ulonglong uStack_18;
+  
+  uStack_18 = _DAT_14463b1c8 ^ (ulonglong)auStack_48;
+  if (itemKind == '\x05') {
+    iVar2 = *(int *)&self->field_0x354;
+    *(int *)&self->field_0x354 = Index;
+  }
+  else if (itemKind == '\x06') {
+    iVar2 = *(int *)&self->field_0x368;
+    *(int *)&self->field_0x368 = Index;
+  }
+  else {
+    iVar2 = *(int *)&self->field_0x380;
+    *(int *)&self->field_0x380 = Index;
+  }
+  if (iVar2 != Index) {
+    lVar5 = 0x370;
+    if (itemKind == '\x05') {
+      lVar3 = 0x358;
+    }
+    else {
+      lVar3 = 0x370;
+      if (itemKind != '\x06') {
+        lVar3 = 0x388;
+      }
+    }
+    if ((iVar2 < 0) || ((int)*(longlong *)((longlong)(&self->field_0x0 + lVar3) + 8) <= iVar2)) {
+      uVar4 = 0;
+    }
+    else {
+      puVar1 = (undefined8 *)(*(longlong *)(&self->field_0x0 + lVar3) + (longlong)iVar2 * 0x10);
+      uStack_20 = puVar1[1];
+      uStack_28 = (undefined4)*puVar1;
+      uVar4 = uStack_28;
+    }
+    if (itemKind == '\x05') {
+      plVar6 = (longlong *)&self->field_0x358;
+    }
+    else {
+      if (itemKind != '\x06') {
+        lVar5 = 0x388;
+      }
+      plVar6 = (longlong *)(&self->field_0x0 + lVar5);
+    }
+    uStack_28 = 0;
+    if ((-1 < Index) && (Index < (int)plVar6[1])) {
+      puVar1 = (undefined8 *)(*plVar6 + (longlong)Index * 0x10);
+      uStack_20 = puVar1[1];
+      uStack_28 = (undefined4)*puVar1;
+    }
+    _uStack_28 = CONCAT44(uStack_28,uVar4);
+    uStack_20 = CONCAT71(uStack_20._1_7_,itemKind);
+    FUN_140601d80(&self->field_0xf8,&uStack_28);
+  }
+  FUN_14327c220(uStack_18 ^ (ulonglong)auStack_48);
+  return;
+}
+
+// MIACharacterStatus:UpdateAllSettingItemList   [adapter]
+// void UpdateAllSettingItemList()
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 226
+// Body RVA 0xDD9EF0   Wrapper RVA 0xE3D570
+// Uses inventory context and equipment slots. Runtime status modifiers, damage effects and full status notifications are only partially represented.
+void MIACharacterStatus__UpdateAllSettingItemList(MIACharacterStatus *self)
+
+{
+  undefined1 *puVar1;
+  longlong *plVar2;
+  char cVar3;
+  int iVar4;
+  longlong lVar5;
+  undefined8 uVar6;
+  undefined8 *puVar7;
+  int *piVar8;
+  int iVar9;
+  int iVar10;
+  longlong lStack_28;
+  longlong lStack_20;
+  
+  iVar10 = *(int *)&self->field_0x354;
+  iVar9 = 0;
+  if ((iVar10 < 0) || (*(int *)&self->field_0x360 <= iVar10)) {
+    iVar10 = 0;
+  }
+  else {
+    plVar2 = (longlong *)(*(longlong *)&self->field_0x358 + (longlong)iVar10 * 0x10);
+    lStack_28 = *plVar2;
+    lStack_20 = plVar2[1];
+    iVar10 = (int)lStack_28;
+  }
+  lVar5 = func_0x0001412147f0(&self->field_0x254);
+  if (lVar5 != 0) {
+    uVar6 = FUN_140e20700();
+    cVar3 = FUN_1410c1ee0(*(undefined8 *)(lVar5 + 0x10),uVar6);
+    if (cVar3 != '\0') {
+      uVar6 = FUN_140e20dd0(&lStack_28,lVar5,5);
+      FUN_1405e0b20(&self->field_0x358,uVar6);
+      if (lStack_28 != 0) {
+        FUN_140f3d0b0();
+      }
+      iVar4 = 0;
+      *(undefined4 *)&self->field_0x354 = 0xffffffff;
+      if (0 < *(int *)&self->field_0x360) {
+        piVar8 = *(int **)&self->field_0x358;
+        do {
+          if (*piVar8 == iVar10) {
+            *(int *)&self->field_0x354 = iVar4;
+            break;
+          }
+          iVar4 = iVar4 + 1;
+          piVar8 = piVar8 + 4;
+        } while (iVar4 < *(int *)&self->field_0x360);
+      }
+    }
+  }
+  iVar10 = *(int *)&self->field_0x368;
+  puVar1 = &self->field_0x370;
+  if ((iVar10 < 0) || (*(int *)&self->field_0x378 <= iVar10)) {
+    iVar10 = 0;
+  }
+  else {
+    plVar2 = (longlong *)(*(longlong *)puVar1 + (longlong)iVar10 * 0x10);
+    iVar10 = (int)*plVar2;
+    lStack_28 = *plVar2;
+    lStack_20 = plVar2[1];
+  }
+  lVar5 = func_0x0001412147f0(&self->field_0x254);
+  if (lVar5 != 0) {
+    uVar6 = FUN_140e20700();
+    cVar3 = FUN_1410c1ee0(*(undefined8 *)(lVar5 + 0x10),uVar6);
+    if (cVar3 != '\0') {
+      puVar7 = (undefined8 *)FUN_140e20dd0(&lStack_28,lVar5,6);
+      if ((undefined8 *)puVar1 != puVar7) {
+        if (*(longlong *)puVar1 != 0) {
+          FUN_140f3d0b0();
+        }
+        *(undefined8 *)puVar1 = *puVar7;
+        *puVar7 = 0;
+        *(undefined4 *)&self->field_0x378 = *(undefined4 *)(puVar7 + 1);
+        *(undefined4 *)&self->field_0x37c = *(undefined4 *)((longlong)puVar7 + 0xc);
+        puVar7[1] = 0;
+      }
+      if (lStack_28 != 0) {
+        FUN_140f3d0b0();
+      }
+      iVar4 = 0;
+      *(undefined4 *)&self->field_0x368 = 0xffffffff;
+      if (0 < *(int *)&self->field_0x378) {
+        piVar8 = *(int **)puVar1;
+        do {
+          if (*piVar8 == iVar10) {
+            *(int *)&self->field_0x368 = iVar4;
+            break;
+          }
+          iVar4 = iVar4 + 1;
+          piVar8 = piVar8 + 4;
+        } while (iVar4 < *(int *)&self->field_0x378);
+      }
+    }
+  }
+  iVar10 = *(int *)&self->field_0x380;
+  puVar1 = &self->field_0x388;
+  if ((iVar10 < 0) || (*(int *)&self->field_0x390 <= iVar10)) {
+    iVar10 = 0;
+  }
+  else {
+    plVar2 = (longlong *)(*(longlong *)puVar1 + (longlong)iVar10 * 0x10);
+    iVar10 = (int)*plVar2;
+    lStack_28 = *plVar2;
+    lStack_20 = plVar2[1];
+  }
+  lVar5 = func_0x0001412147f0(&self->field_0x254);
+  if (lVar5 != 0) {
+    uVar6 = FUN_140e20700();
+    cVar3 = FUN_1410c1ee0(*(undefined8 *)(lVar5 + 0x10),uVar6);
+    if (cVar3 != '\0') {
+      puVar7 = (undefined8 *)FUN_140e20dd0(&lStack_28,lVar5,0x18);
+      if ((undefined8 *)puVar1 != puVar7) {
+        if (*(longlong *)puVar1 != 0) {
+          FUN_140f3d0b0();
+        }
+        *(undefined8 *)puVar1 = *puVar7;
+        *puVar7 = 0;
+        *(undefined4 *)&self->field_0x390 = *(undefined4 *)(puVar7 + 1);
+        *(undefined4 *)&self->field_0x394 = *(undefined4 *)((longlong)puVar7 + 0xc);
+        puVar7[1] = 0;
+      }
+      if (lStack_28 != 0) {
+        FUN_140f3d0b0();
+      }
+      *(undefined4 *)&self->field_0x380 = 0xffffffff;
+      if (0 < *(int *)&self->field_0x390) {
+        piVar8 = *(int **)puVar1;
+        do {
+          if (*piVar8 == iVar10) {
+            *(int *)&self->field_0x380 = iVar9;
+            return;
+          }
+          iVar9 = iVar9 + 1;
+          piVar8 = piVar8 + 4;
+        } while (iVar9 < *(int *)&self->field_0x390);
+      }
+    }
+  }
+  return;
+}
+
+// MIACharacterStatus:UpdateOrthParamater   [adapter]
+// void UpdateOrthParamater(const FMIACharacterAttribute& InAttribute)
+// Source/MadeInAbyss/Private/MIACharacterStatus.cpp line 189
+// Body RVA 0xDDA320   Wrapper RVA 0xE3D6E0
+// Uses inventory context and equipment slots. Runtime status modifiers, damage effects and full status notifications are only partially represented. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIACharacterStatus__UpdateOrthParamater(MIACharacterStatus *self,void *InAttribute)
+
+{
+  float fVar1;
+  float fVar2;
+  float afStackX_10 [6];
+  
+  FUN_140d54050(&self->field_0x138);
+  fVar1 = (float)FUN_140ddc900(&self->field_0x190,10);
+  if (fVar1 == _DAT_143343b90) {
+    afStackX_10[0] = (float)func_0x000140dd42c0(&self->field_0x138,2);
+  }
+  else {
+    afStackX_10[0] = fVar1;
+  }
+  if (afStackX_10[0] != *(float *)&self->field_0x260) {
+    *(float *)&self->field_0x260 = afStackX_10[0];
+    afStackX_10[0] = afStackX_10[0] + *(float *)&self->field_0x210;
+    FUN_140601d80(&self->field_0x88,afStackX_10);
+    fVar2 = *(float *)&self->field_0x260 + *(float *)&self->field_0x210;
+    if ((fVar2 < self->Life) || (afStackX_10[0] = self->Life, fVar1 != _DAT_143343b90)) {
+      self->Life = fVar2;
+      afStackX_10[0] = fVar2;
+    }
+    FUN_140601d80(&self->field_0x98,afStackX_10);
+  }
+  return;
+}

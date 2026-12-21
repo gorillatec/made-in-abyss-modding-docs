@@ -1,0 +1,29 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// LibColor:LerpColorUsingLab   [adapter]
+// static FLinearColor LerpColorUsingLab(const FLinearColor& A, const FLinearColor& B, float Alpha)
+// Source/MadeInAbyss/Private/LibColor.cpp line 40
+// Body RVA 0xC90E60   Wrapper RVA 0xDFF790
+// Uses D65 linear RGB and CIELAB conversion. Color constants and transfer behavior are approximate.
+void * LibColor__LerpColorUsingLab(void *resultBuffer,void *A,void *B,float Alpha)
+
+{
+  float *pfVar1;
+  float *pfVar2;
+  float fStack_48;
+  float fStack_44;
+  float fStack_40;
+  float fStack_3c;
+  undefined1 auStack_38 [16];
+  undefined1 auStack_28 [32];
+  
+  pfVar1 = LibColor__LinearColorToLabColor(auStack_38,B);
+  pfVar2 = LibColor__LinearColorToLabColor(auStack_28,A);
+  fStack_48 = (*pfVar1 - *pfVar2) * Alpha + *pfVar2;
+  fStack_44 = (pfVar1[1] - pfVar2[1]) * Alpha + pfVar2[1];
+  fStack_40 = (pfVar1[2] - pfVar2[2]) * Alpha + pfVar2[2];
+  fStack_3c = (pfVar1[3] - pfVar2[3]) * Alpha + pfVar2[3];
+  LibColor__LabColorToLinearColor(resultBuffer,&fStack_48);
+  return resultBuffer;
+}

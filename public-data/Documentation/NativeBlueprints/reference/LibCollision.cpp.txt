@@ -1,0 +1,978 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// LibCollision:ApplyExplosionPointDamage   [adapter]
+// static void ApplyExplosionPointDamage(const UObject* WorldContext, AActor* Actor, AActor* Target, const float Damage, const FVector Position, const float Height)
+// Source/MadeInAbyss/Private/LibCollision.cpp line 80
+// Body RVA 0xC8F5F0   Wrapper RVA 0xDFE7C0
+// Uses editor collision queries and available gameplay tags. Retail trace profile, capsule offsets and hit filtering may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibCollision__ApplyExplosionPointDamage
+               (void *WorldContext,void *Actor,void *Target,float Damage,void *Position,float Height
+               )
+
+{
+  undefined8 uVar1;
+  undefined4 uVar2;
+  ulonglong uVar3;
+  char cVar4;
+  undefined4 uVar5;
+  longlong lVar6;
+  undefined8 uVar7;
+  longlong *plVar8;
+  int iVar9;
+  longlong lVar10;
+  float fVar11;
+  float fVar12;
+  undefined1 auVar13 [16];
+  undefined1 auVar14 [16];
+  undefined1 auStackX_10 [8];
+  ulonglong in_stack_fffffffffffffe38;
+  undefined8 in_stack_fffffffffffffe48;
+  uint uVar16;
+  ulonglong uVar15;
+  float fStack_188;
+  float fStack_184;
+  float fStack_180;
+  undefined8 uStack_178;
+  float fStack_170;
+  longlong lStack_168;
+  undefined8 uStack_160;
+  undefined8 uStack_158;
+  float fStack_150;
+  undefined8 uStack_148;
+  float fStack_140;
+  undefined8 uStack_138;
+  float fStack_130;
+  undefined8 uStack_128;
+  undefined8 uStack_120;
+  undefined4 uStack_118;
+  undefined4 uStack_114;
+  undefined4 uStack_110;
+  undefined4 uStack_10c;
+  undefined8 uStack_108;
+  undefined8 uStack_100;
+  undefined8 uStack_f8;
+  undefined8 uStack_f0;
+  undefined8 uStack_e8;
+  undefined8 uStack_e0;
+  undefined8 uStack_d8;
+  undefined8 uStack_d0;
+  undefined8 uStack_c8;
+  undefined8 uStack_c0;
+  undefined8 uStack_b8;
+  undefined8 uStack_b0;
+  undefined8 uStack_a8;
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  undefined8 uStack_90;
+  undefined8 uStack_88;
+  
+  uVar16 = (uint)((ulonglong)in_stack_fffffffffffffe48 >> 0x20);
+  if (Actor == Target) {
+    return;
+  }
+  uVar1 = *(undefined8 *)Position;
+  fStack_150 = Height * _DAT_143343b70 + *(float *)((longlong)Position + 8);
+  lVar6 = *(longlong *)((longlong)Target + 0x130);
+  if (lVar6 == 0) {
+    uStack_148 = CONCAT44(_DAT_144755ecc,_DAT_144755ec8);
+    fStack_140 = _DAT_144755ed0;
+  }
+  else {
+    uStack_148 = *(undefined8 *)(lVar6 + 0x1d0);
+    fStack_140 = *(float *)(lVar6 + 0x1d8);
+  }
+  fVar12 = (float)((ulonglong)uStack_148 >> 0x20);
+  uStack_158._4_4_ = (float)((ulonglong)uVar1 >> 0x20);
+  fStack_184 = fVar12 - uStack_158._4_4_;
+  uStack_178 = uStack_148;
+  uStack_158._0_4_ = (float)uVar1;
+  fStack_188 = (float)uStack_148 - (float)uStack_158;
+  fStack_170 = fStack_140;
+  fStack_180 = fStack_140 - fStack_150;
+  fVar11 = fStack_188 * fStack_188 + fStack_184 * fStack_184 + fStack_180 * fStack_180;
+  if (fVar11 != _DAT_143343b74) {
+    if (fVar11 < _DAT_143358f60) {
+      fStack_188 = _DAT_144755ec8;
+      fStack_180 = _DAT_144755ed0;
+      fStack_184 = _DAT_144755ecc;
+    }
+    else {
+      auVar13._4_4_ = fVar12;
+      auVar13._0_4_ = fVar11;
+      auVar13._8_8_ = 0;
+      auVar14._4_4_ = fVar12;
+      auVar14._0_4_ = fVar11;
+      auVar14._8_8_ = 0;
+      auVar14 = rsqrtss(auVar13,auVar14);
+      fVar12 = auVar14._0_4_;
+      fVar12 = fVar12 + fVar12 * (_DAT_143343b70 - fVar11 * _DAT_143343b70 * fVar12 * fVar12);
+      fVar12 = fVar12 + fVar12 * (_DAT_143343b70 - fVar11 * _DAT_143343b70 * fVar12 * fVar12);
+      fStack_188 = fStack_188 * fVar12;
+      fStack_180 = fVar12 * fStack_180;
+      fStack_184 = fVar12 * fStack_184;
+    }
+  }
+  uStack_158 = uVar1;
+  lVar6 = FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+  fVar11 = fStack_150;
+  if (lVar6 != 0) {
+    uStack_108 = 0;
+    uStack_88 = 0;
+    uStack_f8 = 0;
+    uStack_f0 = 0;
+    uStack_e8 = 0;
+    uStack_e0 = 0;
+    uStack_100 = 0x3f800000;
+    uStack_d8 = 0;
+    uStack_d0 = 0;
+    lStack_168 = 0;
+    uStack_c8 = 0;
+    uStack_c0 = 0;
+    uStack_160 = 0;
+    uStack_b8 = 0;
+    uStack_b0 = 0;
+    fStack_130 = fStack_140;
+    uStack_a8 = 0;
+    uStack_a0 = 0;
+    fStack_170 = fStack_150;
+    uStack_98 = 0;
+    uStack_90 = 0;
+    uStack_118 = _DAT_1442c8eb8;
+    uStack_114 = uRam00000001442c8ebc;
+    uStack_110 = uRam00000001442c8ec0;
+    uStack_10c = uRam00000001442c8ec4;
+    uStack_128 = _DAT_1442c8ea8;
+    uStack_120 = uRam00000001442c8eb0;
+    uStack_138 = uStack_148;
+    uStack_178 = uVar1;
+    uVar5 = FUN_1424c6f80(0x1b);
+    uVar2 = _DAT_143347524;
+    uVar15 = (ulonglong)uVar16 << 0x20;
+    in_stack_fffffffffffffe38 = in_stack_fffffffffffffe38 & 0xffffffffffffff00;
+    cVar4 = FUN_142597790(lVar6,&uStack_178,&uStack_138,uVar5,in_stack_fffffffffffffe38,&lStack_168,
+                          uVar15,&uStack_108,1,&uStack_118,&uStack_128,_DAT_143347524);
+    while (cVar4 != '\0') {
+      cVar4 = FUN_14073c3c0(&uStack_a0,Target);
+      if (cVar4 != '\0') {
+        lVar6 = FUN_140e42030();
+        if (Actor != (void *)0x0) {
+          lVar10 = FUN_140e4cc20();
+          if ((*(int *)(lVar10 + 0x38) <= *(int *)(*(longlong *)((longlong)Actor + 0x10) + 0x38)) &&
+             (*(longlong *)
+               (*(longlong *)(*(longlong *)((longlong)Actor + 0x10) + 0x30) +
+               (longlong)*(int *)(lVar10 + 0x38) * 8) == lVar10 + 0x30)) {
+            plVar8 = MIAEnemyBase__GetDamageType
+                               (Actor,(int)auStackX_10,
+                                (void *)(ulonglong)*(uint *)((longlong)Actor + 0x950));
+            lVar6 = *plVar8;
+          }
+        }
+        if ((lVar6 == 0) || (lVar10 = FUN_140e41f70(), lVar10 == 0)) {
+LAB_140c8fa40:
+          lVar6 = 0;
+        }
+        else if ((*(int *)(lVar6 + 0x38) < *(int *)(lVar10 + 0x38)) ||
+                (*(longlong *)(*(longlong *)(lVar6 + 0x30) + (longlong)*(int *)(lVar10 + 0x38) * 8)
+                 != lVar10 + 0x30)) goto LAB_140c8fa40;
+        FUN_1424e66d0(Target,Damage,&fStack_188,&uStack_108,0,Actor,lVar6);
+        break;
+      }
+      uVar7 = func_0x0001412147f0(&uStack_a0);
+      uVar3 = uStack_160;
+      lVar10 = (longlong)(int)uStack_160;
+      iVar9 = (int)uStack_160 + 1;
+      uStack_160 = CONCAT44(uStack_160._4_4_,iVar9);
+      if (uStack_160._4_4_ < iVar9) {
+        FUN_1405edaf0(&lStack_168,uVar3 & 0xffffffff);
+      }
+      fStack_130 = fStack_140;
+      *(undefined8 *)(lStack_168 + lVar10 * 8) = uVar7;
+      fStack_170 = fVar11;
+      uStack_128 = _DAT_1442c8ea8;
+      uStack_120 = uRam00000001442c8eb0;
+      uStack_138 = uStack_148;
+      uStack_118 = _DAT_1442c8eb8;
+      uStack_114 = uRam00000001442c8ebc;
+      uStack_110 = uRam00000001442c8ec0;
+      uStack_10c = uRam00000001442c8ec4;
+      uStack_178 = uVar1;
+      uVar5 = FUN_1424c6f80(0x1b);
+      uVar15 = uVar15 & 0xffffffff00000000;
+      in_stack_fffffffffffffe38 = in_stack_fffffffffffffe38 & 0xffffffffffffff00;
+      cVar4 = FUN_142597790(lVar6,&uStack_178,&uStack_138,uVar5,in_stack_fffffffffffffe38,
+                            &lStack_168,uVar15,&uStack_108,1,&uStack_118,&uStack_128,uVar2);
+    }
+    if (lStack_168 != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return;
+}
+
+// LibCollision:GetSurfaceType   [adapter]
+// static int32 GetSurfaceType(const UObject* WorldContext, const AActor* Actor)
+// Source/MadeInAbyss/Private/LibCollision.cpp line 73
+// Body RVA 0xC8FAD0   Wrapper RVA 0xDFE980
+// Uses editor collision queries and available gameplay tags. Retail trace profile, capsule offsets and hit filtering may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int LibCollision__GetSurfaceType(void *WorldContext,void *Actor)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined8 uVar3;
+  undefined8 *puVar4;
+  undefined1 auStack_198 [32];
+  undefined8 uStack_178;
+  undefined1 *puStack_170;
+  undefined8 uStack_168;
+  undefined1 auStack_158 [8];
+  undefined4 uStack_150;
+  undefined4 uStack_14c;
+  float fStack_148;
+  undefined4 uStack_140;
+  undefined4 uStack_13c;
+  float fStack_138;
+  undefined4 uStack_130;
+  undefined4 uStack_12c;
+  float fStack_128;
+  undefined1 auStack_120 [8];
+  undefined8 uStack_118;
+  ulonglong uStack_110;
+  undefined8 uStack_108;
+  undefined8 uStack_100;
+  undefined8 uStack_f8;
+  undefined8 uStack_f0;
+  undefined8 uStack_e8;
+  undefined8 uStack_e0;
+  undefined8 uStack_d8;
+  undefined8 uStack_d0;
+  undefined8 uStack_c8;
+  undefined8 uStack_c0;
+  undefined8 uStack_b8;
+  undefined8 uStack_b0;
+  undefined8 uStack_a8;
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  undefined1 auStack_88 [19];
+  undefined1 uStack_75;
+  longlong lStack_48;
+  longlong lStack_28;
+  ulonglong uStack_18;
+  
+  uStack_18 = _DAT_14463b1c8 ^ (ulonglong)auStack_198;
+  if (Actor != (void *)0x0) {
+    uVar3 = FUN_140ee1110();
+    cVar1 = FUN_1410c1ee0(*(undefined8 *)((longlong)Actor + 0x10),uVar3);
+    if (cVar1 != '\0') {
+      FUN_140ee1240(&uStack_150,Actor);
+      uStack_130 = uStack_150;
+      uStack_140 = uStack_150;
+      fStack_128 = fStack_148 + _DAT_14338ff98;
+      fStack_138 = fStack_148 - _DAT_14338ff98;
+      uStack_12c = uStack_14c;
+      uStack_13c = uStack_14c;
+      uVar3 = FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+      uStack_118 = 0;
+      uStack_108 = 0;
+      uStack_100 = 0;
+      uStack_98 = 0;
+      uStack_f8 = 0;
+      uStack_f0 = 0;
+      uStack_e8 = 0;
+      uStack_e0 = 0;
+      uStack_d8 = 0;
+      uStack_d0 = 0;
+      uStack_c8 = 0;
+      uStack_c0 = 0;
+      uStack_b8 = 0;
+      uStack_b0 = 0;
+      uStack_a8 = 0;
+      uStack_a0 = 0;
+      uStack_110 = (ulonglong)_DAT_143343b74;
+      puVar4 = (undefined8 *)FUN_141037cf0(auStack_120,&UNK_14347e628,1);
+      uStack_178 = 0;
+      FUN_142383ed0(auStack_88,*puVar4,auStack_158,0);
+      uStack_75 = 1;
+      FUN_142388eb0(auStack_88,Actor);
+      uStack_168 = 0x1448d55a8;
+      puStack_170 = auStack_88;
+      uStack_178 = CONCAT44(uStack_178._4_4_,3);
+      cVar1 = FUN_142399260(uVar3,&uStack_118,&uStack_130,&uStack_140);
+      if ((cVar1 == '\0') || (cVar1 = func_0x00014073c410(&uStack_b8,0), cVar1 == '\0')) {
+        if (lStack_28 != 0) {
+          FUN_140f3d0b0();
+        }
+        if (lStack_48 != 0) {
+          FUN_140f3d0b0();
+        }
+      }
+      else {
+        func_0x0001412147f0(&uStack_b8);
+        if (lStack_28 != 0) {
+          FUN_140f3d0b0();
+        }
+        if (lStack_48 != 0) {
+          FUN_140f3d0b0();
+        }
+      }
+    }
+  }
+  iVar2 = FUN_14327c220(uStack_18 ^ (ulonglong)auStack_198);
+  return iVar2;
+}
+
+// LibCollision:GetSurfaceTypeFrom2Points   [adapter]
+// static int32 GetSurfaceTypeFrom2Points(const UObject* WorldContext, const FVector StartLocation, const FVector EndLocation)
+// Source/MadeInAbyss/Private/LibCollision.cpp line 61
+// Body RVA 0xC8FCE0   Wrapper RVA 0xDFEA40
+// Shipping code returns -1 on a trace miss or a missing physical material. A valid surface zero is separate. Updated by the multiplayer dependency pass. Earlier status reflects the original batch. Ghidra reported a warning.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int LibCollision__GetSurfaceTypeFrom2Points
+              (void *WorldContext,void *StartLocation,void *EndLocation)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined8 uVar3;
+  undefined8 *puVar4;
+  undefined1 auStack_178 [32];
+  undefined8 uStack_158;
+  undefined1 *puStack_150;
+  undefined8 uStack_148;
+  undefined1 auStack_138 [4];
+  undefined1 auStack_134 [12];
+  undefined8 uStack_128;
+  ulonglong uStack_120;
+  undefined8 uStack_118;
+  undefined8 uStack_110;
+  undefined8 uStack_108;
+  undefined8 uStack_100;
+  undefined8 uStack_f8;
+  undefined8 uStack_f0;
+  undefined8 uStack_e8;
+  undefined8 uStack_e0;
+  undefined8 uStack_d8;
+  undefined8 uStack_d0;
+  undefined8 uStack_c8;
+  undefined8 uStack_c0;
+  undefined8 uStack_b8;
+  undefined8 uStack_b0;
+  undefined8 uStack_a8;
+  undefined1 auStack_98 [19];
+  undefined1 uStack_85;
+  longlong lStack_58;
+  longlong lStack_38;
+  ulonglong uStack_28;
+  
+  uStack_28 = _DAT_14463b1c8 ^ (ulonglong)auStack_178;
+  uVar3 = FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+  uStack_128 = 0;
+  uStack_118 = 0;
+  uStack_110 = 0;
+  uStack_a8 = 0;
+  uStack_108 = 0;
+  uStack_100 = 0;
+  uStack_f8 = 0;
+  uStack_f0 = 0;
+  uStack_e8 = 0;
+  uStack_e0 = 0;
+  uStack_d8 = 0;
+  uStack_d0 = 0;
+  uStack_c8 = 0;
+  uStack_c0 = 0;
+  uStack_b8 = 0;
+  uStack_b0 = 0;
+  uStack_120 = (ulonglong)_DAT_143343b74;
+  puVar4 = (undefined8 *)FUN_141037cf0(auStack_134,&UNK_14347e628,1);
+  uStack_158 = 0;
+  FUN_142383ed0(auStack_98,*puVar4,auStack_138,0);
+  uStack_85 = 1;
+  uStack_148 = 0x1448d55a8;
+  puStack_150 = auStack_98;
+  uStack_158 = CONCAT44(uStack_158._4_4_,3);
+  cVar1 = FUN_142399260(uVar3,&uStack_128,StartLocation,EndLocation);
+  if ((cVar1 != '\0') && (cVar1 = func_0x00014073c410(&uStack_c8,0), cVar1 != '\0')) {
+    func_0x0001412147f0(&uStack_c8);
+  }
+  if (lStack_38 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (lStack_58 != 0) {
+    FUN_140f3d0b0();
+  }
+  iVar2 = FUN_14327c220(uStack_28 ^ (ulonglong)auStack_178);
+  return iVar2;
+}
+
+// LibCollision:RingExplosionHitCheck   [adapter]
+// static void RingExplosionHitCheck(const UObject* WorldContext, TArray<AActor*>& OutActors, const FGameplayTagContainer TagContainer, FVector Center, float RadiusMin, float RadiusMax, float Height, float RotationYaw, float Angle)
+// Source/MadeInAbyss/Private/LibCollision.cpp line 35
+// Body RVA 0xC90000   Wrapper RVA 0xDFEC70
+// Uses editor collision queries and available gameplay tags. Retail trace profile, capsule offsets and hit filtering may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibCollision__RingExplosionHitCheck
+               (void *WorldContext,void *OutActors,void *TagContainer,void *Center,float RadiusMin,
+               float RadiusMax,float Height,float RotationYaw,float Angle)
+
+{
+  float fVar1;
+  char *pcVar2;
+  bool bVar3;
+  bool bVar4;
+  float fVar5;
+  uint uVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  char cVar10;
+  bool bVar11;
+  uint uVar12;
+  longlong lVar13;
+  undefined8 uVar14;
+  undefined8 *puVar15;
+  longlong lVar16;
+  char *pcVar17;
+  longlong lVar18;
+  uint uVar19;
+  int iVar20;
+  longlong *plVar21;
+  int iVar22;
+  longlong lVar23;
+  int iVar24;
+  float fVar25;
+  float fVar26;
+  float fVar27;
+  float fVar28;
+  float fVar29;
+  float fVar30;
+  undefined1 auStack_208 [32];
+  longlong *plStack_1e8;
+  undefined4 uStack_1e0;
+  undefined4 uStack_1dc;
+  undefined4 uStack_1d8;
+  float fStack_1d4;
+  float fStack_1d0;
+  float fStack_1cc;
+  longlong *plStack_1c8;
+  float *pfStack_1c0;
+  undefined8 uStack_1b8;
+  undefined4 uStack_1b0;
+  float fStack_1a0;
+  undefined1 auStack_198 [4];
+  float fStack_194;
+  undefined1 auStack_188 [64];
+  uint auStack_148 [2];
+  longlong lStack_140;
+  longlong lStack_138;
+  int iStack_130;
+  int iStack_128;
+  char cStack_124;
+  int iStack_120;
+  longlong *plStack_118;
+  longlong lStack_110;
+  int iStack_108;
+  undefined8 uStack_f8;
+  char cStack_f0;
+  ulonglong uStack_e8;
+  
+  uStack_e8 = _DAT_14463b1c8 ^ (ulonglong)auStack_208;
+  *(undefined4 *)((longlong)OutActors + 8) = 0;
+  plStack_1e8 = TagContainer;
+  plStack_1c8 = OutActors;
+  pfStack_1c0 = Center;
+  if (*(int *)((longlong)OutActors + 0xc) != 0) {
+    FUN_140660ed0(OutActors,0);
+  }
+  lVar13 = FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+  if (lVar13 != 0) {
+    fVar1 = *(float *)((longlong)Center + 8);
+    fVar30 = fVar1 + Height;
+    if (RadiusMin <= 0.0) {
+      RadiusMin = 0.0;
+    }
+    uVar14 = FUN_140e31d70();
+    auStack_148[0] = 5;
+    cStack_f0 = 0;
+    FUN_140856950(&lStack_140,lVar13,uVar14);
+    cStack_f0 = '\x01';
+    FUN_14085c4c0(auStack_148);
+    fVar9 = _DAT_143359060;
+    fVar8 = _DAT_14335905c;
+    fVar7 = _DAT_143359040;
+    uVar6 = _DAT_143343d70;
+    fVar5 = _DAT_143343b88;
+    if (cStack_124 == '\0') {
+LAB_140c90183:
+      plVar21 = plStack_118;
+      if (plStack_118 != (longlong *)0x0) {
+        iVar24 = *(int *)((longlong)plStack_118 + 0xc);
+        if (iVar24 < _DAT_1447b8594) {
+          uVar19 = iVar24 >> 0x1f & 0xffff;
+          uVar12 = iVar24 + uVar19;
+          lVar13 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar12 >> 0x10) * 8) +
+                   (longlong)(int)((uVar12 & 0xffff) - uVar19) * 0x18;
+        }
+        else {
+          lVar13 = 0;
+        }
+        if ((*(uint *)(lVar13 + 8) >> 0x1d & 1) == 0) {
+          lVar13 = FUN_140e31d70();
+          if ((((*(int *)(lVar13 + 0x38) <= *(int *)(plVar21[2] + 0x38)) &&
+               (*(longlong *)
+                 (*(longlong *)(plVar21[2] + 0x30) + (longlong)*(int *)(lVar13 + 0x38) * 8) ==
+                lVar13 + 0x30)) &&
+              (cVar10 = (**(code **)(*plVar21 + 0x928))(plVar21), cVar10 == '\0')) &&
+             ((*(char *)((longlong)plVar21 + 0x5b1) == '\0' &&
+              (cVar10 = (**(code **)(plVar21[0x98] + 0x28))(plVar21 + 0x98,TagContainer),
+              cVar10 != '\0')))) {
+            lVar13 = plVar21[0x26];
+            if (lVar13 == 0) {
+              uStack_1b0 = _DAT_144755ed0;
+              puVar15 = &uStack_1b8;
+              uStack_1b8 = _DAT_144755ec8;
+            }
+            else {
+              puVar15 = (undefined8 *)&uStack_1e0;
+              uStack_1e0 = *(undefined4 *)(lVar13 + 0x1d0);
+              uStack_1d8 = *(undefined4 *)(lVar13 + 0x1d8);
+              uStack_1dc = *(undefined4 *)(lVar13 + 0x1d4);
+            }
+            fStack_1a0 = *(float *)(puVar15 + 1);
+            fVar29 = (float)*puVar15 - *(float *)Center;
+            fVar28 = (float)((ulonglong)*puVar15 >> 0x20) - *(float *)((longlong)Center + 4);
+            fVar25 = *(float *)(plVar21[0x52] + 0x1e8) * *(float *)(plVar21[0x52] + 0x420);
+            fVar27 = SQRT(fVar29 * fVar29 + fVar28 * fVar28);
+            fVar26 = fStack_1a0 - fVar25;
+            fVar25 = fStack_1a0 + fVar25;
+            if (((RadiusMin <= fVar27) && (fVar27 <= RadiusMax)) &&
+               (((fVar25 <= fVar30 && (fVar1 <= fVar25)) ||
+                (((fVar26 <= fVar30 && (fVar1 <= fVar26)) ||
+                 ((fVar30 <= fVar25 && (fVar26 <= fVar30)))))))) {
+              if (0.0 < Angle) {
+                fStack_1cc = fStack_1a0 - fVar1;
+                fStack_1d4 = fVar29;
+                fStack_1d0 = fVar28;
+                uVar14 = FUN_140fba6a0(auStack_188,&fStack_1d4);
+                FUN_140fbf600(uVar14,auStack_198);
+                fVar25 = fStack_194 - RotationYaw;
+                if (fVar25 <= fVar5) {
+                  if (fVar25 < fVar8) {
+                    fVar25 = fVar25 + fVar7;
+                  }
+                }
+                else {
+                  fVar25 = fVar25 + fVar9;
+                }
+                fVar25 = (float)FUN_140f2af60(fVar25,fVar7);
+                if (fVar25 < 0.0) {
+                  fVar25 = fVar25 + fVar7;
+                }
+                if (fVar5 < fVar25) {
+                  fVar25 = fVar25 - fVar7;
+                }
+                if (Angle < (float)((uint)fVar25 & uVar6)) goto LAB_140c903d6;
+              }
+              iVar24 = (int)*(longlong *)((longlong)OutActors + 8);
+              *(int *)((longlong)OutActors + 8) = iVar24 + 1;
+              if (*(int *)((longlong)OutActors + 0xc) < iVar24 + 1) {
+                FUN_1405edaf0(OutActors,iVar24);
+              }
+              *(longlong **)(*(longlong *)OutActors + (longlong)iVar24 * 8) = plVar21;
+            }
+          }
+        }
+      }
+LAB_140c903d6:
+      lVar13 = lStack_140;
+      iVar24 = iStack_128 + 1;
+      if (iVar24 < iStack_108 + iStack_130) {
+        lVar23 = (longlong)iVar24 * 8;
+        iVar22 = iStack_108;
+        iVar20 = iStack_130;
+        do {
+          if (iVar24 < iVar20) {
+            plVar21 = *(longlong **)(lVar23 + lStack_138);
+          }
+          else {
+            plVar21 = *(longlong **)(lStack_110 + (longlong)(iVar24 - iVar20) * 8);
+          }
+          iStack_120 = iStack_120 + 1;
+          if (plVar21 != (longlong *)0x0) {
+            lVar16 = FUN_142294a50(plVar21);
+            if (lVar16 != 0) {
+              if ((auStack_148[0] & 1) != 0) {
+                iVar22 = *(int *)((longlong)plVar21 + 0xc);
+                if (iVar22 < _DAT_1447b8594) {
+                  uVar19 = iVar22 >> 0x1f & 0xffff;
+                  uVar12 = iVar22 + uVar19;
+                  lVar18 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar12 >> 0x10) * 8) +
+                           (longlong)(int)((uVar12 & 0xffff) - uVar19) * 0x18;
+                }
+                else {
+                  lVar18 = 0;
+                }
+                if ((*(uint *)(lVar18 + 8) >> 0x1d & 1) != 0) goto LAB_140c9056a;
+              }
+              if (((auStack_148[0] >> 1 & 1) == 0) ||
+                 (bVar11 = LibUtilities__IsHiddenEd(plVar21), bVar11)) {
+                if ((auStack_148[0] >> 2 & 1) != 0) {
+                  if (((((*(byte *)(lVar16 + 500) & 0x20) == 0) ||
+                       ((*(byte *)(lVar16 + 0x1f6) & 8) != 0)) &&
+                      ((*(byte *)(lVar16 + 0x1f5) & 0x40) == 0)) &&
+                     (-1 < (char)*(byte *)(lVar16 + 0x1f5))) {
+                    bVar11 = false;
+                  }
+                  else {
+                    bVar11 = true;
+                  }
+                  pcVar2 = *(char **)(lVar16 + 0x248);
+                  if (((*(longlong *)(lVar16 + 0xb8) == 0) ||
+                      (pcVar17 = (char *)FUN_1428fe0d0(*(longlong *)(lVar16 + 0xb8)),
+                      pcVar17 == (char *)0x0)) || (pcVar2 == pcVar17)) {
+                    bVar3 = true;
+                  }
+                  else {
+                    bVar3 = false;
+                  }
+                  if ((pcVar2 == (char *)0x0) || (*pcVar2 == '\x02')) {
+                    bVar4 = true;
+                  }
+                  else {
+                    bVar4 = false;
+                  }
+                  if ((bVar3) || (bVar3 = false, bVar4)) {
+                    bVar3 = true;
+                  }
+                  if ((!bVar11) || (!bVar3)) goto LAB_140c9056a;
+                }
+                lVar18 = func_0x00014221df00(lVar16);
+                if (lVar18 == lVar13) {
+                  if (lVar16 == *(longlong *)(lVar13 + 0x30)) goto LAB_140c9066f;
+                  lVar16 = FUN_142ae1da0();
+                  if ((*(int *)(plVar21[2] + 0x38) < *(int *)(lVar16 + 0x38)) ||
+                     (*(longlong *)
+                       (*(longlong *)(plVar21[2] + 0x30) + (longlong)*(int *)(lVar16 + 0x38) * 8) !=
+                      lVar16 + 0x30)) goto LAB_140c9066f;
+                }
+              }
+            }
+LAB_140c9056a:
+            iVar22 = iStack_108;
+            iVar20 = iStack_130;
+          }
+          iVar24 = iVar24 + 1;
+          lVar23 = lVar23 + 8;
+          if (iVar22 + iVar20 <= iVar24) break;
+        } while( true );
+      }
+      plStack_118 = (longlong *)0x0;
+      cStack_124 = '\x01';
+      TagContainer = plStack_1e8;
+    }
+LAB_140c905ec:
+    if (cStack_f0 != '\0') {
+      cStack_f0 = '\0';
+      FUN_142909c90(lStack_140,uStack_f8);
+      if (lStack_110 != 0) {
+        FUN_140f3d0b0();
+      }
+      if (lStack_138 != 0) {
+        FUN_140f3d0b0();
+      }
+    }
+  }
+  if (*(longlong *)((longlong)TagContainer + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)TagContainer != 0) {
+    FUN_140f3d0b0();
+  }
+  FUN_14327c220(uStack_e8 ^ (ulonglong)auStack_208);
+  return;
+LAB_140c9066f:
+  TagContainer = plStack_1e8;
+  iStack_128 = iVar24;
+  plStack_118 = plVar21;
+  if (cStack_124 != '\0') goto LAB_140c905ec;
+  OutActors = plStack_1c8;
+  Center = pfStack_1c0;
+  goto LAB_140c90183;
+}
+
+// LibCollision:SetShapeCollisionEnabled   [adapter]
+// static void SetShapeCollisionEnabled(AActor* Actor, FName TagName, bool bEnable)
+// Source/MadeInAbyss/Private/LibCollision.cpp line 25
+// Body RVA 0xC906A0   Wrapper RVA 0xDFEF60
+// Uses editor collision queries and available gameplay tags. Retail trace profile, capsule offsets and hit filtering may differ.
+void LibCollision__SetShapeCollisionEnabled(void *Actor,longlong TagName,bool bEnable)
+
+{
+  longlong *plVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  longlong *plVar4;
+  longlong *plVar5;
+  longlong *plStack_18;
+  int iStack_10;
+  
+  if (Actor != (void *)0x0) {
+    uVar2 = FUN_142aa36e0();
+    FUN_142292690(Actor,&plStack_18,uVar2,TagName);
+    plVar1 = plStack_18 + iStack_10;
+    if (plStack_18 != plVar1) {
+      plVar5 = plStack_18;
+      do {
+        plVar4 = (longlong *)*plVar5;
+        if (plVar4 == (longlong *)0x0) {
+LAB_140c9072b:
+          plVar4 = (longlong *)0x0;
+        }
+        else {
+          lVar3 = FUN_142a87230();
+          if ((*(int *)(plVar4[2] + 0x38) < *(int *)(lVar3 + 0x38)) ||
+             (*(longlong *)(*(longlong *)(plVar4[2] + 0x30) + (longlong)*(int *)(lVar3 + 0x38) * 8)
+              != lVar3 + 0x30)) goto LAB_140c9072b;
+        }
+        (**(code **)(*plVar4 + 0x618))(plVar4,-bEnable & 3);
+        plVar5 = plVar5 + 1;
+      } while (plVar5 != plVar1);
+    }
+    if (plStack_18 != (longlong *)0x0) {
+      FUN_140f3d0b0(plStack_18);
+    }
+  }
+  return;
+}
+
+// LibCollision:SphereExplosionHitCheck   [adapter]
+// static void SphereExplosionHitCheck(const UObject* WorldContext, TArray<AActor*>& OutActors, const FGameplayTagContainer TagContainer, FVector Center, float RadiusMin, float RadiusMax)
+// Source/MadeInAbyss/Private/LibCollision.cpp line 13
+// Body RVA 0xC90770   Wrapper RVA 0xDFF060
+// Uses editor collision queries and available gameplay tags. Retail trace profile, capsule offsets and hit filtering may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibCollision__SphereExplosionHitCheck
+               (void *WorldContext,void *OutActors,void *TagContainer,void *Center,float RadiusMin,
+               float RadiusMax)
+
+{
+  char *pcVar1;
+  bool bVar2;
+  bool bVar3;
+  char cVar4;
+  bool bVar5;
+  uint uVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  longlong lVar9;
+  char *pcVar10;
+  longlong lVar11;
+  uint uVar12;
+  int iVar13;
+  longlong *plVar14;
+  int iVar15;
+  longlong lVar16;
+  int iVar17;
+  float fVar18;
+  undefined1 auStack_108 [32];
+  longlong *plStack_e8;
+  float fStack_e0;
+  float fStack_dc;
+  float fStack_d8;
+  longlong *plStack_d0;
+  float *pfStack_c8;
+  uint auStack_c0 [2];
+  longlong lStack_b8;
+  longlong lStack_b0;
+  int iStack_a8;
+  int iStack_a0;
+  char cStack_9c;
+  int iStack_98;
+  longlong *plStack_90;
+  longlong lStack_88;
+  int iStack_80;
+  undefined8 uStack_70;
+  char cStack_68;
+  ulonglong uStack_60;
+  
+  uStack_60 = _DAT_14463b1c8 ^ (ulonglong)auStack_108;
+  *(undefined4 *)((longlong)OutActors + 8) = 0;
+  plStack_e8 = TagContainer;
+  plStack_d0 = OutActors;
+  pfStack_c8 = Center;
+  if (*(int *)((longlong)OutActors + 0xc) != 0) {
+    FUN_140660ed0(OutActors,0);
+  }
+  lVar7 = FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+  if (lVar7 != 0) {
+    if (RadiusMin <= 0.0) {
+      RadiusMin = 0.0;
+    }
+    uVar8 = FUN_140e31d70();
+    auStack_c0[0] = 5;
+    cStack_68 = 0;
+    FUN_140856950(&lStack_b8,lVar7,uVar8);
+    cStack_68 = '\x01';
+    FUN_14085c4c0(auStack_c0);
+    if (cStack_9c == '\0') {
+LAB_140c90857:
+      plVar14 = plStack_90;
+      if (plStack_90 != (longlong *)0x0) {
+        iVar17 = *(int *)((longlong)plStack_90 + 0xc);
+        if (iVar17 < _DAT_1447b8594) {
+          uVar12 = iVar17 >> 0x1f & 0xffff;
+          uVar6 = iVar17 + uVar12;
+          lVar7 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar6 >> 0x10) * 8) +
+                  (longlong)(int)((uVar6 & 0xffff) - uVar12) * 0x18;
+        }
+        else {
+          lVar7 = 0;
+        }
+        if ((*(uint *)(lVar7 + 8) >> 0x1d & 1) == 0) {
+          lVar7 = FUN_140e31d70();
+          if ((((*(int *)(lVar7 + 0x38) <= *(int *)(plVar14[2] + 0x38)) &&
+               (*(longlong *)
+                 (*(longlong *)(plVar14[2] + 0x30) + (longlong)*(int *)(lVar7 + 0x38) * 8) ==
+                lVar7 + 0x30)) && (cVar4 = (**(code **)(*plVar14 + 0x928))(plVar14), cVar4 == '\0'))
+             && ((*(char *)((longlong)plVar14 + 0x5b1) == '\0' &&
+                 (cVar4 = (**(code **)(plVar14[0x98] + 0x28))(plVar14 + 0x98,TagContainer),
+                 cVar4 != '\0')))) {
+            FUN_140ee1240(&fStack_e0,plVar14);
+            fVar18 = SQRT((fStack_dc - *(float *)((longlong)Center + 4)) *
+                          (fStack_dc - *(float *)((longlong)Center + 4)) +
+                          (fStack_e0 - *(float *)Center) * (fStack_e0 - *(float *)Center) +
+                          (fStack_d8 - *(float *)((longlong)Center + 8)) *
+                          (fStack_d8 - *(float *)((longlong)Center + 8)));
+            if ((RadiusMin <= fVar18) && (fVar18 <= RadiusMax)) {
+              iVar17 = (int)*(longlong *)((longlong)OutActors + 8);
+              *(int *)((longlong)OutActors + 8) = iVar17 + 1;
+              if (*(int *)((longlong)OutActors + 0xc) < iVar17 + 1) {
+                FUN_1405edaf0(OutActors,iVar17);
+              }
+              *(longlong **)(*(longlong *)OutActors + (longlong)iVar17 * 8) = plVar14;
+            }
+          }
+        }
+      }
+      lVar7 = lStack_b8;
+      iVar17 = iStack_a0 + 1;
+      if (iVar17 < iStack_80 + iStack_a8) {
+        lVar16 = (longlong)iVar17 * 8;
+        iVar15 = iStack_80;
+        iVar13 = iStack_a8;
+        do {
+          if (iVar17 < iVar13) {
+            plVar14 = *(longlong **)(lVar16 + lStack_b0);
+          }
+          else {
+            plVar14 = *(longlong **)(lStack_88 + (longlong)(iVar17 - iVar13) * 8);
+          }
+          iStack_98 = iStack_98 + 1;
+          if (plVar14 != (longlong *)0x0) {
+            lVar9 = FUN_142294a50(plVar14);
+            if (lVar9 != 0) {
+              if ((auStack_c0[0] & 1) != 0) {
+                iVar15 = *(int *)((longlong)plVar14 + 0xc);
+                if (iVar15 < _DAT_1447b8594) {
+                  uVar12 = iVar15 >> 0x1f & 0xffff;
+                  uVar6 = iVar15 + uVar12;
+                  lVar11 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar6 >> 0x10) * 8) +
+                           (longlong)(int)((uVar6 & 0xffff) - uVar12) * 0x18;
+                }
+                else {
+                  lVar11 = 0;
+                }
+                if ((*(uint *)(lVar11 + 8) >> 0x1d & 1) != 0) goto LAB_140c90b09;
+              }
+              if (((auStack_c0[0] >> 1 & 1) == 0) ||
+                 (bVar5 = LibUtilities__IsHiddenEd(plVar14), bVar5)) {
+                if ((auStack_c0[0] >> 2 & 1) != 0) {
+                  if (((((*(byte *)(lVar9 + 500) & 0x20) == 0) ||
+                       ((*(byte *)(lVar9 + 0x1f6) & 8) != 0)) &&
+                      ((*(byte *)(lVar9 + 0x1f5) & 0x40) == 0)) &&
+                     (-1 < (char)*(byte *)(lVar9 + 0x1f5))) {
+                    bVar5 = false;
+                  }
+                  else {
+                    bVar5 = true;
+                  }
+                  pcVar1 = *(char **)(lVar9 + 0x248);
+                  if (((*(longlong *)(lVar9 + 0xb8) == 0) ||
+                      (pcVar10 = (char *)FUN_1428fe0d0(*(longlong *)(lVar9 + 0xb8)),
+                      pcVar10 == (char *)0x0)) || (pcVar1 == pcVar10)) {
+                    bVar2 = true;
+                  }
+                  else {
+                    bVar2 = false;
+                  }
+                  if ((pcVar1 == (char *)0x0) || (*pcVar1 == '\x02')) {
+                    bVar3 = true;
+                  }
+                  else {
+                    bVar3 = false;
+                  }
+                  if ((bVar2) || (bVar2 = false, bVar3)) {
+                    bVar2 = true;
+                  }
+                  if ((!bVar5) || (!bVar2)) goto LAB_140c90b09;
+                }
+                lVar11 = func_0x00014221df00(lVar9);
+                if (lVar11 == lVar7) {
+                  if (lVar9 == *(longlong *)(lVar7 + 0x30)) goto LAB_140c90bc6;
+                  lVar9 = FUN_142ae1da0();
+                  if ((*(int *)(plVar14[2] + 0x38) < *(int *)(lVar9 + 0x38)) ||
+                     (*(longlong *)
+                       (*(longlong *)(plVar14[2] + 0x30) + (longlong)*(int *)(lVar9 + 0x38) * 8) !=
+                      lVar9 + 0x30)) goto LAB_140c90bc6;
+                }
+              }
+            }
+LAB_140c90b09:
+            iVar15 = iStack_80;
+            iVar13 = iStack_a8;
+          }
+          iVar17 = iVar17 + 1;
+          lVar16 = lVar16 + 8;
+          if (iVar15 + iVar13 <= iVar17) break;
+        } while( true );
+      }
+      plStack_90 = (longlong *)0x0;
+      cStack_9c = '\x01';
+      TagContainer = plStack_e8;
+    }
+LAB_140c90b55:
+    if (cStack_68 != '\0') {
+      cStack_68 = '\0';
+      FUN_142909c90(lStack_b8,uStack_70);
+      if (lStack_88 != 0) {
+        FUN_140f3d0b0();
+      }
+      if (lStack_b0 != 0) {
+        FUN_140f3d0b0();
+      }
+    }
+  }
+  if (*(longlong *)((longlong)TagContainer + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)TagContainer != 0) {
+    FUN_140f3d0b0();
+  }
+  FUN_14327c220(uStack_60 ^ (ulonglong)auStack_108);
+  return;
+LAB_140c90bc6:
+  TagContainer = plStack_e8;
+  iStack_a0 = iVar17;
+  plStack_90 = plVar14;
+  if (cStack_9c != '\0') goto LAB_140c90b55;
+  OutActors = plStack_d0;
+  Center = pfStack_c8;
+  goto LAB_140c90857;
+}

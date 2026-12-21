@@ -1,0 +1,42 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MenuCursor:InitMenuCursor   [reconstructed]
+// void InitMenuCursor(const int32 InListSize, const int32 InPageSize, const int32 InSelectBit, const int32 InListIndex)
+// Source/MadeInAbyss/Private/MenuCursor.cpp line 10
+// Body RVA 0xDE1460   Wrapper RVA 0xE08A60
+// Translated from static evidence. Execution in the retail game is unverified.
+void MenuCursor__InitMenuCursor
+               (MenuCursor *self,int InListSize,int InPageSize,int InSelectBit,int InListIndex)
+
+{
+  int iVar1;
+  uint uVar2;
+  bool bVar3;
+  
+  func_0x000140d285c0(&self->field_0x28,InListSize,InPageSize,InListIndex);
+  *(int *)&self->field_0x48 = InSelectBit;
+  if (InListSize < 0x21) {
+    bVar3 = ((uint)InSelectBit >> (InListIndex & 0x1fU) & 1) != 0;
+    iVar1 = 0;
+    if (0 < InListSize) {
+      uVar2 = 1;
+      do {
+        if ((uVar2 & InSelectBit) != 0) {
+          if (*(int *)&self->field_0x4c == -1) {
+            *(int *)&self->field_0x4c = iVar1;
+          }
+          *(int *)&self->field_0x50 = iVar1;
+        }
+        if (!bVar3) {
+          FUN_140d28600(&self->field_0x28,1);
+          InSelectBit = *(int *)&self->field_0x48;
+          bVar3 = ((uint)InSelectBit >> (*(uint *)&self->field_0x38 & 0x1f) & 1) != 0;
+        }
+        iVar1 = iVar1 + 1;
+        uVar2 = uVar2 << 1 | (uint)((int)uVar2 < 0);
+      } while (iVar1 < InListSize);
+    }
+  }
+  return;
+}

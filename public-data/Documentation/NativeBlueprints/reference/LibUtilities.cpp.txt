@@ -1,0 +1,466 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// LibUtilities:ActorIsAlive   [reconstructed]
+// static void ActorIsAlive(EMIAErrorCodeEnum& OutPin, const AActor* Actor)
+// Source/MadeInAbyss/Private/LibUtilities.cpp line 147
+// Body RVA 0xC93B20   Wrapper RVA 0xE05B90
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibUtilities__ActorIsAlive(uchar *OutPin,void *Actor)
+
+{
+  int iVar1;
+  char cVar2;
+  uint uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  uint uVar6;
+  
+  *OutPin = '\x01';
+  if (Actor != (void *)0x0) {
+    iVar1 = *(int *)((longlong)Actor + 0xc);
+    lVar5 = 0;
+    if (iVar1 < _DAT_1447b8594) {
+      uVar6 = iVar1 >> 0x1f & 0xffff;
+      uVar3 = iVar1 + uVar6;
+      lVar4 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar3 >> 0x10) * 8) +
+              (longlong)(int)((uVar3 & 0xffff) - uVar6) * 0x18;
+    }
+    else {
+      lVar4 = 0;
+    }
+    if ((*(uint *)(lVar4 + 8) >> 0x1d & 1) == 0) {
+      if (iVar1 < _DAT_1447b8594) {
+        uVar6 = iVar1 >> 0x1f & 0xffff;
+        uVar3 = iVar1 + uVar6;
+        lVar5 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar3 >> 0x10) * 8) +
+                (longlong)(int)((uVar3 & 0xffff) - uVar6) * 0x18;
+      }
+      if ((*(uint *)(lVar5 + 8) >> 0x1d & 1) == 0) {
+        lVar5 = FUN_140e31d70();
+        if ((*(int *)(lVar5 + 0x38) <= *(int *)(*(longlong *)((longlong)Actor + 0x10) + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)((longlong)Actor + 0x10) + 0x30) +
+             (longlong)*(int *)(lVar5 + 0x38) * 8) == lVar5 + 0x30)) {
+          cVar2 = (**(code **)(*(longlong *)Actor + 0x928))(Actor);
+          if ((cVar2 == '\0') && (*(char *)((longlong)Actor + 0x5b1) == '\0')) {
+            *OutPin = '\0';
+          }
+        }
+      }
+    }
+  }
+  return;
+}
+
+// LibUtilities:CheckBitArray   [reconstructed]
+// static bool CheckBitArray(const TArray<uint8>& BitArray, const int32 Index)
+// Source/MadeInAbyss/Private/LibUtilities.cpp line 138
+// Body RVA 0xC93C90   Wrapper RVA 0xE05D40
+// 
+bool LibUtilities__CheckBitArray(void *BitArray,int Index)
+
+{
+  if (-1 < Index) {
+    if (((int)((uint)Index >> 3) < *(int *)((longlong)BitArray + 8)) &&
+       (((byte)(1 << ((byte)Index & 7)) &
+        *(byte *)((ulonglong)((uint)Index >> 3) + *(longlong *)BitArray)) != 0)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+// LibUtilities:CheckBitMask   [existing]
+// static bool CheckBitMask(const int32 Value, const int32 Index)
+// Source/MadeInAbyss/Private/LibUtilities.cpp line 132
+// Body RVA 0xC93CD0   Wrapper RVA 0xE05E30
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+bool LibUtilities__CheckBitMask(int Value,int Index)
+
+{
+  return ((uint)Value >> (Index & 0x1fU) & 1) != 0;
+}
+
+// LibUtilities:GetAllActorsOfGameplayTags   [existing]
+// static void GetAllActorsOfGameplayTags(const UObject* WorldContext, const TSubclassOf<AActor> ActorClass, const FGameplayTagContainer TagContainer, const bool bJudgeHide, TArray<AActor*>& OutActors)
+// Source/MadeInAbyss/Private/LibUtilities.cpp line 114
+// Body RVA 0xC93CE0   Wrapper RVA 0xE05EF0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibUtilities__GetAllActorsOfGameplayTags
+               (void *WorldContext,void *ActorClass,void *TagContainer,bool bJudgeHide,
+               void *OutActors)
+
+{
+  char *pcVar1;
+  bool bVar2;
+  bool bVar3;
+  char cVar4;
+  bool bVar5;
+  uint uVar6;
+  longlong lVar7;
+  longlong lVar8;
+  longlong lVar9;
+  char *pcVar10;
+  longlong lVar11;
+  uint uVar12;
+  int iVar13;
+  MIACharacterBase *pMVar14;
+  int iVar15;
+  int iVar16;
+  undefined1 auStack_d8 [32];
+  char cStack_b8;
+  longlong *plStack_b0;
+  longlong *plStack_a8;
+  uint auStack_a0 [2];
+  longlong lStack_98;
+  longlong lStack_90;
+  int iStack_88;
+  int iStack_80;
+  char cStack_7c;
+  int iStack_78;
+  MIACharacterBase *pMStack_70;
+  longlong lStack_68;
+  int iStack_60;
+  undefined8 uStack_50;
+  char cStack_48;
+  ulonglong uStack_40;
+  
+  uStack_40 = _DAT_14463b1c8 ^ (ulonglong)auStack_d8;
+  plStack_a8 = OutActors;
+  *(undefined4 *)((longlong)OutActors + 8) = 0;
+  cStack_b8 = bJudgeHide;
+  plStack_b0 = TagContainer;
+  if (*(int *)((longlong)OutActors + 0xc) != 0) {
+    FUN_140660ed0(OutActors,0);
+  }
+  lVar7 = FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+  if ((ActorClass == (void *)0x0) || (lVar8 = FUN_14291ae70(), lVar8 == 0)) {
+LAB_140c93d75:
+    if (lVar7 == 0) goto LAB_140c94084;
+  }
+  else if ((*(int *)((longlong)ActorClass + 0x38) < *(int *)(lVar8 + 0x38)) ||
+          (*(longlong *)
+            (*(longlong *)((longlong)ActorClass + 0x30) + (longlong)*(int *)(lVar8 + 0x38) * 8) !=
+           lVar8 + 0x30)) goto LAB_140c93d75;
+  auStack_a0[0] = 5;
+  cStack_48 = 0;
+  FUN_140856950(&lStack_98,lVar7,ActorClass);
+  cStack_48 = '\x01';
+  FUN_14085c4c0(auStack_a0);
+  if (cStack_7c == '\0') {
+LAB_140c93dc3:
+    pMVar14 = pMStack_70;
+    if (pMStack_70 != (MIACharacterBase *)0x0) {
+      iVar16 = *(int *)&pMStack_70->field_0xc;
+      if (iVar16 < _DAT_1447b8594) {
+        uVar12 = iVar16 >> 0x1f & 0xffff;
+        uVar6 = iVar16 + uVar12;
+        lVar7 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar6 >> 0x10) * 8) +
+                (longlong)(int)((uVar6 & 0xffff) - uVar12) * 0x18;
+      }
+      else {
+        lVar7 = 0;
+      }
+      if ((*(uint *)(lVar7 + 8) >> 0x1d & 1) == 0) {
+        lVar7 = FUN_140e31d70();
+        if (((((*(int *)(lVar7 + 0x38) <= *(int *)(*(longlong *)&pMVar14->field_0x10 + 0x38)) &&
+              (*(longlong *)
+                (*(longlong *)(*(longlong *)&pMVar14->field_0x10 + 0x30) +
+                (longlong)*(int *)(lVar7 + 0x38) * 8) == lVar7 + 0x30)) &&
+             (cVar4 = (**(code **)(*(longlong *)pMVar14 + 0x928))(pMVar14), cVar4 == '\0')) &&
+            ((bJudgeHide == false || (pMVar14->bIsHided == false)))) &&
+           (cVar4 = (**(code **)(*(longlong *)&pMVar14->field_0x4c0 + 0x28))
+                              (&pMVar14->field_0x4c0,TagContainer), cVar4 != '\0')) {
+          iVar16 = (int)*(longlong *)((longlong)OutActors + 8);
+          *(int *)((longlong)OutActors + 8) = iVar16 + 1;
+          if (*(int *)((longlong)OutActors + 0xc) < iVar16 + 1) {
+            FUN_1405edaf0(OutActors,iVar16);
+          }
+          *(MIACharacterBase **)(*(longlong *)OutActors + (longlong)iVar16 * 8) = pMVar14;
+        }
+      }
+    }
+    lVar7 = lStack_98;
+    iVar16 = iStack_80 + 1;
+    if (iVar16 < iStack_60 + iStack_88) {
+      lVar8 = (longlong)iVar16 * 8;
+      iVar15 = iStack_60;
+      iVar13 = iStack_88;
+      do {
+        if (iVar16 < iVar13) {
+          pMVar14 = *(MIACharacterBase **)(lVar8 + lStack_90);
+        }
+        else {
+          pMVar14 = *(MIACharacterBase **)(lStack_68 + (longlong)(iVar16 - iVar13) * 8);
+        }
+        iStack_78 = iStack_78 + 1;
+        if (pMVar14 != (MIACharacterBase *)0x0) {
+          lVar9 = FUN_142294a50(pMVar14);
+          if (lVar9 != 0) {
+            if ((auStack_a0[0] & 1) != 0) {
+              iVar15 = *(int *)&pMVar14->field_0xc;
+              if (iVar15 < _DAT_1447b8594) {
+                uVar12 = iVar15 >> 0x1f & 0xffff;
+                uVar6 = iVar15 + uVar12;
+                lVar11 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar6 >> 0x10) * 8) +
+                         (longlong)(int)((uVar6 & 0xffff) - uVar12) * 0x18;
+              }
+              else {
+                lVar11 = 0;
+              }
+              if ((*(uint *)(lVar11 + 8) >> 0x1d & 1) != 0) goto LAB_140c94016;
+            }
+            if (((auStack_a0[0] >> 1 & 1) == 0) ||
+               (bVar5 = MIACharacterBase__GetIsDead(pMVar14), bVar5)) {
+              if ((auStack_a0[0] >> 2 & 1) != 0) {
+                if (((((*(byte *)(lVar9 + 500) & 0x20) == 0) ||
+                     ((*(byte *)(lVar9 + 0x1f6) & 8) != 0)) &&
+                    ((*(byte *)(lVar9 + 0x1f5) & 0x40) == 0)) &&
+                   (-1 < (char)*(byte *)(lVar9 + 0x1f5))) {
+                  bVar5 = false;
+                }
+                else {
+                  bVar5 = true;
+                }
+                pcVar1 = *(char **)(lVar9 + 0x248);
+                if (((*(longlong *)(lVar9 + 0xb8) == 0) ||
+                    (pcVar10 = (char *)FUN_1428fe0d0(*(longlong *)(lVar9 + 0xb8)),
+                    pcVar10 == (char *)0x0)) || (pcVar1 == pcVar10)) {
+                  bVar2 = true;
+                }
+                else {
+                  bVar2 = false;
+                }
+                if ((pcVar1 == (char *)0x0) || (*pcVar1 == '\x02')) {
+                  bVar3 = true;
+                }
+                else {
+                  bVar3 = false;
+                }
+                if ((bVar2) || (bVar2 = false, bVar3)) {
+                  bVar2 = true;
+                }
+                if ((!bVar5) || (!bVar2)) goto LAB_140c94016;
+              }
+              lVar11 = func_0x00014221df00(lVar9);
+              if (lVar11 == lVar7) {
+                if (lVar9 == *(longlong *)(lVar7 + 0x30)) goto LAB_140c940bb;
+                lVar9 = FUN_142ae1da0();
+                if ((*(int *)(*(longlong *)&pMVar14->field_0x10 + 0x38) < *(int *)(lVar9 + 0x38)) ||
+                   (*(longlong *)
+                     (*(longlong *)(*(longlong *)&pMVar14->field_0x10 + 0x30) +
+                     (longlong)*(int *)(lVar9 + 0x38) * 8) != lVar9 + 0x30)) goto LAB_140c940bb;
+              }
+            }
+          }
+LAB_140c94016:
+          iVar15 = iStack_60;
+          iVar13 = iStack_88;
+        }
+        iVar16 = iVar16 + 1;
+        lVar8 = lVar8 + 8;
+        if (iVar15 + iVar13 <= iVar16) break;
+      } while( true );
+    }
+    pMStack_70 = (MIACharacterBase *)0x0;
+    cStack_7c = '\x01';
+    TagContainer = plStack_b0;
+  }
+LAB_140c94051:
+  if (cStack_48 != '\0') {
+    cStack_48 = '\0';
+    FUN_142909c90(lStack_98,uStack_50);
+    if (lStack_68 != 0) {
+      FUN_140f3d0b0(lStack_68);
+    }
+    if (lStack_90 != 0) {
+      FUN_140f3d0b0(lStack_90);
+    }
+  }
+LAB_140c94084:
+  if (*(longlong *)((longlong)TagContainer + 0x10) != 0) {
+    FUN_140f3d0b0(*(longlong *)((longlong)TagContainer + 0x10));
+  }
+  if (*(longlong *)TagContainer != 0) {
+    FUN_140f3d0b0(*(longlong *)TagContainer);
+  }
+  FUN_14327c220(uStack_40 ^ (ulonglong)auStack_d8);
+  return;
+LAB_140c940bb:
+  TagContainer = plStack_b0;
+  iStack_80 = iVar16;
+  pMStack_70 = pMVar14;
+  if (cStack_7c != '\0') goto LAB_140c94051;
+  OutActors = plStack_a8;
+  bJudgeHide = (bool)cStack_b8;
+  goto LAB_140c93dc3;
+}
+
+// LibUtilities:IntTableToIndex   [reconstructed]
+// static int32 IntTableToIndex(EMIAErrorCodeEnum& OutPin, const TArray<int32>& ValueTable, const int32 Value)
+// Source/MadeInAbyss/Private/LibUtilities.cpp line 82
+// Body RVA 0xC94250   Wrapper RVA 0xE06290
+// 
+int LibUtilities__IntTableToIndex(uchar *OutPin,void *ValueTable,int Value)
+
+{
+  int *piVar1;
+  longlong lVar2;
+  int iVar3;
+  
+  iVar3 = 0;
+  if (0 < *(int *)((longlong)ValueTable + 8)) {
+    lVar2 = 0;
+    piVar1 = *(int **)ValueTable;
+    do {
+      if (*piVar1 == Value) {
+        *OutPin = '\0';
+        return iVar3;
+      }
+      iVar3 = iVar3 + 1;
+      lVar2 = lVar2 + 1;
+      piVar1 = piVar1 + 1;
+    } while (lVar2 < *(int *)((longlong)ValueTable + 8));
+  }
+  *OutPin = '\x01';
+  return -1;
+}
+
+// LibUtilities:IsHiddenEd   [verified]
+// static bool IsHiddenEd(const AActor* Actor)
+// Source/MadeInAbyss/Private/LibUtilities.cpp line 70
+// Body RVA 0x5DD6D0   Wrapper RVA 0xE06590
+// Win64 returns the same Boolean constant. This address serves 8 catalog entries.
+bool LibUtilities__IsHiddenEd(void *Actor)
+
+{
+  return false;
+}
+
+// LibUtilities:IsPCPlatform   [reconstructed]
+// static bool IsPCPlatform()
+// Source/MadeInAbyss/Private/LibUtilities.cpp line 65
+// Body RVA 0xC943D0   Wrapper RVA 0xE06610
+// 
+bool LibUtilities__IsPCPlatform(void)
+
+{
+  int iVar1;
+  undefined *puVar2;
+  bool bVar3;
+  undefined *puStack_18;
+  int iStack_10;
+  
+  FUN_1424f3510(&puStack_18);
+  puVar2 = &UNK_143344a50;
+  if (iStack_10 != 0) {
+    puVar2 = puStack_18;
+  }
+  iVar1 = func_0x000140f36500(puVar2,&UNK_14341e870);
+  if (iVar1 != 0) {
+    puVar2 = &UNK_143344a50;
+    if (iStack_10 != 0) {
+      puVar2 = puStack_18;
+    }
+    iVar1 = func_0x000140f36500(puVar2,&UNK_1434c78d0);
+    if (iVar1 != 0) {
+      bVar3 = true;
+      goto LAB_140c94429;
+    }
+  }
+  bVar3 = false;
+LAB_140c94429:
+  if (puStack_18 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return bVar3;
+}
+
+// LibUtilities:MakeBitMaskByShift   [reconstructed]
+// static int32 MakeBitMaskByShift(const uint8 Shift)
+// Source/MadeInAbyss/Private/LibUtilities.cpp line 60
+// Body RVA 0xC94450   Wrapper RVA 0xE06640
+// 
+int LibUtilities__MakeBitMaskByShift(uchar Shift)
+
+{
+  byte bVar1;
+  
+  bVar1 = 0x1f;
+  if (Shift < 0x1f) {
+    bVar1 = Shift;
+  }
+  return 1 << (bVar1 & 0x1f);
+}
+
+// LibUtilities:SetBitArray   [reconstructed]
+// static TArray<uint8> SetBitArray(UPARAM(Ref) TArray<uint8>& BitArray, const int32 Index, const bool bFlag)
+// Source/MadeInAbyss/Private/LibUtilities.cpp line 43
+// Body RVA 0xC94510   Wrapper RVA 0xE06900
+// 
+void * LibUtilities__SetBitArray(void *resultBuffer,void *BitArray,int Index,bool bFlag)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  byte *pbVar3;
+  
+  if (-1 < Index) {
+    if ((int)((uint)Index >> 3) < *(int *)((longlong)BitArray + 8)) {
+      pbVar3 = (byte *)((ulonglong)((uint)Index >> 3) + *(longlong *)BitArray);
+      if (bFlag) {
+        *pbVar3 = *pbVar3 | (byte)(1 << (Index & 7U));
+      }
+      else {
+        *pbVar3 = *pbVar3 & ((byte)(1 << (Index & 7U)) ^ 0xff);
+      }
+    }
+  }
+  *(undefined8 *)resultBuffer = 0;
+  iVar1 = *(int *)((longlong)BitArray + 8);
+  uVar2 = *(undefined8 *)BitArray;
+  *(int *)((longlong)resultBuffer + 8) = iVar1;
+  if (iVar1 == 0) {
+    *(undefined4 *)((longlong)resultBuffer + 0xc) = 0;
+    return resultBuffer;
+  }
+  FUN_140660380(resultBuffer,iVar1,0);
+  func_0x000143281ac9(*(undefined8 *)resultBuffer,uVar2,(longlong)iVar1);
+  return resultBuffer;
+}
+
+// LibUtilities:UnlockAchievement   [adapter]
+// static void UnlockAchievement(const int32 ID)
+// Source/MadeInAbyss/Private/LibUtilities.cpp line 29
+// Body RVA 0xC946D0   Wrapper RVA 0xE06D00
+// Dispatches the original ID format and completion percentage to an editor delegate. No platform account write. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibUtilities__UnlockAchievement(int ID)
+
+{
+  void *receiver;
+  longlong *plVar1;
+  undefined *puVar2;
+  undefined1 auStackX_10 [24];
+  undefined *puStack_18;
+  int iStack_10;
+  
+  receiver = MIAGameInstance__GetGameInstance();
+  FUN_140f12aa0(&puStack_18,&UNK_1434c78b8,ID);
+  puVar2 = &UNK_143344a50;
+  if (iStack_10 != 0) {
+    puVar2 = puStack_18;
+  }
+  plVar1 = (longlong *)FUN_141037de0(auStackX_10,puVar2,1);
+  MIAGameInstance__event_WriteAchievement(receiver,*plVar1,_DAT_143347540);
+  if (puStack_18 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}

@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reference notes</title><style>body{max-width:1040px;margin:40px auto;padding:0 24px;background:#f4f6f3;color:#15313b;font:16px/1.6 system-ui}a{color:#00695d}pre{overflow:auto;padding:18px;background:#e8f1ed}code{font-family:Consolas,monospace}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #abc4bd;padding:8px}</style><nav><a href="index.html">Return to reference</a> · <a href="../../index.html">Search all docs</a></nav><main><h1 id="multiplayer-native-dependencies">Multiplayer native dependencies</h1>
+<p>Start with the AI handoff or <a href="index.html">the offline explorer</a>. The handoff ranks twelve areas by multiplayer risk, identifies the relevant mod and SDK code, and suggests paired tests. All reported source locations are relative to AbyssMultiplayer 0.1.146 at f3704d8. The live mod checkout can change independently.</p>
+<p>The <strong>Base scan</strong> tab preserves the stable commit. The <strong>Follow-up</strong> tab records changes observed while another agent worked on the mod. It includes seven paths that became literal and a named supporter event. In that snapshot the source had 382 distinct literal paths, up from 376, with GetHasItemIdNum replaced by the total-count interface method. See followup.csv. OnSupporterTeleport and GetSurfaceTypeFrom2Points were corrected after comparing their earlier adapters against the shipping code. The earlier NativeBlueprints index now links to this pass. Its source view was updated for the two corrections and shifted source line numbers. The original Ghidra evidence and historical batch counts are intact.</p>
+<h2 id="scope-and-evidence">Scope and evidence</h2>
+<p>The production scan covers all 104 C++ source and include files in that revision's src folder. It found 712 occurrences of 376 distinct wide-string function paths. Ten more methods were derived from the getter/setter builder in shared_routes.inc. Eight name-based calls were associated with likely declared owners separately. The resulting 394 entries cover 136 MadeInAbyss methods, one LoadingScreen method and 257 UE functions. An occurrence might be a lookup, hook, comparison or call. These counts do not measure execution frequency. Dynamic callbacks, other plugins and arbitrary C++ execution are outside this inventory.</p>
+<table>
+<thead>
+<tr>
+<th>Disposition</th>
+<th style="text-align: right;">Count</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New translation</td>
+<td style="text-align: right;">22</td>
+<td>Direct SDK reconstruction based on static evidence. See the method-specific notes for limitations.</td>
+</tr>
+<tr>
+<td>New editor adapter</td>
+<td style="text-align: right;">11</td>
+<td>Implements the available UE behavior. Private services and side effects can differ.</td>
+</tr>
+<tr>
+<td>Previously cataloged</td>
+<td style="text-align: right;">94</td>
+<td>Matched the earlier native Blueprint catalog. Retained unchanged.</td>
+</tr>
+<tr>
+<td>Existing implementation</td>
+<td style="text-align: right;">5</td>
+<td>Earlier supporting code found outside that catalog. Retained unchanged.</td>
+</tr>
+<tr>
+<td>Interface</td>
+<td style="text-align: right;">5</td>
+<td>Four dispatch to Blueprint graphs. Backpack weight has a concrete native override in this release.</td>
+</tr>
+<tr>
+<td>Engine</td>
+<td style="text-align: right;">257</td>
+<td>Retail wrappers and corresponding local UE 4.25.4 headers. 170 also have independently matched direct call targets.</td>
+</tr>
+</tbody>
+</table>
+<p>The 33 new bodies are accompanied by 15 additional formerly empty supporting methods, concrete backpack interface overrides, and testable entry points for hidden game state. The interface export changes make the relevant Execute_ functions linkable from another editor module. All 394 rows are present in <a href="methods.csv">methods.csv</a>. See sites.csv, <a href="name-lookups.csv">name-lookups.csv</a> and <a href="projectile-trace.csv">projectile-trace.csv</a> for source, dispatch and bytecode provenance. Context-based names have weaker evidence than full object paths. Ambiguous or Blueprint-only lookups remain visible separately.</p>
+<p>Ghidra 12.2 ran read-only against Steam build 10136809. The three baseline exports include 910 distinct routine addresses after removing overlaps. They include 46 virtual receiver entries, five interface calls and 186 initial gameplay helpers. The address table in coverage.json flags eight registration-order associations lacking separate direct-call confirmation. The decompiler produced warnings for 35 game-side entries. Verify the chosen receiver and raw listing for any uncertain case. A base implementation, a derived implementation and an interface thunk may all differ.</p>
+<h3 id="abi-notes">ABI notes</h3>
+<ul>
+<li>The shipping item stack has a 16-byte stride. ID, Num and Work occupy the first 12 bytes. Native quantity code reads a fourth word at byte 12. The SDK now models this as EquipWork, initialized to zero and omitted from reflected serialization. This changes the C++ size of FMIAItem. Rebuild any separate editor modules compiled against the old layout. The supplied Win64 binaries were rebuilt together with their dependencies. Keep save data and network fields explicitly versioned. Do not send raw item memory.</li>
+<li>The earlier Bindings.sqlite is a historical editor extraction. For the current compiled FMIAItem size use the new declaration and validation.json. The runtime offset list and the historical editor layout are separate in this index.</li>
+<li>Of 280 simple literal function-call forms checked against editor metadata, five frame caps differ from the editor byte count. They involve three engine APIs containing FName. The available shipping offsets are consistent with an eight-byte name and the historical editor metadata uses twelve bytes. Review those frames against runtime reflection before changing anything. This difference alone establishes no defect.</li>
+<li>Blueprint implementations for the interface-backed help widget and the pickup log are retained as decoded graphs in Multiplayer.sqlite. Do not infer successful presentation from invoking an interface alone.</li>
+</ul>
+<h3 id="validation-boundaries">Validation boundaries</h3>
+<p>The isolated UE 4.25 Win64 editor passed 320 checks, including the 137 game, loading and interface entries with their expected parameter counts. All 2,259 Blueprints in the clean compile loaded and compiled without errors or warnings, including the 2,242 selected game Blueprints and 12 mod Blueprints. The test project and temporary fixtures are excluded from the installed SDK.</p>
+<p>The direct differential comparisons cover 40 money additions, 40 roster writes, 70 life changes, 24 dropped-item searches and 400 paired total/free inventory counts. All 574 matched isolated shipping routines. Four additional native cases tested the combo pointer predicate independently. The UE fixtures exercised combo success, missing attack rows, later stages, charge reset, foot IK balancing, target distance boundaries, 1080 exclusion, random groups, player-zero crawl dispatch and weight refresh. These fixtures are offline checks. A separate 17-routine follow-up export covers newly literal calls. The final editor tests check the interface through ProcessEvent, dead player zero, capsule height, facing and the negative surface sentinel. No paired sessions, save migration or live retail multiplayer validation were performed.</p>
+<h3 id="inspect-locally">Inspect locally</h3>
+<pre><code class="language-powershell">python -B lookup.py --list
+python -B lookup.py --followup
+python -B lookup.py --followup OnSupporterTeleport --show source
+python -B lookup.py --rank 1
+python -B lookup.py --priority P0 --limit 40
+python -B lookup.py --file companion_guard.inc
+python -B lookup.py MIASeekerBase:IsValidCurrentCombo --show source
+python -B lookup.py MIASeekerBase:OnComboStart --show calls
+python -B lookup.py MIABagInterface:UpdateBackpackWeight --show wrapper
+python -B lookup.py MIACharacterBase:GetHealth --receiver MIAEnemyBase --show asm
+python -B lookup.py MIAPlayerBase:GetHasItemIdNum --show params
+python -B lookup.py --blueprint SpawnProjectile
+</code></pre>
+<p>The CLI needs Python 3 only and opens the SQLite file read-only. Use --show ghidra for typed C, --show ops for P-code, and --show sites for the original source context. With --rva supply a relative address from the database. The mod should continue to resolve gameplay behavior by reflected identity. Fixed addresses in this report are diagnostic evidence for this one build.</p>
+<p>Join methods.symbol to sites.symbol or variants.symbol. The evidence table stores zlib-compressed Ghidra JSON by pass and RVA. Use pass game for the 137 game-side methods and pass engine for the UE methods. Pass helper contains additional private callees. The secondary receiver adjustment and class evidence are in methods.context_json. The blueprint_functions table stores gzip-compressed decoded JSON for selected calls. See coverage.json and validation.json for the complete counts and test record.</p></main></html>

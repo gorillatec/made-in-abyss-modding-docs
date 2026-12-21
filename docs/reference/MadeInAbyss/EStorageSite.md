@@ -4,7 +4,9 @@
 
 **Enum · MadeInAbyss** · Source header
 
-This page records the SDK declarations and type connections. It does not recover the game’s internal call order or Blueprint graphs. Native SDK implementations are editor stubs. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
+This page records SDK declarations and type connections. Some native functions have recovered editor implementations or documented adapters. Other functions remain stubs. Consult the recovery evidence for each method and verify gameplay separately. Node kinds include UE4.25’s inferred purity for const callable functions with outputs.
+
+<a href="../../Documentation/RecoveredBindings/classes.html#%2FScript%2FMadeInAbyss.EStorageSite">Open this type in the interactive class reference</a>
 
 ## Declaration
 

@@ -1,0 +1,1266 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAEnemyBase:CalcDamage   [existing]
+// void CalcDamage(EMIADamageResultEnum& OutPin, float damageAmount, TSubclassOf<UDamageType> DamageTypeClass, const AActor* DamageCauser)
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 283
+// Body RVA 0xD85220   Wrapper RVA 0xE4E000
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAEnemyBase__CalcDamage
+               (MIAEnemyBase *self,uchar *OutPin,float damageAmount,void *DamageTypeClass,
+               void *DamageCauser)
+
+{
+  undefined1 *puVar1;
+  undefined4 *puVar2;
+  bool bVar3;
+  char cVar4;
+  char cVar5;
+  undefined8 uVar6;
+  void *receiver;
+  void *pvVar7;
+  void *pvVar8;
+  longlong lVar9;
+  longlong lVar10;
+  void *pvVar11;
+  int iVar12;
+  bool bVar13;
+  bool bVar14;
+  undefined4 uVar15;
+  ulonglong uStack_68;
+  undefined8 uStack_60;
+  ulonglong uStack_58;
+  undefined8 uStack_50;
+  longlong lStack_48;
+  undefined8 uStack_40;
+  
+  *OutPin = '\x02';
+  uVar6 = (**(code **)(*(longlong *)self + 0x150))();
+  receiver = (void *)FUN_140c87510(uVar6,0);
+  pvVar7 = (void *)FUN_140c8bc30(DamageCauser);
+  if (pvVar7 == receiver) {
+    pvVar8 = MIAGameInstance__GetGameInstance();
+    lVar9 = FUN_140e572c0();
+    if ((lVar9 == 0) || (lVar10 = FUN_140e572c0(), lVar10 == 0)) {
+LAB_140d852ba:
+      lVar9 = 0;
+    }
+    else if ((*(int *)(lVar9 + 0x38) < *(int *)(lVar10 + 0x38)) ||
+            (*(longlong *)(*(longlong *)(lVar9 + 0x30) + (longlong)*(int *)(lVar10 + 0x38) * 8) !=
+             lVar10 + 0x30)) goto LAB_140d852ba;
+    lVar9 = FUN_14287a040((longlong)pvVar8 + 0xd0,lVar9);
+    if (lVar9 == 0) {
+LAB_140d852f7:
+      lVar9 = 0;
+    }
+    else {
+      lVar10 = FUN_140e572c0();
+      if ((*(int *)(*(longlong *)(lVar9 + 0x10) + 0x38) < *(int *)(lVar10 + 0x38)) ||
+         (*(longlong *)
+           (*(longlong *)(*(longlong *)(lVar9 + 0x10) + 0x30) +
+           (longlong)*(int *)(lVar10 + 0x38) * 8) != lVar10 + 0x30)) goto LAB_140d852f7;
+    }
+    cVar4 = FUN_140d4f9c0(lVar9,self->EnemyId);
+    if (cVar4 == '\0') {
+      FUN_140d51b00(lVar9,self->EnemyId);
+    }
+  }
+  if (DamageCauser == (void *)0x0) {
+LAB_140d8534e:
+    if (pvVar7 == receiver) {
+      uStack_68 = _DAT_1434c6820;
+      uStack_60 = _UNK_1434c6828;
+      uStack_58 = _DAT_1434c6820;
+      uStack_50 = _UNK_1434c6828;
+      MIAPlayerInterface__event_GetSelectItem(receiver,&uStack_68,&uStack_58);
+      cVar4 = '\0';
+      DamageCauser = (void *)0x0;
+      if ((0 < (int)uStack_68) && (lVar9 = FUN_140d7c590(uStack_68 & 0xffffffff), lVar9 != 0)) {
+        cVar4 = FUN_140d82850(lVar9);
+        goto LAB_140d853d5;
+      }
+    }
+    else {
+      if (pvVar7 != (void *)0x0) {
+        lVar9 = FUN_140e166d0();
+        if ((*(int *)(lVar9 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar7 + 0x10) + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)((longlong)pvVar7 + 0x10) + 0x30) +
+             (longlong)*(int *)(lVar9 + 0x38) * 8) == lVar9 + 0x30)) {
+          cVar4 = *(char *)((longlong)pvVar7 + 0x7ec);
+          DamageCauser = (void *)0x0;
+          goto LAB_140d853d5;
+        }
+      }
+      cVar4 = '\0';
+      DamageCauser = (void *)0x0;
+    }
+LAB_140d853ec:
+    bVar3 = false;
+  }
+  else {
+    lVar9 = FUN_140e41ae0();
+    if ((*(int *)(*(longlong *)((longlong)DamageCauser + 0x10) + 0x38) < *(int *)(lVar9 + 0x38)) ||
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)DamageCauser + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar9 + 0x38) * 8) != lVar9 + 0x30)) goto LAB_140d8534e;
+    cVar4 = *(char *)((longlong)DamageCauser + 0x23a);
+LAB_140d853d5:
+    if ((cVar4 != '\x01') && (cVar4 != '\x06')) goto LAB_140d853ec;
+    bVar3 = true;
+  }
+  bVar13 = 2 < (byte)(cVar4 - 2U);
+  cVar5 = FUN_140cfcf30(self,0x14466bfd0);
+  if ((cVar5 == '\0') || (self->EnemyId != 0x672)) {
+    cVar5 = FUN_140cfcf30(self,&DAT_14466bec0);
+    if ((cVar5 != '\0') ||
+       (((cVar5 = FUN_140cfcf30(self,&DAT_14466be98), cVar5 != '\0' && (!bVar3)) && (bVar13))))
+    goto LAB_140d854e5;
+    switch(cVar4) {
+    case '\x01':
+      pvVar11 = MIASingletonObject__GetInstance();
+      pvVar8 = self->DamageFromPickel;
+      break;
+    default:
+      pvVar11 = MIASingletonObject__GetInstance();
+      pvVar8 = self->DamageFromBow;
+      break;
+    case '\x03':
+      pvVar11 = MIASingletonObject__GetInstance();
+      pvVar8 = self->DamageFromGun;
+      break;
+    case '\x06':
+      pvVar11 = MIASingletonObject__GetInstance();
+      pvVar8 = self->DamageFromMachete;
+      break;
+    case '\a':
+      pvVar11 = MIASingletonObject__GetInstance();
+      pvVar8 = self->DamageFromReg;
+    }
+    iVar12 = self->DamageAnimIndex;
+    uVar15 = 0;
+  }
+  else {
+    pvVar11 = MIASingletonObject__GetInstance();
+    pvVar8 = self->EnemySoundAsset;
+    iVar12 = 4;
+    uVar15 = 3;
+  }
+  FUN_140d66e10(pvVar11,self,pvVar8,iVar12,uVar15);
+LAB_140d854e5:
+  uStack_58 = 0;
+  uStack_50 = 0;
+  lStack_48 = 0;
+  uStack_40 = 0;
+  FUN_142185f00(&uStack_58,&DAT_14466bec0);
+  FUN_142185f00(&uStack_58,&DAT_14466bfa8);
+  FUN_142185f00(&uStack_58,0x14466bfd0);
+  if ((!bVar3) && (bVar13)) {
+    FUN_142185f00(&uStack_58,&DAT_14466be98);
+  }
+  puVar1 = &self->field_0x4c0;
+  cVar5 = (**(code **)(*(longlong *)puVar1 + 0x28))(puVar1);
+  if (cVar5 == '\0') {
+    if (lStack_48 != 0) {
+      FUN_140f3d0b0(lStack_48);
+    }
+    if (uStack_58 != 0) {
+      FUN_140f3d0b0(uStack_58);
+    }
+    if ((self->AbnormalState != (void *)0x0) && (DamageCauser != (void *)0x0)) {
+      bVar13 = *(char *)((longlong)DamageCauser + 0x237) != '\0';
+      if (bVar13) {
+        puVar2 = *(undefined4 **)(*(longlong *)&self->field_0x908 + 0x58);
+        func_0x000140dd3490(self->AbnormalState,CONCAT71((int7)((ulonglong)puVar2 >> 8),1),*puVar2);
+      }
+      bVar14 = *(char *)((longlong)DamageCauser + 0x236) != '\0';
+      if (bVar14) {
+        func_0x000140dd3490(self->AbnormalState,0,
+                            *(undefined4 *)
+                             (*(longlong *)(*(longlong *)&self->field_0x908 + 0x58) + 4));
+      }
+      bVar14 = bVar14 || bVar13;
+      if (*(char *)((longlong)DamageCauser + 0x239) != '\0') {
+        bVar13 = self->NumbnessAsset != (void *)0x0;
+        if (bVar13) {
+          func_0x000140dd3490(self->AbnormalState,3,
+                              *(undefined4 *)
+                               (*(longlong *)(*(longlong *)&self->field_0x908 + 0x58) + 8));
+        }
+        bVar14 = bVar13 || bVar14;
+        if (self->bNumbnessDeath != false) {
+          (**(code **)(*(longlong *)self + 0x918))(self);
+        }
+      }
+      if (bVar14) {
+        (**(code **)(*(longlong *)self + 0x8d0))(self);
+      }
+    }
+    if (self->EnemyId != 0x492) {
+      (**(code **)(*(longlong *)self + 0x918))(self,*(float *)&self->field_0x75c - damageAmount);
+    }
+    cVar5 = (**(code **)(*(longlong *)self + 0x928))(self);
+    if ((cVar5 != '\0') && (pvVar7 == receiver)) {
+      self->bKilledByPlayer = true;
+      self->field_0x912 = cVar4;
+    }
+    if (self->field_0x91d == '\0') {
+      cVar4 = (**(code **)(*(longlong *)self + 0x928))(self);
+      if (cVar4 == '\0') {
+        cVar4 = (**(code **)(*(longlong *)puVar1 + 0x18))(puVar1,_DAT_14466bef8);
+        if ((cVar4 == '\0') &&
+           (cVar4 = (**(code **)(*(longlong *)puVar1 + 0x18))(puVar1,_DAT_14466c3a8), cVar4 == '\0')
+           ) {
+          (**(code **)(*(longlong *)self + 0x8c0))(self,_DAT_14466be98);
+          (**(code **)(*(longlong *)self + 0x8c0))(self,_DAT_14466bf38);
+          (**(code **)(*(longlong *)self + 0x8c0))(self,_DAT_14466be70);
+          if (bVar3) {
+            (**(code **)(*(longlong *)self + 0x8c0))(self,_DAT_14466bc48);
+          }
+          *OutPin = '\0';
+        }
+      }
+      else {
+        MIAEnemyBase__event_OnShowGauge(self,false);
+        if (bVar3) {
+          (**(code **)(*(longlong *)self + 0x8c0))(self,_DAT_14466bc48);
+        }
+        *OutPin = '\x01';
+      }
+    }
+  }
+  else {
+    if (lStack_48 != 0) {
+      FUN_140f3d0b0(lStack_48);
+    }
+    if (uStack_58 != 0) {
+      FUN_140f3d0b0(uStack_58);
+    }
+  }
+  return;
+}
+
+// MIAEnemyBase:CheckSneaking   [reconstructed]
+// bool CheckSneaking(const AMIACharacterBase* TargetActor) const
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 238
+// Body RVA 0xD85B70   Wrapper RVA 0xE4E160
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAEnemyBase__CheckSneaking(MIAEnemyBase *self,void *TargetActor)
+
+{
+  int iVar1;
+  char cVar2;
+  char cVar3;
+  uint uVar4;
+  longlong lVar5;
+  uint uVar6;
+  float fVar7;
+  
+  if (TargetActor != (void *)0x0) {
+    iVar1 = *(int *)((longlong)TargetActor + 0xc);
+    if (iVar1 < _DAT_1447b8594) {
+      uVar6 = iVar1 >> 0x1f & 0xffff;
+      uVar4 = iVar1 + uVar6;
+      lVar5 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar4 >> 0x10) * 8) +
+              (longlong)(int)((uVar4 & 0xffff) - uVar6) * 0x18;
+    }
+    else {
+      lVar5 = 0;
+    }
+    if ((*(uint *)(lVar5 + 8) >> 0x1d & 1) != 0) {
+      return false;
+    }
+    cVar2 = FUN_140cfcf30(TargetActor,0x14466baa8);
+    if (cVar2 == '\0') {
+      return false;
+    }
+    cVar2 = FUN_140cfcf30(TargetActor,0x14466bab8);
+    if ((self->field_0x920 != '\0') &&
+       (cVar3 = FUN_140cfcf30(TargetActor,0x14466bd00), cVar3 != '\0')) {
+      return true;
+    }
+    if (self->field_0x921 != '\0') {
+      cVar3 = FUN_140cfcf30(TargetActor,0x14466bf90);
+      if ((cVar3 == '\0') && (cVar3 = FUN_140cfcf30(TargetActor,0x14466c318), cVar3 == '\0')) {
+        return false;
+      }
+      fVar7 = LibMovement__GetDistanceToTarget
+                        (self,TargetActor,false,true,*(float *)&self->field_0x928);
+      if ((cVar2 != '\0') ||
+         (*(float *)&self->field_0x924 <= fVar7 && fVar7 != *(float *)&self->field_0x924)) {
+        return true;
+      }
+    }
+  }
+  return false;
+}
+
+// MIAEnemyBase:FailedQTE   [existing]
+// void FailedQTE(const float RecoveryAmount)
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 225
+// Body RVA 0xD85CA0   Wrapper RVA 0xE4E1F0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAEnemyBase__FailedQTE(MIAEnemyBase *self,float RecoveryAmount)
+
+{
+  (**(code **)(*(longlong *)self + 0x918))(self,RecoveryAmount * *(float *)&self->field_0x760);
+  (**(code **)(*(longlong *)self + 0x8d0))(self,_DAT_14466bec0);
+  (**(code **)(*(longlong *)self + 0x8d0))(self,_DAT_14466be98);
+  (**(code **)(*(longlong *)self + 0x8d0))(self,_DAT_14466bf38);
+  (**(code **)(*(longlong *)self + 0x948))(self,0);
+  (**(code **)(*(longlong *)self + 0x9a8))(self);
+  MIAEnemyBase__event_OnShowGauge(self,true);
+  MIAEnemyBase__event_OnUpdateGauge(self,true);
+  self->bKilledByPlayer = false;
+  return;
+}
+
+// MIAEnemyBase:GetAttackValue   [reconstructed]
+// float GetAttackValue(int32 InAttackID) const
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 214
+// Body RVA 0xD861C0   Wrapper RVA 0xE4E360
+// 
+float MIAEnemyBase__GetAttackValue(MIAEnemyBase *self,int InAttackID)
+
+{
+  if (InAttackID - 1U < 8) {
+    return *(float *)(*(longlong *)(*(longlong *)&self->field_0x908 + 0x38) + -0x14 +
+                     (longlong)InAttackID * 0x14);
+  }
+  return 0.0;
+}
+
+// MIAEnemyBase:GetCalcedAttackValue   [reconstructed]
+// void GetCalcedAttackValue(const AActor* Target, float& DamageValue, TSubclassOf<UMIADamageTypeBase>& DamageType)
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 209
+// Body RVA 0xD86220   Wrapper RVA 0xE4E3F0
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAEnemyBase__GetCalcedAttackValue
+               (MIAEnemyBase *self,void *Target,float *DamageValue,void **DamageType)
+
+{
+  undefined8 *puVar1;
+  float fVar2;
+  undefined1 auStackX_8 [8];
+  
+  fVar2 = MIABattleFunctionLibrary__CalcDamageFromEnemy(self,Target);
+  *DamageValue = fVar2;
+  puVar1 = MIAEnemyBase__GetDamageType(self,(int)auStackX_8,(void *)(ulonglong)(uint)self->AttackID)
+  ;
+  *DamageType = (void *)*puVar1;
+  return;
+}
+
+// MIAEnemyBase:GetDamageType   [adapter]
+// TSubclassOf<UMIADamageTypeBase> GetDamageType(int32 InAttackID, const AActor* Target)
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 189
+// Body RVA 0xD867E0   Wrapper RVA 0xE4E510
+// Uses available attack rows and overlap event dispatch. Resistance, simultaneous status rolls, collision immunity and drop modifiers remain approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIAEnemyBase__GetDamageType(MIAEnemyBase *self,int InAttackID,void *Target)
+
+{
+  ulonglong *puVar1;
+  float fVar2;
+  byte bVar3;
+  int iVar4;
+  int iVar5;
+  undefined8 uVar6;
+  longlong lVar7;
+  longlong lVar8;
+  void *pvVar9;
+  undefined4 in_register_00000014;
+  longlong lVar10;
+  longlong lVar11;
+  uint AbnormalState;
+  ulonglong *puVar12;
+  longlong in_R9;
+  float fVar13;
+  undefined1 auStack_d8 [32];
+  undefined8 uStack_b8;
+  undefined2 uStack_b0;
+  undefined1 uStack_ae;
+  uint uStack_a8;
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  undefined8 uStack_90;
+  undefined8 uStack_88;
+  ulonglong uStack_80;
+  undefined8 uStack_78;
+  ulonglong auStack_70 [6];
+  
+  auStack_70[0] = _DAT_14463b1c8 ^ (ulonglong)auStack_d8;
+  iVar4 = (int)Target;
+  lVar10 = (longlong)iVar4;
+  uVar6 = (**(code **)(*(longlong *)self + 0x150))();
+  lVar7 = FUN_140c87510(uVar6,0);
+  if ((in_R9 == lVar7) && (iVar4 - 1U < 8)) {
+    if (((self->EnemyId != 0x672) || (iVar4 != 6)) && ((self->EnemyId != 0x673 || (iVar4 != 5)))) {
+      lVar7 = *(longlong *)(*(longlong *)&self->field_0x908 + 0x38);
+      fVar13 = 0.0;
+      bVar3 = *(byte *)(lVar7 + -0x10 + lVar10 * 0x14);
+      AbnormalState = (uint)bVar3;
+      if (bVar3 != 0) {
+        lVar11 = 3;
+        uStack_a0 = 0;
+        uStack_98 = 0;
+        FUN_1405dd520(&uStack_a0,3);
+        iVar4 = (int)uStack_98 + 3;
+        uStack_98 = CONCAT44(uStack_98._4_4_,iVar4);
+        if (uStack_98._4_4_ < iVar4) {
+          FUN_1405dd4a0(&uStack_a0);
+        }
+        FUN_140f302e0(uStack_a0,&UNK_1435199ac,6);
+        uStack_90 = 0;
+        uStack_88 = 0;
+        FUN_1405dd520(&uStack_90,2);
+        iVar4 = (int)uStack_88 + 2;
+        uStack_88 = CONCAT44(uStack_88._4_4_,iVar4);
+        if (uStack_88._4_4_ < iVar4) {
+          FUN_1405dd4a0(&uStack_90);
+        }
+        FUN_140f302e0(uStack_90,&UNK_1435199b4,4);
+        uStack_80 = 0;
+        uStack_78 = 0;
+        FUN_1405dd520(&uStack_80,2);
+        iVar4 = (int)uStack_78 + 2;
+        uStack_78 = CONCAT44(uStack_78._4_4_,iVar4);
+        if (uStack_78._4_4_ < iVar4) {
+          FUN_1405dd4a0(&uStack_80);
+        }
+        FUN_140f302e0(uStack_80,&UNK_1435199b8,4);
+        if (in_R9 != 0) {
+          lVar8 = FUN_140eb5be0();
+          if (((*(int *)(lVar8 + 0x38) <= *(int *)(*(longlong *)(in_R9 + 0x10) + 0x38)) &&
+              (*(longlong *)
+                (*(longlong *)(*(longlong *)(in_R9 + 0x10) + 0x30) +
+                (longlong)*(int *)(lVar8 + 0x38) * 8) == lVar8 + 0x30)) &&
+             (lVar8 = (**(code **)(*(longlong *)(in_R9 + 0x4d0) + 0x30))(), lVar8 != 0)) {
+            fVar13 = (float)func_0x000140dd42c0(lVar8 + 0x138,(bVar3 != 1) + '\a');
+          }
+        }
+        fVar2 = *(float *)(lVar7 + -0xc + lVar10 * 0x14);
+        iVar5 = rand();
+        iVar4 = 99;
+        if ((int)((float)iVar5 * _DAT_1434bd180) < 100) {
+          iVar4 = (int)((float)iVar5 * _DAT_1434bd180);
+        }
+        uStack_a8 = 0;
+        if (iVar4 + 1 <= (int)(fVar2 - fVar13)) {
+          uStack_a8 = (uint)bVar3;
+        }
+        puVar12 = auStack_70;
+        do {
+          puVar1 = puVar12 + -2;
+          puVar12 = puVar12 + -2;
+          lVar11 = lVar11 + -1;
+          if (*puVar1 != 0) {
+            FUN_140f3d0b0();
+          }
+        } while (lVar11 != 0);
+        AbnormalState = uStack_a8;
+      }
+      uStack_b8 = 0;
+      uStack_b0 = 0;
+      uStack_ae = 0;
+      FUN_140c8a890(&uStack_b8,*(undefined1 *)(lVar7 + -8 + lVar10 * 0x14),
+                    *(undefined4 *)(lVar7 + -4 + lVar10 * 0x14));
+      LibUtilities__GetDamageType(InAttackID,AbnormalState);
+      goto LAB_140d86aa4;
+    }
+    uVar6 = FUN_140e43230();
+  }
+  else {
+    uVar6 = FUN_140e42030();
+  }
+  *(undefined8 *)CONCAT44(in_register_00000014,InAttackID) = uVar6;
+LAB_140d86aa4:
+  pvVar9 = (void *)FUN_14327c220(auStack_70[0] ^ (ulonglong)auStack_d8);
+  return pvVar9;
+}
+
+// MIAEnemyBase:GetDeadMontage   [existing]
+// UAnimMontage* GetDeadMontage()
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 183
+// Body RVA 0xD86AD0   Wrapper RVA 0xE4E5E0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void * MIAEnemyBase__GetDeadMontage(MIAEnemyBase *self)
+
+{
+  ulonglong uVar1;
+  
+  if (self->NumbnessDeadAsset != (void *)0x0) {
+    uVar1 = func_0x000140dd2c80(self->AbnormalState);
+    if ((uVar1 & 8) != 0) {
+      return self->NumbnessDeadAsset;
+    }
+  }
+  return self->DeadAsset;
+}
+
+// MIAEnemyBase:GetTakingWait   [existing]
+// float GetTakingWait()
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 179
+// Body RVA 0xE4E610   Wrapper RVA 0xE4E610
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIAEnemyBase__execGetTakingWait(MIAEnemyBase *self,void *Stack,void *output)
+
+{
+  *(ulonglong *)((longlong)Stack + 0x20) =
+       (ulonglong)(*(longlong *)((longlong)Stack + 0x20) != 0) +
+       *(longlong *)((longlong)Stack + 0x20);
+  *(undefined4 *)output = *(undefined4 *)&self->field_0x914;
+  return;
+}
+
+// MIAEnemyBase:IsPlayQTE   [existing]
+// bool IsPlayQTE(AMIASpawnSimple*& Spawner, AActor*& CameraActor)
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 165
+// Body RVA 0xD86C80   Wrapper RVA 0xE4E630
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+bool MIAEnemyBase__IsPlayQTE(MIAEnemyBase *self,void **Spawner,void **CameraActor)
+
+{
+  longlong lVar1;
+  undefined8 *puVar2;
+  undefined8 uVar3;
+  void *pvVar4;
+  undefined1 auStackX_8 [8];
+  undefined8 *puStack_28;
+  undefined8 uStack_20;
+  
+  if ((self->bKilledByPlayer != false) && (pvVar4 = self->OwnerSpawner, pvVar4 != (void *)0x0)) {
+    lVar1 = FUN_140edb150();
+    if ((*(int *)(*(longlong *)((longlong)pvVar4 + 0x10) + 0x38) < *(int *)(lVar1 + 0x38)) ||
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar4 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar1 + 0x38) * 8) != lVar1 + 0x30)) {
+      *Spawner = (void *)0x0;
+    }
+    else {
+      *Spawner = pvVar4;
+      if (*(longlong *)((longlong)pvVar4 + 0x330) != 0) {
+        pvVar4 = (void *)0x0;
+        puStack_28 = (undefined8 *)0x0;
+        uStack_20 = 0;
+        puVar2 = (undefined8 *)FUN_141037de0(auStackX_8,&UNK_143519970,1);
+        uVar3 = (**(code **)(*(longlong *)self + 0x150))(self);
+        FUN_1424f1b60(uVar3,*puVar2,&puStack_28);
+        if (0 < (int)uStack_20) {
+          pvVar4 = (void *)*puStack_28;
+        }
+        *CameraActor = pvVar4;
+        if (puStack_28 != (undefined8 *)0x0) {
+          FUN_140f3d0b0(puStack_28);
+        }
+        return true;
+      }
+    }
+  }
+  return false;
+}
+
+// MIAEnemyBase:IsSneaking   [reconstructed]
+// bool IsSneaking(const AMIACharacterBase* TargetActor) const
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 148
+// Body RVA 0xD86D90   Wrapper RVA 0xE4E750
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAEnemyBase__IsSneaking(MIAEnemyBase *self,void *TargetActor)
+
+{
+  int iVar1;
+  char cVar2;
+  uint uVar3;
+  longlong lVar4;
+  uint uVar5;
+  
+  if (TargetActor != (void *)0x0) {
+    iVar1 = *(int *)((longlong)TargetActor + 0xc);
+    if (iVar1 < _DAT_1447b8594) {
+      uVar5 = iVar1 >> 0x1f & 0xffff;
+      uVar3 = iVar1 + uVar5;
+      lVar4 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar3 >> 0x10) * 8) +
+              (longlong)(int)((uVar3 & 0xffff) - uVar5) * 0x18;
+    }
+    else {
+      lVar4 = 0;
+    }
+    if ((*(uint *)(lVar4 + 8) >> 0x1d & 1) != 0) {
+      return false;
+    }
+    cVar2 = FUN_140cfcf30(TargetActor,0x14466baa8);
+    if (cVar2 == '\0') {
+      return false;
+    }
+    if ((self->field_0x920 != '\0') &&
+       (cVar2 = FUN_140cfcf30(TargetActor,0x14466bd00), cVar2 != '\0')) {
+      return true;
+    }
+    if (self->field_0x921 != '\0') {
+      cVar2 = FUN_140cfcf30(TargetActor,0x14466bf90);
+      if ((cVar2 == '\0') && (cVar2 = FUN_140cfcf30(TargetActor,0x14466c318), cVar2 == '\0')) {
+        return false;
+      }
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIAEnemyBase:IsTaking   [existing]
+// bool IsTaking()
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 144
+// Body RVA 0xD86E70   Wrapper RVA 0xE4E7E0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+bool MIAEnemyBase__IsTaking(MIAEnemyBase *self)
+
+{
+  if (((0.0 < *(float *)&self->field_0x914) &&
+      (0 < *(int *)(*(longlong *)&self->field_0x908 + 0x80))) &&
+     (0 < *(int *)(*(longlong *)&self->field_0x908 + 0x90))) {
+    return true;
+  }
+  return false;
+}
+
+// MIAEnemyBase:IsTerritoryInside   [reconstructed]
+// bool IsTerritoryInside(float Offset) const
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 136
+// Body RVA 0xD86EA0   Wrapper RVA 0xE4E810
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAEnemyBase__IsTerritoryInside(MIAEnemyBase *self,float Offset)
+
+{
+  void *pvVar1;
+  bool bVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  undefined8 uStack_38;
+  undefined4 uStack_30;
+  undefined8 uStack_28;
+  undefined4 uStack_20;
+  
+  if (self->EnemyController == (void *)0x0) {
+    return false;
+  }
+  uVar3 = FUN_140ee99f0();
+  lVar4 = (**(code **)(*(longlong *)self + 0x610))(self,uVar3);
+  if (lVar4 != 0) {
+    return (bool)*(undefined1 *)(lVar4 + 0xc0);
+  }
+  pvVar1 = self->RootComponent;
+  if (pvVar1 == (void *)0x0) {
+    uStack_38 = _DAT_144755ec8;
+    uStack_30 = _DAT_144755ed0;
+  }
+  else {
+    uStack_38 = *(undefined8 *)((longlong)pvVar1 + 0x1d0);
+    uStack_30 = *(undefined4 *)((longlong)pvVar1 + 0x1d8);
+  }
+  uStack_28 = uStack_38;
+  uStack_20 = uStack_30;
+  bVar2 = MIAEnemyAIController__IsTerritoryInside(self->EnemyController,&uStack_28,Offset);
+  return bVar2;
+}
+
+// MIAEnemyBase:KillEnemy   [existing]
+// void KillEnemy()
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 129
+// Body RVA 0xD86FE0   Wrapper RVA 0xE4E8A0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIAEnemyBase__KillEnemy(MIAEnemyBase *self)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = self->OwnerSpawner;
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x638))(plVar1,self);
+  }
+  self->bEndOfDeath = true;
+  return;
+}
+
+// MIAEnemyBase:LotteryMaterials   [adapter]
+// void LotteryMaterials(TArray<int32>& Materials)
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 121
+// Body RVA 0xD87010   Wrapper RVA 0xE4E8C0
+// Uses available attack rows and overlap event dispatch. Resistance, simultaneous status rolls, collision immunity and drop modifiers remain approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAEnemyBase__LotteryMaterials(MIAEnemyBase *self,void *Materials)
+
+{
+  int *piVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  longlong lVar4;
+  uint uVar5;
+  ulonglong uVar6;
+  longlong lVar7;
+  uint uVar8;
+  int iVar9;
+  float fVar10;
+  int iVar11;
+  int iVar12;
+  int iVar13;
+  int iVar14;
+  int iVar15;
+  int iVar16;
+  int iVar17;
+  int iVar18;
+  
+  uVar6 = 1;
+  uVar2 = (**(code **)(*(longlong *)self + 0x150))();
+  lVar3 = FUN_140c87510(uVar2,0);
+  if (lVar3 != 0) {
+    fVar10 = (float)(**(code **)(*(longlong *)(lVar3 + 0xbf8) + 0x68))
+                              ((longlong *)(lVar3 + 0xbf8),0x17);
+    uVar6 = (ulonglong)((int)fVar10 + 1);
+  }
+  if (*(int *)((longlong)Materials + 0xc) < (int)uVar6 * 3) {
+    FUN_1406c6700(Materials);
+  }
+  fVar10 = _DAT_1433474fc;
+  lVar3 = *(longlong *)&self->field_0x908;
+  uVar8 = *(uint *)(lVar3 + 0x90);
+  if ((int)*(uint *)(lVar3 + 0x80) <= (int)*(uint *)(lVar3 + 0x90)) {
+    uVar8 = *(uint *)(lVar3 + 0x80);
+  }
+  iVar11 = 0;
+  iVar9 = 0;
+  if ((0 < (int)uVar8) && (7 < uVar8)) {
+    iVar15 = 0;
+    iVar16 = 0;
+    iVar17 = 0;
+    iVar18 = 0;
+    iVar11 = 0;
+    iVar12 = 0;
+    iVar13 = 0;
+    iVar14 = 0;
+    uVar5 = uVar8 & 0x80000007;
+    if ((int)uVar5 < 0) {
+      uVar5 = (uVar5 - 1 | 0xfffffff8) + 1;
+    }
+    lVar4 = 0;
+    do {
+      piVar1 = (int *)(*(longlong *)(lVar3 + 0x88) + lVar4 * 4);
+      iVar9 = iVar9 + 8;
+      iVar15 = iVar15 + *piVar1;
+      iVar16 = iVar16 + piVar1[1];
+      iVar17 = iVar17 + piVar1[2];
+      iVar18 = iVar18 + piVar1[3];
+      piVar1 = (int *)(*(longlong *)(lVar3 + 0x88) + 0x10 + lVar4 * 4);
+      lVar4 = lVar4 + 8;
+      iVar11 = *piVar1 + iVar11;
+      iVar12 = piVar1[1] + iVar12;
+      iVar13 = piVar1[2] + iVar13;
+      iVar14 = piVar1[3] + iVar14;
+    } while (lVar4 < (int)(uVar8 - uVar5));
+    iVar11 = iVar15 + iVar11 + iVar17 + iVar13 + iVar16 + iVar12 + iVar18 + iVar14;
+  }
+  iVar12 = 0;
+  lVar4 = (longlong)iVar9;
+  iVar9 = 0;
+  lVar7 = (longlong)(int)uVar8;
+  if (lVar7 <= lVar4) goto LAB_140d8715b;
+  lVar3 = *(longlong *)(lVar3 + 0x88);
+  if (lVar7 - lVar4 < 2) {
+LAB_140d87150:
+    iVar11 = iVar11 + *(int *)(lVar3 + lVar4 * 4);
+  }
+  else {
+    do {
+      iVar12 = iVar12 + *(int *)(lVar3 + lVar4 * 4);
+      iVar9 = iVar9 + *(int *)(lVar3 + 4 + lVar4 * 4);
+      lVar4 = lVar4 + 2;
+    } while (lVar4 < lVar7 + -1);
+    if (lVar4 < lVar7) goto LAB_140d87150;
+  }
+  iVar11 = iVar11 + iVar9 + iVar12;
+LAB_140d8715b:
+  if (0 < (int)uVar6) {
+    do {
+      if (iVar11 < 1) {
+        iVar9 = 0;
+      }
+      else {
+        iVar9 = rand();
+        iVar12 = (int)((float)iVar9 * fVar10 * (float)iVar11);
+        iVar9 = iVar11 + -1;
+        if (iVar12 <= iVar11 + -1) {
+          iVar9 = iVar12;
+        }
+      }
+      lVar3 = 0;
+      iVar9 = iVar9 + 1;
+      if (0 < lVar7) {
+        do {
+          iVar12 = *(int *)(*(longlong *)(*(longlong *)&self->field_0x908 + 0x88) + lVar3 * 4);
+          if ((iVar9 <= iVar12) &&
+             (lVar4 = *(longlong *)(*(longlong *)&self->field_0x908 + 0x78),
+             *(int *)(lVar4 + lVar3 * 4) != 0)) {
+            iVar9 = *(int *)((longlong)Materials + 8);
+            *(int *)((longlong)Materials + 8) = iVar9 + 1;
+            if (*(int *)((longlong)Materials + 0xc) < iVar9 + 1) {
+              FUN_1405eda70(Materials,iVar9);
+            }
+            *(undefined4 *)(*(longlong *)Materials + (longlong)iVar9 * 4) =
+                 *(undefined4 *)(lVar4 + lVar3 * 4);
+            break;
+          }
+          iVar9 = iVar9 - iVar12;
+          lVar3 = lVar3 + 1;
+        } while (lVar3 < lVar7);
+      }
+      uVar6 = uVar6 - 1;
+    } while (uVar6 != 0);
+  }
+  return;
+}
+
+// MIAEnemyBase:OnHitCollisionOverlap   [adapter]
+// void OnHitCollisionOverlap(UPrimitiveComponent* OverlappedComp, AActor* OtherActor, UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult& SweepResult)
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 110
+// Body RVA 0xD87240   Wrapper RVA 0xE4E970
+// Uses available attack rows and overlap event dispatch. Resistance, simultaneous status rolls, collision immunity and drop modifiers remain approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAEnemyBase__OnHitCollisionOverlap
+               (MIAEnemyBase *self,void *OverlappedComp,void *OtherActor,void *OtherComp,
+               int OtherBodyIndex,bool bFromSweep,void *SweepResult)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  void *pvVar3;
+  undefined1 auVar4 [16];
+  longlong *plVar5;
+  MIAEnemyBase *pMVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  undefined8 uVar9;
+  undefined8 uVar10;
+  undefined8 uVar11;
+  undefined8 uVar12;
+  undefined8 uVar13;
+  undefined8 uVar14;
+  undefined8 uVar15;
+  undefined8 uVar16;
+  undefined8 uVar17;
+  undefined8 uVar18;
+  undefined8 uVar19;
+  undefined8 uVar20;
+  undefined8 uVar21;
+  char cVar22;
+  int iVar23;
+  undefined8 *puVar24;
+  longlong lVar25;
+  float BaseDamage;
+  undefined8 uStackX_8;
+  ulonglong in_stack_fffffffffffffd68;
+  ulonglong in_stack_fffffffffffffd70;
+  undefined8 uStack_268;
+  uint uStack_260;
+  undefined8 uStack_258;
+  uint uStack_250;
+  undefined8 uStack_248;
+  undefined4 uStack_240;
+  longlong lStack_238;
+  undefined4 uStack_230;
+  undefined4 uStack_22c;
+  undefined8 uStack_228;
+  undefined4 uStack_220;
+  MIAEnemyBase *pMStack_218;
+  void *pvStack_210;
+  undefined8 uStack_208;
+  undefined8 uStack_200;
+  undefined8 uStack_1f8;
+  undefined8 uStack_1f0;
+  undefined8 uStack_1e8;
+  undefined8 uStack_1e0;
+  undefined8 uStack_1d8;
+  undefined8 uStack_1d0;
+  undefined8 uStack_1c8;
+  undefined8 uStack_1c0;
+  undefined8 uStack_1b8;
+  undefined8 uStack_1b0;
+  undefined8 uStack_1a8;
+  undefined8 uStack_1a0;
+  undefined8 uStack_198;
+  MIAEnemyBase *pMStack_188;
+  void *pvStack_180;
+  undefined8 uStack_178;
+  undefined4 uStack_170;
+  undefined4 uStack_16c;
+  undefined4 uStack_168;
+  undefined4 uStack_164;
+  undefined4 uStack_160;
+  undefined4 uStack_15c;
+  undefined4 uStack_158;
+  undefined4 uStack_154;
+  undefined4 uStack_150;
+  undefined4 uStack_14c;
+  undefined4 uStack_148;
+  undefined4 uStack_144;
+  undefined4 uStack_140;
+  undefined4 uStack_13c;
+  undefined4 uStack_138;
+  undefined4 uStack_134;
+  undefined4 uStack_130;
+  undefined4 uStack_12c;
+  undefined4 uStack_128;
+  undefined4 uStack_124;
+  undefined4 uStack_120;
+  undefined4 uStack_11c;
+  undefined4 uStack_118;
+  undefined4 uStack_114;
+  undefined4 uStack_110;
+  undefined4 uStack_10c;
+  undefined4 uStack_108;
+  undefined4 uStack_104;
+  undefined4 uStack_100;
+  undefined8 uStack_fc;
+  undefined8 uStack_f4;
+  undefined8 uStack_ec;
+  float fStack_d8;
+  float fStack_d4;
+  float fStack_d0;
+  float fStack_cc;
+  undefined1 auStack_c8 [176];
+  
+  if ((self->bSpawnSequence == false) && (self != OtherActor)) {
+    if (OtherComp != (void *)0x0) {
+      puVar24 = (undefined8 *)FUN_141037de0(&uStackX_8,&UNK_143519950,1);
+      cVar22 = FUN_14238e280(OtherComp,*puVar24);
+      if (cVar22 != '\0') {
+        return;
+      }
+    }
+    if (OverlappedComp != (void *)0x0) {
+      lVar25 = FUN_142aa36e0();
+      if (((*(int *)(lVar25 + 0x38) <=
+            *(int *)(*(longlong *)((longlong)OverlappedComp + 0x10) + 0x38)) &&
+          (*(longlong *)
+            (*(longlong *)(*(longlong *)((longlong)OverlappedComp + 0x10) + 0x30) +
+            (longlong)*(int *)(lVar25 + 0x38) * 8) == lVar25 + 0x30)) && (OtherComp != (void *)0x0))
+      {
+        pvVar3 = self->RootComponent;
+        uStackX_8 = 0;
+        uStack_198 = 0;
+        pMStack_218 = (MIAEnemyBase *)0x0;
+        uStack_208 = 0;
+        uStack_200 = 0;
+        uStack_1f8 = 0;
+        uStack_1f0 = 0;
+        uStack_1e8 = 0;
+        uStack_1e0 = 0;
+        uStack_1d8 = 0;
+        uStack_1d0 = 0;
+        uStack_1c8 = 0;
+        uStack_1c0 = 0;
+        uStack_1b8 = 0;
+        uStack_1b0 = 0;
+        uStack_1a8 = 0;
+        uStack_1a0 = 0;
+        pvStack_210 = (void *)(ulonglong)_DAT_143343b74;
+        if (pvVar3 == (void *)0x0) {
+          uStack_250 = _DAT_144755ee0;
+          puVar24 = &uStack_258;
+          uStack_258 = _DAT_144755ed8;
+        }
+        else {
+          fStack_d8 = *(float *)((longlong)pvVar3 + 0x1c0);
+          fStack_d4 = *(float *)((longlong)pvVar3 + 0x1c4);
+          fStack_d0 = *(float *)((longlong)pvVar3 + 0x1c8);
+          fStack_cc = *(float *)((longlong)pvVar3 + 0x1cc);
+          auVar4._4_4_ = -(uint)(fStack_d4 != *(float *)((longlong)pvVar3 + 0x184));
+          auVar4._0_4_ = -(uint)(fStack_d8 != *(float *)((longlong)pvVar3 + 0x180));
+          auVar4._8_4_ = -(uint)(fStack_d0 != *(float *)((longlong)pvVar3 + 0x188));
+          auVar4._12_4_ = -(uint)(fStack_cc != *(float *)((longlong)pvVar3 + 0x18c));
+          iVar23 = movmskps(0,auVar4);
+          if (iVar23 != 0) {
+            *(float *)((longlong)pvVar3 + 0x180) = fStack_d8;
+            *(float *)((longlong)pvVar3 + 0x184) = fStack_d4;
+            *(float *)((longlong)pvVar3 + 0x188) = fStack_d0;
+            *(float *)((longlong)pvVar3 + 0x18c) = fStack_cc;
+            puVar24 = (undefined8 *)FUN_140fbf790(&fStack_d8,&lStack_238);
+            *(undefined8 *)((longlong)pvVar3 + 400) = *puVar24;
+            *(undefined4 *)((longlong)pvVar3 + 0x198) = *(undefined4 *)(puVar24 + 1);
+          }
+          uStack_240 = *(undefined4 *)((longlong)pvVar3 + 0x198);
+          puVar24 = &uStack_248;
+          uStack_248 = *(undefined8 *)((longlong)pvVar3 + 400);
+        }
+        uStack_268 = *puVar24;
+        uStack_260 = *(uint *)(puVar24 + 1);
+        FUN_140fbf4c0(&uStack_268,&uStack_258,&self->field_0x954);
+        if ((((float)((uint)uStack_258 & _DAT_143343d70) <= _DAT_143358f60) &&
+            ((float)(uStack_258._4_4_ & _DAT_143343d70) <= _DAT_143358f60)) &&
+           ((float)(uStack_250 & _DAT_143343d70) <= _DAT_143358f60)) {
+          if (self->RootComponent == (void *)0x0) {
+            uStack_260 = _DAT_1442c93c0;
+            puVar24 = &uStack_268;
+            uStack_268 = _DAT_1442c93b8;
+          }
+          else {
+            puVar24 = (undefined8 *)FUN_1423dd5a0(self->RootComponent,&lStack_238);
+          }
+          uStack_258 = *puVar24;
+          uStack_250 = *(uint *)(puVar24 + 1);
+        }
+        uStack_268 = *(undefined8 *)((longlong)OtherComp + 0x1d0);
+        uStack_260 = *(undefined4 *)((longlong)OtherComp + 0x1d8);
+        uStack_248 = *(undefined8 *)((longlong)OverlappedComp + 0x1d0);
+        uStack_240 = *(undefined4 *)((longlong)OverlappedComp + 0x1d8);
+        uStack_230 = uStack_240;
+        cVar22 = FUN_14276faa0(OtherComp,&uStack_248,&uStack_268,0,
+                               in_stack_fffffffffffffd68 & 0xffffffffffffff00,
+                               in_stack_fffffffffffffd70 & 0xffffffffffffff00,auStack_c8,&uStack_228
+                               ,&uStackX_8,&pMStack_218);
+        if (cVar22 != '\0') {
+          BaseDamage = MIABattleFunctionLibrary__CalcDamageFromEnemy(self,OtherActor);
+          pMStack_188 = pMStack_218;
+          pvStack_180 = pvStack_210;
+          uStack_168 = (undefined4)uStack_1f8;
+          uStack_164 = (undefined4)((ulonglong)uStack_1f8 >> 0x20);
+          uStack_160 = (undefined4)uStack_1f0;
+          uStack_15c = (undefined4)((ulonglong)uStack_1f0 >> 0x20);
+          uStack_148 = (undefined4)uStack_1d8;
+          uStack_144 = (undefined4)((ulonglong)uStack_1d8 >> 0x20);
+          uStack_140 = (undefined4)uStack_1d0;
+          uStack_13c = (undefined4)((ulonglong)uStack_1d0 >> 0x20);
+          uStack_178 = uStack_208;
+          uStack_170 = (undefined4)uStack_200;
+          uStack_16c = (undefined4)((ulonglong)uStack_200 >> 0x20);
+          uStack_128 = (undefined4)uStack_1b8;
+          uStack_124 = (undefined4)((ulonglong)uStack_1b8 >> 0x20);
+          uStack_120 = (undefined4)uStack_1b0;
+          uStack_11c = (undefined4)((ulonglong)uStack_1b0 >> 0x20);
+          uStack_158 = (undefined4)uStack_1e8;
+          uStack_154 = (undefined4)((ulonglong)uStack_1e8 >> 0x20);
+          uStack_150 = (undefined4)uStack_1e0;
+          uStack_14c = (undefined4)((ulonglong)uStack_1e0 >> 0x20);
+          uStack_118 = (undefined4)uStack_1a8;
+          uStack_114 = (undefined4)((ulonglong)uStack_1a8 >> 0x20);
+          uStack_110 = (undefined4)uStack_1a0;
+          uStack_10c = (undefined4)((ulonglong)uStack_1a0 >> 0x20);
+          uStack_108 = (undefined4)uStack_198;
+          uStack_104 = (undefined4)((ulonglong)uStack_198 >> 0x20);
+          uStack_138 = (undefined4)uStack_1c8;
+          uStack_134 = (undefined4)((ulonglong)uStack_1c8 >> 0x20);
+          uStack_130 = (undefined4)uStack_1c0;
+          uStack_12c = (undefined4)((ulonglong)uStack_1c0 >> 0x20);
+          uStack_268 = uStack_258;
+          uStack_260 = uStack_250;
+          puVar24 = MIAEnemyBase__GetDamageType
+                              (self,(int)&uStack_248,(void *)(ulonglong)(uint)self->AttackID);
+          MIAEnemyBase__event_EventSendDamage
+                    (self,OtherActor,BaseDamage,&uStack_268,&pMStack_188,(void *)*puVar24);
+          uVar21 = uStack_198;
+          uVar20 = uStack_1a0;
+          uVar19 = uStack_1a8;
+          uVar18 = uStack_1b0;
+          uVar17 = uStack_1b8;
+          uVar16 = uStack_1c0;
+          uVar15 = uStack_1c8;
+          uVar14 = uStack_1d0;
+          uVar13 = uStack_1d8;
+          uVar12 = uStack_1e0;
+          uVar11 = uStack_1e8;
+          uVar10 = uStack_1f0;
+          uVar9 = uStack_1f8;
+          uVar8 = uStack_200;
+          uVar7 = uStack_208;
+          pvVar3 = pvStack_210;
+          pMVar6 = pMStack_218;
+          FUN_140d86b10(&self->field_0x18d,&lStack_238);
+          if (lStack_238 != 0) {
+            uStack_178 = uStack_228;
+            uStack_170 = uStack_220;
+            uStack_16c = SUB84(pMVar6,0);
+            uStack_168 = (undefined4)((ulonglong)pMVar6 >> 0x20);
+            uStack_164 = SUB84(pvVar3,0);
+            uStack_160 = (undefined4)((ulonglong)pvVar3 >> 0x20);
+            uStack_15c = (undefined4)uVar7;
+            uStack_158 = (undefined4)((ulonglong)uVar7 >> 0x20);
+            uStack_154 = (undefined4)uVar8;
+            uStack_150 = (undefined4)((ulonglong)uVar8 >> 0x20);
+            uStack_14c = (undefined4)uVar9;
+            uStack_148 = (undefined4)((ulonglong)uVar9 >> 0x20);
+            uStack_144 = (undefined4)uVar10;
+            uStack_140 = (undefined4)((ulonglong)uVar10 >> 0x20);
+            uStack_13c = (undefined4)uVar11;
+            uStack_138 = (undefined4)((ulonglong)uVar11 >> 0x20);
+            uStack_134 = (undefined4)uVar12;
+            uStack_130 = (undefined4)((ulonglong)uVar12 >> 0x20);
+            uStack_12c = (undefined4)uVar13;
+            uStack_128 = (undefined4)((ulonglong)uVar13 >> 0x20);
+            uStack_124 = (undefined4)uVar14;
+            uStack_120 = (undefined4)((ulonglong)uVar14 >> 0x20);
+            uStack_11c = (undefined4)uVar15;
+            uStack_118 = (undefined4)((ulonglong)uVar15 >> 0x20);
+            uStack_114 = (undefined4)uVar16;
+            uStack_110 = (undefined4)((ulonglong)uVar16 >> 0x20);
+            uStack_10c = (undefined4)uVar17;
+            uStack_108 = (undefined4)((ulonglong)uVar17 >> 0x20);
+            uStack_104 = (undefined4)uVar18;
+            uStack_100 = (undefined4)((ulonglong)uVar18 >> 0x20);
+            uStack_fc = uVar19;
+            uStack_f4 = uVar20;
+            uStack_ec = uVar21;
+            pMStack_188 = self;
+            pvStack_180 = OtherActor;
+            FUN_140601d80(lStack_238,&pMStack_188);
+          }
+          plVar5 = (longlong *)CONCAT44(uStack_22c,uStack_230);
+          if (plVar5 != (longlong *)0x0) {
+            plVar1 = plVar5 + 1;
+            *(int *)plVar1 = (int)*plVar1 + -1;
+            if ((int)*plVar1 == 0) {
+              (**(code **)*plVar5)(plVar5);
+              piVar2 = (int *)((longlong)plVar5 + 0xc);
+              *piVar2 = *piVar2 + -1;
+              if (*piVar2 == 0) {
+                (**(code **)(*plVar5 + 8))(plVar5,1);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  return;
+}
+
+// MIAEnemyBase:OnPreDisappear   [existing]
+// void OnPreDisappear()
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 101
+// Body RVA 0xD87790   Wrapper RVA 0xE4EB80
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Removing unreachable block (ram,0x0001405ee1a4) */
+/* WARNING: Removing unreachable block (ram,0x0001405ee1bd) */
+/* WARNING: Removing unreachable block (ram,0x0001405ee1c0) */
+
+void MIAEnemyBase__OnPreDisappear(MIAEnemyBase *self)
+
+{
+  undefined1 *puVar1;
+  undefined8 uVar2;
+  
+  puVar1 = &self->field_0x890;
+  FUN_140601d80(puVar1);
+  *(undefined4 *)&self->field_0x898 = 0;
+  if (*(int *)&self->field_0x89c == 0) {
+    return;
+  }
+  if (*(int *)&self->field_0x89c != 0) {
+    *(undefined4 *)&self->field_0x89c = 0;
+    if (*(longlong *)puVar1 != 0) {
+      uVar2 = FUN_140f42590(*(longlong *)puVar1,0,0);
+      *(undefined8 *)puVar1 = uVar2;
+    }
+  }
+  return;
+}
+
+// MIAEnemyBase:PlayEnemySe   [reconstructed]
+// UAudioComponent* PlayEnemySe(EEnemySeKind Kind, int32 ID)
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 91
+// Body RVA 0xD877D0   Wrapper RVA 0xE4EBA0
+// 
+void * MIAEnemyBase__PlayEnemySe(MIAEnemyBase *self,uchar Kind,int ID)
+
+{
+  undefined8 uVar1;
+  void *pvVar2;
+  
+  uVar1 = FUN_140d62800();
+  pvVar2 = (void *)FUN_140d66e10(uVar1,self,self->EnemySoundAsset,Kind,ID);
+  return pvVar2;
+}
+
+// MIAEnemyBase:SetPenddingKill   [existing]
+// void SetPenddingKill(bool flag)
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 82
+// Body RVA 0xD878C0   Wrapper RVA 0xE4EC60
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAEnemyBase__SetPenddingKill(MIAEnemyBase *self,bool flag)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  
+  self->field_0x91d = flag;
+  if ((!flag) && (*(float *)&self->field_0x75c <= _DAT_143343b74)) {
+    (**(code **)(*(longlong *)self + 0x918))(_DAT_143343b74,0);
+    MIAEnemyBase__event_OnShowGauge(self,false);
+    lVar1 = *(longlong *)self;
+    uVar2 = FUN_1411f7cd0(self,uRam0000000144673ed8);
+                    /* WARNING: Could not recover jumptable at 0x000140e12676. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (**(code **)(lVar1 + 0x210))(self,uVar2,0);
+    return;
+  }
+  return;
+}
+
+// MIAEnemyBase:SetSneakingMarkUpdate   [state]
+// void SetSneakingMarkUpdate(bool bIsUpdate)
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 78
+// Body RVA 0xD87910   Wrapper RVA 0xE4ECF0
+// The stored state is reconstructed. The full native tick that consumes it remains outside this method.
+void MIAEnemyBase__SetSneakingMarkUpdate(MIAEnemyBase *self,bool bIsUpdate)
+
+{
+  self->field_0x94d = bIsUpdate;
+  return;
+}
+
+// MIAEnemyBase:SuccessQTE   [existing]
+// void SuccessQTE()
+// Source/MadeInAbyss/Private/MIAEnemyBase.cpp line 63
+// Body RVA 0xD87DE0   Wrapper RVA 0xE4EE00
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIAEnemyBase__SuccessQTE(MIAEnemyBase *self)
+
+{
+  int iVar1;
+  longlong lVar2;
+  void *pvVar3;
+  
+  pvVar3 = self->OwnerSpawner;
+  if (pvVar3 != (void *)0x0) {
+    lVar2 = FUN_140edb150();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar3 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar3 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) goto LAB_140d87e1e;
+  }
+  pvVar3 = (void *)0x0;
+LAB_140d87e1e:
+  if (*(char *)((longlong)pvVar3 + 0x358) == '\0') {
+    iVar1 = FUN_140d8b9d0(pvVar3);
+    if (iVar1 < 1) {
+      self->DeadAsset = (void *)0x0;
+      return;
+    }
+  }
+  if (self->DeadAssetQTE != (void *)0x0) {
+    self->DeadAsset = self->DeadAssetQTE;
+  }
+  return;
+}

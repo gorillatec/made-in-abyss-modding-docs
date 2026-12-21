@@ -1,0 +1,979 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAUIFunctionLibrary:AddToPlayerScreen   [adapter]
+// static bool AddToPlayerScreen(UUserWidget* Widget, int32 ZOrder)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 355
+// Body RVA 0xC94890   Wrapper RVA 0xEE7C10
+// Uses available UE platform and input settings. Private controller preferences and console licensing region are not modeled. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAUIFunctionLibrary__AddToPlayerScreen(void *Widget,int ZOrder)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  longlong *plVar3;
+  int iVar4;
+  void *pvVar5;
+  longlong lVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  undefined1 auStackX_12 [22];
+  undefined1 auStack_58 [8];
+  longlong *plStack_50;
+  undefined1 auStack_48 [8];
+  longlong *plStack_40;
+  undefined1 auStack_30 [24];
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  plStack_40 = (longlong *)0x140c948a4;
+  pvVar5 = MIASingletonObject__GetInstance();
+  if ((pvVar5 != (void *)0x0) && (*(char *)((longlong)pvVar5 + 0x66) != '\0')) {
+    uStack_18 = _DAT_1434c7d50;
+    uStack_14 = _UNK_1434c7d54;
+    uStack_10 = _UNK_1434c7d58;
+    uStack_c = _UNK_1434c7d5c;
+    plStack_40 = (longlong *)&LAB_140c948c8;
+    FUN_1420881b0(Widget,&uStack_18);
+  }
+  lVar6 = (**(code **)(*(longlong *)Widget + 0x290))();
+  if (lVar6 != 0) {
+    (**(code **)(*(longlong *)Widget + 0x2f8))(Widget,lVar6,ZOrder);
+    return true;
+  }
+  FUN_141037cf0(auStackX_12 + -10,&UNK_14335e1bc,1);
+  uVar7 = FUN_140f67bf0(auStack_48,&UNK_143852b90,&UNK_14383cd38,&UNK_143852b58);
+  uVar8 = FUN_140f86410(auStack_30,auStackX_12 + -10);
+  FUN_140f95480(uVar8,auStack_58,uVar7);
+  if (plStack_50 != (longlong *)0x0) {
+    plVar1 = plStack_50 + 1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    if ((int)*plVar1 == 0) {
+      (**(code **)*plStack_50)(plStack_50);
+      piVar2 = (int *)((longlong)plStack_50 + 0xc);
+      *piVar2 = *piVar2 + -1;
+      if (*piVar2 == 0) {
+        (**(code **)(*plStack_50 + 8))(plStack_50,1);
+      }
+    }
+  }
+  FUN_140f88950(auStack_30);
+  plVar1 = plStack_40;
+  if (plStack_40 != (longlong *)0x0) {
+    LOCK();
+    plVar3 = plStack_40 + 1;
+    lVar6 = *plVar3;
+    *(int *)plVar3 = (int)*plVar3 + -1;
+    UNLOCK();
+    if ((int)lVar6 == 1) {
+      (**(code **)*plStack_40)(plStack_40);
+      LOCK();
+      piVar2 = (int *)((longlong)plVar1 + 0xc);
+      iVar4 = *piVar2;
+      *piVar2 = *piVar2 + -1;
+      UNLOCK();
+      if (iVar4 == 1) {
+        (**(code **)(*plVar1 + 8))(plVar1,1);
+      }
+    }
+  }
+  return false;
+}
+
+// MIAUIFunctionLibrary:CalcDepthIcon   [reconstructed]
+// static void CalcDepthIcon(const int32 Value, const int32 Old, const bool bAddition, int32& ConvVal, int32& ConvOld, int32& Inheriting)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 342
+// Body RVA 0xC948E0   Wrapper RVA 0xEE7CD0
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAUIFunctionLibrary__CalcDepthIcon
+               (int Value,int Old,bool bAddition,int *ConvVal,int *ConvOld,int *Inheriting)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  *ConvVal = Value;
+  *ConvOld = Old;
+  *Inheriting = 0;
+  if (bAddition) {
+    if (Value < Old) {
+      iVar1 = *ConvVal;
+      iVar2 = iVar1 + 10;
+      *ConvVal = iVar2;
+      if (10 < iVar2) {
+        *Inheriting = iVar1;
+        *ConvVal = 10;
+        return;
+      }
+    }
+  }
+  else if (Old < Value) {
+    iVar2 = *ConvOld;
+    *ConvOld = iVar2 + 10;
+    if (10 < iVar2 + 10) {
+      *Inheriting = -iVar2;
+      *ConvVal = 0;
+      *ConvOld = iVar2;
+    }
+  }
+  return;
+}
+
+// MIAUIFunctionLibrary:ConvDefaultKeyboardId   [reconstructed]
+// static int32 ConvDefaultKeyboardId(const int32 ButtonId, const bool bMain)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 326
+// Body RVA 0xC94990   Wrapper RVA 0xEE7FD0
+// Translated from static evidence. Execution in the retail game is unverified.
+int MIAUIFunctionLibrary__ConvDefaultKeyboardId(int ButtonId,bool bMain)
+
+{
+  int iVar1;
+  
+  switch(ButtonId) {
+  case 0:
+    iVar1 = 0x59;
+    if (!bMain) {
+      iVar1 = 7;
+    }
+    return iVar1;
+  case 1:
+    return 0xb;
+  case 2:
+    return 0x24;
+  case 3:
+    iVar1 = 0x25;
+    if (!bMain) {
+      iVar1 = 0x30;
+    }
+    return iVar1;
+  case 4:
+    return 10;
+  case 5:
+    return 6;
+  case 6:
+    return (bMain ^ 1) * 2 + 0x57;
+  case 7:
+    iVar1 = 0x31;
+    if (!bMain) {
+      iVar1 = 0x57;
+    }
+    return iVar1;
+  case 8:
+    iVar1 = 2;
+    if (!bMain) {
+      iVar1 = 0x39;
+    }
+    return iVar1;
+  case 9:
+    iVar1 = 1;
+    if (!bMain) {
+      iVar1 = 0x37;
+    }
+    return iVar1;
+  case 0xb:
+    iVar1 = 0x33;
+    if (!bMain) {
+      iVar1 = 0x36;
+    }
+    return iVar1;
+  case 0xc:
+    iVar1 = 0x26;
+    if (!bMain) {
+      iVar1 = 0x32;
+    }
+    return iVar1;
+  case 0xd:
+    return 0x20;
+  case 0xe:
+    iVar1 = 0x37;
+    if (!bMain) {
+      iVar1 = 0x23;
+    }
+    return iVar1;
+  case 0x13:
+  case 0x15:
+    return 0;
+  case 0x18:
+    return 0x25;
+  case 0x19:
+    ButtonId = 0x31;
+    if (bMain) {
+      ButtonId = 0x39;
+    }
+  }
+  return ButtonId;
+}
+
+// MIAUIFunctionLibrary:ConvertQTEKeyboardId   [reconstructed]
+// static int32 ConvertQTEKeyboardId(const int32 ButtonId)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 321
+// Body RVA 0xC952C0   Wrapper RVA 0xEE8090
+// 
+int MIAUIFunctionLibrary__ConvertQTEKeyboardId(int ButtonId)
+
+{
+  if (ButtonId == 0) {
+    return 0x32;
+  }
+  if (ButtonId == 1) {
+    return 0x23;
+  }
+  if (ButtonId == 2) {
+    return 0x36;
+  }
+  if (ButtonId == 3) {
+    return 0x20;
+  }
+  return ButtonId;
+}
+
+// MIAUIFunctionLibrary:GetButtonTextureKind   [adapter]
+// static EButtonTextureKind GetButtonTextureKind()
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 285
+// Body RVA 0xC955B0   Wrapper RVA 0xEE8330
+// Uses available UE platform and input settings. Private controller preferences and console licensing region are not modeled.
+uchar MIAUIFunctionLibrary__GetButtonTextureKind(void)
+
+{
+  int iVar1;
+  void *pvVar2;
+  undefined *puVar3;
+  uchar uVar4;
+  undefined *puStack_18;
+  int iStack_10;
+  
+  FUN_1424f3510(&puStack_18);
+  puVar3 = &UNK_143344a50;
+  if (iStack_10 != 0) {
+    puVar3 = puStack_18;
+  }
+  iVar1 = func_0x000140f36500(puVar3,&UNK_14341e870);
+  if (iVar1 == 0) {
+    uVar4 = '\0';
+  }
+  else {
+    puVar3 = &UNK_143344a50;
+    if (iStack_10 != 0) {
+      puVar3 = puStack_18;
+    }
+    iVar1 = func_0x000140f36500(puVar3,&UNK_1434c78d0);
+    if (iVar1 == 0) {
+      uVar4 = '\x01';
+    }
+    else {
+      pvVar2 = MIAGameInstance__GetGameInstance();
+      if (pvVar2 == (void *)0x0) {
+        uVar4 = '\x02';
+      }
+      else if (*(char *)((longlong)pvVar2 + 0x1d6) == '\x01') {
+        uVar4 = '\0';
+      }
+      else {
+        uVar4 = (*(char *)((longlong)pvVar2 + 0x1d6) == '\x02') + '\x02';
+      }
+    }
+  }
+  if (puStack_18 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return uVar4;
+}
+
+// MIAUIFunctionLibrary:GetButtonTextureKindFromGuide   [reconstructed]
+// static EButtonTextureKind GetButtonTextureKindFromGuide(const int32 Value)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 280
+// Body RVA 0xC95650   Wrapper RVA 0xEE8360
+// 
+uchar MIAUIFunctionLibrary__GetButtonTextureKindFromGuide(int Value)
+
+{
+  if ((char)Value == '\x01') {
+    return '\0';
+  }
+  return ((char)Value == '\x02') + '\x02';
+}
+
+// MIAUIFunctionLibrary:GetCopyrightIndex   [adapter]
+// static int32 GetCopyrightIndex()
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 275
+// Body RVA 0xC95670   Wrapper RVA 0xEE83E0
+// Uses available UE platform and input settings. Private controller preferences and console licensing region are not modeled.
+int MIAUIFunctionLibrary__GetCopyrightIndex(void)
+
+{
+  bool bVar1;
+  int iVar2;
+  void *pvVar3;
+  undefined *puVar4;
+  undefined *puVar5;
+  
+  pvVar3 = MIAGameInstance__GetGameInstance();
+  if (pvVar3 == (void *)0x0) {
+    return 0;
+  }
+  bVar1 = LibUtilities__IsPCPlatform();
+  if (bVar1) {
+    iVar2 = 3;
+    if (*(char *)((longlong)pvVar3 + 0x1b1) == '\x01') {
+      iVar2 = 0;
+    }
+    return iVar2;
+  }
+  puVar5 = &UNK_143344a50;
+  if (*(int *)((longlong)pvVar3 + 0x1a8) == 0) {
+    puVar4 = &UNK_143344a50;
+  }
+  else {
+    puVar4 = *(undefined **)((longlong)pvVar3 + 0x1a0);
+  }
+  iVar2 = FUN_140f36560(puVar4,&UNK_1434c78e0);
+  if (iVar2 == 0) {
+    return 1;
+  }
+  if (*(int *)((longlong)pvVar3 + 0x1a8) != 0) {
+    puVar5 = *(undefined **)((longlong)pvVar3 + 0x1a0);
+  }
+  iVar2 = FUN_140f36560(puVar5,&UNK_1434c78e4);
+  if (iVar2 == 0) {
+    return 2;
+  }
+  iVar2 = 0;
+  if (*(char *)((longlong)pvVar3 + 0x1b1) != '\x01') {
+    iVar2 = 3;
+  }
+  return iVar2;
+}
+
+// MIAUIFunctionLibrary:GetEventPictureSoftObject   [reconstructed]
+// static TSoftObjectPtr<UTexture2D> GetEventPictureSoftObject(const int32 ID)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 270
+// Body RVA 0xC95760   Wrapper RVA 0xEE8410
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAUIFunctionLibrary__GetEventPictureSoftObject(int ID)
+
+{
+  longlong lVar1;
+  undefined4 *puVar2;
+  undefined4 in_register_0000000c;
+  undefined4 *puVar3;
+  undefined4 in_EDX;
+  longlong lVar4;
+  undefined *puVar5;
+  undefined *puStack_68;
+  int iStack_60;
+  longlong alStack_58 [2];
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined1 auStack_38 [16];
+  undefined8 uStack_28;
+  longlong lStack_20;
+  ulonglong uStack_18;
+  
+  puVar3 = (undefined4 *)CONCAT44(in_register_0000000c,ID);
+  FUN_140f12aa0(&puStack_68,&UNK_1434c7a50,in_EDX);
+  puVar5 = &UNK_143344a50;
+  if (iStack_60 != 0) {
+    puVar5 = puStack_68;
+  }
+  FUN_140f12aa0(alStack_58,&UNK_1434c7a70,in_EDX,puVar5,puVar5);
+  uStack_28 = 0;
+  lStack_20 = 0;
+  uStack_18 = 0;
+  puVar2 = (undefined4 *)func_0x000140f00ae0(alStack_58,auStack_38);
+  uStack_48 = *puVar2;
+  uStack_44 = puVar2[1];
+  uStack_40 = puVar2[2];
+  uStack_3c = puVar2[3];
+  FUN_141204810(&uStack_28,&uStack_48);
+  lVar1 = lStack_20;
+  lVar4 = (longlong)(int)uStack_18;
+  *puVar3 = 0xffffffff;
+  *(undefined8 *)(puVar3 + 1) = 0;
+  *(undefined8 *)(puVar3 + 4) = uStack_28;
+  *(undefined8 *)(puVar3 + 6) = 0;
+  puVar3[8] = (int)uStack_18;
+  if ((int)uStack_18 == 0) {
+    puVar3[9] = 0;
+  }
+  else {
+    FUN_1405ed9f0(puVar3 + 6,uStack_18 & 0xffffffff,0);
+    func_0x000143281ac9(*(undefined8 *)(puVar3 + 6),lVar1,lVar4 * 2);
+  }
+  if (lStack_20 != 0) {
+    FUN_140f3d0b0(lStack_20);
+  }
+  if (alStack_58[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  if (puStack_68 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return puVar3;
+}
+
+// MIAUIFunctionLibrary:GetEventPictureWidgetClass   [reconstructed]
+// static TSoftClassPtr<UObject> GetEventPictureWidgetClass(const int32 ID)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 265
+// Body RVA 0xC958A0   Wrapper RVA 0xEE84C0
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAUIFunctionLibrary__GetEventPictureWidgetClass(int ID)
+
+{
+  longlong lVar1;
+  undefined4 *puVar2;
+  undefined4 in_register_0000000c;
+  undefined4 *puVar3;
+  undefined4 in_EDX;
+  longlong lVar4;
+  undefined *puVar5;
+  undefined *puStack_68;
+  int iStack_60;
+  longlong alStack_58 [2];
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined1 auStack_38 [16];
+  undefined8 uStack_28;
+  longlong lStack_20;
+  ulonglong uStack_18;
+  
+  puVar3 = (undefined4 *)CONCAT44(in_register_0000000c,ID);
+  FUN_140f12aa0(&puStack_68,&UNK_1434c7b50,in_EDX);
+  puVar5 = &UNK_143344a50;
+  if (iStack_60 != 0) {
+    puVar5 = puStack_68;
+  }
+  FUN_140f12aa0(alStack_58,&UNK_1434c7b70,in_EDX,puVar5,puVar5);
+  uStack_28 = 0;
+  lStack_20 = 0;
+  uStack_18 = 0;
+  puVar2 = (undefined4 *)func_0x000140f00ae0(alStack_58,auStack_38);
+  uStack_48 = *puVar2;
+  uStack_44 = puVar2[1];
+  uStack_40 = puVar2[2];
+  uStack_3c = puVar2[3];
+  FUN_141204810(&uStack_28,&uStack_48);
+  lVar1 = lStack_20;
+  lVar4 = (longlong)(int)uStack_18;
+  *puVar3 = 0xffffffff;
+  *(undefined8 *)(puVar3 + 1) = 0;
+  *(undefined8 *)(puVar3 + 4) = uStack_28;
+  *(undefined8 *)(puVar3 + 6) = 0;
+  puVar3[8] = (int)uStack_18;
+  if ((int)uStack_18 == 0) {
+    puVar3[9] = 0;
+  }
+  else {
+    FUN_1405ed9f0(puVar3 + 6,uStack_18 & 0xffffffff,0);
+    func_0x000143281ac9(*(undefined8 *)(puVar3 + 6),lVar1,lVar4 * 2);
+  }
+  if (lStack_20 != 0) {
+    FUN_140f3d0b0(lStack_20);
+  }
+  if (alStack_58[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  if (puStack_68 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return puVar3;
+}
+
+// MIAUIFunctionLibrary:GetMouseRotateCoefficient   [reconstructed]
+// static float GetMouseRotateCoefficient()
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 136
+// Body RVA 0xC95D00   Wrapper RVA 0xEE8950
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+float MIAUIFunctionLibrary__GetMouseRotateCoefficient(void)
+
+{
+  return _DAT_143359050;
+}
+
+// MIAUIFunctionLibrary:GetPictureTextureSoftPath   [reconstructed]
+// static FString GetPictureTextureSoftPath(const EPictureTexKind Kind, const int32 ID)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 109
+// Body RVA 0xC95D90   Wrapper RVA 0xEE8A60
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAUIFunctionLibrary__GetPictureTextureSoftPath(void *resultBuffer,uchar Kind,int ID)
+
+{
+  undefined *puVar1;
+  undefined4 in_register_00000084;
+  undefined8 uVar2;
+  undefined *puVar3;
+  undefined *puStack_28;
+  int iStack_20;
+  undefined *puStack_18;
+  int iStack_10;
+  
+  uVar2 = CONCAT44(in_register_00000084,ID);
+  if (Kind == '\x01') {
+    if (1999 < ID) {
+      switch(ID) {
+      case 0x7e4:
+      case 0x7ee:
+        uVar2 = 0x7da;
+        break;
+      case 0x802:
+      case 0x80c:
+        uVar2 = 0x7f8;
+        break;
+      case 0x820:
+      case 0x82a:
+        uVar2 = 0x816;
+        break;
+      case 0x852:
+        uVar2 = 0x848;
+        break;
+      case 0x870:
+      case 0x87a:
+        uVar2 = 0x866;
+      }
+    }
+    FUN_140f12aa0(&puStack_28,&UNK_1434c78e8,uVar2);
+    puVar1 = &UNK_1434c7900;
+  }
+  else {
+    if (Kind != '\x02') {
+      if (ID == 0x1333) {
+        ID = 0xbb9;
+      }
+      else if (ID == 0x132e) {
+        ID = 0x1112;
+      }
+      FUN_140f12aa0(&puStack_18,&UNK_1434c79c8,ID);
+      puVar1 = &UNK_143344a50;
+      if (iStack_10 != 0) {
+        puVar1 = puStack_18;
+      }
+      FUN_140f12aa0(resultBuffer,&UNK_1434c79e0,puVar1,puVar1);
+      puStack_28 = puStack_18;
+      goto LAB_140c95eb2;
+    }
+    FUN_140f12aa0(&puStack_28,&UNK_1434c7950);
+    puVar1 = &UNK_1434c7970;
+  }
+  puVar3 = &UNK_143344a50;
+  if (iStack_20 != 0) {
+    puVar3 = puStack_28;
+  }
+  FUN_140f12aa0(resultBuffer,puVar1,puVar3,puVar3);
+LAB_140c95eb2:
+  if (puStack_28 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return resultBuffer;
+}
+
+// MIAUIFunctionLibrary:GetPlatformTextureKind   [reconstructed]
+// static EPlatformTextureKind GetPlatformTextureKind()
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 102
+// Body RVA 0xC95F80   Wrapper RVA 0xEE8B60
+// Translated from static evidence. Execution in the retail game is unverified.
+uchar MIAUIFunctionLibrary__GetPlatformTextureKind(void)
+
+{
+  int iVar1;
+  undefined *puVar2;
+  uchar uVar3;
+  undefined *puStack_18;
+  int iStack_10;
+  
+  FUN_1424f3510(&puStack_18);
+  puVar2 = &UNK_143344a50;
+  if (iStack_10 != 0) {
+    puVar2 = puStack_18;
+  }
+  iVar1 = func_0x000140f36500(puVar2,&UNK_14341e870);
+  if (iVar1 == 0) {
+    uVar3 = '\0';
+  }
+  else {
+    puVar2 = &UNK_143344a50;
+    if (iStack_10 != 0) {
+      puVar2 = puStack_18;
+    }
+    iVar1 = func_0x000140f36500(puVar2,&UNK_1434c78d0);
+    uVar3 = '\x01';
+    if (iVar1 != 0) {
+      uVar3 = '\x02';
+    }
+  }
+  if (puStack_18 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return uVar3;
+}
+
+// MIAUIFunctionLibrary:GetSimpleTextTable   [reconstructed]
+// static FText GetSimpleTextTable(UDataTable* Table, const FString& Label)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 97
+// Body RVA 0xC96000   Wrapper RVA 0xEE8B90
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAUIFunctionLibrary__GetSimpleTextTable(void *resultBuffer,void *Table,void *Label)
+
+{
+  ulonglong uVar1;
+  longlong lVar2;
+  byte bVar3;
+  int iVar4;
+  longlong lVar5;
+  ulonglong *puVar6;
+  longlong *plVar7;
+  undefined *puVar8;
+  int iVar9;
+  longlong *plVar10;
+  undefined1 auStackX_20 [8];
+  
+  if (Table != (void *)0x0) {
+    lVar5 = FUN_140eef7c0();
+    if (lVar5 != 0) {
+      if ((*(int *)(lVar5 + 0x38) <= *(int *)(*(longlong *)((longlong)Table + 0x28) + 0x38)) &&
+         (*(longlong *)
+           (*(longlong *)(*(longlong *)((longlong)Table + 0x28) + 0x30) +
+           (longlong)*(int *)(lVar5 + 0x38) * 8) == lVar5 + 0x30)) {
+        if (*(int *)((longlong)Label + 8) == 0) {
+          puVar8 = &UNK_143344a50;
+        }
+        else {
+          puVar8 = *(undefined **)Label;
+        }
+        puVar6 = (ulonglong *)FUN_141037de0(auStackX_20,puVar8,1);
+        uVar1 = *puVar6;
+        if (*(longlong *)((longlong)Table + 0x28) != 0) {
+          lVar5 = FUN_140eef7c0();
+          if (lVar5 != 0) {
+            if ((*(int *)(lVar5 + 0x38) <= *(int *)(*(longlong *)((longlong)Table + 0x28) + 0x38))
+               && (*(longlong *)
+                    (*(longlong *)(*(longlong *)((longlong)Table + 0x28) + 0x30) +
+                    (longlong)*(int *)(lVar5 + 0x38) * 8) == lVar5 + 0x30)) {
+              bVar3 = func_0x00014103b690(uVar1 & 0xffffffff,0);
+              iVar9 = (int)(uVar1 >> 0x20);
+              if ((iVar9 == 0 & bVar3) == 0) {
+                plVar7 = (longlong *)(**(code **)(*(longlong *)Table + 0x278))(Table);
+                if ((int)plVar7[1] != *(int *)((longlong)plVar7 + 0x34)) {
+                  iVar4 = func_0x000141043dc0(uVar1 & 0xffffffff);
+                  plVar10 = plVar7 + 7;
+                  if ((longlong *)plVar7[8] != (longlong *)0x0) {
+                    plVar10 = (longlong *)plVar7[8];
+                  }
+                  iVar9 = *(int *)((longlong)plVar10 +
+                                  ((longlong)(int)plVar7[9] - 1U & (longlong)(iVar4 + iVar9)) * 4);
+                  if (iVar9 != -1) {
+                    do {
+                      lVar5 = *plVar7 + (longlong)iVar9 * 0x18;
+                      if (*(ulonglong *)(*plVar7 + (longlong)iVar9 * 0x18) == uVar1) {
+                        plVar7 = (longlong *)(lVar5 + 8);
+                        if (lVar5 == 0) {
+                          plVar7 = (longlong *)0x0;
+                        }
+                        if ((plVar7 != (longlong *)0x0) && (lVar5 = *plVar7, lVar5 != 0)) {
+                          *(undefined8 *)resultBuffer = *(undefined8 *)(lVar5 + 8);
+                          lVar2 = *(longlong *)(lVar5 + 0x10);
+                          *(longlong *)((longlong)resultBuffer + 8) = lVar2;
+                          if (lVar2 != 0) {
+                            LOCK();
+                            *(int *)(lVar2 + 8) = *(int *)(lVar2 + 8) + 1;
+                            UNLOCK();
+                          }
+                          *(undefined4 *)((longlong)resultBuffer + 0x10) =
+                               *(undefined4 *)(lVar5 + 0x18);
+                          goto LAB_140c96141;
+                        }
+                        break;
+                      }
+                      iVar9 = *(int *)(lVar5 + 0x10);
+                    } while (iVar9 != -1);
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_140f4f560(resultBuffer);
+LAB_140c96141:
+  if (*(longlong *)Label != 0) {
+    FUN_140f3d0b0();
+  }
+  return resultBuffer;
+}
+
+// MIAUIFunctionLibrary:GetTutorialPictureSoftObject   [reconstructed]
+// static TSoftObjectPtr<UTexture2D> GetTutorialPictureSoftObject(const int32 ID)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 85
+// Body RVA 0xC96260   Wrapper RVA 0xEE8E50
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAUIFunctionLibrary__GetTutorialPictureSoftObject(int ID)
+
+{
+  int iVar1;
+  longlong lVar2;
+  int iVar3;
+  undefined *puVar4;
+  undefined4 *puVar5;
+  undefined4 in_register_0000000c;
+  undefined4 *puVar6;
+  undefined4 in_EDX;
+  undefined *puVar7;
+  undefined *puVar8;
+  longlong lVar9;
+  undefined *puStack_98;
+  undefined8 uStack_90;
+  undefined *puStack_88;
+  int iStack_80;
+  undefined *puStack_78;
+  int iStack_70;
+  undefined4 uStack_68;
+  undefined4 uStack_64;
+  undefined4 uStack_60;
+  undefined4 uStack_5c;
+  undefined1 auStack_58 [16];
+  undefined8 uStack_48;
+  longlong lStack_40;
+  ulonglong uStack_38;
+  
+  puVar6 = (undefined4 *)CONCAT44(in_register_0000000c,ID);
+  FUN_140f12aa0(&puStack_78,&UNK_1434c7a50,in_EDX);
+  puStack_98 = (undefined *)0x0;
+  uStack_90 = 0;
+  FUN_1405dd520(&puStack_98,3);
+  uStack_90._0_4_ = (int)uStack_90 + 3;
+  if (uStack_90._4_4_ < (int)uStack_90) {
+    FUN_1405dd4a0(&puStack_98);
+  }
+  iVar1 = uStack_90._4_4_;
+  puVar7 = puStack_98;
+  FUN_140f302e0(puStack_98,&UNK_1434c7ad0,6);
+  FUN_1424f3510(&puStack_88);
+  puVar4 = &UNK_143344a50;
+  if (iStack_80 != 0) {
+    puVar4 = puStack_88;
+  }
+  iVar3 = func_0x000140f36500(puVar4,&UNK_14341e870);
+  if (iVar3 != 0) {
+    puVar4 = &UNK_143344a50;
+    if (iStack_80 != 0) {
+      puVar4 = puStack_88;
+    }
+    iVar3 = func_0x000140f36500(puVar4,&UNK_1434c78d0);
+    if (iVar3 != 0) goto LAB_140c9636c;
+  }
+  puVar4 = puStack_88;
+  uStack_90._0_4_ = iStack_80;
+  if ((iStack_80 != 0) || (iVar1 != 0)) {
+    FUN_1405ed9f0(&puStack_98,iStack_80,iVar1);
+    puVar7 = puStack_98;
+    func_0x000143281ac9(puStack_98,puVar4,(longlong)iStack_80 * 2);
+  }
+LAB_140c9636c:
+  puVar4 = &UNK_143344a50;
+  if (iStack_70 != 0) {
+    puVar4 = puStack_78;
+  }
+  puVar8 = &UNK_143344a50;
+  if ((int)uStack_90 != 0) {
+    puVar8 = puVar7;
+  }
+  FUN_140f12aa0(&puStack_98,&UNK_1434c7ae0,puVar8,in_EDX,puVar4,puVar4);
+  uStack_48 = 0;
+  lStack_40 = 0;
+  uStack_38 = 0;
+  puVar5 = (undefined4 *)func_0x000140f00ae0(&puStack_98,auStack_58);
+  uStack_68 = *puVar5;
+  uStack_64 = puVar5[1];
+  uStack_60 = puVar5[2];
+  uStack_5c = puVar5[3];
+  FUN_141204810(&uStack_48,&uStack_68);
+  lVar2 = lStack_40;
+  lVar9 = (longlong)(int)uStack_38;
+  *puVar6 = 0xffffffff;
+  *(undefined8 *)(puVar6 + 1) = 0;
+  *(undefined8 *)(puVar6 + 4) = uStack_48;
+  *(undefined8 *)(puVar6 + 6) = 0;
+  puVar6[8] = (int)uStack_38;
+  if ((int)uStack_38 == 0) {
+    puVar6[9] = 0;
+  }
+  else {
+    FUN_1405ed9f0(puVar6 + 6,uStack_38 & 0xffffffff,0);
+    func_0x000143281ac9(*(undefined8 *)(puVar6 + 6),lVar2,lVar9 * 2);
+  }
+  if (lStack_40 != 0) {
+    FUN_140f3d0b0(lStack_40);
+  }
+  if (puStack_98 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  if (puStack_88 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  if (puVar7 != (undefined *)0x0) {
+    FUN_140f3d0b0(puVar7);
+  }
+  if (puStack_78 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return puVar6;
+}
+
+// MIAUIFunctionLibrary:GetUIHelpText   [reconstructed]
+// static FText GetUIHelpText(const int32 ID)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 80
+// Body RVA 0xC964A0   Wrapper RVA 0xEE8F00
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAUIFunctionLibrary__GetUIHelpText(void *resultBuffer,int ID)
+
+{
+  longlong lVar1;
+  ulonglong uVar2;
+  byte bVar3;
+  int iVar4;
+  undefined8 uVar5;
+  longlong *plVar6;
+  ulonglong *puVar7;
+  longlong lVar8;
+  undefined *puVar9;
+  int iVar10;
+  longlong *plVar11;
+  undefined1 auStackX_20 [8];
+  undefined *puStack_28;
+  int iStack_20;
+  
+  uVar5 = func_0x000140d73860();
+  plVar6 = (longlong *)func_0x000140d73cc0(uVar5,0xb);
+  if (plVar6 == (longlong *)0x0) goto LAB_140c96639;
+  FUN_140f12aa0(&puStack_28,&UNK_1434c7a38,ID);
+  puVar9 = &UNK_143344a50;
+  if (iStack_20 != 0) {
+    puVar9 = puStack_28;
+  }
+  puVar7 = (ulonglong *)FUN_141037de0(auStackX_20,puVar9,1);
+  uVar2 = *puVar7;
+  if ((plVar6[5] == 0) || (lVar8 = FUN_140eef7c0(), lVar8 == 0)) {
+LAB_140c965f0:
+    lVar8 = 0;
+  }
+  else {
+    if ((*(int *)(plVar6[5] + 0x38) < *(int *)(lVar8 + 0x38)) ||
+       (*(longlong *)(*(longlong *)(plVar6[5] + 0x30) + (longlong)*(int *)(lVar8 + 0x38) * 8) !=
+        lVar8 + 0x30)) goto LAB_140c965f0;
+    bVar3 = func_0x00014103b690(uVar2 & 0xffffffff,0);
+    iVar10 = (int)(uVar2 >> 0x20);
+    if ((iVar10 == 0 & bVar3) != 0) goto LAB_140c965f0;
+    plVar6 = (longlong *)(**(code **)(*plVar6 + 0x278))(plVar6);
+    lVar8 = 0;
+    if ((int)plVar6[1] != *(int *)((longlong)plVar6 + 0x34)) {
+      iVar4 = func_0x000141043dc0(uVar2 & 0xffffffff);
+      plVar11 = plVar6 + 7;
+      if ((longlong *)plVar6[8] != (longlong *)0x0) {
+        plVar11 = (longlong *)plVar6[8];
+      }
+      iVar10 = *(int *)((longlong)plVar11 +
+                       ((longlong)(int)plVar6[9] - 1U & (longlong)(iVar4 + iVar10)) * 4);
+      if (iVar10 != -1) {
+        do {
+          lVar1 = *plVar6 + (longlong)iVar10 * 0x18;
+          if (*(ulonglong *)(*plVar6 + (longlong)iVar10 * 0x18) == uVar2) {
+            plVar6 = (longlong *)(lVar1 + 8);
+            if (lVar1 == 0) {
+              plVar6 = (longlong *)0x0;
+            }
+            if (plVar6 != (longlong *)0x0) {
+              lVar8 = *plVar6;
+            }
+            break;
+          }
+          iVar10 = *(int *)(lVar1 + 0x10);
+        } while (iVar10 != -1);
+      }
+    }
+  }
+  if (puStack_28 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  if (lVar8 != 0) {
+    *(undefined8 *)resultBuffer = *(undefined8 *)(lVar8 + 8);
+    lVar1 = *(longlong *)(lVar8 + 0x10);
+    *(longlong *)((longlong)resultBuffer + 8) = lVar1;
+    if (lVar1 != 0) {
+      LOCK();
+      *(int *)(lVar1 + 8) = *(int *)(lVar1 + 8) + 1;
+      UNLOCK();
+    }
+    *(undefined4 *)((longlong)resultBuffer + 0x10) = *(undefined4 *)(lVar8 + 0x18);
+    return resultBuffer;
+  }
+LAB_140c96639:
+  FUN_140f4f560(resultBuffer);
+  return resultBuffer;
+}
+
+// MIAUIFunctionLibrary:IsDecideRR   [adapter]
+// static bool IsDecideRR()
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 76
+// Body RVA 0xC96650   Wrapper RVA 0xEE8FE0
+// Uses available UE platform and input settings. Private controller preferences and console licensing region are not modeled. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAUIFunctionLibrary__IsDecideRR(void)
+
+{
+  return _DAT_1447baec8 == _DAT_1447b9890;
+}
+
+// MIAUIFunctionLibrary:NotEqual_Option   [reconstructed]
+// static bool NotEqual_Option(const FMIAOption& A, const FMIAOption& B)
+// Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp line 31
+// Body RVA 0xC966B0   Wrapper RVA 0xEE9210
+// 
+bool MIAUIFunctionLibrary__NotEqual_Option(void *A,void *B)
+
+{
+  if ((((((((*(char *)A == *(char *)B) && (*(char *)((longlong)A + 1) == *(char *)((longlong)B + 1))
+           ) && (*(char *)((longlong)A + 2) == *(char *)((longlong)B + 2))) &&
+         (((*(char *)((longlong)A + 3) == *(char *)((longlong)B + 3) &&
+           (*(char *)((longlong)A + 4) == *(char *)((longlong)B + 4))) &&
+          ((*(char *)((longlong)A + 5) == *(char *)((longlong)B + 5) &&
+           ((*(char *)((longlong)A + 6) == *(char *)((longlong)B + 6) &&
+            (*(char *)((longlong)A + 7) == *(char *)((longlong)B + 7))))))))) &&
+        (*(char *)((longlong)A + 8) == *(char *)((longlong)B + 8))) &&
+       ((((((*(char *)((longlong)A + 9) == *(char *)((longlong)B + 9) &&
+            (*(char *)((longlong)A + 10) == *(char *)((longlong)B + 10))) &&
+           (*(char *)((longlong)A + 0xb) == *(char *)((longlong)B + 0xb))) &&
+          ((*(char *)((longlong)A + 0xc) == *(char *)((longlong)B + 0xc) &&
+           (*(char *)((longlong)A + 0xd) == *(char *)((longlong)B + 0xd))))) &&
+         (*(char *)((longlong)A + 0xe) == *(char *)((longlong)B + 0xe))) &&
+        (((*(char *)((longlong)A + 0xf) == *(char *)((longlong)B + 0xf) &&
+          (*(char *)((longlong)A + 0x10) == *(char *)((longlong)B + 0x10))) &&
+         (((*(char *)((longlong)A + 0x11) == *(char *)((longlong)B + 0x11) &&
+           (((*(char *)((longlong)A + 0x12) == *(char *)((longlong)B + 0x12) &&
+             (*(char *)((longlong)A + 0x13) == *(char *)((longlong)B + 0x13))) &&
+            (*(float *)((longlong)B + 0x14) == *(float *)((longlong)A + 0x14))))) &&
+          (((*(float *)((longlong)B + 0x18) == *(float *)((longlong)A + 0x18) &&
+            (*(char *)((longlong)A + 0x1c) == *(char *)((longlong)B + 0x1c))) &&
+           (*(char *)((longlong)A + 0x1d) == *(char *)((longlong)B + 0x1d))))))))))) &&
+      (((*(char *)((longlong)A + 0x1e) == *(char *)((longlong)B + 0x1e) &&
+        (*(char *)((longlong)A + 0x1f) == *(char *)((longlong)B + 0x1f))) &&
+       ((*(char *)((longlong)A + 0x20) == *(char *)((longlong)B + 0x20) &&
+        (((*(char *)((longlong)A + 0x21) == *(char *)((longlong)B + 0x21) &&
+          (*(char *)((longlong)A + 0x22) == *(char *)((longlong)B + 0x22))) &&
+         (*(char *)((longlong)A + 0x23) == *(char *)((longlong)B + 0x23))))))))) &&
+     ((*(char *)((longlong)A + 0x24) == *(char *)((longlong)B + 0x24) &&
+      (*(char *)((longlong)A + 0x25) == *(char *)((longlong)B + 0x25))))) {
+    return *(char *)((longlong)A + 0x26) != *(char *)((longlong)B + 0x26);
+  }
+  return true;
+}

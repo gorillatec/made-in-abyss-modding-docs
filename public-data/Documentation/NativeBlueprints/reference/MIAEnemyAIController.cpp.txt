@@ -1,0 +1,158 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAEnemyAIController:GetTerritoryLocation   [adapter]
+// FVector GetTerritoryLocation() const
+// Source/MadeInAbyss/Private/MIAEnemyAIController.cpp line 35
+// Body RVA 0xE4C4C0   Wrapper RVA 0xE4C750
+// Territory checks and cached bounds. SDK initializes bounds from the owner spawner. Full native blackboard initialization is separate. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void * MIAEnemyAIController__GetTerritoryLocation(MIAEnemyAIController *self,void *resultBuffer)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = *(undefined4 *)&self->field_0x404;
+  *(undefined8 *)resultBuffer = *(undefined8 *)&self->field_0x3fc;
+  *(undefined4 *)((longlong)resultBuffer + 8) = uVar1;
+  return resultBuffer;
+}
+
+// MIAEnemyAIController:GetTerritoryRadius   [adapter]
+// float GetTerritoryRadius() const
+// Source/MadeInAbyss/Private/MIAEnemyAIController.cpp line 31
+// Body RVA 0xE4C4E0   Wrapper RVA 0xE4C780
+// Territory checks and cached bounds. SDK initializes bounds from the owner spawner. Full native blackboard initialization is separate. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+float MIAEnemyAIController__GetTerritoryRadius(MIAEnemyAIController *self)
+
+{
+  return *(float *)&self->field_0x408;
+}
+
+// MIAEnemyAIController:IsTerritoryInside   [adapter]
+// bool IsTerritoryInside(const FVector Target, float Offset) const
+// Source/MadeInAbyss/Private/MIAEnemyAIController.cpp line 26
+// Body RVA 0xD84500   Wrapper RVA 0xE4C7A0
+// Territory checks and cached bounds. SDK initializes bounds from the owner spawner. Full native blackboard initialization is separate.
+bool MIAEnemyAIController__IsTerritoryInside(MIAEnemyAIController *self,void *Target,float Offset)
+
+{
+  float fVar1;
+  float fVar2;
+  
+  fVar1 = *(float *)((longlong)Target + 4) - *(float *)&self->field_0x400;
+  fVar2 = *(float *)Target - *(float *)&self->field_0x3fc;
+  if (SQRT(fVar1 * fVar1 + fVar2 * fVar2) <= Offset + *(float *)&self->field_0x408) {
+    if ((*(float *)&self->field_0x404 <= *(float *)((longlong)Target + 8)) &&
+       (*(float *)((longlong)Target + 8) <=
+        *(float *)&self->field_0x404 + *(float *)&self->field_0x40c)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIAEnemyAIController:NearCheckFromVector   [adapter]
+// bool NearCheckFromVector(float Length, bool bPlayerOnly, const TArray<FVector> Vectors)
+// Source/MadeInAbyss/Private/MIAEnemyAIController.cpp line 19
+// Body RVA 0xD84560   Wrapper RVA 0xE4C880
+// Checks the selected pawn. Extra party members need a party roster. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAEnemyAIController__NearCheckFromVector
+               (MIAEnemyAIController *self,float Length,bool bPlayerOnly,void *Vectors)
+
+{
+  float *pfVar1;
+  longlong lVar2;
+  int iVar3;
+  undefined8 uVar4;
+  MIAGameModeBase *self_00;
+  undefined8 *puVar5;
+  longlong *plVar6;
+  float *pfVar7;
+  float fVar8;
+  float fVar9;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined8 uStack_4c;
+  undefined4 uStack_44;
+  longlong *plStack_30;
+  undefined8 uStack_28;
+  
+  plStack_30 = (longlong *)0x0;
+  uStack_28 = 0;
+  uVar4 = (**(code **)(*(longlong *)self + 0x150))();
+  self_00 = (MIAGameModeBase *)FUN_140d5a990(uVar4);
+  iVar3 = MIAGameModeBase__GetParty(self_00,bPlayerOnly,&plStack_30);
+  if (iVar3 != 0) {
+    pfVar7 = *(float **)Vectors;
+    pfVar1 = pfVar7 + (longlong)*(int *)((longlong)Vectors + 8) * 3;
+    if (pfVar7 != pfVar1) {
+      do {
+        if (plStack_30 != plStack_30 + (int)uStack_28) {
+          plVar6 = plStack_30;
+          do {
+            lVar2 = *(longlong *)(*plVar6 + 0x130);
+            if (lVar2 == 0) {
+              uStack_4c = _DAT_144755ec8;
+              puVar5 = &uStack_4c;
+              uStack_44 = _DAT_144755ed0;
+            }
+            else {
+              puVar5 = (undefined8 *)&uStack_58;
+              uStack_58 = *(undefined4 *)(lVar2 + 0x1d0);
+              uStack_50 = *(undefined4 *)(lVar2 + 0x1d8);
+              uStack_54 = *(undefined4 *)(lVar2 + 0x1d4);
+            }
+            fVar9 = (float)*puVar5 - *pfVar7;
+            fVar8 = *(float *)((longlong)puVar5 + 4) - pfVar7[1];
+            if (SQRT(fVar8 * fVar8 + fVar9 * fVar9) < Length) {
+              if (plStack_30 != (longlong *)0x0) {
+                FUN_140f3d0b0(plStack_30);
+              }
+              if (*(longlong *)Vectors != 0) {
+                FUN_140f3d0b0();
+              }
+              return true;
+            }
+            plVar6 = plVar6 + 1;
+          } while (plVar6 != plStack_30 + (int)uStack_28);
+        }
+        pfVar7 = pfVar7 + 3;
+      } while (pfVar7 != pfVar1);
+    }
+  }
+  if (plStack_30 != (longlong *)0x0) {
+    FUN_140f3d0b0(plStack_30);
+  }
+  if (*(longlong *)Vectors != 0) {
+    FUN_140f3d0b0();
+  }
+  return false;
+}
+
+// MIAEnemyAIController:PlayerIsInsideTerritory   [adapter]
+// bool PlayerIsInsideTerritory() const
+// Source/MadeInAbyss/Private/MIAEnemyAIController.cpp line 14
+// Body RVA 0xD84970   Wrapper RVA 0xE4CA00
+// Territory checks and cached bounds. SDK initializes bounds from the owner spawner. Full native blackboard initialization is separate.
+bool MIAEnemyAIController__PlayerIsInsideTerritory(MIAEnemyAIController *self)
+
+{
+  void *pvVar1;
+  longlong lVar2;
+  
+  pvVar1 = self->OwnerPawn;
+  if (pvVar1 != (void *)0x0) {
+    lVar2 = FUN_140e4cc20();
+    if (((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+        (*(longlong *)
+          (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+          (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) &&
+       (*(longlong *)((longlong)pvVar1 + 0x968) != 0)) {
+      return (bool)*(undefined1 *)(*(longlong *)((longlong)pvVar1 + 0x968) + 0x280);
+    }
+  }
+  return false;
+}

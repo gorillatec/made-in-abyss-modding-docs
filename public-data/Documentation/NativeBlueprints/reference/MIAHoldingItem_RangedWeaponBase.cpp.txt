@@ -1,0 +1,75 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAHoldingItem_RangedWeaponBase:GetBulletClass   [reconstructed]
+// TSubclassOf<AMIAProjectileBase> GetBulletClass(int32 BulletID) const
+// Source/MadeInAbyss/Private/MIAHoldingItem_RangedWeaponBase.cpp line 13
+// Body RVA 0xDB7CD0   Wrapper RVA 0xE91840
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAHoldingItem_RangedWeaponBase__GetBulletClass
+                 (MIAHoldingItem_RangedWeaponBase *self,int BulletID)
+
+{
+  undefined1 *puVar1;
+  longlong lVar2;
+  int iVar3;
+  undefined8 *puVar4;
+  undefined4 in_register_00000014;
+  undefined8 *puVar5;
+  int in_R8D;
+  undefined1 *puVar6;
+  int *piStack_18;
+  undefined8 uStack_10;
+  
+  puVar5 = (undefined8 *)CONCAT44(in_register_00000014,BulletID);
+  puVar1 = &self->field_0x318;
+  if (*(int *)&self->field_0x320 != *(int *)&self->field_0x34c) {
+    puVar6 = &self->field_0x350;
+    if (*(undefined1 **)&self->field_0x358 != (undefined1 *)0x0) {
+      puVar6 = *(undefined1 **)&self->field_0x358;
+    }
+    iVar3 = *(int *)(puVar6 + ((longlong)*(int *)&self->field_0x360 - 1U & (longlong)in_R8D) * 4);
+    if (iVar3 != -1) {
+      do {
+        if (*(int *)(*(longlong *)puVar1 + (longlong)iVar3 * 0x18) == in_R8D) goto LAB_140db7d63;
+        iVar3 = *(int *)(*(longlong *)puVar1 + 0x10 + (longlong)iVar3 * 0x18);
+      } while (iVar3 != -1);
+    }
+  }
+  piStack_18 = (int *)0x0;
+  uStack_10 = 0;
+  FUN_140db7690(puVar1,&piStack_18);
+  if (0 < (int)uStack_10) {
+    in_R8D = *piStack_18;
+  }
+  if (piStack_18 != (int *)0x0) {
+    FUN_140f3d0b0();
+  }
+LAB_140db7d63:
+  if (*(int *)&self->field_0x320 != *(int *)&self->field_0x34c) {
+    puVar6 = &self->field_0x350;
+    if (*(undefined1 **)&self->field_0x358 != (undefined1 *)0x0) {
+      puVar6 = *(undefined1 **)&self->field_0x358;
+    }
+    iVar3 = *(int *)(puVar6 + ((longlong)*(int *)&self->field_0x360 - 1U & (longlong)in_R8D) * 4);
+    if (iVar3 != -1) {
+      do {
+        lVar2 = *(longlong *)puVar1 + (longlong)iVar3 * 0x18;
+        if (*(int *)(*(longlong *)puVar1 + (longlong)iVar3 * 0x18) == in_R8D) {
+          puVar4 = (undefined8 *)(lVar2 + 8);
+          if (lVar2 == 0) {
+            puVar4 = (undefined8 *)0x0;
+          }
+          if (puVar4 != (undefined8 *)0x0) {
+            *puVar5 = *puVar4;
+            return puVar5;
+          }
+          break;
+        }
+        iVar3 = *(int *)(lVar2 + 0x10);
+      } while (iVar3 != -1);
+    }
+  }
+  *puVar5 = 0;
+  return puVar5;
+}

@@ -1,0 +1,92 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// ButtonIconWidget:ConvertSpriteIdFromButtonId   [adapter]
+// int32 ConvertSpriteIdFromButtonId(const EButtonIconId ButtonId, const bool bNotConv)
+// Source/MadeInAbyss/Private/ButtonIconWidget.cpp line 37
+// Body RVA 0xD68430   Wrapper RVA 0xDF9BE0
+// Uses default keyboard/QTE conversion. Device-specific remaps vary by controller.
+int ButtonIconWidget__ConvertSpriteIdFromButtonId
+              (ButtonIconWidget *self,uchar ButtonId,bool bNotConv)
+
+{
+  char cVar1;
+  int iVar2;
+  uint ButtonId_00;
+  uint uVar3;
+  
+  ButtonId_00 = (uint)ButtonId;
+  if (bNotConv) {
+    return (uint)ButtonId;
+  }
+  if (ButtonId == '\x1a') {
+    ButtonId_00 = (uint)(self->bIsDecideRR != false);
+LAB_140d68460:
+    uVar3 = ButtonId_00;
+    if (0x1b < ButtonId_00) goto LAB_140d68467;
+  }
+  else {
+    if (ButtonId == '\x1b') {
+      ButtonId_00 = (uint)(self->bIsDecideRR == false);
+      goto LAB_140d68460;
+    }
+    if (((ButtonId != '\x05') || (self->bPlatformPC == false)) || (self->field_0x2aa != '\0'))
+    goto LAB_140d68460;
+    ButtonId_00 = 0x1c;
+LAB_140d68467:
+    uVar3 = ButtonId_00 - 2;
+  }
+  cVar1 = self->field_0x2aa;
+  if (self->bMainScreen == false) {
+    if (cVar1 != '\x03') {
+      return uVar3;
+    }
+    if (self->bQTEButton != false) goto LAB_140d68504;
+  }
+  else if ((ButtonId != '\x13') || (cVar1 != '\x03')) {
+    if (self->bFixedButton != false) {
+      if (cVar1 == '\x03') {
+        iVar2 = MIAUIFunctionLibrary__ConvDefaultKeyboardId(ButtonId_00,true);
+        return iVar2;
+      }
+      return uVar3;
+    }
+    if (self->bQTEButton == false) {
+      iVar2 = MIAUIFunctionLibrary__GetKeyConfigIconId
+                        ((uchar)ButtonId_00,self->bMainScreen,cVar1 != '\x03');
+      if (iVar2 == -1) {
+        return uVar3;
+      }
+      return iVar2;
+    }
+    if (cVar1 != '\x03') {
+      return uVar3;
+    }
+LAB_140d68504:
+    iVar2 = MIAUIFunctionLibrary__ConvertQTEKeyboardId(ButtonId_00);
+    return iVar2;
+  }
+  iVar2 = MIAUIFunctionLibrary__ConvDefaultKeyboardId(ButtonId_00,false);
+  return iVar2;
+}
+
+// ButtonIconWidget:SetTextureKind   [reconstructed]
+// bool SetTextureKind(const EButtonTextureKind InKind)
+// Source/MadeInAbyss/Private/ButtonIconWidget.cpp line 17
+// Body RVA 0xD685A0   Wrapper RVA 0xDF9CF0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool ButtonIconWidget__SetTextureKind(ButtonIconWidget *self,uchar InKind)
+
+{
+  bool bVar1;
+  
+  if (InKind == '\x04') {
+    InKind = MIAUIFunctionLibrary__GetButtonTextureKind();
+  }
+  self->field_0x2aa = InKind;
+  bVar1 = MIAUIFunctionLibrary__IsDecideRR();
+  self->bIsDecideRR = bVar1;
+  bVar1 = LibUtilities__IsPCPlatform();
+  self->bPlatformPC = bVar1;
+  return false;
+}

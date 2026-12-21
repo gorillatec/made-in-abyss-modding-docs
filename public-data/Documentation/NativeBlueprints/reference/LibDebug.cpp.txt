@@ -1,0 +1,24 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// LibDebug:MarkPackageDirty   [verified]
+// static void MarkPackageDirty(const AActor* Actor)
+// Source/MadeInAbyss/Private/LibDebug.cpp line 192
+// Body RVA 0x5DD580   Wrapper RVA 0xE01120
+// Win64 returns immediately. This address serves 12 catalog entries.
+void LibDebug__MarkPackageDirty(void *Actor)
+
+{
+  return;
+}
+
+// LibDebug:TArraySortByLabel   [verified]
+// static void TArraySortByLabel(UPARAM(Ref) TArray<AActor*>& List)
+// Source/MadeInAbyss/Private/LibDebug.cpp line 37
+// Body RVA 0x5DD580   Wrapper RVA 0xE017B0
+// Win64 returns immediately. Shared implementation typed as LibDebug:MarkPackageDirty. Review this method’s own wrapper. This address serves 12 catalog entries.
+void LibDebug__MarkPackageDirty(void *Actor)
+
+{
+  return;
+}

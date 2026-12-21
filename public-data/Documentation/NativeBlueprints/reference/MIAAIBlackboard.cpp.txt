@@ -1,0 +1,836 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAAIBlackboard:GetBlackboardValueAsInt   [reconstructed]
+// int32 GetBlackboardValueAsInt(const FName& KeyName) const
+// Source/MadeInAbyss/Private/MIAAIBlackboard.cpp line 42
+// Body RVA 0xE10940   Wrapper RVA 0xE10F60
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int MIAAIBlackboard__GetBlackboardValueAsInt(MIAAIBlackboard *self,longlong *KeyName)
+
+{
+  int *piVar1;
+  void *pvVar2;
+  byte bVar3;
+  longlong lVar4;
+  longlong lVar5;
+  longlong lVar6;
+  
+  pvVar2 = self->BlackboardComponent;
+  bVar3 = FUN_142c4f940();
+  lVar4 = *(longlong *)((longlong)pvVar2 + 0xc0);
+  if ((lVar4 != 0) && (bVar3 != 0xff)) {
+    if (*(byte *)(lVar4 + 0x4c) <= bVar3) {
+      lVar4 = *(longlong *)(lVar4 + 0x38) +
+              ((ulonglong)bVar3 - (ulonglong)*(byte *)(lVar4 + 0x4c)) * 0x18;
+      goto code_r0x000142c51ab4;
+    }
+    if (*(longlong *)(lVar4 + 0x30) != 0) {
+      lVar4 = func_0x000142c4f910(*(longlong *)(lVar4 + 0x30),bVar3);
+      goto code_r0x000142c51ab4;
+    }
+  }
+  lVar4 = 0;
+code_r0x000142c51ab4:
+  if (((lVar4 != 0) && (*(longlong *)(lVar4 + 8) != 0)) &&
+     (lVar6 = *(longlong *)(*(longlong *)(lVar4 + 8) + 0x10), lVar5 = FUN_142ccc100(),
+     lVar6 == lVar5)) {
+    if ((*(int *)((longlong)pvVar2 + 0xd0) == 0) ||
+       (*(int *)((longlong)pvVar2 + 0xe0) <= (int)(uint)bVar3)) {
+      lVar6 = 0;
+    }
+    else {
+      lVar6 = (ulonglong)*(ushort *)(*(longlong *)((longlong)pvVar2 + 0xd8) + (ulonglong)bVar3 * 2)
+              + *(longlong *)((longlong)pvVar2 + 200);
+    }
+    piVar1 = (int *)(lVar6 + (ulonglong)(*(byte *)(*(longlong *)(lVar4 + 8) + 0x2b) >> 1 & 1) * 4);
+    if (piVar1 != (int *)0x0) {
+      return *piVar1;
+    }
+  }
+  return 0;
+}
+
+// MIAAIBlackboard:GetBlackboardValueAsVectorEx   [reconstructed]
+// FVector GetBlackboardValueAsVectorEx(const FBlackboardKeySelector& InTargetKey) const
+// Source/MadeInAbyss/Private/MIAAIBlackboard.cpp line 31
+// Body RVA 0xC7B4C0   Wrapper RVA 0xE110D0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIAAIBlackboard__GetBlackboardValueAsVectorEx
+                 (MIAAIBlackboard *self,void *resultBuffer,void *InTargetKey)
+
+{
+  byte bVar1;
+  void *pvVar2;
+  undefined4 uVar3;
+  char cVar4;
+  longlong lVar5;
+  undefined8 *puVar6;
+  undefined8 uVar7;
+  byte bVar8;
+  longlong lVar9;
+  ulonglong uVar10;
+  longlong lVar11;
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  
+  lVar11 = 0;
+  uStack_18 = 0xffc00000ffc00000;
+  uStack_10 = 0xffc00000;
+  if ((*(longlong *)((longlong)InTargetKey + 0x18) == 0) || (lVar5 = FUN_142ccd1a0(), lVar5 == 0)) {
+LAB_140c7b527:
+    lVar9 = 0;
+  }
+  else {
+    lVar9 = *(longlong *)((longlong)InTargetKey + 0x18);
+    if ((*(int *)(lVar9 + 0x38) < *(int *)(lVar5 + 0x38)) ||
+       (*(longlong *)(*(longlong *)(lVar9 + 0x30) + (longlong)*(int *)(lVar5 + 0x38) * 8) !=
+        lVar5 + 0x30)) goto LAB_140c7b527;
+  }
+  lVar5 = FUN_142cccb10();
+  if (lVar9 == lVar5) {
+    bVar1 = *(byte *)((longlong)InTargetKey + 0x20);
+    uVar10 = (ulonglong)bVar1;
+    pvVar2 = self->BlackboardComponent;
+    if (((*(longlong *)((longlong)pvVar2 + 0xc0) != 0) &&
+        (lVar5 = func_0x000142c4f910(*(longlong *)((longlong)pvVar2 + 0xc0),uVar10), lVar5 != 0)) &&
+       (*(longlong *)(lVar5 + 8) != 0)) {
+      lVar9 = FUN_142cccb10();
+      uVar3 = _DAT_1449227c8;
+      lVar5 = *(longlong *)(lVar5 + 8);
+      if (*(longlong *)(lVar5 + 0x10) == lVar9) {
+        bVar8 = *(byte *)(lVar5 + 0x2b) >> 1 & 1;
+        if (bVar8 != 0) {
+          lVar5 = *(longlong *)(*(longlong *)((longlong)pvVar2 + 0xe8) + uVar10 * 8);
+        }
+        if ((*(int *)((longlong)pvVar2 + 0xd0) != 0) &&
+           ((int)(uint)bVar1 < *(int *)((longlong)pvVar2 + 0xe0))) {
+          lVar11 = (ulonglong)*(ushort *)(*(longlong *)((longlong)pvVar2 + 0xd8) + uVar10 * 2) +
+                   *(longlong *)((longlong)pvVar2 + 200);
+        }
+        if (lVar11 + (ulonglong)bVar8 * 4 == 0) {
+          *(undefined8 *)resultBuffer = _DAT_1449227c0;
+          uStack_10 = uVar3;
+        }
+        else {
+          puVar6 = (undefined8 *)func_0x000142c51630(&uStack_18,lVar5);
+          *(undefined8 *)resultBuffer = *puVar6;
+          uStack_10 = *(undefined4 *)(puVar6 + 1);
+        }
+        goto LAB_140c7b7c8;
+      }
+    }
+    *(undefined8 *)resultBuffer = _DAT_1449227c0;
+    uStack_10 = _DAT_1449227c8;
+    goto LAB_140c7b7c8;
+  }
+  if ((*(longlong *)((longlong)InTargetKey + 0x18) == 0) || (lVar5 = FUN_142ccd1a0(), lVar5 == 0)) {
+LAB_140c7b659:
+    lVar9 = 0;
+  }
+  else {
+    lVar9 = *(longlong *)((longlong)InTargetKey + 0x18);
+    if ((*(int *)(lVar9 + 0x38) < *(int *)(lVar5 + 0x38)) ||
+       (*(longlong *)(*(longlong *)(lVar9 + 0x30) + (longlong)*(int *)(lVar5 + 0x38) * 8) !=
+        lVar5 + 0x30)) goto LAB_140c7b659;
+  }
+  lVar5 = FUN_142ccc540();
+  if (lVar9 == lVar5) {
+    bVar1 = *(byte *)((longlong)InTargetKey + 0x20);
+    uVar10 = (ulonglong)bVar1;
+    pvVar2 = self->BlackboardComponent;
+    if (((*(longlong *)((longlong)pvVar2 + 0xc0) == 0) ||
+        (lVar5 = func_0x000142c4f910(*(longlong *)((longlong)pvVar2 + 0xc0),uVar10), lVar5 == 0)) ||
+       (*(longlong *)(lVar5 + 8) == 0)) {
+LAB_140c7b6f9:
+      lVar11 = _DAT_143c49c80;
+    }
+    else {
+      lVar9 = FUN_142ccc540();
+      lVar5 = *(longlong *)(lVar5 + 8);
+      if (*(longlong *)(lVar5 + 0x10) != lVar9) goto LAB_140c7b6f9;
+      bVar8 = *(byte *)(lVar5 + 0x2b) >> 1 & 1;
+      if (bVar8 != 0) {
+        lVar5 = *(longlong *)(*(longlong *)((longlong)pvVar2 + 0xe8) + uVar10 * 8);
+      }
+      if ((*(int *)((longlong)pvVar2 + 0xd0) != 0) &&
+         ((int)(uint)bVar1 < *(int *)((longlong)pvVar2 + 0xe0))) {
+        lVar11 = (ulonglong)*(ushort *)(*(longlong *)((longlong)pvVar2 + 0xd8) + uVar10 * 2) +
+                 *(longlong *)((longlong)pvVar2 + 200);
+      }
+      if (lVar11 + (ulonglong)bVar8 * 4 == 0) goto LAB_140c7b6f9;
+      lVar11 = FUN_142c51600(lVar5);
+    }
+    if (lVar11 == 0) goto LAB_140c7b7ba;
+    lVar5 = FUN_14291ae70();
+    if ((*(int *)(*(longlong *)(lVar11 + 0x10) + 0x38) < *(int *)(lVar5 + 0x38)) ||
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)(lVar11 + 0x10) + 0x30) + (longlong)*(int *)(lVar5 + 0x38) * 8)
+        != lVar5 + 0x30)) goto LAB_140c7b7ba;
+    uVar7 = FUN_140ee1110();
+    cVar4 = FUN_1410c1ee0(*(undefined8 *)(lVar11 + 0x10),uVar7);
+    if (cVar4 != '\0') {
+      FUN_140ee1240(resultBuffer,lVar11);
+      return resultBuffer;
+    }
+    lVar11 = *(longlong *)(lVar11 + 0x130);
+    if (lVar11 == 0) {
+      uStack_18 = _DAT_144755ec8;
+      uStack_10 = _DAT_144755ed0;
+    }
+    else {
+      uStack_18 = *(undefined8 *)(lVar11 + 0x1d0);
+      uStack_10 = *(undefined4 *)(lVar11 + 0x1d8);
+    }
+  }
+  else {
+LAB_140c7b7ba:
+  }
+  *(undefined8 *)resultBuffer = uStack_18;
+LAB_140c7b7c8:
+  *(undefined4 *)((longlong)resultBuffer + 8) = uStack_10;
+  return resultBuffer;
+}
+
+// MIAAIBlackboard:SetBlackboardValueAsActor   [reconstructed]
+// void SetBlackboardValueAsActor(const FName& KeyName, AActor* Value)
+// Source/MadeInAbyss/Private/MIAAIBlackboard.cpp line 27
+// Body RVA 0xE10970   Wrapper RVA 0xE111B0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAIBlackboard__SetBlackboardValueAsActor(MIAAIBlackboard *self,longlong *KeyName,void *Value)
+
+{
+  undefined8 *puVar1;
+  longlong lVar2;
+  void *in_0;
+  char cVar3;
+  byte bVar4;
+  longlong lVar5;
+  longlong lVar6;
+  longlong lVar7;
+  byte bVar8;
+  longlong lVar9;
+  undefined1 *puVar10;
+  int iVar11;
+  ulonglong uVar12;
+  undefined1 auStack_138 [32];
+  undefined8 uStack_118;
+  undefined8 uStack_110;
+  uint auStack_108 [2];
+  undefined1 auStack_100 [192];
+  undefined1 *puStack_40;
+  int iStack_38;
+  undefined *puStack_30;
+  
+  in_0 = self->BlackboardComponent;
+  puStack_30 = &UNK_142c5d2f5;
+  bVar4 = FUN_142c4f940();
+  puStack_30 = (undefined *)(_DAT_14463b1c8 ^ (ulonglong)auStack_138);
+  uVar12 = (ulonglong)bVar4;
+  if (((*(longlong *)((longlong)in_0 + 0xc0) == 0) || (lVar5 = func_0x000142c4f910(), lVar5 == 0))
+     || (*(longlong *)(lVar5 + 8) == 0)) {
+code_r0x000140c74190:
+    FUN_14327c220((ulonglong)puStack_30 ^ (ulonglong)auStack_138);
+    return;
+  }
+  lVar6 = FUN_142ccc540();
+  lVar7 = *(longlong *)(lVar5 + 8);
+  if (*(longlong *)(lVar7 + 0x10) != lVar6) goto code_r0x000140c74190;
+  bVar8 = *(byte *)(lVar7 + 0x2b) >> 1 & 1;
+  if ((*(int *)((longlong)in_0 + 0xd0) == 0) ||
+     (*(int *)((longlong)in_0 + 0xe0) <= (int)(uint)bVar4)) {
+    lVar6 = 0;
+  }
+  else {
+    lVar6 = (ulonglong)*(ushort *)(*(longlong *)((longlong)in_0 + 0xd8) + uVar12 * 2) +
+            *(longlong *)((longlong)in_0 + 200);
+  }
+  lVar2 = (ulonglong)bVar8 * 4;
+  lVar6 = lVar6 + lVar2;
+  if (lVar6 == 0) goto code_r0x000140c74190;
+  if (bVar8 != 0) {
+    lVar7 = *(longlong *)(*(longlong *)((longlong)in_0 + 0xe8) + uVar12 * 8);
+  }
+  cVar3 = FUN_142c5d050(lVar7,lVar6,Value);
+  if (((cVar3 == '\0') ||
+      (FUN_142c55810(in_0,bVar4), (*(byte *)(*(longlong *)((longlong)in_0 + 0xc0) + 0x48) & 1) == 0)
+      ) || (cVar3 = FUN_142c53d20(in_0,uVar12), cVar3 == '\0')) goto code_r0x000140c74190;
+  lVar7 = *(longlong *)((longlong)in_0 + 0xa8);
+  if (((lVar7 != 0) || (lVar7 = FUN_142397c20(in_0), lVar7 != 0)) &&
+     (lVar7 = *(longlong *)(lVar7 + 0x138), lVar7 != 0)) {
+    lVar6 = FUN_142cc74d0();
+    if ((*(int *)(lVar6 + 0x38) <= *(int *)(*(longlong *)(lVar7 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)(lVar7 + 0x10) + 0x30) + (longlong)*(int *)(lVar6 + 0x38) * 8)
+        == lVar6 + 0x30)) goto code_r0x000140c73f6f;
+  }
+  lVar7 = 0;
+code_r0x000140c73f6f:
+  FUN_142c49880(lVar7,auStack_108,*(undefined8 *)((longlong)in_0 + 0xc0));
+  do {
+    uVar12 = (ulonglong)auStack_108[0];
+    do {
+      iVar11 = (int)uVar12;
+      if (iStack_38 <= iVar11) {
+code_r0x000140c74175:
+        if (puStack_40 != (undefined1 *)0x0) {
+          FUN_140f3d0b0(puStack_40);
+        }
+        goto code_r0x000140c74190;
+      }
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+      if (*(int *)(puVar10 + (longlong)iVar11 * 0x18 + 0x10) == -1) goto code_r0x000140c74175;
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+      lVar7 = FUN_1412147f0(**(longlong **)(puVar10 + (longlong)iVar11 * 0x18) +
+                            (longlong)*(int *)(puVar10 + (longlong)iVar11 * 0x18 + 0x10) * 0x18 + 8)
+      ;
+      if ((lVar7 != 0) && (cVar3 = FUN_142c5d480(in_0,lVar7), cVar3 != '\0')) {
+        lVar6 = func_0x0001410a6cc0(lVar7);
+        if (lVar6 == 0) {
+          bVar4 = 0xff;
+        }
+        else {
+          bVar4 = FUN_142c4f9d0(lVar6,lVar5);
+        }
+        if (bVar4 != 0xff) {
+          lVar6 = *(longlong *)(lVar5 + 8);
+          if ((*(byte *)(lVar6 + 0x2b) & 2) != 0) {
+            lVar6 = *(longlong *)(*(longlong *)(lVar7 + 0xe8) + (ulonglong)(uint)bVar4 * 8);
+          }
+          if ((*(int *)(lVar7 + 0xd0) == 0) || (*(int *)(lVar7 + 0xe0) <= (int)(uint)bVar4)) {
+            lVar9 = 0;
+          }
+          else {
+            lVar9 = (ulonglong)*(ushort *)(*(longlong *)(lVar7 + 0xd8) + (ulonglong)bVar4 * 2) +
+                    *(longlong *)(lVar7 + 200);
+          }
+          FUN_142c5d050(lVar6,lVar9 + lVar2,Value);
+          FUN_142c55810(lVar7,bVar4);
+        }
+      }
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+      lVar7 = (longlong)(int)auStack_108[0];
+      iVar11 = *(int *)(puVar10 + lVar7 * 0x18 + 0x14);
+      *(int *)(puVar10 + lVar7 * 0x18 + 0x10) = iVar11;
+      puVar1 = (undefined8 *)(puVar10 + lVar7 * 0x18);
+      if (iVar11 != -1) {
+        do {
+          uStack_118 = puVar1[1];
+          *(undefined4 *)((longlong)puVar1 + 0x14) =
+               *(undefined4 *)(*(longlong *)*puVar1 + 0x10 + (longlong)iVar11 * 0x18);
+          uStack_110 = *(undefined8 *)(*(longlong *)*puVar1 + (longlong)iVar11 * 0x18);
+          cVar3 = FUN_14077af20(&uStack_110,&uStack_118);
+          if (cVar3 != '\0') break;
+          iVar11 = *(int *)((longlong)puVar1 + 0x14);
+          *(int *)(puVar1 + 2) = iVar11;
+        } while (iVar11 != -1);
+      }
+      uVar12 = (ulonglong)(int)auStack_108[0];
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+    } while ((*(int *)(puVar10 + uVar12 * 0x18 + 0x10) != -1) ||
+            (iStack_38 + -1 <= (int)auStack_108[0]));
+    auStack_108[0] = auStack_108[0] + 1;
+    func_0x000140c749b0(auStack_108);
+  } while( true );
+}
+
+// MIAAIBlackboard:SetBlackboardValueAsBool   [reconstructed]
+// void SetBlackboardValueAsBool(const FName& KeyName, bool Value)
+// Source/MadeInAbyss/Private/MIAAIBlackboard.cpp line 23
+// Body RVA 0xE10980   Wrapper RVA 0xE11280
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAIBlackboard__SetBlackboardValueAsBool(MIAAIBlackboard *self,longlong *KeyName,bool Value)
+
+{
+  undefined8 *puVar1;
+  longlong lVar2;
+  void *in_0;
+  char cVar3;
+  byte bVar4;
+  longlong lVar5;
+  longlong lVar6;
+  longlong lVar7;
+  byte bVar8;
+  longlong lVar9;
+  undefined1 *puVar10;
+  undefined7 in_register_00000081;
+  int iVar11;
+  ulonglong uVar12;
+  undefined1 auStack_138 [32];
+  undefined8 uStack_118;
+  undefined8 uStack_110;
+  uint auStack_108 [2];
+  undefined1 auStack_100 [192];
+  undefined1 *puStack_40;
+  int iStack_38;
+  undefined *puStack_30;
+  
+  in_0 = self->BlackboardComponent;
+  puStack_30 = &UNK_142c5d1d6;
+  bVar4 = FUN_142c4f940(in_0,KeyName,CONCAT71(in_register_00000081,Value));
+  puStack_30 = (undefined *)(_DAT_14463b1c8 ^ (ulonglong)auStack_138);
+  uVar12 = (ulonglong)bVar4;
+  if (((*(longlong *)((longlong)in_0 + 0xc0) == 0) ||
+      (lVar5 = func_0x000142c4f910(*(longlong *)((longlong)in_0 + 0xc0),uVar12,Value), lVar5 == 0))
+     || (*(longlong *)(lVar5 + 8) == 0)) {
+code_r0x000140c7756d:
+    FUN_14327c220((ulonglong)puStack_30 ^ (ulonglong)auStack_138);
+    return;
+  }
+  lVar6 = FUN_142ccbaf0();
+  lVar7 = *(longlong *)(lVar5 + 8);
+  if (*(longlong *)(lVar7 + 0x10) != lVar6) goto code_r0x000140c7756d;
+  bVar8 = *(byte *)(lVar7 + 0x2b) >> 1 & 1;
+  if ((*(int *)((longlong)in_0 + 0xd0) == 0) ||
+     (*(int *)((longlong)in_0 + 0xe0) <= (int)(uint)bVar4)) {
+    lVar6 = 0;
+  }
+  else {
+    lVar6 = (ulonglong)*(ushort *)(*(longlong *)((longlong)in_0 + 0xd8) + uVar12 * 2) +
+            *(longlong *)((longlong)in_0 + 200);
+  }
+  lVar2 = (ulonglong)bVar8 * 4;
+  lVar6 = lVar6 + lVar2;
+  if (lVar6 == 0) goto code_r0x000140c7756d;
+  if (bVar8 != 0) {
+    lVar7 = *(longlong *)(*(longlong *)((longlong)in_0 + 0xe8) + uVar12 * 8);
+  }
+  cVar3 = func_0x000142c5d040(lVar7,lVar6,Value);
+  if (((cVar3 == '\0') ||
+      (FUN_142c55810(in_0,bVar4), (*(byte *)(*(longlong *)((longlong)in_0 + 0xc0) + 0x48) & 1) == 0)
+      ) || (cVar3 = FUN_142c53d20(in_0,uVar12), cVar3 == '\0')) goto code_r0x000140c7756d;
+  lVar7 = *(longlong *)((longlong)in_0 + 0xa8);
+  if (((lVar7 != 0) || (lVar7 = FUN_142397c20(in_0), lVar7 != 0)) &&
+     (lVar7 = *(longlong *)(lVar7 + 0x138), lVar7 != 0)) {
+    lVar6 = FUN_142cc74d0();
+    if ((*(int *)(lVar6 + 0x38) <= *(int *)(*(longlong *)(lVar7 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)(lVar7 + 0x10) + 0x30) + (longlong)*(int *)(lVar6 + 0x38) * 8)
+        == lVar6 + 0x30)) goto code_r0x000140c77341;
+  }
+  lVar7 = 0;
+code_r0x000140c77341:
+  FUN_142c49880(lVar7,auStack_108,*(undefined8 *)((longlong)in_0 + 0xc0));
+  do {
+    uVar12 = (ulonglong)auStack_108[0];
+    do {
+      iVar11 = (int)uVar12;
+      if (iStack_38 <= iVar11) {
+code_r0x000140c77552:
+        if (puStack_40 != (undefined1 *)0x0) {
+          FUN_140f3d0b0(puStack_40);
+        }
+        goto code_r0x000140c7756d;
+      }
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+      if (*(int *)(puVar10 + (longlong)iVar11 * 0x18 + 0x10) == -1) goto code_r0x000140c77552;
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+      lVar7 = FUN_1412147f0(**(longlong **)(puVar10 + (longlong)iVar11 * 0x18) +
+                            (longlong)*(int *)(puVar10 + (longlong)iVar11 * 0x18 + 0x10) * 0x18 + 8)
+      ;
+      if ((lVar7 != 0) && (cVar3 = FUN_142c5d480(in_0,lVar7), cVar3 != '\0')) {
+        lVar6 = func_0x0001410a6cc0(lVar7);
+        if (lVar6 == 0) {
+          bVar4 = 0xff;
+        }
+        else {
+          bVar4 = FUN_142c4f9d0(lVar6,lVar5);
+        }
+        if (bVar4 != 0xff) {
+          lVar6 = *(longlong *)(lVar5 + 8);
+          if ((*(byte *)(lVar6 + 0x2b) & 2) != 0) {
+            lVar6 = *(longlong *)(*(longlong *)(lVar7 + 0xe8) + (ulonglong)(uint)bVar4 * 8);
+          }
+          if ((*(int *)(lVar7 + 0xd0) == 0) || (*(int *)(lVar7 + 0xe0) <= (int)(uint)bVar4)) {
+            lVar9 = 0;
+          }
+          else {
+            lVar9 = (ulonglong)*(ushort *)(*(longlong *)(lVar7 + 0xd8) + (ulonglong)bVar4 * 2) +
+                    *(longlong *)(lVar7 + 200);
+          }
+          func_0x000142c5d040(lVar6,lVar9 + lVar2,Value);
+          FUN_142c55810(lVar7,bVar4);
+        }
+      }
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+      lVar7 = (longlong)(int)auStack_108[0];
+      iVar11 = *(int *)(puVar10 + lVar7 * 0x18 + 0x14);
+      *(int *)(puVar10 + lVar7 * 0x18 + 0x10) = iVar11;
+      puVar1 = (undefined8 *)(puVar10 + lVar7 * 0x18);
+      if (iVar11 != -1) {
+        do {
+          uStack_118 = puVar1[1];
+          *(undefined4 *)((longlong)puVar1 + 0x14) =
+               *(undefined4 *)(*(longlong *)*puVar1 + 0x10 + (longlong)iVar11 * 0x18);
+          uStack_110 = *(undefined8 *)(*(longlong *)*puVar1 + (longlong)iVar11 * 0x18);
+          cVar3 = FUN_14077af20(&uStack_110,&uStack_118);
+          if (cVar3 != '\0') break;
+          iVar11 = *(int *)((longlong)puVar1 + 0x14);
+          *(int *)(puVar1 + 2) = iVar11;
+        } while (iVar11 != -1);
+      }
+      uVar12 = (ulonglong)(int)auStack_108[0];
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+    } while ((*(int *)(puVar10 + uVar12 * 0x18 + 0x10) != -1) ||
+            (iStack_38 + -1 <= (int)auStack_108[0]));
+    auStack_108[0] = auStack_108[0] + 1;
+    func_0x000140c749b0(auStack_108);
+  } while( true );
+}
+
+// MIAAIBlackboard:SetBlackboardValueAsFloat   [reconstructed]
+// void SetBlackboardValueAsFloat(const FName& KeyName, float Value)
+// Source/MadeInAbyss/Private/MIAAIBlackboard.cpp line 19
+// Body RVA 0xE10990   Wrapper RVA 0xE11360
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAIBlackboard__SetBlackboardValueAsFloat(MIAAIBlackboard *self,longlong *KeyName,float Value)
+
+{
+  longlong *plVar1;
+  void *in_0;
+  char cVar2;
+  byte bVar3;
+  longlong lVar4;
+  longlong lVar5;
+  longlong lVar6;
+  byte bVar7;
+  longlong lVar8;
+  undefined1 *puVar9;
+  int iVar10;
+  ulonglong uVar11;
+  undefined1 auStack_148 [32];
+  undefined8 uStack_128;
+  undefined8 uStack_120;
+  uint auStack_118 [2];
+  undefined1 auStack_110 [192];
+  undefined1 *puStack_50;
+  int iStack_48;
+  undefined *puStack_40;
+  
+  in_0 = self->BlackboardComponent;
+  puStack_40 = &UNK_142c5d266;
+  bVar3 = FUN_142c4f940();
+  puStack_40 = (undefined *)(_DAT_14463b1c8 ^ (ulonglong)auStack_148);
+  uVar11 = (ulonglong)bVar3;
+  if (((*(longlong *)((longlong)in_0 + 0xc0) == 0) || (lVar4 = func_0x000142c4f910(), lVar4 == 0))
+     || (*(longlong *)(lVar4 + 8) == 0)) {
+code_r0x000140c7af41:
+    FUN_14327c220((ulonglong)puStack_40 ^ (ulonglong)auStack_148);
+    return;
+  }
+  lVar5 = FUN_142ccbeb0();
+  lVar6 = *(longlong *)(lVar4 + 8);
+  if (*(longlong *)(lVar6 + 0x10) != lVar5) goto code_r0x000140c7af41;
+  bVar7 = *(byte *)(lVar6 + 0x2b) >> 1 & 1;
+  if ((*(int *)((longlong)in_0 + 0xd0) == 0) ||
+     (*(int *)((longlong)in_0 + 0xe0) <= (int)(uint)bVar3)) {
+    lVar5 = 0;
+  }
+  else {
+    lVar5 = (ulonglong)*(ushort *)(*(longlong *)((longlong)in_0 + 0xd8) + uVar11 * 2) +
+            *(longlong *)((longlong)in_0 + 200);
+  }
+  lVar5 = lVar5 + (ulonglong)bVar7 * 4;
+  if (lVar5 == 0) goto code_r0x000140c7af41;
+  if (bVar7 != 0) {
+    lVar6 = *(longlong *)(*(longlong *)((longlong)in_0 + 0xe8) + uVar11 * 8);
+  }
+  cVar2 = func_0x000142c5d0f0(lVar6,lVar5,Value,uVar11);
+  if (((cVar2 == '\0') ||
+      (FUN_142c55810(in_0,bVar3), (*(byte *)(*(longlong *)((longlong)in_0 + 0xc0) + 0x48) & 1) == 0)
+      ) || (cVar2 = FUN_142c53d20(in_0,uVar11), cVar2 == '\0')) goto code_r0x000140c7af41;
+  lVar6 = *(longlong *)((longlong)in_0 + 0xa8);
+  if (((lVar6 != 0) || (lVar6 = FUN_142397c20(in_0), lVar6 != 0)) &&
+     (lVar6 = *(longlong *)(lVar6 + 0x138), lVar6 != 0)) {
+    lVar5 = FUN_142cc74d0();
+    if ((*(int *)(lVar5 + 0x38) <= *(int *)(*(longlong *)(lVar6 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)(lVar6 + 0x10) + 0x30) + (longlong)*(int *)(lVar5 + 0x38) * 8)
+        == lVar5 + 0x30)) goto code_r0x000140c7ad2a;
+  }
+  lVar6 = 0;
+code_r0x000140c7ad2a:
+  FUN_142c49880(lVar6,auStack_118,*(undefined8 *)((longlong)in_0 + 0xc0));
+  do {
+    uVar11 = (ulonglong)auStack_118[0];
+    do {
+      iVar10 = (int)uVar11;
+      if (iStack_48 <= iVar10) {
+code_r0x000140c7af26:
+        if (puStack_50 != (undefined1 *)0x0) {
+          FUN_140f3d0b0(puStack_50);
+        }
+        goto code_r0x000140c7af41;
+      }
+      puVar9 = auStack_110;
+      if (puStack_50 != (undefined1 *)0x0) {
+        puVar9 = puStack_50;
+      }
+      if (*(int *)(puVar9 + (longlong)iVar10 * 0x18 + 0x10) == -1) goto code_r0x000140c7af26;
+      puVar9 = auStack_110;
+      if (puStack_50 != (undefined1 *)0x0) {
+        puVar9 = puStack_50;
+      }
+      lVar6 = FUN_1412147f0(**(longlong **)(puVar9 + (longlong)iVar10 * 0x18) +
+                            (longlong)*(int *)(puVar9 + (longlong)iVar10 * 0x18 + 0x10) * 0x18 + 8);
+      if ((lVar6 != 0) && (cVar2 = FUN_142c5d480(in_0,lVar6), cVar2 != '\0')) {
+        lVar5 = func_0x0001410a6cc0(lVar6);
+        if (lVar5 == 0) {
+          bVar3 = 0xff;
+        }
+        else {
+          bVar3 = FUN_142c4f9d0(lVar5,lVar4);
+        }
+        if (bVar3 != 0xff) {
+          lVar5 = *(longlong *)(lVar4 + 8);
+          if ((*(byte *)(lVar5 + 0x2b) & 2) != 0) {
+            lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0xe8) + (ulonglong)(uint)bVar3 * 8);
+          }
+          if ((*(int *)(lVar6 + 0xd0) == 0) || (*(int *)(lVar6 + 0xe0) <= (int)(uint)bVar3)) {
+            lVar8 = 0;
+          }
+          else {
+            lVar8 = (ulonglong)*(ushort *)(*(longlong *)(lVar6 + 0xd8) + (ulonglong)bVar3 * 2) +
+                    *(longlong *)(lVar6 + 200);
+          }
+          func_0x000142c5d0f0(lVar5,lVar8 + (ulonglong)bVar7 * 4,Value);
+          FUN_142c55810(lVar6,bVar3);
+        }
+      }
+      puVar9 = auStack_110;
+      if (puStack_50 != (undefined1 *)0x0) {
+        puVar9 = puStack_50;
+      }
+      lVar6 = (longlong)(int)auStack_118[0];
+      iVar10 = *(int *)(puVar9 + lVar6 * 0x18 + 0x14);
+      *(int *)(puVar9 + lVar6 * 0x18 + 0x10) = iVar10;
+      if (iVar10 != -1) {
+        do {
+          plVar1 = *(longlong **)(puVar9 + lVar6 * 0x18);
+          uStack_128 = *(undefined8 *)(puVar9 + lVar6 * 0x18 + 8);
+          *(undefined4 *)(puVar9 + lVar6 * 0x18 + 0x14) =
+               *(undefined4 *)(*plVar1 + 0x10 + (longlong)iVar10 * 0x18);
+          uStack_120 = *(undefined8 *)(*plVar1 + (longlong)iVar10 * 0x18);
+          cVar2 = FUN_14077af20(&uStack_120,&uStack_128);
+          if (cVar2 != '\0') break;
+          iVar10 = *(int *)(puVar9 + lVar6 * 0x18 + 0x14);
+          *(int *)(puVar9 + lVar6 * 0x18 + 0x10) = iVar10;
+        } while (iVar10 != -1);
+      }
+      uVar11 = (ulonglong)(int)auStack_118[0];
+      puVar9 = auStack_110;
+      if (puStack_50 != (undefined1 *)0x0) {
+        puVar9 = puStack_50;
+      }
+    } while ((*(int *)(puVar9 + uVar11 * 0x18 + 0x10) != -1) ||
+            (iStack_48 + -1 <= (int)auStack_118[0]));
+    auStack_118[0] = auStack_118[0] + 1;
+    func_0x000140c749b0(auStack_118);
+  } while( true );
+}
+
+// MIAAIBlackboard:SetBlackboardValueAsInt   [reconstructed]
+// void SetBlackboardValueAsInt(const FName& KeyName, int32 Value)
+// Source/MadeInAbyss/Private/MIAAIBlackboard.cpp line 15
+// Body RVA 0xE109A0   Wrapper RVA 0xE11440
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAIBlackboard__SetBlackboardValueAsInt(MIAAIBlackboard *self,longlong *KeyName,int Value)
+
+{
+  undefined8 *puVar1;
+  longlong lVar2;
+  void *in_0;
+  char cVar3;
+  byte bVar4;
+  longlong lVar5;
+  longlong lVar6;
+  longlong lVar7;
+  byte bVar8;
+  longlong lVar9;
+  undefined1 *puVar10;
+  int iVar11;
+  ulonglong uVar12;
+  undefined1 auStack_138 [32];
+  undefined8 uStack_118;
+  undefined8 uStack_110;
+  uint auStack_108 [2];
+  undefined1 auStack_100 [192];
+  undefined1 *puStack_40;
+  int iStack_38;
+  undefined *puStack_30;
+  
+  in_0 = self->BlackboardComponent;
+  puStack_30 = &UNK_142c5d295;
+  bVar4 = FUN_142c4f940();
+  puStack_30 = (undefined *)(_DAT_14463b1c8 ^ (ulonglong)auStack_138);
+  uVar12 = (ulonglong)bVar4;
+  if (((*(longlong *)((longlong)in_0 + 0xc0) == 0) || (lVar5 = func_0x000142c4f910(), lVar5 == 0))
+     || (*(longlong *)(lVar5 + 8) == 0)) {
+code_r0x000140c764d0:
+    FUN_14327c220((ulonglong)puStack_30 ^ (ulonglong)auStack_138);
+    return;
+  }
+  lVar6 = FUN_142ccc100();
+  lVar7 = *(longlong *)(lVar5 + 8);
+  if (*(longlong *)(lVar7 + 0x10) != lVar6) goto code_r0x000140c764d0;
+  bVar8 = *(byte *)(lVar7 + 0x2b) >> 1 & 1;
+  if ((*(int *)((longlong)in_0 + 0xd0) == 0) ||
+     (*(int *)((longlong)in_0 + 0xe0) <= (int)(uint)bVar4)) {
+    lVar6 = 0;
+  }
+  else {
+    lVar6 = (ulonglong)*(ushort *)(*(longlong *)((longlong)in_0 + 0xd8) + uVar12 * 2) +
+            *(longlong *)((longlong)in_0 + 200);
+  }
+  lVar2 = (ulonglong)bVar8 * 4;
+  lVar6 = lVar6 + lVar2;
+  if (lVar6 == 0) goto code_r0x000140c764d0;
+  if (bVar8 != 0) {
+    lVar7 = *(longlong *)(*(longlong *)((longlong)in_0 + 0xe8) + uVar12 * 8);
+  }
+  cVar3 = func_0x000142c5d100(lVar7,lVar6,Value);
+  if (((cVar3 == '\0') ||
+      (FUN_142c55810(in_0,bVar4), (*(byte *)(*(longlong *)((longlong)in_0 + 0xc0) + 0x48) & 1) == 0)
+      ) || (cVar3 = FUN_142c53d20(in_0,uVar12), cVar3 == '\0')) goto code_r0x000140c764d0;
+  lVar7 = *(longlong *)((longlong)in_0 + 0xa8);
+  if (((lVar7 != 0) || (lVar7 = FUN_142397c20(in_0), lVar7 != 0)) &&
+     (lVar7 = *(longlong *)(lVar7 + 0x138), lVar7 != 0)) {
+    lVar6 = FUN_142cc74d0();
+    if ((*(int *)(lVar6 + 0x38) <= *(int *)(*(longlong *)(lVar7 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)(lVar7 + 0x10) + 0x30) + (longlong)*(int *)(lVar6 + 0x38) * 8)
+        == lVar6 + 0x30)) goto code_r0x000140c762af;
+  }
+  lVar7 = 0;
+code_r0x000140c762af:
+  FUN_142c49880(lVar7,auStack_108,*(undefined8 *)((longlong)in_0 + 0xc0));
+  do {
+    uVar12 = (ulonglong)auStack_108[0];
+    do {
+      iVar11 = (int)uVar12;
+      if (iStack_38 <= iVar11) {
+code_r0x000140c764b5:
+        if (puStack_40 != (undefined1 *)0x0) {
+          FUN_140f3d0b0(puStack_40);
+        }
+        goto code_r0x000140c764d0;
+      }
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+      if (*(int *)(puVar10 + (longlong)iVar11 * 0x18 + 0x10) == -1) goto code_r0x000140c764b5;
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+      lVar7 = FUN_1412147f0(**(longlong **)(puVar10 + (longlong)iVar11 * 0x18) +
+                            (longlong)*(int *)(puVar10 + (longlong)iVar11 * 0x18 + 0x10) * 0x18 + 8)
+      ;
+      if ((lVar7 != 0) && (cVar3 = FUN_142c5d480(in_0,lVar7), cVar3 != '\0')) {
+        lVar6 = func_0x0001410a6cc0(lVar7);
+        if (lVar6 == 0) {
+          bVar4 = 0xff;
+        }
+        else {
+          bVar4 = FUN_142c4f9d0(lVar6,lVar5);
+        }
+        if (bVar4 != 0xff) {
+          lVar6 = *(longlong *)(lVar5 + 8);
+          if ((*(byte *)(lVar6 + 0x2b) & 2) != 0) {
+            lVar6 = *(longlong *)(*(longlong *)(lVar7 + 0xe8) + (ulonglong)(uint)bVar4 * 8);
+          }
+          if ((*(int *)(lVar7 + 0xd0) == 0) || (*(int *)(lVar7 + 0xe0) <= (int)(uint)bVar4)) {
+            lVar9 = 0;
+          }
+          else {
+            lVar9 = (ulonglong)*(ushort *)(*(longlong *)(lVar7 + 0xd8) + (ulonglong)bVar4 * 2) +
+                    *(longlong *)(lVar7 + 200);
+          }
+          func_0x000142c5d100(lVar6,lVar9 + lVar2,Value);
+          FUN_142c55810(lVar7,bVar4);
+        }
+      }
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+      lVar7 = (longlong)(int)auStack_108[0];
+      iVar11 = *(int *)(puVar10 + lVar7 * 0x18 + 0x14);
+      *(int *)(puVar10 + lVar7 * 0x18 + 0x10) = iVar11;
+      puVar1 = (undefined8 *)(puVar10 + lVar7 * 0x18);
+      if (iVar11 != -1) {
+        do {
+          uStack_118 = puVar1[1];
+          *(undefined4 *)((longlong)puVar1 + 0x14) =
+               *(undefined4 *)(*(longlong *)*puVar1 + 0x10 + (longlong)iVar11 * 0x18);
+          uStack_110 = *(undefined8 *)(*(longlong *)*puVar1 + (longlong)iVar11 * 0x18);
+          cVar3 = FUN_14077af20(&uStack_110,&uStack_118);
+          if (cVar3 != '\0') break;
+          iVar11 = *(int *)((longlong)puVar1 + 0x14);
+          *(int *)(puVar1 + 2) = iVar11;
+        } while (iVar11 != -1);
+      }
+      uVar12 = (ulonglong)(int)auStack_108[0];
+      puVar10 = auStack_100;
+      if (puStack_40 != (undefined1 *)0x0) {
+        puVar10 = puStack_40;
+      }
+    } while ((*(int *)(puVar10 + uVar12 * 0x18 + 0x10) != -1) ||
+            (iStack_38 + -1 <= (int)auStack_108[0]));
+    auStack_108[0] = auStack_108[0] + 1;
+    func_0x000140c749b0(auStack_108);
+  } while( true );
+}
+
+// MIAAIBlackboard:SetBlackboardValueAsVector   [reconstructed]
+// void SetBlackboardValueAsVector(const FName& KeyName, FVector Value)
+// Source/MadeInAbyss/Private/MIAAIBlackboard.cpp line 11
+// Body RVA 0xE109B0   Wrapper RVA 0xE11510
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void MIAAIBlackboard__SetBlackboardValueAsVector
+               (MIAAIBlackboard *self,longlong *KeyName,void *Value)
+
+{
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  
+  uStack_18 = *(undefined8 *)Value;
+  uStack_10 = *(undefined4 *)((longlong)Value + 8);
+  FUN_142c5d3c0(self->BlackboardComponent,KeyName,&uStack_18);
+  return;
+}

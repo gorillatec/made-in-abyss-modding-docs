@@ -1,0 +1,127 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAVoicePlayActor:IsPlay   [adapter]
+// bool IsPlay() const
+// Source/MadeInAbyss/Private/MIAVoicePlayActor.cpp line 16
+// Body RVA 0xDF37C0   Wrapper RVA 0xEE9900
+// Forwards to the existing USound interface. Its audio backend is external. Ghidra reported a decompiler warning. Inspect the listing before relying on this output. The separate USound SDK module still has placeholder functions. Playback is unverified.
+bool MIAVoicePlayActor__IsPlay(MIAVoicePlayActor *self)
+
+{
+  void *pvVar1;
+  bool bVar2;
+  char cVar3;
+  char cVar4;
+  longlong *plVar5;
+  
+  pvVar1 = self->SoundVowelComponent;
+  if (pvVar1 == (void *)0x0) {
+    return false;
+  }
+  if (*(int *)((longlong)pvVar1 + 0xc0) != -1) {
+    plVar5 = (longlong *)func_0x000140b0a970();
+    if (plVar5 != (longlong *)0x0) {
+      if (*(char *)((longlong)pvVar1 + 0x118) != '\0') {
+                    /* WARNING: Could not recover jumptable at 0x000140af9d76. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        bVar2 = (bool)(**(code **)(*plVar5 + 0x208))();
+        return bVar2;
+      }
+      cVar3 = (**(code **)(*plVar5 + 0x2e0))(plVar5,*(undefined4 *)((longlong)pvVar1 + 0xc0));
+      cVar4 = '\x01';
+      if (*(longlong **)((longlong)pvVar1 + 0xb0) != (longlong *)0x0) {
+        cVar4 = (**(code **)(**(longlong **)((longlong)pvVar1 + 0xb0) + 0x540))();
+      }
+      if ((cVar3 != '\0') || (cVar4 != '\0')) {
+        return true;
+      }
+    }
+  }
+  return false;
+}
+
+// MIAVoicePlayActor:Play   [adapter]
+// bool Play(const int32 ID)
+// Source/MadeInAbyss/Private/MIAVoicePlayActor.cpp line 12
+// Body RVA 0xDF37E0   Wrapper RVA 0xEE9930
+// Forwards to the existing USound interface. Its audio backend is external. Ghidra reported a decompiler warning. Inspect the listing before relying on this output. The separate USound SDK module still has placeholder functions. Playback is unverified.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAVoicePlayActor__Play(MIAVoicePlayActor *self,int ID)
+
+{
+  bool bVar1;
+  
+  if (self->SoundVowelComponent == (void *)0x0) {
+    return false;
+  }
+  bVar1 = (bool)FUN_140afcb10(self->SoundVowelComponent,ID,1,_DAT_143343b74,0xffffffff);
+  return bVar1;
+}
+
+// MIAVoicePlayActor:Stop   [adapter]
+// bool Stop()
+// Source/MadeInAbyss/Private/MIAVoicePlayActor.cpp line 8
+// Body RVA 0xDF3820   Wrapper RVA 0xEE99C0
+// Forwards to the existing USound interface. Its audio backend is external. Ghidra reported a decompiler warning. Inspect the listing before relying on this output. The separate USound SDK module still has placeholder functions. Playback is unverified.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAVoicePlayActor__Stop(MIAVoicePlayActor *self)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  void *pvVar3;
+  undefined1 uVar4;
+  longlong *plVar5;
+  undefined4 *puVar6;
+  longlong lVar7;
+  undefined8 *puVar8;
+  undefined1 auStack_68 [32];
+  undefined8 auStack_48 [4];
+  undefined8 uStack_28;
+  ulonglong uStack_20;
+  
+  pvVar3 = self->SoundVowelComponent;
+  if (pvVar3 == (void *)0x0) {
+    return false;
+  }
+  uStack_20 = _DAT_14463b1c8 ^ (ulonglong)auStack_68;
+  plVar5 = (longlong *)func_0x000140b0a970();
+  if (plVar5 != (longlong *)0x0) {
+    if (*(char *)((longlong)pvVar3 + 0x118) == '\0') {
+      (**(code **)(*plVar5 + 0x2c8))(plVar5,*(undefined4 *)((longlong)pvVar3 + 0xc0));
+      if (*(longlong **)((longlong)pvVar3 + 0xb0) != (longlong *)0x0) {
+        (**(code **)(**(longlong **)((longlong)pvVar3 + 0xb0) + 0x538))();
+      }
+    }
+    else {
+      (**(code **)(*plVar5 + 0x1f0))(plVar5,*(undefined4 *)((longlong)pvVar3 + 0xc0),0);
+    }
+    *(undefined4 *)((longlong)pvVar3 + 0xc0) = 0xffffffff;
+    lVar1 = *(longlong *)((longlong)pvVar3 + 0x108);
+    if (lVar1 != 0) {
+      puVar8 = auStack_48;
+      auStack_48[0] = *(undefined8 *)((longlong)pvVar3 + 0x144);
+      auStack_48[1] = *(undefined8 *)((longlong)pvVar3 + 0x14c);
+      auStack_48[2] = *(undefined8 *)((longlong)pvVar3 + 0x154);
+      auStack_48[3] = *(undefined8 *)((longlong)pvVar3 + 0x15c);
+      *(undefined4 *)((longlong)pvVar3 + 0xec) = 0;
+      puVar6 = (undefined4 *)((longlong)pvVar3 + 0xd8);
+      uStack_28 = *(undefined8 *)((longlong)pvVar3 + 0x164);
+      lVar7 = 5;
+      do {
+        uVar2 = *puVar8;
+        puVar6[-5] = 0;
+        *puVar6 = 0;
+        FUN_142412380(lVar1,uVar2,0,0);
+        puVar8 = puVar8 + 1;
+        puVar6 = puVar6 + 1;
+        lVar7 = lVar7 + -1;
+      } while (lVar7 != 0);
+    }
+  }
+  uVar4 = FUN_14327c220(uStack_20 ^ (ulonglong)auStack_68);
+  return (bool)uVar4;
+}

@@ -1,0 +1,13 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAWallTerritory:IsPlayerInside   [reconstructed]
+// bool IsPlayerInside() const
+// Source/MadeInAbyss/Private/MIAWallTerritory.cpp line 16
+// Body RVA 0xEEA510   Wrapper RVA 0xEEA710
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+bool MIAWallTerritory__IsPlayerInside(MIAWallTerritory *self)
+
+{
+  return self->bIsPlayerInside;
+}

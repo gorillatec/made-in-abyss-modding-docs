@@ -1,0 +1,57 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIACharacterBlueprintLibrary:CopyAppearance   [adapter]
+// static void CopyAppearance(AActor* SourceActor, AActor* destinationActor, bool bHeadLightAsAddParts)
+// Source/MadeInAbyss/Private/MIACharacterBlueprintLibrary.cpp line 14
+// Body RVA 0xCFEAA0   Wrapper RVA 0xE35810
+// Transfers existing mesh parts in component order. Named retail parts and light attachments require the corresponding assets.
+void MIACharacterBlueprintLibrary__CopyAppearance
+               (void *SourceActor,void *destinationActor,bool bHeadLightAsAddParts)
+
+{
+  undefined8 uVar1;
+  void *pvVar2;
+  MIAModularCharacterComponent *pMVar3;
+  MIAHoldingItemManagerComponent *self;
+  longlong lVar4;
+  longlong lVar5;
+  longlong alStack_18 [2];
+  
+  if ((SourceActor != (void *)0x0) && (destinationActor != (void *)0x0)) {
+    alStack_18[0] = 0;
+    alStack_18[1] = 0;
+    uVar1 = FUN_140ea5330();
+    pvVar2 = (void *)(**(code **)(*(longlong *)SourceActor + 0x610))(SourceActor,uVar1);
+    uVar1 = FUN_140ea5330();
+    pMVar3 = (MIAModularCharacterComponent *)
+             (**(code **)(*(longlong *)destinationActor + 0x610))(destinationActor,uVar1);
+    if ((pvVar2 != (void *)0x0) && (pMVar3 != (MIAModularCharacterComponent *)0x0)) {
+      MIAModularCharacterComponent__Copy(pMVar3,pvVar2,alStack_18);
+    }
+    uVar1 = FUN_140e8ac00();
+    pvVar2 = (void *)(**(code **)(*(longlong *)SourceActor + 0x610))(SourceActor,uVar1);
+    uVar1 = FUN_140e8ac00();
+    self = (MIAHoldingItemManagerComponent *)
+           (**(code **)(*(longlong *)destinationActor + 0x610))(destinationActor,uVar1);
+    if ((pvVar2 != (void *)0x0) && (self != (MIAHoldingItemManagerComponent *)0x0)) {
+      MIAHoldingItemManagerComponent__Copy(self,pvVar2,!bHeadLightAsAddParts);
+    }
+    uVar1 = FUN_140b14e20();
+    lVar4 = (**(code **)(*(longlong *)destinationActor + 0x610))(destinationActor,uVar1);
+    uVar1 = FUN_140e527f0();
+    lVar5 = (**(code **)(*(longlong *)destinationActor + 0x610))(destinationActor,uVar1);
+    uVar1 = FUN_140ea5330();
+    pMVar3 = (MIAModularCharacterComponent *)
+             (**(code **)(*(longlong *)destinationActor + 0x610))(destinationActor,uVar1);
+    if ((((lVar4 != 0) && (lVar5 != 0)) && (pMVar3 != (MIAModularCharacterComponent *)0x0)) &&
+       (pvVar2 = MIAModularCharacterComponent__GetMeshComponent(pMVar3,'\x02'),
+       pvVar2 != (void *)0x0)) {
+      *(void **)(lVar4 + 0x108) = pvVar2;
+    }
+    if (alStack_18[0] != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return;
+}

@@ -1,0 +1,221 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// HelpBaseWidget:InterpretHelpIconMessage   [adapter]
+// TArray<FIconMessageInfomation> InterpretHelpIconMessage(const FString& Message)
+// Source/MadeInAbyss/Private/HelpBaseWidget.cpp line 13
+// Body RVA 0xDE0FB0   Wrapper RVA 0xDFDA00
+// Preview supports numeric brace tokens and preserves unknown markup. Retail input substitutions are incomplete.
+void * HelpBaseWidget__InterpretHelpIconMessage
+                 (HelpBaseWidget *self,void *resultBuffer,void *Message)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint ButtonId;
+  undefined8 uVar5;
+  uint *puVar6;
+  longlong lVar7;
+  int *piVar8;
+  longlong *plVar9;
+  int iVar10;
+  int *piVar11;
+  int iVar12;
+  int iStackX_20;
+  longlong lStack_98;
+  longlong lStack_90;
+  int iStack_88;
+  int iStack_84;
+  int *piStack_80;
+  undefined8 uStack_78;
+  longlong lStack_70;
+  int iStack_68;
+  undefined4 uStack_64;
+  undefined1 auStack_60 [8];
+  longlong lStack_58;
+  int iStack_50;
+  int iStack_48;
+  
+  MIADatabaseFunctionLibrary__InterpretIconMessage(&lStack_70,Message);
+  iVar12 = 0;
+  if (self->field_0x271 != '\x03') {
+    if (0 < iStack_68) {
+      lVar7 = 0;
+      do {
+        iVar2 = *(int *)(lStack_70 + lVar7);
+        if (iVar2 == 0xfd) {
+          iVar2 = 0xf;
+        }
+        else if (iVar2 == 0xfc) {
+          iVar2 = 8;
+        }
+        else if (iVar2 == 0xfb) {
+          iVar2 = 0x12;
+        }
+        else if (iVar2 == 0xf9) {
+          iVar2 = 0xf;
+        }
+        else if (iVar2 == 0xfa) {
+          iVar2 = 0x10;
+        }
+        *(int *)(lStack_70 + lVar7) = iVar2;
+        iVar12 = iVar12 + 1;
+        lVar7 = lVar7 + 0x20;
+      } while (iVar12 < iStack_68);
+    }
+    *(longlong *)resultBuffer = lStack_70;
+    *(undefined4 *)((longlong)resultBuffer + 0xc) = uStack_64;
+    *(int *)((longlong)resultBuffer + 8) = iStack_68;
+    return resultBuffer;
+  }
+  iVar12 = 0;
+  lStack_90 = 0;
+  iStack_84 = 0;
+  piStack_80 = (int *)0x0;
+  uStack_78 = 0;
+  FUN_1406c6700(&piStack_80,4);
+  iStackX_20 = 0;
+  if (0 < iStack_68) {
+    lStack_98 = 0;
+    iVar2 = (int)uStack_78;
+    do {
+      piVar11 = (int *)(lStack_70 + lStack_98);
+      iVar3 = *piVar11;
+      if (iVar3 == -1) {
+        iStack_88 = iVar12 + 1;
+        iVar3 = -1;
+        if (iStack_84 < iStack_88) {
+LAB_140de10ff:
+          iStack_88 = iVar12 + 1;
+          FUN_140660640(&lStack_90,iVar12);
+LAB_140de110d:
+          iVar3 = *piVar11;
+        }
+        iVar10 = iStack_88;
+        piVar8 = (int *)((longlong)iVar12 * 0x20 + lStack_90);
+        *piVar8 = iVar3;
+        FUN_1405dfa40(piVar8 + 2,piVar11 + 2);
+        *(char *)(piVar8 + 6) = (char)piVar11[6];
+        iVar12 = iVar10;
+      }
+      else {
+        if (0 < iVar2) {
+          for (piVar8 = piStack_80; piVar8 != piStack_80 + iVar2; piVar8 = piVar8 + 1) {
+            if (*piVar8 == iVar3) {
+              iVar10 = (int)((longlong)piVar8 - (longlong)piStack_80 >> 2);
+              if (iVar10 != -1) {
+                iVar3 = (iVar2 - iVar10) + -1;
+                if (iVar3 != 0) {
+                  func_0x000143281acf(piStack_80 + iVar10,piStack_80 + (iVar10 + 1),
+                                      (longlong)iVar3 << 2);
+                }
+                uStack_78 = CONCAT44(uStack_78._4_4_,iVar2 + -1);
+                FUN_1406c6520(&piStack_80);
+                iVar2 = (int)uStack_78;
+                goto LAB_140de12f1;
+              }
+              break;
+            }
+          }
+        }
+        bVar1 = self->bMainScreen;
+        uVar5 = func_0x000140d73860();
+        iVar3 = FUN_140d73b10(uVar5,iVar3,bVar1);
+        if (iVar3 == -1) {
+          iStack_88 = iVar12 + 1;
+          if (iStack_84 < iStack_88) goto LAB_140de10ff;
+          goto LAB_140de110d;
+        }
+        uVar5 = func_0x000140d73860();
+        FUN_140d73a20(uVar5,auStack_60);
+        iVar3 = 0;
+        if (0 < iStack_50) {
+          lVar7 = 0;
+          do {
+            ButtonId = *(uint *)(lVar7 + lStack_58);
+            if ((int)ButtonId < 0) {
+              ButtonId = ((ButtonId ^ (int)ButtonId >> 0x1f) - ((int)ButtonId >> 0x1f)) - 1;
+            }
+            else if ((self->field_0x272 == '\0') || (self->bMainScreen == false)) {
+              ButtonId = MIAUIFunctionLibrary__ConvDefaultKeyboardId(ButtonId,self->bMainScreen);
+            }
+            else {
+              uVar4 = MIAUIFunctionLibrary__GetKeyConfigIconId
+                                ((uchar)ButtonId,self->bMainScreen,false);
+              if (uVar4 != 0xffffffff) {
+                ButtonId = uVar4;
+              }
+            }
+            iStack_88 = iVar12 + 1;
+            if (iStack_84 < iStack_88) {
+              FUN_140660640(&lStack_90,iVar12);
+            }
+            iVar3 = iVar3 + 1;
+            lVar7 = lVar7 + 4;
+            puVar6 = (uint *)((longlong)iVar12 * 0x20 + lStack_90);
+            puVar6[2] = 0;
+            puVar6[3] = 0;
+            puVar6[4] = 0;
+            puVar6[5] = 0;
+            *(undefined1 *)(puVar6 + 6) = 1;
+            *puVar6 = ButtonId;
+            iVar12 = iStack_88;
+          } while (iVar3 < iStack_50);
+          iVar2 = (int)uStack_78;
+        }
+        if (iStack_48 != -1) {
+          lVar7 = (longlong)iVar2;
+          iVar3 = iVar2 + 1;
+          uStack_78 = CONCAT44(uStack_78._4_4_,iVar3);
+          if (uStack_78._4_4_ < iVar3) {
+            FUN_1405eda70(&piStack_80,iVar2);
+            iVar3 = (int)uStack_78;
+          }
+          iVar2 = iVar3;
+          piStack_80[lVar7] = iStack_48;
+        }
+        if (lStack_58 != 0) {
+          FUN_140f3d0b0();
+        }
+      }
+LAB_140de12f1:
+      iStackX_20 = iStackX_20 + 1;
+      lStack_98 = lStack_98 + 0x20;
+    } while (iStackX_20 < iStack_68);
+  }
+  *(longlong *)resultBuffer = lStack_90;
+  *(int *)((longlong)resultBuffer + 0xc) = iStack_84;
+  *(int *)((longlong)resultBuffer + 8) = iVar12;
+  if (piStack_80 != (int *)0x0) {
+    FUN_140f3d0b0(piStack_80);
+  }
+  if (iStack_68 != 0) {
+    plVar9 = (longlong *)(lStack_70 + 8);
+    iVar12 = iStack_68;
+    do {
+      if (*plVar9 != 0) {
+        FUN_140f3d0b0();
+      }
+      plVar9 = plVar9 + 4;
+      iVar12 = iVar12 + -1;
+    } while (iVar12 != 0);
+  }
+  if (lStack_70 != 0) {
+    FUN_140f3d0b0();
+  }
+  return resultBuffer;
+}
+
+// HelpBaseWidget:SetTextureKind   [reconstructed]
+// bool SetTextureKind(const EButtonTextureKind InKind)
+// Source/MadeInAbyss/Private/HelpBaseWidget.cpp line 8
+// Body RVA 0xDE13E0   Wrapper RVA 0xDFDB40
+// 
+bool HelpBaseWidget__SetTextureKind(HelpBaseWidget *self,uchar InKind)
+
+{
+  self->field_0x271 = InKind;
+  return false;
+}

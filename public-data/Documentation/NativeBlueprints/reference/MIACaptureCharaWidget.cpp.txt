@@ -1,0 +1,22 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIACaptureCharaWidget:GetRuckId   [reconstructed]
+// int32 GetRuckId(const FMIAEquipCostume InCostume) const
+// Source/MadeInAbyss/Private/MIACaptureCharaWidget.cpp line 9
+// Body RVA 0xDE43D0   Wrapper RVA 0xE2F8F0
+// Translated from static evidence. Execution in the retail game is unverified.
+int MIACaptureCharaWidget__GetRuckId(MIACaptureCharaWidget *self,void *InCostume)
+
+{
+  int iVar1;
+  
+  iVar1 = func_0x000140ddcc60(InCostume,5);
+  if (*(longlong *)((longlong)InCostume + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)InCostume != 0) {
+    FUN_140f3d0b0();
+  }
+  return iVar1;
+}

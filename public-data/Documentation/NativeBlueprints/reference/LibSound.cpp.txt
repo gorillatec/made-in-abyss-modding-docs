@@ -1,0 +1,224 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// LibSound:PlayActionSe   [adapter]
+// static void PlayActionSe(AActor* Actor, EActionSeKind Kind, int32 WeaponType)
+// Source/MadeInAbyss/Private/LibSound.cpp line 63
+// Body RVA 0xC937B0   Wrapper RVA 0xE04AB0
+// Forwards the original four parameters to the sound service.
+void LibSound__PlayActionSe(void *Actor,uchar Kind,int WeaponType)
+
+{
+  MIASingletonObject *self;
+  
+  self = (MIASingletonObject *)FUN_140d62800();
+  MIASingletonObject__PlayActionSe(self,Actor,(uint)Kind,WeaponType,0);
+  return;
+}
+
+// LibSound:PlayActionVoice   [adapter]
+// static UAudioComponent* PlayActionVoice(const UObject* WorldContext, const int32 VoiceNo)
+// Source/MadeInAbyss/Private/LibSound.cpp line 57
+// Body RVA 0xC93800   Wrapper RVA 0xE04BA0
+// Uses player zero and the available action voice component.
+void * LibSound__PlayActionVoice(void *WorldContext,int VoiceNo)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  longlong lVar3;
+  void *pvVar4;
+  undefined8 *puVar5;
+  uint uVar6;
+  undefined1 auStackX_12 [22];
+  
+  plVar1 = (longlong *)FUN_1424f3900(WorldContext,0);
+  if (plVar1 != (longlong *)0x0) {
+    lVar2 = FUN_140e31d70();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(plVar1[2] + 0x38)) &&
+       (*(longlong *)(*(longlong *)(plVar1[2] + 0x30) + (longlong)*(int *)(lVar2 + 0x38) * 8) ==
+        lVar2 + 0x30)) {
+      lVar2 = (**(code **)(*plVar1 + 0x8a8))(plVar1);
+      if (((*(longlong *)(lVar2 + 0xb8) != 0) && (*(char *)(lVar2 + 0x108) == '\0')) &&
+         ((*(byte *)(*(longlong *)(lVar2 + 0xa0) + 0x58) & 0x20) == 0)) {
+        lVar3 = func_0x0001412147f0(lVar2 + 0xc0);
+        if ((lVar3 == 0) || (*(char *)(lVar2 + 0xc9) == '\0')) {
+          pvVar4 = MIASingletonObject__GetInstance();
+          pvVar4 = (void *)FUN_140d66fa0(pvVar4,*(undefined8 *)(lVar2 + 0xa0),
+                                         *(undefined8 *)(lVar2 + 0xb8));
+          if (pvVar4 != (void *)0x0) {
+            uVar6 = (VoiceNo & 0xffU) / 10;
+            puVar5 = (undefined8 *)FUN_141037de0(auStackX_12 + -10,&UNK_143508de0,1);
+            FUN_1423a0560(pvVar4,*puVar5,uVar6);
+            puVar5 = (undefined8 *)FUN_141037de0(auStackX_12 + -10,&UNK_143508df0,1);
+            FUN_1423a0560(pvVar4,*puVar5,(VoiceNo & 0xffU) + uVar6 * -10);
+            *(char *)(lVar2 + 200) = (char)VoiceNo;
+            *(undefined1 *)(lVar2 + 0xc9) = 0;
+            FUN_141212650(lVar2 + 0xc0,pvVar4);
+            return pvVar4;
+          }
+        }
+      }
+      return (void *)0x0;
+    }
+  }
+  return (void *)0x0;
+}
+
+// LibSound:PlayBgm   [adapter]
+// static int32 PlayBgm(const int32 BgmNo, const float Volume, const float FadeSpeed)
+// Source/MadeInAbyss/Private/LibSound.cpp line 40
+// Body RVA 0xC93870   Wrapper RVA 0xE04C60
+// Retains the BGM state and fade unit conversion. USound playback still depends on the plugin. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int LibSound__PlayBgm(int BgmNo,float Volume,float FadeSpeed)
+
+{
+  int iVar1;
+  longlong lVar2;
+  longlong lVar3;
+  float fVar4;
+  
+  lVar2 = FUN_140d56000();
+  if (((lVar2 == 0) || (iVar1 = *(int *)(lVar2 + 0x22c), iVar1 == -1)) ||
+     (*(int *)(lVar2 + 0x224) != BgmNo)) {
+    if (*(int *)(lVar2 + 0x22c) != -1) {
+      lVar3 = FUN_140d56000();
+      if (lVar3 != 0) {
+        *(undefined4 *)(lVar3 + 0x224) = 0xffffffff;
+        *(undefined4 *)(lVar3 + 0x228) = 0x3f800000;
+        *(undefined4 *)(lVar3 + 0x22c) = 0xffffffff;
+      }
+      FUN_140afe750(0xffffffff);
+    }
+    fVar4 = FadeSpeed * _DAT_143347538;
+    *(int *)(lVar2 + 0x224) = BgmNo;
+    *(float *)(lVar2 + 0x228) = Volume;
+    iVar1 = FUN_140afc450(BgmNo,Volume,(int)fVar4);
+    *(int *)(lVar2 + 0x22c) = iVar1;
+  }
+  else if (Volume != *(float *)(lVar2 + 0x228)) {
+    FUN_140afd8b0(iVar1,Volume,0);
+    iVar1 = *(int *)(lVar2 + 0x22c);
+    *(float *)(lVar2 + 0x228) = Volume;
+  }
+  return iVar1;
+}
+
+// LibSound:PlayReactionVoice   [adapter]
+// static void PlayReactionVoice(const UObject* WorldContext, const ESupporterVoiceKind Kind, const float Delay)
+// Source/MadeInAbyss/Private/LibSound.cpp line 34
+// Body RVA 0xC93960   Wrapper RVA 0xE04D50
+// Game-mode voice scheduling is separate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibSound__PlayReactionVoice(void *WorldContext,uchar Kind,float Delay)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+  if (lVar1 != 0) {
+    lVar1 = FUN_140d5a990(lVar1);
+    if (lVar1 != 0) {
+      FUN_140d5aea0(lVar1,Kind,Delay);
+    }
+  }
+  return;
+}
+
+// LibSound:PlaySystemSe   [reconstructed]
+// static UAudioComponent* PlaySystemSe(ESystemSeKind Kind)
+// Source/MadeInAbyss/Private/LibSound.cpp line 29
+// Body RVA 0xC939C0   Wrapper RVA 0xE04E50
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * LibSound__PlaySystemSe(uchar Kind)
+
+{
+  longlong *plVar1;
+  undefined8 uVar2;
+  void *pvVar3;
+  undefined8 *puVar4;
+  undefined1 auStackX_8 [16];
+  
+  plVar1 = (longlong *)FUN_140d62800();
+  uVar2 = (**(code **)(*plVar1 + 0x150))();
+  pvVar3 = (void *)FUN_142508480(uVar2,plVar1[5],_DAT_143343b74,_DAT_143343b74,0,0,1,1);
+  if (pvVar3 == (void *)0x0) {
+    return (void *)0x0;
+  }
+  puVar4 = (undefined8 *)FUN_141037de0(auStackX_8,&UNK_143508de0,1);
+  FUN_1423a0560(pvVar3,*puVar4,Kind / 10);
+  puVar4 = (undefined8 *)FUN_141037de0(auStackX_8,&UNK_143508df0,1);
+  FUN_1423a0560(pvVar3,*puVar4,(uint)Kind % 10);
+  return pvVar3;
+}
+
+// LibSound:StopActionVoice   [adapter]
+// static void StopActionVoice(const UObject* WorldContext)
+// Source/MadeInAbyss/Private/LibSound.cpp line 23
+// Body RVA 0xC939E0   Wrapper RVA 0xE04ED0
+// Uses player zero and the available action voice component. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibSound__StopActionVoice(void *WorldContext)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  undefined8 auStackX_8 [4];
+  
+  plVar1 = (longlong *)FUN_1424f3900(WorldContext,0);
+  if (plVar1 != (longlong *)0x0) {
+    lVar2 = FUN_140e31d70();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(plVar1[2] + 0x38)) &&
+       (*(longlong *)(*(longlong *)(plVar1[2] + 0x30) + (longlong)*(int *)(lVar2 + 0x38) * 8) ==
+        lVar2 + 0x30)) {
+      lVar2 = (**(code **)(*plVar1 + 0x8a8))(plVar1);
+      plVar1 = (longlong *)func_0x0001412147f0(lVar2 + 0xc0);
+      if (plVar1 != (longlong *)0x0) {
+        (**(code **)(*plVar1 + 0x528))(plVar1,_DAT_143376ee0,0,0);
+      }
+      FUN_141212650(auStackX_8,0);
+      *(undefined8 *)(lVar2 + 0xc0) = auStackX_8[0];
+      *(undefined4 *)(lVar2 + 0x100) = 0;
+      if (*(int *)(lVar2 + 0x104) != 0) {
+        FUN_1405ee190(lVar2 + 0xf8,0);
+      }
+      return;
+    }
+  }
+  return;
+}
+
+// LibSound:StopBgm   [adapter]
+// static void StopBgm(const float FadeSpeed, const int32 Handle)
+// Source/MadeInAbyss/Private/LibSound.cpp line 14
+// Body RVA 0xC93A40   Wrapper RVA 0xE04F40
+// The USound plugin backend is separate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibSound__StopBgm(float FadeSpeed,int Handle)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  float fVar3;
+  
+  lVar2 = FUN_140d56000();
+  if (lVar2 != 0) {
+    *(undefined4 *)(lVar2 + 0x224) = 0xffffffff;
+    *(undefined4 *)(lVar2 + 0x228) = 0x3f800000;
+    *(undefined4 *)(lVar2 + 0x22c) = 0xffffffff;
+  }
+  fVar3 = FadeSpeed * _DAT_143347538;
+  FUN_140aff790();
+  plVar1 = (longlong *)func_0x000140b0a970();
+  if (plVar1 != (longlong *)0x0) {
+    (**(code **)(*plVar1 + 0x148))(plVar1,Handle,(int)fVar3);
+  }
+  return;
+}

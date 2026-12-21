@@ -1,0 +1,661 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGimmickHelperComponent:BP_Interact   [adapter]
+// bool BP_Interact(AActor* Actor, EGimmickInput gimmickInput)
+// Source/MadeInAbyss/Private/MIAGimmickHelperComponent.cpp line 92
+// Body RVA 0xD9B010   Wrapper RVA 0xE7F710
+// Tracks collisions, uses the owner interaction interface and guards recursive Blueprint callbacks. Specialized gameplay ability and prompt routing are partial. Requires a Blueprint interaction override. The base handler returns false.
+bool MIAGimmickHelperComponent__BP_Interact
+               (MIAGimmickHelperComponent *self,void *Actor,uchar gimmickInput)
+
+{
+  char cVar1;
+  bool bVar2;
+  longlong lVar3;
+  void *receiver;
+  
+  if (gimmickInput == '\x01') {
+    if (Actor != (void *)0x0) {
+      lVar3 = FUN_140eb5be0();
+      if (((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)((longlong)Actor + 0x10) + 0x38)) &&
+          (*(longlong *)
+            (*(longlong *)(*(longlong *)((longlong)Actor + 0x10) + 0x30) +
+            (longlong)*(int *)(lVar3 + 0x38) * 8) == lVar3 + 0x30)) &&
+         (cVar1 = FUN_140d223a0(Actor,&self->field_0x140), cVar1 == '\0')) {
+        receiver = (void *)**(undefined8 **)&self->field_0xd0;
+LAB_140d9b0d2:
+        if (((receiver != (void *)0x0) &&
+            (bVar2 = MIAGimmickActionHelpInterface__event_IsOpenedHelp(receiver), bVar2)) &&
+           (bVar2 = MIAGimmickActionHelpInterface__event_IsGrayoutHelp(receiver), !bVar2))
+        goto LAB_140d9b1b8;
+      }
+    }
+  }
+  else if ((gimmickInput == '\0') && (Actor != (void *)0x0)) {
+    lVar3 = FUN_140eb5be0();
+    if ((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)((longlong)Actor + 0x10) + 0x38)) &&
+       ((*(longlong *)
+          (*(longlong *)(*(longlong *)((longlong)Actor + 0x10) + 0x30) +
+          (longlong)*(int *)(lVar3 + 0x38) * 8) == lVar3 + 0x30 &&
+        (cVar1 = FUN_140d223a0(Actor,&self->field_0x140), cVar1 == '\0')))) {
+      receiver = *(void **)(*(longlong *)&self->field_0xd0 + 0x10);
+      goto LAB_140d9b0d2;
+    }
+  }
+  cVar1 = FUN_140d9c1b0(self,Actor,gimmickInput,2,2);
+  if ((cVar1 == '\0') && (cVar1 = FUN_140d9c1b0(self,Actor,gimmickInput,1,3), cVar1 == '\0')) {
+    cVar1 = FUN_140d9c1b0(self,Actor,gimmickInput,0,4);
+    if (cVar1 == '\0') {
+      cVar1 = FUN_140d9c1b0(self,Actor,gimmickInput,2,5);
+      if ((cVar1 == '\0') && (cVar1 = FUN_140d9c1b0(self,Actor,gimmickInput,1,6), cVar1 == '\0')) {
+        cVar1 = FUN_140d9c1b0(self,Actor,gimmickInput,0,7);
+        if ((cVar1 == '\0') && (cVar1 = FUN_140d9c1b0(self,Actor,gimmickInput,2,8), cVar1 == '\0'))
+        {
+          return false;
+        }
+      }
+    }
+  }
+LAB_140d9b1b8:
+  FUN_140d9c030(self,0);
+  return true;
+}
+
+// MIAGimmickHelperComponent:BP_IsInteractableNow   [adapter]
+// bool BP_IsInteractableNow(AActor* Actor, EGimmickInput inInput)
+// Source/MadeInAbyss/Private/MIAGimmickHelperComponent.cpp line 87
+// Body RVA 0xD9B1E0   Wrapper RVA 0xE7F7D0
+// Tracks collisions, uses the owner interaction interface and guards recursive Blueprint callbacks. Specialized gameplay ability and prompt routing are partial.
+bool MIAGimmickHelperComponent__BP_IsInteractableNow
+               (MIAGimmickHelperComponent *self,void *Actor,uchar inInput)
+
+{
+  MIAWidgetComponent *self_00;
+  byte *pbVar1;
+  bool bVar2;
+  longlong lVar3;
+  byte *pbVar4;
+  longlong lVar5;
+  undefined2 uStackX_18;
+  undefined1 uStackX_1a;
+  byte *pbStack_28;
+  int iStack_20;
+  
+  uStackX_18 = 0x909;
+  uStackX_1a = 9;
+  iStack_20 = 3;
+  pbStack_28 = (byte *)0x0;
+  FUN_140660380(&pbStack_28,3,0);
+  pbVar1 = pbStack_28;
+  func_0x000143281ac9(pbStack_28,&uStackX_18,3);
+  lVar5 = (longlong)iStack_20;
+  if (inInput == '\0') {
+    pbVar1[0] = 1;
+    pbVar1[1] = 4;
+    pbVar1[2] = 7;
+  }
+  else if (inInput == '\x02') {
+    pbVar1[0] = 2;
+    pbVar1[1] = 5;
+    pbVar1[2] = 8;
+  }
+  else {
+    pbVar1[0] = 0;
+    pbVar1[1] = 3;
+    pbVar1[2] = 6;
+  }
+  pbVar4 = pbVar1;
+  do {
+    if (pbVar4 == pbVar1 + lVar5) {
+      bVar2 = false;
+LAB_140d9b2d1:
+      FUN_140f3d0b0(pbVar1);
+      return bVar2;
+    }
+    self_00 = *(MIAWidgetComponent **)(*(longlong *)&self->field_0xd0 + (ulonglong)*pbVar4 * 0x10);
+    if (self_00 != (MIAWidgetComponent *)0x0) {
+      lVar3 = FUN_140eec5f0();
+      if ((((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+             (longlong)*(int *)(lVar3 + 0x38) * 8) == lVar3 + 0x30)) &&
+          (bVar2 = MIAGimmickActionHelpInterface__event_IsOpenedHelp(self_00), bVar2)) &&
+         (bVar2 = MIAWidgetComponent__IsInScreen(self_00,0.0,0.0), bVar2)) {
+        bVar2 = true;
+        goto LAB_140d9b2d1;
+      }
+    }
+    pbVar4 = pbVar4 + 1;
+  } while( true );
+}
+
+// MIAGimmickHelperComponent:BP_OnEnteredCollision   [adapter]
+// bool BP_OnEnteredCollision(AActor* OtherActor, UPrimitiveComponent* OtherComp, uint8 SlotNo)
+// Source/MadeInAbyss/Private/MIAGimmickHelperComponent.cpp line 79
+// Body RVA 0xD9B300   Wrapper RVA 0xE7F890
+// Tracks collisions, uses the owner interaction interface and guards recursive Blueprint callbacks. Specialized gameplay ability and prompt routing are partial.
+bool MIAGimmickHelperComponent__BP_OnEnteredCollision
+               (MIAGimmickHelperComponent *self,void *OtherActor,void *OtherComp,uchar SlotNo)
+
+{
+  undefined4 *puVar1;
+  uint *puVar2;
+  code *pcVar3;
+  longlong lVar4;
+  ulonglong uVar5;
+  void *pvVar6;
+  bool bVar7;
+  char cVar8;
+  undefined1 uVar9;
+  longlong lVar10;
+  longlong lVar11;
+  MIAGimmickHelperComponent *pMVar12;
+  int iVar13;
+  int iVar14;
+  int iVar15;
+  longlong *plVar16;
+  ulonglong uStackX_8;
+  void *pvStackX_10;
+  void *pvStackX_18;
+  byte bStackX_20;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  
+  pvStackX_10 = OtherActor;
+  pvStackX_18 = OtherComp;
+  bStackX_20 = SlotNo;
+  bVar7 = MIAGimmickHelperInterface__event_IsOverlapGimmickAndPlayer
+                    (*(void **)&self->field_0xa0,OtherActor,OtherComp);
+  if ((bVar7) && (OtherActor != (void *)0x0)) {
+    lVar10 = FUN_140eb5be0();
+    if ((*(int *)(lVar10 + 0x38) <= *(int *)(*(longlong *)((longlong)OtherActor + 0x10) + 0x38)) &&
+       (((*(longlong *)
+           (*(longlong *)(*(longlong *)((longlong)OtherActor + 0x10) + 0x30) +
+           (longlong)*(int *)(lVar10 + 0x38) * 8) == lVar10 + 0x30 && (SlotNo < 3)) &&
+        ((int)(uint)SlotNo < *(int *)&self->field_0xc8)))) {
+      if (*(int *)&self->field_0xbc == 0) {
+        lVar11 = func_0x000143281ae1(&UNK_143521390,&UNK_143363698);
+        lVar10 = 0;
+        while (lVar4 = lVar11, lVar4 != 0) {
+          lVar11 = func_0x000143281ae1(lVar4 + 2,&UNK_143363698);
+          lVar10 = lVar4;
+        }
+        FUN_141037de0(&uStackX_8,lVar10 + 4,1);
+        uVar5 = uStackX_8;
+        plVar16 = (longlong *)((longlong)OtherActor + 0x5e0);
+        lVar10 = *plVar16;
+        iVar15 = *(int *)((longlong)OtherActor + 0x5e8);
+        for (lVar11 = lVar10; lVar11 != (longlong)iVar15 * 0x10 + lVar10; lVar11 = lVar11 + 0x10) {
+          if (*(ulonglong *)(lVar11 + 8) == uVar5) {
+            pMVar12 = (MIAGimmickHelperComponent *)FUN_141214bc0(lVar11);
+            if (self == pMVar12) {
+              iVar15 = (int)(lVar11 - lVar10 >> 4);
+              if (iVar15 != -1) {
+                iVar14 = *(int *)((longlong)OtherActor + 0x5e8);
+                iVar13 = (iVar14 - iVar15) + -1;
+                if (0 < iVar13) {
+                  iVar13 = 1;
+                }
+                if (iVar13 != 0) {
+                  func_0x000143281ac9((longlong)iVar15 * 0x10 + *plVar16,
+                                      (longlong)(iVar14 - iVar13) * 0x10 + *plVar16,
+                                      (longlong)iVar13 << 4);
+                  iVar14 = *(int *)((longlong)OtherActor + 0x5e8);
+                }
+                *(int *)((longlong)OtherActor + 0x5e8) = iVar14 + -1;
+              }
+              break;
+            }
+          }
+        }
+        FUN_1406488d0(plVar16);
+        uStack_58 = FUN_140d9c690;
+        uStack_50 = (ulonglong)uStack_50._4_4_ << 0x20;
+        lVar11 = func_0x000143281ae1(&UNK_143521390,&UNK_143363698);
+        lVar10 = 0;
+        while (lVar4 = lVar11, lVar4 != 0) {
+          lVar11 = func_0x000143281ae1(lVar4 + 2,&UNK_143363698);
+          lVar10 = lVar4;
+        }
+        FUN_141037de0(&uStackX_8,lVar10 + 4,1);
+        FUN_14073e3e0(plVar16,self,&uStack_58,uStackX_8);
+        lVar11 = func_0x000143281ae1(&UNK_1435213f0,&UNK_143363698);
+        lVar10 = 0;
+        while (lVar4 = lVar11, lVar4 != 0) {
+          lVar11 = func_0x000143281ae1(lVar4 + 2,&UNK_143363698);
+          lVar10 = lVar4;
+        }
+        FUN_141037de0(&uStackX_8,lVar10 + 4,1);
+        pvVar6 = pvStackX_10;
+        uVar5 = uStackX_8;
+        plVar16 = (longlong *)((longlong)pvStackX_10 + 0x5f0);
+        lVar10 = *plVar16;
+        iVar15 = *(int *)((longlong)pvStackX_10 + 0x5f8);
+        for (lVar11 = lVar10; lVar11 != (longlong)iVar15 * 0x10 + lVar10; lVar11 = lVar11 + 0x10) {
+          if ((*(ulonglong *)(lVar11 + 8) == uVar5) &&
+             (pMVar12 = (MIAGimmickHelperComponent *)FUN_141214bc0(lVar11), self == pMVar12)) {
+            iVar15 = (int)(lVar11 - lVar10 >> 4);
+            if (iVar15 != -1) {
+              iVar14 = *(int *)((longlong)pvVar6 + 0x5f8);
+              iVar13 = (iVar14 - iVar15) + -1;
+              if (0 < iVar13) {
+                iVar13 = 1;
+              }
+              if (iVar13 != 0) {
+                func_0x000143281ac9((longlong)iVar15 * 0x10 + *plVar16,
+                                    (longlong)(iVar14 - iVar13) * 0x10 + *plVar16,
+                                    (longlong)iVar13 << 4);
+                iVar14 = *(int *)((longlong)pvVar6 + 0x5f8);
+              }
+              *(int *)((longlong)pvVar6 + 0x5f8) = iVar14 + -1;
+            }
+            break;
+          }
+        }
+        FUN_1406488d0(plVar16);
+        uStack_58 = FUN_140d9c4c0;
+        uStack_50 = uStack_50 & 0xffffffff00000000;
+        lVar11 = func_0x000143281ae1(&UNK_1435213f0,&UNK_143363698);
+        lVar10 = 0;
+        while (lVar4 = lVar11, lVar4 != 0) {
+          lVar11 = func_0x000143281ae1(lVar4 + 2,&UNK_143363698);
+          lVar10 = lVar4;
+        }
+        FUN_141037de0(&uStackX_8,lVar10 + 4,1);
+        FUN_14073e3e0(plVar16,self,&uStack_58,uStackX_8);
+        lVar11 = func_0x000143281ae1(&UNK_143521440,&UNK_143363698);
+        lVar10 = 0;
+        while (lVar4 = lVar11, lVar4 != 0) {
+          lVar11 = func_0x000143281ae1(lVar4 + 2,&UNK_143363698);
+          lVar10 = lVar4;
+        }
+        FUN_141037de0(&uStackX_8,lVar10 + 4,1);
+        pvVar6 = pvStackX_10;
+        uVar5 = uStackX_8;
+        plVar16 = (longlong *)((longlong)pvStackX_10 + 0xd50);
+        lVar10 = *plVar16;
+        iVar15 = *(int *)((longlong)pvStackX_10 + 0xd58);
+        for (lVar11 = lVar10; lVar11 != (longlong)iVar15 * 0x10 + lVar10; lVar11 = lVar11 + 0x10) {
+          if ((*(ulonglong *)(lVar11 + 8) == uVar5) &&
+             (pMVar12 = (MIAGimmickHelperComponent *)FUN_141214bc0(lVar11), self == pMVar12)) {
+            iVar15 = (int)(lVar11 - lVar10 >> 4);
+            if (iVar15 != -1) {
+              iVar14 = *(int *)((longlong)pvVar6 + 0xd58);
+              iVar13 = (iVar14 - iVar15) + -1;
+              if (0 < iVar13) {
+                iVar13 = 1;
+              }
+              if (iVar13 != 0) {
+                func_0x000143281ac9((longlong)iVar15 * 0x10 + *plVar16,
+                                    (longlong)(iVar14 - iVar13) * 0x10 + *plVar16,
+                                    (longlong)iVar13 << 4);
+                iVar14 = *(int *)((longlong)pvVar6 + 0xd58);
+              }
+              *(int *)((longlong)pvVar6 + 0xd58) = iVar14 + -1;
+            }
+            break;
+          }
+        }
+        FUN_1406488d0(plVar16);
+        lVar11 = func_0x000143281ae1(&UNK_143521440,&UNK_143363698);
+        lVar10 = 0;
+        while (lVar4 = lVar11, lVar4 != 0) {
+          lVar11 = func_0x000143281ae1(lVar4 + 2,&UNK_143363698);
+          lVar10 = lVar4;
+        }
+        FUN_141037de0(&uStackX_8,lVar10 + 4,1);
+        FUN_141212650(&uStack_58,0);
+        uStack_50 = 0;
+        FUN_141212650(&uStack_58,self);
+        uStack_50 = uStackX_8;
+        cVar8 = func_0x00014103b690(uStackX_8 & 0xffffffff,0);
+        if ((uStack_50._4_4_ != 0 || cVar8 == '\0') &&
+           (lVar10 = func_0x0001412147f0(&uStack_58), lVar10 != 0)) {
+          func_0x0001411f7cc0(lVar10,uStack_50);
+        }
+        FUN_1406488d0(plVar16);
+        iVar15 = *(int *)((longlong)pvVar6 + 0xd58);
+        *(int *)((longlong)pvVar6 + 0xd58) = iVar15 + 1;
+        if (*(int *)((longlong)pvVar6 + 0xd5c) < iVar15 + 1) {
+          FUN_1405edd10(plVar16,iVar15);
+        }
+        puVar1 = (undefined4 *)(*plVar16 + (longlong)iVar15 * 0x10);
+        *puVar1 = (undefined4)uStack_58;
+        puVar1[1] = uStack_58._4_4_;
+        puVar1[2] = (undefined4)uStack_50;
+        puVar1[3] = uStack_50._4_4_;
+        OtherActor = pvStackX_10;
+        OtherComp = pvStackX_18;
+        SlotNo = bStackX_20;
+      }
+      uVar9 = 0;
+      if (2 < (ulonglong)SlotNo) {
+        FUN_140d9cc20(&self->field_0xbc);
+        pcVar3 = (code *)swi(3);
+        uVar9 = (*pcVar3)();
+        return (bool)uVar9;
+      }
+      puVar2 = (uint *)(&self->field_0xbc + (ulonglong)(SlotNo >> 5) * 4);
+      *puVar2 = *puVar2 | 1 << (SlotNo & 0x1f);
+      if ((self->RefChara == (void *)0x0) &&
+         (bVar7 = MIAGimmickHelperInterface__event_CanInteraction(*(void **)&self->field_0xa0),
+         bVar7)) {
+        cVar8 = FUN_140d223a0(OtherActor,&self->field_0x140);
+        if ((self->bDisableActionHelpCheck == false) && (cVar8 == '\0')) {
+          uVar9 = FUN_140d9aeb0((ulonglong)SlotNo * 0x40 + *(longlong *)&self->field_0xc0,OtherActor
+                                ,OtherComp);
+        }
+        return (bool)uVar9;
+      }
+    }
+  }
+  return false;
+}
+
+// MIAGimmickHelperComponent:BP_OnLeftCollision   [adapter]
+// bool BP_OnLeftCollision(AActor* OtherActor, UPrimitiveComponent* OtherComp, uint8 SlotNo)
+// Source/MadeInAbyss/Private/MIAGimmickHelperComponent.cpp line 71
+// Body RVA 0xD9B8F0   Wrapper RVA 0xE7F9A0
+// Tracks collisions, uses the owner interaction interface and guards recursive Blueprint callbacks. Specialized gameplay ability and prompt routing are partial.
+bool MIAGimmickHelperComponent__BP_OnLeftCollision
+               (MIAGimmickHelperComponent *self,void *OtherActor,void *OtherComp,uchar SlotNo)
+
+{
+  longlong *plVar1;
+  code *pcVar2;
+  bool bVar3;
+  char cVar4;
+  undefined1 uVar5;
+  longlong lVar6;
+  MIAGimmickInteractionComponent *self_00;
+  longlong lVar7;
+  longlong lVar8;
+  MIAGimmickHelperComponent *pMVar9;
+  int iVar10;
+  uint uVar11;
+  int iVar12;
+  int iVar13;
+  longlong lStackX_8;
+  
+  bVar3 = MIAGimmickHelperInterface__event_IsOverlapGimmickAndPlayer
+                    (*(void **)&self->field_0xa0,OtherActor,OtherComp);
+  if ((bVar3) && (OtherActor != (void *)0x0)) {
+    lVar6 = FUN_140eb5be0();
+    if ((*(int *)(lVar6 + 0x38) <= *(int *)(*(longlong *)((longlong)OtherActor + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)OtherActor + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar6 + 0x38) * 8) == lVar6 + 0x30)) {
+      cVar4 = FUN_140d9c0d0(self,OtherActor,OtherComp);
+      if (cVar4 != '\0') {
+        uVar11 = 1 << (SlotNo & 0x1f);
+        if ((*(uint *)(&self->field_0xbc + (ulonglong)(SlotNo >> 5) * 4) & uVar11) != 0) {
+          if (2 < SlotNo) {
+            FUN_140d9cc20(&self->field_0xbc);
+            pcVar2 = (code *)swi(3);
+            uVar5 = (*pcVar2)();
+            return (bool)uVar5;
+          }
+          *(uint *)(&self->field_0xbc + (ulonglong)(SlotNo >> 5) * 4) =
+               *(uint *)(&self->field_0xbc + (ulonglong)(SlotNo >> 5) * 4) & ~uVar11;
+          self_00 = (MIAGimmickInteractionComponent *)
+                    (**(code **)(*(longlong *)((longlong)OtherActor + 0xbf8) + 0xb8))();
+          if (self_00 != (MIAGimmickInteractionComponent *)0x0) {
+            MIAGimmickInteractionComponent__StopInteraction(self_00,(bool *)&lStackX_8);
+          }
+        }
+      }
+      if (*(int *)&self->field_0xbc == 0) {
+        lVar7 = func_0x000143281ae1(&UNK_143521390,&UNK_143363698);
+        lVar6 = 0;
+        while (lVar7 != 0) {
+          lVar8 = func_0x000143281ae1(lVar7 + 2,&UNK_143363698);
+          lVar6 = lVar7;
+          lVar7 = lVar8;
+        }
+        FUN_141037de0(&lStackX_8,lVar6 + 4,1);
+        lVar8 = lStackX_8;
+        plVar1 = (longlong *)((longlong)OtherActor + 0x5e0);
+        lVar6 = *plVar1;
+        iVar13 = *(int *)((longlong)OtherActor + 0x5e8);
+        for (lVar7 = lVar6; lVar7 != (longlong)iVar13 * 0x10 + lVar6; lVar7 = lVar7 + 0x10) {
+          if ((*(longlong *)(lVar7 + 8) == lVar8) &&
+             (pMVar9 = (MIAGimmickHelperComponent *)FUN_141214bc0(lVar7), self == pMVar9)) {
+            iVar13 = (int)(lVar7 - lVar6 >> 4);
+            if (iVar13 != -1) {
+              iVar12 = *(int *)((longlong)OtherActor + 0x5e8);
+              iVar10 = (iVar12 - iVar13) + -1;
+              if (0 < iVar10) {
+                iVar10 = 1;
+              }
+              if (iVar10 != 0) {
+                func_0x000143281ac9((longlong)iVar13 * 0x10 + *plVar1,
+                                    (longlong)(iVar12 - iVar10) * 0x10 + *plVar1,
+                                    (longlong)iVar10 << 4);
+                iVar12 = *(int *)((longlong)OtherActor + 0x5e8);
+              }
+              *(int *)((longlong)OtherActor + 0x5e8) = iVar12 + -1;
+            }
+            break;
+          }
+        }
+        FUN_1406488d0(plVar1);
+        lVar7 = func_0x000143281ae1(&UNK_1435213f0,&UNK_143363698);
+        lVar6 = 0;
+        while (lVar7 != 0) {
+          lVar8 = func_0x000143281ae1(lVar7 + 2,&UNK_143363698);
+          lVar6 = lVar7;
+          lVar7 = lVar8;
+        }
+        FUN_141037de0(&lStackX_8,lVar6 + 4,1);
+        lVar8 = lStackX_8;
+        plVar1 = (longlong *)((longlong)OtherActor + 0x5f0);
+        lVar6 = *plVar1;
+        iVar13 = *(int *)((longlong)OtherActor + 0x5f8);
+        for (lVar7 = lVar6; lVar7 != (longlong)iVar13 * 0x10 + lVar6; lVar7 = lVar7 + 0x10) {
+          if ((*(longlong *)(lVar7 + 8) == lVar8) &&
+             (pMVar9 = (MIAGimmickHelperComponent *)FUN_141214bc0(lVar7), self == pMVar9)) {
+            iVar13 = (int)(lVar7 - lVar6 >> 4);
+            if (iVar13 != -1) {
+              iVar12 = *(int *)((longlong)OtherActor + 0x5f8);
+              iVar10 = (iVar12 - iVar13) + -1;
+              if (0 < iVar10) {
+                iVar10 = 1;
+              }
+              if (iVar10 != 0) {
+                func_0x000143281ac9((longlong)iVar13 * 0x10 + *plVar1,
+                                    (longlong)(iVar12 - iVar10) * 0x10 + *plVar1,
+                                    (longlong)iVar10 << 4);
+                iVar12 = *(int *)((longlong)OtherActor + 0x5f8);
+              }
+              *(int *)((longlong)OtherActor + 0x5f8) = iVar12 + -1;
+            }
+            break;
+          }
+        }
+        FUN_1406488d0(plVar1);
+        lVar7 = func_0x000143281ae1(&UNK_143521440,&UNK_143363698);
+        lVar6 = 0;
+        while (lVar8 = lVar7, lVar8 != 0) {
+          lVar7 = func_0x000143281ae1(lVar8 + 2,&UNK_143363698);
+          lVar6 = lVar8;
+        }
+        FUN_141037de0(&lStackX_8,lVar6 + 4,1);
+        plVar1 = (longlong *)((longlong)OtherActor + 0xd50);
+        lVar6 = *plVar1;
+        iVar13 = *(int *)((longlong)OtherActor + 0xd58);
+        for (lVar7 = lVar6; lVar7 != (longlong)iVar13 * 0x10 + lVar6; lVar7 = lVar7 + 0x10) {
+          if ((*(longlong *)(lVar7 + 8) == lStackX_8) &&
+             (pMVar9 = (MIAGimmickHelperComponent *)FUN_141214bc0(lVar7), self == pMVar9)) {
+            iVar13 = (int)(lVar7 - lVar6 >> 4);
+            if (iVar13 != -1) {
+              iVar12 = *(int *)((longlong)OtherActor + 0xd58);
+              iVar10 = (iVar12 - iVar13) + -1;
+              if (0 < iVar10) {
+                iVar10 = 1;
+              }
+              if (iVar10 != 0) {
+                func_0x000143281ac9((longlong)iVar13 * 0x10 + *plVar1,
+                                    (longlong)(iVar12 - iVar10) * 0x10 + *plVar1,
+                                    (longlong)iVar10 << 4);
+                iVar12 = *(int *)((longlong)OtherActor + 0xd58);
+              }
+              *(int *)((longlong)OtherActor + 0xd58) = iVar12 + -1;
+            }
+            break;
+          }
+        }
+        FUN_1406488d0(plVar1);
+      }
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIAGimmickHelperComponent:BP_OnPlayerStateEnd   [adapter]
+// void BP_OnPlayerStateEnd(const FGameplayTag& Tag, bool bInterrupted)
+// Source/MadeInAbyss/Private/MIAGimmickHelperComponent.cpp line 53
+// Body RVA 0xD9BD10   Wrapper RVA 0xE7FAB0
+// Uses tracked start tags and occupied slots for the callback. Private accepted-tag arrays and callback overrides are unavailable.
+void MIAGimmickHelperComponent__BP_OnPlayerStateEnd
+               (MIAGimmickHelperComponent *self,longlong *Tag,bool bInterrupted)
+
+{
+  void *pvVar1;
+  longlong *plVar2;
+  code *pcVar3;
+  char cVar4;
+  longlong lVar5;
+  longlong *plVar6;
+  ulonglong uVar7;
+  longlong lStackX_20;
+  void *apvStack_18 [2];
+  
+  if ((!bInterrupted) &&
+     (cVar4 = func_0x00014103b690((int)*Tag,0), *(int *)((longlong)Tag + 4) != 0 || cVar4 == '\0'))
+  {
+    plVar6 = *(longlong **)&self->field_0x100;
+    plVar2 = plVar6 + *(int *)&self->field_0x108;
+    if (plVar6 != plVar2) {
+      do {
+        if (*plVar6 == *Tag) goto LAB_140d9bda9;
+        plVar6 = plVar6 + 1;
+      } while (plVar6 != plVar2);
+    }
+    plVar6 = *(longlong **)&self->field_0x110;
+    plVar2 = plVar6 + *(int *)&self->field_0x118;
+    if (plVar6 != plVar2) {
+      while (*plVar6 != *Tag) {
+        plVar6 = plVar6 + 1;
+        if (plVar6 == plVar2) {
+          return;
+        }
+      }
+LAB_140d9bda9:
+      pvVar1 = self->RefChara;
+      if (pvVar1 != (void *)0x0) {
+        lVar5 = FUN_140eb5be0();
+        if (((*(int *)(lVar5 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+            (*(longlong *)
+              (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+              (longlong)*(int *)(lVar5 + 0x38) * 8) == lVar5 + 0x30)) &&
+           (lStackX_20 = FUN_140d0cdb0(pvVar1), lStackX_20 != 0)) {
+          FUN_140d9c0d0(self,pvVar1);
+          uVar7 = 0;
+          self->RefChara = (void *)0x0;
+          while ((*(uint *)(&self->field_0xbc + (uVar7 >> 5) * 4) >> ((byte)uVar7 & 0x1f) & 1) == 0)
+          {
+            uVar7 = uVar7 + 1;
+            if (2 < uVar7) {
+              return;
+            }
+          }
+          plVar2 = *(longlong **)
+                    ((longlong)(int)uVar7 * 0x40 + *(longlong *)&self->field_0xc0 + 0x38);
+          apvStack_18[0] = pvVar1;
+          if (plVar2 == (longlong *)0x0) {
+            func_0x00014327bbb8();
+            pcVar3 = (code *)swi(3);
+            (*pcVar3)();
+            return;
+          }
+          (**(code **)(*plVar2 + 0x10))(plVar2,apvStack_18,&lStackX_20);
+        }
+      }
+    }
+  }
+  return;
+}
+
+// MIAGimmickHelperComponent:BP_OnPlayerStateStart   [reconstructed]
+// void BP_OnPlayerStateStart(const FGameplayTag& Tag)
+// Source/MadeInAbyss/Private/MIAGimmickHelperComponent.cpp line 42
+// Body RVA 0xD9BEA0   Wrapper RVA 0xE7FB90
+// Hides opened prompts in all nine slots and detaches player prompts.
+void MIAGimmickHelperComponent__BP_OnPlayerStateStart(MIAGimmickHelperComponent *self,longlong *Tag)
+
+{
+  longlong *receiver;
+  undefined8 uVar1;
+  bool bVar2;
+  undefined4 auStackX_10 [6];
+  char cStack_10;
+  
+  FUN_140d9bfb0(self,0,0);
+  FUN_140d9bfb0(self,1,0);
+  FUN_140d9bfb0(self,2,0);
+  FUN_140d9bfb0(self,3,0);
+  FUN_140d9bfb0(self,4,0);
+  FUN_140d9bfb0(self,5,0);
+  FUN_140d9bfb0(self,6,0);
+  FUN_140d9bfb0(self,7,0);
+  receiver = *(longlong **)(*(longlong *)&self->field_0xd0 + 0x80);
+  uVar1 = *(undefined8 *)(*(longlong *)&self->field_0xd0 + 0x88);
+  if (receiver != (longlong *)0x0) {
+    bVar2 = MIAGimmickActionHelpInterface__event_IsOpenedHelp(receiver);
+    if (bVar2) {
+      FUN_140e7b4a0(receiver,0);
+      cStack_10 = (char)uVar1;
+      if (cStack_10 != '\0') {
+        auStackX_10[0] = 0x1010101;
+        (**(code **)(*receiver + 0x400))(receiver,auStackX_10);
+      }
+    }
+  }
+  return;
+}
+
+// MIAGimmickHelperComponent:BP_SetActionHelp   [reconstructed]
+// void BP_SetActionHelp(EMIAGimmickActionHelpType helpType, UPrimitiveComponent* actionHelp, FVector2D renderOffset, bool bAttachPlayer, float attachPlayerOffsetHeight)
+// Source/MadeInAbyss/Private/MIAGimmickHelperComponent.cpp line 31
+// Body RVA 0xD9BEB0   Wrapper RVA 0xE7FC30
+// Sets the selected help slot and forwards the nonzero offset to the widget.
+void MIAGimmickHelperComponent__BP_SetActionHelp
+               (MIAGimmickHelperComponent *self,uchar helpType,void *actionHelp,
+               longlong renderOffset,bool bAttachPlayer,float attachPlayerOffsetHeight)
+
+{
+  undefined8 *puVar1;
+  longlong lVar2;
+  float fStackX_c;
+  undefined4 uStack_20;
+  
+  uStack_20 = CONCAT31(uStack_20._1_3_,bAttachPlayer);
+  puVar1 = (undefined8 *)(*(longlong *)&self->field_0xd0 + (ulonglong)helpType * 0x10);
+  *puVar1 = actionHelp;
+  *(undefined4 *)(puVar1 + 1) = uStack_20;
+  *(float *)((longlong)puVar1 + 0xc) = attachPlayerOffsetHeight;
+  if ((((float)renderOffset != 0.0) ||
+      (fStackX_c = (float)((ulonglong)renderOffset >> 0x20), fStackX_c != 0.0)) &&
+     (actionHelp != (void *)0x0)) {
+    lVar2 = FUN_140eec5f0();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)actionHelp + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)actionHelp + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      MIAWidgetComponent__SetRenderOffset(actionHelp,renderOffset,true);
+    }
+  }
+  return;
+}

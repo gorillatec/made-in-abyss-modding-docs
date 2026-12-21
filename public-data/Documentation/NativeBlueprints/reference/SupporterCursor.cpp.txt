@@ -1,0 +1,76 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// SupporterCursor:GetNowPage   [adapter]
+// int32 GetNowPage() const
+// Source/MadeInAbyss/Private/SupporterCursor.cpp line 21
+// Body RVA 0xADFF20   Wrapper RVA 0xEF2BC0
+// The embedded page cursor is initialized from InitializePages in the SDK. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int SupporterCursor__GetNowPage(SupporterCursor *self)
+
+{
+  return *(int *)&self->field_0x68;
+}
+
+// SupporterCursor:GetPageMax   [adapter]
+// int32 GetPageMax() const
+// Source/MadeInAbyss/Private/SupporterCursor.cpp line 17
+// Body RVA 0x89AE80   Wrapper RVA 0xEF2BE0
+// The embedded page cursor is initialized from InitializePages in the SDK. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int SupporterCursor__GetPageMax(SupporterCursor *self)
+
+{
+  return *(int *)&self->field_0x60;
+}
+
+// SupporterCursor:IsSelect   [reconstructed]
+// bool IsSelect(const int32 Index) const
+// Source/MadeInAbyss/Private/SupporterCursor.cpp line 13
+// Body RVA 0xDF4670   Wrapper RVA 0xEF2C00
+// Uses the existing selection bitset. Its storage is initialized by the caller.
+bool SupporterCursor__IsSelect(SupporterCursor *self,int Index)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  
+  uVar2 = Index >> 0x1f & 0x1f;
+  uVar1 = Index + uVar2;
+  iVar3 = (int)uVar1 >> 5;
+  if ((iVar3 < *(int *)&self->field_0x80) &&
+     ((*(uint *)(*(longlong *)&self->field_0x78 + (longlong)iVar3 * 4) >>
+       ((uVar1 & 0x1f) - uVar2 & 0x1f) & 1) != 0)) {
+    return true;
+  }
+  return false;
+}
+
+// SupporterCursor:SetFlag   [reconstructed]
+// void SetFlag(const int32 Index, const bool bOnOff)
+// Source/MadeInAbyss/Private/SupporterCursor.cpp line 6
+// Body RVA 0xDF4DD0   Wrapper RVA 0xEF2C90
+// Uses the existing selection bitset. Its storage is initialized by the caller.
+void SupporterCursor__SetFlag(SupporterCursor *self,int Index,bool bOnOff)
+
+{
+  uint *puVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  
+  uVar3 = Index >> 0x1f & 0x1f;
+  iVar2 = Index + uVar3;
+  iVar4 = iVar2 >> 5;
+  if (iVar4 < *(int *)&self->field_0x80) {
+    uVar3 = 1 << (((byte)iVar2 & 0x1f) - (char)uVar3 & 0x1f);
+    if (bOnOff) {
+      puVar1 = (uint *)(*(longlong *)&self->field_0x78 + (longlong)iVar4 * 4);
+      *puVar1 = *puVar1 | uVar3;
+      return;
+    }
+    puVar1 = (uint *)(*(longlong *)&self->field_0x78 + (longlong)iVar4 * 4);
+    *puVar1 = *puVar1 & ~uVar3;
+  }
+  return;
+}

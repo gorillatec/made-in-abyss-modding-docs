@@ -1,0 +1,446 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGameModeBase:AddParty   [adapter]
+// void AddParty(int32 Index, AMIACharacterBase* Actor)
+// Source/MadeInAbyss/Private/MIAGameModeBase.cpp line 118
+// Body RVA 0xD5A0B0   Wrapper RVA 0xE64570
+// Uses SDK party slots and standard PlayerStart fallback. Private supporter activation and spawn point tags are external.
+void MIAGameModeBase__AddParty(MIAGameModeBase *self,int Index,void *Actor)
+
+{
+  longlong lVar1;
+  void *pvStackX_8;
+  
+  *(void **)(*(longlong *)&self->field_0x2d8 + (longlong)Index * 8) = Actor;
+  if (Actor != (void *)0x0) {
+    lVar1 = FUN_140e166d0();
+    if ((*(int *)(lVar1 + 0x38) <= *(int *)(*(longlong *)((longlong)Actor + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)Actor + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar1 + 0x38) * 8) == lVar1 + 0x30)) {
+      pvStackX_8 = Actor;
+      FUN_140601d80(&self->field_0x308,&pvStackX_8);
+      lVar1 = (**(code **)(*(longlong *)Actor + 0x8a8))(Actor);
+      *(undefined1 *)(lVar1 + 0x109) = 1;
+    }
+  }
+  return;
+}
+
+// MIAGameModeBase:GetDefaultPlayerStart   [adapter]
+// AActor* GetDefaultPlayerStart(AActor* StartActor)
+// Source/MadeInAbyss/Private/MIAGameModeBase.cpp line 103
+// Body RVA 0xD5A310   Wrapper RVA 0xE646B0
+// Uses SDK party slots and standard PlayerStart fallback. Private supporter activation and spawn point tags are external. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIAGameModeBase__GetDefaultPlayerStart(MIAGameModeBase *self,void *StartActor)
+
+{
+  char *pcVar1;
+  bool bVar2;
+  bool bVar3;
+  bool bVar4;
+  uint uVar5;
+  longlong lVar6;
+  longlong lVar7;
+  longlong *plVar8;
+  undefined8 uVar9;
+  undefined8 uVar10;
+  longlong lVar11;
+  char *pcVar12;
+  longlong lVar13;
+  void *pvVar14;
+  int iVar15;
+  uint uVar16;
+  undefined *puVar17;
+  int iVar18;
+  int iVar19;
+  undefined1 auStack_d8 [32];
+  longlong lStack_b8;
+  MIAGameModeBase *pMStack_b0;
+  undefined *puStack_a8;
+  int iStack_a0;
+  uint auStack_98 [2];
+  longlong lStack_90;
+  longlong lStack_88;
+  int iStack_80;
+  int iStack_78;
+  char cStack_74;
+  int iStack_70;
+  void *pvStack_68;
+  longlong lStack_60;
+  int iStack_58;
+  undefined8 uStack_48;
+  char cStack_40;
+  ulonglong uStack_38;
+  
+  uStack_38 = _DAT_14463b1c8 ^ (ulonglong)auStack_d8;
+  pMStack_b0 = self;
+  lVar6 = FUN_142293620(self);
+  if (lVar6 != 0) {
+    lVar7 = FUN_140e5eb50();
+    if (((*(int *)(lVar7 + 0x38) <= *(int *)(*(longlong *)(lVar6 + 0x10) + 0x38)) &&
+        (*(longlong *)
+          (*(longlong *)(*(longlong *)(lVar6 + 0x10) + 0x30) + (longlong)*(int *)(lVar7 + 0x38) * 8)
+         == lVar7 + 0x30)) && (iVar19 = *(int *)(lVar6 + 0x3e4), iVar19 != 0)) {
+      if (iVar19 == 0x50) {
+        plVar8 = (longlong *)FUN_141037cf0(&lStack_b8,&UNK_14350e1a8,1);
+        lVar6 = *plVar8;
+      }
+      else {
+        if (iVar19 < 1) {
+          iVar19 = 0;
+        }
+        FUN_140f12aa0(&puStack_a8,&UNK_14350e1b8,iVar19,*(undefined4 *)(lVar6 + 1000));
+        puVar17 = &UNK_143344a50;
+        if (iStack_a0 != 0) {
+          puVar17 = puStack_a8;
+        }
+        plVar8 = (longlong *)FUN_141037de0(&lStack_b8,puVar17,1);
+        lVar6 = *plVar8;
+        if (puStack_a8 != (undefined *)0x0) {
+          FUN_140f3d0b0();
+        }
+      }
+      uVar9 = FUN_142a803e0();
+      uVar10 = (**(code **)(*(longlong *)self + 0x150))(self);
+      FUN_140d59bf0(auStack_98,uVar10,uVar9,5);
+      if (cStack_74 == '\0') {
+LAB_140d5a440:
+        if ((*(int *)((longlong)pvStack_68 + 0x178) != 0) &&
+           (**(longlong **)((longlong)pvStack_68 + 0x170) == lVar6)) {
+          if (cStack_40 != '\0') {
+            cStack_40 = '\0';
+            FUN_142909c90(lStack_90,uStack_48);
+            if (lStack_60 != 0) {
+              FUN_140f3d0b0();
+            }
+            if (lStack_88 != 0) {
+              FUN_140f3d0b0();
+            }
+          }
+          goto LAB_140d5a920;
+        }
+        iVar19 = iStack_78 + 1;
+        lStack_b8 = lStack_90;
+        if (iVar19 < iStack_80 + iStack_58) {
+          lVar7 = (longlong)iVar19 * 8;
+          iVar15 = iStack_80;
+          iVar18 = iStack_58;
+          do {
+            lVar13 = 0;
+            if (iVar19 < iVar15) {
+              pvVar14 = *(void **)(lStack_88 + lVar7);
+            }
+            else {
+              pvVar14 = *(void **)(lStack_60 + (longlong)(iVar19 - iVar15) * 8);
+            }
+            iStack_70 = iStack_70 + 1;
+            if (pvVar14 != (void *)0x0) {
+              lVar11 = FUN_142294a50(pvVar14);
+              if (lVar11 != 0) {
+                if ((auStack_98[0] & 1) != 0) {
+                  iVar15 = *(int *)((longlong)pvVar14 + 0xc);
+                  if (iVar15 < _DAT_1447b8594) {
+                    uVar16 = iVar15 >> 0x1f & 0xffff;
+                    uVar5 = iVar15 + uVar16;
+                    lVar13 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar5 >> 0x10) * 8) +
+                             (longlong)(int)((uVar5 & 0xffff) - uVar16) * 0x18;
+                  }
+                  if ((*(uint *)(lVar13 + 8) >> 0x1d & 1) != 0) goto LAB_140d5a5f6;
+                }
+                if (((auStack_98[0] >> 1 & 1) == 0) ||
+                   (bVar4 = LibUtilities__IsHiddenEd(pvVar14), bVar4)) {
+                  if ((auStack_98[0] >> 2 & 1) != 0) {
+                    if (((((*(byte *)(lVar11 + 500) & 0x20) == 0) ||
+                         ((*(byte *)(lVar11 + 0x1f6) & 8) != 0)) &&
+                        ((*(byte *)(lVar11 + 0x1f5) & 0x40) == 0)) &&
+                       (-1 < (char)*(byte *)(lVar11 + 0x1f5))) {
+                      bVar4 = false;
+                    }
+                    else {
+                      bVar4 = true;
+                    }
+                    pcVar1 = *(char **)(lVar11 + 0x248);
+                    if (((*(longlong *)(lVar11 + 0xb8) == 0) ||
+                        (pcVar12 = (char *)FUN_1428fe0d0(*(longlong *)(lVar11 + 0xb8)),
+                        pcVar12 == (char *)0x0)) || (pcVar1 == pcVar12)) {
+                      bVar2 = true;
+                    }
+                    else {
+                      bVar2 = false;
+                    }
+                    if ((pcVar1 == (char *)0x0) || (*pcVar1 == '\x02')) {
+                      bVar3 = true;
+                    }
+                    else {
+                      bVar3 = false;
+                    }
+                    if ((bVar2) || (bVar2 = false, bVar3)) {
+                      bVar2 = true;
+                    }
+                    if ((!bVar4) || (!bVar2)) goto LAB_140d5a5f6;
+                  }
+                  lVar13 = func_0x00014221df00(lVar11);
+                  if (lVar13 == lStack_b8) {
+                    if (lVar11 == *(longlong *)(lStack_b8 + 0x30)) goto LAB_140d5a70f;
+                    lVar13 = FUN_142ae1da0();
+                    if ((*(int *)(*(longlong *)((longlong)pvVar14 + 0x10) + 0x38) <
+                         *(int *)(lVar13 + 0x38)) ||
+                       (*(longlong *)
+                         (*(longlong *)(*(longlong *)((longlong)pvVar14 + 0x10) + 0x30) +
+                         (longlong)*(int *)(lVar13 + 0x38) * 8) != lVar13 + 0x30))
+                    goto LAB_140d5a70f;
+                  }
+                }
+              }
+LAB_140d5a5f6:
+              iVar15 = iStack_80;
+              iVar18 = iStack_58;
+            }
+            iVar19 = iVar19 + 1;
+            lVar7 = lVar7 + 8;
+            if (iVar15 + iVar18 <= iVar19) break;
+          } while( true );
+        }
+        pvStack_68 = (void *)0x0;
+        cStack_74 = '\x01';
+        goto LAB_140d5a61c;
+      }
+      goto LAB_140d5a620;
+    }
+  }
+  goto LAB_140d5a653;
+LAB_140d5a70f:
+  iStack_78 = iVar19;
+  pvStack_68 = pvVar14;
+  if (cStack_74 != '\0') goto LAB_140d5a61c;
+  goto LAB_140d5a440;
+LAB_140d5a61c:
+  self = pMStack_b0;
+LAB_140d5a620:
+  if (cStack_40 != '\0') {
+    cStack_40 = '\0';
+    FUN_142909c90(lStack_90,uStack_48);
+    if (lStack_60 != 0) {
+      FUN_140f3d0b0();
+    }
+    if (lStack_88 != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+LAB_140d5a653:
+  lVar6 = FUN_142a803e0();
+  uVar9 = (**(code **)(*(longlong *)self + 0x150))(self);
+  if ((lVar6 != 0) && (lVar7 = FUN_142a803e0(), lVar7 != 0)) {
+    if ((*(int *)(lVar7 + 0x38) <= *(int *)(lVar6 + 0x38)) &&
+       (*(longlong *)(*(longlong *)(lVar6 + 0x30) + (longlong)*(int *)(lVar7 + 0x38) * 8) ==
+        lVar7 + 0x30)) goto LAB_140d5a693;
+  }
+  lVar6 = 0;
+LAB_140d5a693:
+  auStack_98[0] = 5;
+  cStack_40 = 0;
+  FUN_140856950(&lStack_90,uVar9,lVar6);
+  cStack_40 = '\x01';
+  FUN_140d59e50(auStack_98);
+  iVar19 = iStack_78;
+  pvVar14 = pvStack_68;
+joined_r0x000140d5a6be:
+  pvStack_68 = pvVar14;
+  iStack_78 = iVar19;
+  lVar6 = lStack_90;
+  lStack_90 = lVar6;
+  if (cStack_74 == '\0') {
+    if (*(int *)((longlong)pvStack_68 + 0x178) == 0) {
+      if (cStack_40 != '\0') {
+        cStack_40 = '\0';
+        FUN_142909c90(lVar6,uStack_48);
+        if (lStack_60 != 0) {
+          FUN_140f3d0b0();
+        }
+        if (lStack_88 != 0) {
+          FUN_140f3d0b0();
+        }
+      }
+      goto LAB_140d5a920;
+    }
+    iVar19 = iStack_78 + 1;
+    if (iVar19 < iStack_80 + iStack_58) {
+      lVar7 = (longlong)iVar19 * 8;
+      iVar15 = iStack_80;
+      iVar18 = iStack_58;
+      do {
+        lVar13 = 0;
+        if (iVar19 < iVar15) {
+          pvVar14 = *(void **)(lStack_88 + lVar7);
+        }
+        else {
+          pvVar14 = *(void **)(lStack_60 + (longlong)(iVar19 - iVar15) * 8);
+        }
+        iStack_70 = iStack_70 + 1;
+        if (pvVar14 != (void *)0x0) {
+          lVar11 = FUN_142294a50(pvVar14);
+          if (lVar11 != 0) {
+            if ((auStack_98[0] & 1) != 0) {
+              iVar15 = *(int *)((longlong)pvVar14 + 0xc);
+              if (iVar15 < _DAT_1447b8594) {
+                uVar16 = iVar15 >> 0x1f & 0xffff;
+                uVar5 = iVar15 + uVar16;
+                lVar13 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar5 >> 0x10) * 8) +
+                         (longlong)(int)((uVar5 & 0xffff) - uVar16) * 0x18;
+              }
+              if ((*(uint *)(lVar13 + 8) >> 0x1d & 1) != 0) goto LAB_140d5a8ad;
+            }
+            if (((auStack_98[0] >> 1 & 1) == 0) ||
+               (bVar4 = LibUtilities__IsHiddenEd(pvVar14), bVar4)) {
+              if ((auStack_98[0] >> 2 & 1) != 0) {
+                if (((((*(byte *)(lVar11 + 500) & 0x20) == 0) ||
+                     ((*(byte *)(lVar11 + 0x1f6) & 8) != 0)) &&
+                    ((*(byte *)(lVar11 + 0x1f5) & 0x40) == 0)) &&
+                   (-1 < (char)*(byte *)(lVar11 + 0x1f5))) {
+                  bVar4 = false;
+                }
+                else {
+                  bVar4 = true;
+                }
+                pcVar1 = *(char **)(lVar11 + 0x248);
+                if (((*(longlong *)(lVar11 + 0xb8) == 0) ||
+                    (pcVar12 = (char *)FUN_1428fe0d0(*(longlong *)(lVar11 + 0xb8)),
+                    pcVar12 == (char *)0x0)) || (pcVar1 == pcVar12)) {
+                  bVar2 = true;
+                }
+                else {
+                  bVar2 = false;
+                }
+                if ((pcVar1 == (char *)0x0) || (*pcVar1 == '\x02')) {
+                  bVar3 = true;
+                }
+                else {
+                  bVar3 = false;
+                }
+                if ((bVar2) || (bVar2 = false, bVar3)) {
+                  bVar2 = true;
+                }
+                if ((!bVar4) || (!bVar2)) goto LAB_140d5a8ad;
+              }
+              lVar13 = func_0x00014221df00(lVar11);
+              if (lVar13 == lVar6) {
+                if (lVar11 == *(longlong *)(lVar6 + 0x30)) goto joined_r0x000140d5a6be;
+                lVar13 = FUN_142ae1da0();
+                if (*(int *)(*(longlong *)((longlong)pvVar14 + 0x10) + 0x38) <
+                    *(int *)(lVar13 + 0x38)) goto joined_r0x000140d5a6be;
+                if (*(longlong *)
+                     (*(longlong *)(*(longlong *)((longlong)pvVar14 + 0x10) + 0x30) +
+                     (longlong)*(int *)(lVar13 + 0x38) * 8) != lVar13 + 0x30)
+                goto joined_r0x000140d5a6be;
+              }
+            }
+          }
+LAB_140d5a8ad:
+          iVar15 = iStack_80;
+          iVar18 = iStack_58;
+        }
+        iVar19 = iVar19 + 1;
+        lVar7 = lVar7 + 8;
+        if (iVar15 + iVar18 <= iVar19) break;
+      } while( true );
+    }
+    pvStack_68 = (void *)0x0;
+    cStack_74 = '\x01';
+  }
+  if (cStack_40 != '\0') {
+    cStack_40 = '\0';
+    FUN_142909c90(lStack_90,uStack_48);
+    if (lStack_60 != 0) {
+      FUN_140f3d0b0();
+    }
+    if (lStack_88 != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+LAB_140d5a920:
+  pvVar14 = (void *)FUN_14327c220(uStack_38 ^ (ulonglong)auStack_d8);
+  return pvVar14;
+}
+
+// MIAGameModeBase:GetParty   [existing]
+// int32 GetParty(bool bPlayerOnly, TArray<AMIACharacterBase*>& Actors) const
+// Source/MadeInAbyss/Private/MIAGameModeBase.cpp line 92
+// Body RVA 0xD5AA10   Wrapper RVA 0xE64740
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int MIAGameModeBase__GetParty(MIAGameModeBase *self,bool bPlayerOnly,void *Actors)
+
+{
+  int iVar1;
+  longlong *plVar2;
+  char cVar3;
+  uint uVar4;
+  longlong lVar5;
+  uint uVar6;
+  int iVar7;
+  uint uVar8;
+  longlong lVar9;
+  
+  *(undefined4 *)((longlong)Actors + 8) = 0;
+  if (*(int *)((longlong)Actors + 0xc) != 0) {
+    FUN_140660ed0(Actors,0);
+  }
+  iVar7 = 0;
+  if (*(int *)&self->field_0x2e0 < 1) {
+    return *(int *)((longlong)Actors + 8);
+  }
+  lVar9 = 0;
+  do {
+    plVar2 = *(longlong **)(lVar9 + *(longlong *)&self->field_0x2d8);
+    if (plVar2 != (longlong *)0x0) {
+      uVar4 = *(uint *)((longlong)plVar2 + 0xc);
+      if ((int)uVar4 < _DAT_1447b8594) {
+        uVar8 = uVar4 & 0xffff;
+        uVar6 = uVar4;
+        if ((int)uVar4 < 0) {
+          uVar6 = uVar4 + 0xffff;
+          uVar8 = uVar8 - 0x10000;
+        }
+        lVar5 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar6 >> 0x10) * 8) +
+                (longlong)(int)uVar8 * 0x18;
+      }
+      else {
+        lVar5 = 0;
+      }
+      if ((*(uint *)(lVar5 + 8) >> 0x1d & 1) == 0) {
+        if ((int)uVar4 < _DAT_1447b8594) {
+          uVar6 = uVar4 & 0xffff;
+          if ((int)uVar4 < 0) {
+            uVar4 = uVar4 + 0xffff;
+            uVar6 = uVar6 - 0x10000;
+          }
+          lVar5 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar4 >> 0x10) * 8) +
+                  (longlong)(int)uVar6 * 0x18;
+        }
+        else {
+          lVar5 = 0;
+        }
+        if ((*(uint *)(lVar5 + 8) >> 0x1d & 1) == 0) {
+          cVar3 = (**(code **)(*plVar2 + 0x928))();
+          if (cVar3 == '\0') {
+            iVar1 = *(int *)((longlong)Actors + 8);
+            *(int *)((longlong)Actors + 8) = iVar1 + 1;
+            if (*(int *)((longlong)Actors + 0xc) < iVar1 + 1) {
+              FUN_1405edaf0(Actors,iVar1);
+            }
+            *(longlong **)(*(longlong *)Actors + (longlong)iVar1 * 8) = plVar2;
+          }
+        }
+      }
+    }
+    if (bPlayerOnly) break;
+    iVar7 = iVar7 + 1;
+    lVar9 = lVar9 + 8;
+  } while (iVar7 < *(int *)&self->field_0x2e0);
+  return *(int *)((longlong)Actors + 8);
+}

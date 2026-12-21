@@ -1,0 +1,50 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// IconBaseWidget:SetIcon   [reconstructed]
+// bool SetIcon(const int32 IconId)
+// Source/MadeInAbyss/Private/IconBaseWidget.cpp line 12
+// Body RVA 0xD6B800   Wrapper RVA 0xDFDEE0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool IconBaseWidget__SetIcon(IconBaseWidget *self,int IconId)
+
+{
+  int iVar1;
+  longlong lVar2;
+  float fVar3;
+  float fVar4;
+  float fStack_18;
+  float fStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (self->ImageRef == (void *)0x0) {
+    return false;
+  }
+  lVar2 = FUN_14204f9f0(self->ImageRef);
+  if (lVar2 != 0) {
+    iVar1 = self->LineIcons;
+    fVar3 = _DAT_144755ec0;
+    fVar4 = _DAT_144755ec4;
+    if (0 < iVar1) {
+      fVar4 = (float)(IconId % iVar1);
+      if (self->IsHorizontal == false) {
+        fVar3 = (float)(IconId / iVar1);
+      }
+      else {
+        fVar3 = fVar4;
+        fVar4 = (float)(IconId / iVar1);
+      }
+    }
+    fStack_18 = (fVar3 * *(float *)&self->field_0x280 + *(float *)&self->field_0x278) /
+                *(float *)&self->field_0x270;
+    fStack_14 = (fVar4 * *(float *)&self->field_0x284 + *(float *)&self->field_0x27c) /
+                *(float *)&self->field_0x274;
+    uStack_10 = 0;
+    uStack_c = _DAT_143343b74;
+    FUN_1425fced0(lVar2,self->ParameterName,&fStack_18);
+  }
+  return true;
+}

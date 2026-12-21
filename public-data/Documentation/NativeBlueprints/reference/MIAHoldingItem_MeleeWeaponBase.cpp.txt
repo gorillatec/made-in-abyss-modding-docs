@@ -1,0 +1,30 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAHoldingItem_MeleeWeaponBase:IsInvincible   [reconstructed]
+// bool IsInvincible(AActor* Target) const
+// Source/MadeInAbyss/Private/MIAHoldingItem_MeleeWeaponBase.cpp line 27
+// Body RVA 0xDB63E0   Wrapper RVA 0xE91510
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAHoldingItem_MeleeWeaponBase__IsInvincible(MIAHoldingItem_MeleeWeaponBase *self,void *Target)
+
+{
+  bool bVar1;
+  longlong lVar2;
+  
+  if (Target != (void *)0x0) {
+    lVar2 = FUN_140e31d70();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)Target + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)Target + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      bVar1 = MIACharacterBase__HasGameplayTag(Target,(longlong *)0x14466bfa8);
+      if ((bVar1) ||
+         (bVar1 = MIACharacterBase__HasGameplayTag(Target,(longlong *)0x14466bfd0), bVar1)) {
+        return true;
+      }
+      return false;
+    }
+  }
+  return false;
+}

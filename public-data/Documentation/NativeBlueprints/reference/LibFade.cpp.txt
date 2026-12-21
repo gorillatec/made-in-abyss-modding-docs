@@ -1,0 +1,188 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// LibFade:BindEndedFadeEvent   [adapter]
+// static void BindEndedFadeEvent(const UObject* WorldContextObject, FMIAEndedFadeDelegate Event)
+// Source/MadeInAbyss/Private/LibFade.cpp line 57
+// Body RVA 0xC91FF0   Wrapper RVA 0xE01E50
+// Uses the existing SDK viewport time model. The retail overlay is separate.
+void LibFade__BindEndedFadeEvent(void *WorldContextObject,void *Event)
+
+{
+  char cVar1;
+  longlong lVar2;
+  longlong lVar3;
+  
+  lVar2 = FUN_140c92070(WorldContextObject);
+  if (lVar2 != 0) {
+    cVar1 = func_0x00014103b690(*(undefined4 *)((longlong)Event + 8),0);
+    if (*(int *)((longlong)Event + 0xc) != 0 || cVar1 == '\0') {
+      lVar3 = FUN_1412147f0(Event);
+      if (lVar3 != 0) {
+        lVar3 = func_0x0001411f7cc0(lVar3,*(undefined8 *)((longlong)Event + 8));
+        if (lVar3 != 0) {
+          *(undefined8 *)(lVar2 + 0x330) = *(undefined8 *)Event;
+          *(undefined8 *)(lVar2 + 0x338) = *(undefined8 *)((longlong)Event + 8);
+        }
+      }
+    }
+  }
+  return;
+}
+
+// LibFade:InitFade_BlackOut   [adapter]
+// static void InitFade_BlackOut(const UObject* WorldContextObject)
+// Source/MadeInAbyss/Private/LibFade.cpp line 53
+// Body RVA 0xC920E0   Wrapper RVA 0xE01F20
+// Uses the existing SDK viewport time model. The retail overlay is separate.
+void LibFade__InitFade_BlackOut(void *WorldContextObject)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_140c92070(WorldContextObject);
+  if (lVar1 == 0) {
+    return;
+  }
+  *(undefined2 *)(lVar1 + 0x368) = 0x100;
+  *(undefined4 *)(lVar1 + 0x34c) = 0x3f800000;
+  *(undefined8 *)(lVar1 + 0x350) = 0x3f800000;
+  *(undefined4 *)(lVar1 + 0x348) = 0x3f800000;
+  *(undefined4 *)(lVar1 + 0x358) = 0;
+  *(undefined1 *)(lVar1 + 0x35c) = 0;
+  return;
+}
+
+// LibFade:InitFade_WhiteOut   [adapter]
+// static void InitFade_WhiteOut(const UObject* WorldContextObject)
+// Source/MadeInAbyss/Private/LibFade.cpp line 49
+// Body RVA 0xC92100   Wrapper RVA 0xE01F90
+// Uses the existing SDK viewport time model. The retail overlay is separate.
+void LibFade__InitFade_WhiteOut(void *WorldContextObject)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_140c92070(WorldContextObject);
+  if (lVar1 == 0) {
+    return;
+  }
+  *(undefined2 *)(lVar1 + 0x368) = 0x101;
+  *(undefined4 *)(lVar1 + 0x34c) = 0x3f800000;
+  *(undefined8 *)(lVar1 + 0x350) = 0x3f800000;
+  *(undefined4 *)(lVar1 + 0x348) = 0x3f800000;
+  *(undefined4 *)(lVar1 + 0x358) = 0;
+  *(undefined1 *)(lVar1 + 0x35c) = 0;
+  return;
+}
+
+// LibFade:IsBlackOut   [adapter]
+// static bool IsBlackOut(const UObject* WorldContextObject)
+// Source/MadeInAbyss/Private/LibFade.cpp line 44
+// Body RVA 0xC92120   Wrapper RVA 0xE02000
+// Uses the existing SDK viewport time model. The retail overlay is separate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool LibFade__IsBlackOut(void *WorldContextObject)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_140c92070(WorldContextObject);
+  if (lVar1 == 0) {
+    return false;
+  }
+  if ((*(char *)(lVar1 + 0x368) == '\0') &&
+     (_DAT_143343b74 < *(float *)(lVar1 + 0x350) || _DAT_143343b74 == *(float *)(lVar1 + 0x350))) {
+    return true;
+  }
+  return false;
+}
+
+// LibFade:IsFaded   [existing]
+// static bool IsFaded(const UObject* WorldContextObject)
+// Source/MadeInAbyss/Private/LibFade.cpp line 39
+// Body RVA 0xC92160   Wrapper RVA 0xE02100
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+bool LibFade__IsFaded(void *WorldContextObject)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_140c92070(WorldContextObject);
+  if (lVar1 == 0) {
+    return true;
+  }
+  return *(float *)(lVar1 + 0x358) < *(float *)(lVar1 + 0x354) ||
+         *(float *)(lVar1 + 0x358) == *(float *)(lVar1 + 0x354);
+}
+
+// LibFade:IsFadeOut   [adapter]
+// static bool IsFadeOut(const UObject* WorldContextObject)
+// Source/MadeInAbyss/Private/LibFade.cpp line 34
+// Body RVA 0xC92140   Wrapper RVA 0xE02080
+// Uses the existing SDK viewport time model. The retail overlay is separate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool LibFade__IsFadeOut(void *WorldContextObject)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_140c92070(WorldContextObject);
+  if (lVar1 == 0) {
+    return false;
+  }
+  return _DAT_143343b74 < *(float *)(lVar1 + 0x350) || _DAT_143343b74 == *(float *)(lVar1 + 0x350);
+}
+
+// LibFade:SetBlackOut   [existing]
+// static void SetBlackOut(const UObject* WorldContextObject, const float Seconds)
+// Source/MadeInAbyss/Private/LibFade.cpp line 25
+// Body RVA 0xC921B0   Wrapper RVA 0xE02200
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void LibFade__SetBlackOut(void *WorldContextObject,float Seconds)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_140c92070(WorldContextObject);
+  if (lVar1 != 0) {
+    func_0x000140d5c0a0(lVar1,Seconds);
+  }
+  return;
+}
+
+// LibFade:SetFadeIn   [existing]
+// static void SetFadeIn(const UObject* WorldContextObject, const float Seconds)
+// Source/MadeInAbyss/Private/LibFade.cpp line 21
+// Body RVA 0xC921E0   Wrapper RVA 0xE022C0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void LibFade__SetFadeIn(void *WorldContextObject,float Seconds)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_140c92070(WorldContextObject);
+  if (lVar1 != 0) {
+    func_0x000140d5c110(lVar1,Seconds);
+  }
+  return;
+}
+
+// LibFade:SetWhiteOut   [adapter]
+// static void SetWhiteOut(const UObject* WorldContextObject, const float Seconds)
+// Source/MadeInAbyss/Private/LibFade.cpp line 17
+// Body RVA 0xC92210   Wrapper RVA 0xE02380
+// Uses the existing SDK viewport time model. The retail overlay is separate.
+void LibFade__SetWhiteOut(void *WorldContextObject,float Seconds)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_140c92070(WorldContextObject);
+  if (lVar1 != 0) {
+    func_0x000140d5c170(lVar1,Seconds);
+  }
+  return;
+}

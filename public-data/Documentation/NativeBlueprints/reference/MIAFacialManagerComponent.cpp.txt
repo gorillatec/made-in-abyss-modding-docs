@@ -1,0 +1,291 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAFacialManagerComponent:BP_PlayPreset   [adapter]
+// void BP_PlayPreset(const FGameplayTag presetTag)
+// Source/MadeInAbyss/Private/MIAFacialManagerComponent.cpp line 38
+// Body RVA 0xCE59E0   Wrapper RVA 0xE52F00
+// Uses the supplied morph target curves. Preset priority, cinematic blending and randomized repeat intervals are approximate.
+void MIAFacialManagerComponent__BP_PlayPreset(MIAFacialManagerComponent *self,longlong presetTag)
+
+{
+  void *pvVar1;
+  char cVar2;
+  int iVar3;
+  int iVar4;
+  longlong *plVar5;
+  undefined8 uVar6;
+  undefined8 uVar7;
+  longlong lVar8;
+  longlong *plVar9;
+  ulonglong uVar10;
+  undefined1 *puVar11;
+  longlong *plVar12;
+  ulonglong uVar13;
+  undefined8 uStackX_10;
+  ulonglong in_stack_ffffffffffffff98;
+  ulonglong uVar14;
+  
+  uStackX_10._4_4_ = (int)((ulonglong)presetTag >> 0x20);
+  iVar4 = uStackX_10._4_4_;
+  uStackX_10 = presetTag;
+  if (*(int *)&self->field_0xc8 != *(int *)&self->field_0xf4) {
+    iVar3 = func_0x000141043dc0(presetTag & 0xffffffff);
+    puVar11 = &self->field_0xf8;
+    if (*(undefined1 **)&self->field_0x100 != (undefined1 *)0x0) {
+      puVar11 = *(undefined1 **)&self->field_0x100;
+    }
+    iVar3 = *(int *)(puVar11 +
+                    ((longlong)*(int *)&self->field_0x108 - 1U & (longlong)(iVar3 + iVar4)) * 4);
+    if (iVar3 != -1) {
+      do {
+        plVar9 = (longlong *)((longlong)iVar3 * 0x38 + *(longlong *)&self->field_0xc0);
+        if (*plVar9 == presetTag) {
+          plVar12 = plVar9 + 1;
+          if (plVar9 == (longlong *)0x0) {
+            plVar12 = (longlong *)0x0;
+          }
+          if (plVar12 != (longlong *)0x0) goto code_r0x000140ce62fe;
+          break;
+        }
+        iVar3 = (int)plVar9[6];
+      } while (iVar3 != -1);
+    }
+  }
+  pvVar1 = self->FacialPresetDataSet;
+  if (pvVar1 != (void *)0x0) {
+    if (*(int *)((longlong)pvVar1 + 0x38) != *(int *)((longlong)pvVar1 + 100)) {
+      iVar3 = func_0x000141043dc0(presetTag & 0xffffffff);
+      lVar8 = (longlong)pvVar1 + 0x68;
+      if (*(longlong *)((longlong)pvVar1 + 0x70) != 0) {
+        lVar8 = *(longlong *)((longlong)pvVar1 + 0x70);
+      }
+      iVar4 = *(int *)(lVar8 + ((longlong)*(int *)((longlong)pvVar1 + 0x78) - 1U &
+                               (longlong)(iVar3 + iVar4)) * 4);
+      if (iVar4 != -1) {
+        do {
+          plVar9 = (longlong *)((longlong)iVar4 * 0x38 + *(longlong *)((longlong)pvVar1 + 0x30));
+          if (*plVar9 == presetTag) goto code_r0x000140ce62ea;
+          iVar4 = (int)plVar9[6];
+        } while (iVar4 != -1);
+      }
+    }
+    plVar9 = (longlong *)0x0;
+code_r0x000140ce62ea:
+    plVar12 = plVar9 + 1;
+    if (plVar9 == (longlong *)0x0) {
+      plVar12 = (longlong *)0x0;
+    }
+    if (plVar12 != (longlong *)0x0) {
+code_r0x000140ce62fe:
+      cVar2 = FUN_140ce64c0(self,plVar12);
+      if (cVar2 != '\0') {
+        uVar10 = plVar12[3];
+        uVar13 = (longlong)(int)plVar12[4] * 0x30 + uVar10;
+        if (uVar10 != uVar13) {
+          puVar11 = &self->field_0x130;
+          do {
+            plVar5 = *(longlong **)puVar11;
+            plVar9 = plVar5 + *(int *)&self->field_0x138;
+            for (; plVar5 != plVar9; plVar5 = plVar5 + 1) {
+              lVar8 = *plVar5;
+              if ((lVar8 != 0) && (*(ulonglong *)(lVar8 + 0x48) == uVar10))
+              goto code_r0x000140ce6406;
+            }
+            uVar6 = func_0x0001411bf550();
+            FUN_1411f1300(uVar6,&UNK_143344b70);
+            uVar7 = FUN_140e52740();
+            uVar14 = 0;
+            lVar8 = FUN_141206070(uVar7,uVar6,0,0,in_stack_ffffffffffffff98 & 0xffffffff00000000,0,0
+                                  ,0,0);
+            in_stack_ffffffffffffff98 = uVar10;
+            FUN_140ce5ce0(lVar8,self,&uStackX_10,plVar12,uVar10,uVar14 & 0xffffffffffffff00);
+            iVar4 = *(int *)&self->field_0x138;
+            *(int *)&self->field_0x138 = iVar4 + 1;
+            if (*(int *)&self->field_0x13c < iVar4 + 1) {
+              FUN_1405edaf0(puVar11,iVar4);
+            }
+            *(longlong *)(*(longlong *)puVar11 + (longlong)iVar4 * 8) = lVar8;
+code_r0x000140ce6406:
+            FUN_142891810(*(undefined8 *)(lVar8 + 0x28));
+            uVar10 = uVar10 + 0x30;
+          } while (uVar10 != uVar13);
+        }
+      }
+    }
+  }
+  return;
+}
+
+// MIAFacialManagerComponent:PlayPresetForCinema   [adapter]
+// void PlayPresetForCinema()
+// Source/MadeInAbyss/Private/MIAFacialManagerComponent.cpp line 30
+// Body RVA 0xCE6440   Wrapper RVA 0xE53040
+// Uses the supplied morph target curves. Preset priority, cinematic blending and randomized repeat intervals are approximate.
+void MIAFacialManagerComponent__PlayPresetForCinema(MIAFacialManagerComponent *self)
+
+{
+  undefined8 uVar1;
+  char cVar2;
+  undefined *puVar3;
+  undefined4 uStackX_8;
+  int iStackX_c;
+  undefined1 auStackX_10 [24];
+  
+  if (*(int *)&self->field_0x118 == 0) {
+    puVar3 = &UNK_143344a50;
+  }
+  else {
+    puVar3 = *(undefined **)&self->field_0x110;
+  }
+  uVar1 = FUN_141037de0(auStackX_10,puVar3,1);
+  FUN_14218da40(&uStackX_8,uVar1,0);
+  cVar2 = func_0x00014103b690(uStackX_8,0);
+  if (iStackX_c != 0 || cVar2 == '\0') {
+    FUN_140ce61e0(self,CONCAT44(iStackX_c,uStackX_8),0);
+  }
+  return;
+}
+
+// MIAFacialManagerComponent:StopPreset   [adapter]
+// void StopPreset(const FGameplayTag presetTag)
+// Source/MadeInAbyss/Private/MIAFacialManagerComponent.cpp line 18
+// Body RVA 0xCE69A0   Wrapper RVA 0xE53060
+// Uses the supplied morph target curves. Preset priority, cinematic blending and randomized repeat intervals are approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAFacialManagerComponent__StopPreset(MIAFacialManagerComponent *self,longlong presetTag)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  int iVar4;
+  longlong *plVar5;
+  int iVar6;
+  undefined8 *puVar7;
+  undefined8 *puStack_28;
+  int iStack_20;
+  int iStack_1c;
+  
+  do {
+    plVar5 = *(longlong **)&self->field_0x130;
+    puVar7 = (undefined8 *)0x0;
+    iVar6 = 0;
+    iVar4 = 0;
+    puStack_28 = (undefined8 *)0x0;
+    iStack_1c = 0;
+    plVar1 = plVar5 + *(int *)&self->field_0x138;
+    for (; plVar5 != plVar1; plVar5 = plVar5 + 1) {
+      lVar2 = *plVar5;
+      if ((lVar2 != 0) && (*(longlong *)(lVar2 + 0x38) == presetTag)) {
+        iStack_20 = iVar4 + 1;
+        if (iVar6 < iStack_20) {
+          FUN_1405edaf0(&puStack_28,iVar4);
+          puVar7 = puStack_28;
+          iVar6 = iStack_1c;
+        }
+        puVar7[iVar4] = lVar2;
+        iVar4 = iStack_20;
+      }
+    }
+    puVar3 = puVar7;
+    while( true ) {
+      if (puVar3 == puVar7 + iVar4) {
+        if (puVar7 != (undefined8 *)0x0) {
+          FUN_140f3d0b0(puVar7);
+        }
+        return;
+      }
+      if (presetTag != _DAT_14466c3e8) break;
+      puVar3 = puVar3 + 1;
+    }
+    FUN_140ce6690(self,*puVar3);
+    if (puVar7 != (undefined8 *)0x0) {
+      FUN_140f3d0b0(puVar7);
+    }
+  } while( true );
+}
+
+// MIAFacialManagerComponent:StopPresetForCinema   [adapter]
+// void StopPresetForCinema()
+// Source/MadeInAbyss/Private/MIAFacialManagerComponent.cpp line 13
+// Body RVA 0xCE6AB0   Wrapper RVA 0xE530E0
+// Uses the supplied morph target curves. Preset priority, cinematic blending and randomized repeat intervals are approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAFacialManagerComponent__StopPresetForCinema(MIAFacialManagerComponent *self)
+
+{
+  longlong *plVar1;
+  char cVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  int iVar5;
+  undefined8 *puVar6;
+  int iVar7;
+  undefined *puVar8;
+  longlong *plVar9;
+  undefined8 *puVar10;
+  undefined4 uStackX_8;
+  int iStackX_c;
+  undefined1 auStackX_10 [8];
+  undefined8 *puStack_38;
+  int iStack_30;
+  int iStack_2c;
+  
+  if (*(int *)&self->field_0x118 == 0) {
+    puVar8 = &UNK_143344a50;
+  }
+  else {
+    puVar8 = *(undefined **)&self->field_0x110;
+  }
+  uVar3 = FUN_141037de0(auStackX_10,puVar8,1);
+  FUN_14218da40(&uStackX_8,uVar3,0);
+  cVar2 = func_0x00014103b690(uStackX_8);
+  if (iStackX_c == 0 && cVar2 != '\0') {
+    return;
+  }
+  lVar4 = func_0x0001412147f0();
+  if (lVar4 != 0) {
+    FUN_142400a20(lVar4);
+  }
+  do {
+    plVar9 = *(longlong **)&self->field_0x130;
+    puVar10 = (undefined8 *)0x0;
+    iVar5 = 0;
+    iVar7 = 0;
+    puStack_38 = (undefined8 *)0x0;
+    iStack_2c = 0;
+    plVar1 = plVar9 + *(int *)&self->field_0x138;
+    for (; plVar9 != plVar1; plVar9 = plVar9 + 1) {
+      lVar4 = *plVar9;
+      if ((lVar4 != 0) && (*(longlong *)(lVar4 + 0x38) == CONCAT44(iStackX_c,uStackX_8))) {
+        iStack_30 = iVar7 + 1;
+        if (iVar5 < iStack_30) {
+          FUN_1405edaf0(&puStack_38,iVar7);
+          puVar10 = puStack_38;
+          iVar5 = iStack_2c;
+        }
+        puVar10[iVar7] = lVar4;
+        iVar7 = iStack_30;
+      }
+    }
+    puVar6 = puVar10;
+    while( true ) {
+      if (puVar6 == puVar10 + iVar7) {
+        if (puVar10 == (undefined8 *)0x0) {
+          return;
+        }
+        FUN_140f3d0b0(puVar10);
+        return;
+      }
+      if (CONCAT44(iStackX_c,uStackX_8) != _DAT_14466c3e8) break;
+      puVar6 = puVar6 + 1;
+    }
+    FUN_140ce6690(self,*puVar6);
+    if (puVar10 != (undefined8 *)0x0) {
+      FUN_140f3d0b0();
+    }
+  } while( true );
+}

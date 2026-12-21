@@ -1,0 +1,182 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGA_Player_FishingBase:GetCastStartLocationAndRotation   [reconstructed]
+// void GetCastStartLocationAndRotation(FVector& OutLocation, FRotator& OutRotation) const
+// Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp line 95
+// Body RVA 0xCC1080   Wrapper RVA 0xE71F90
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGA_Player_FishingBase__GetCastStartLocationAndRotation
+               (MIAGA_Player_FishingBase *self,void *OutLocation,void *OutRotation)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  undefined8 uStack_68;
+  float fStack_60;
+  undefined1 auStack_58 [4];
+  uint uStack_54;
+  undefined1 auStack_48 [64];
+  
+  lVar1 = *(longlong *)((longlong)self->RefPlayer + 0x130);
+  if (lVar1 == 0) {
+    uStack_68 = _DAT_144755ec8;
+    fStack_60 = (float)_DAT_144755ed0;
+  }
+  else {
+    uStack_68 = *(undefined8 *)(lVar1 + 0x1d0);
+    fStack_60 = *(float *)(lVar1 + 0x1d8);
+  }
+  *(undefined8 *)OutLocation = uStack_68;
+  *(float *)((longlong)OutLocation + 8) = fStack_60;
+  fStack_60 = *(float *)&self->field_0x570 - *(float *)((longlong)OutLocation + 8);
+  uStack_68 = CONCAT44(*(float *)&self->field_0x56c - *(float *)((longlong)OutLocation + 4),
+                       *(float *)&self->field_0x568 - *(float *)OutLocation);
+  uVar2 = FUN_140fba6a0(auStack_48,&uStack_68);
+  FUN_140fbf600(uVar2,auStack_58);
+  *(ulonglong *)OutRotation = (ulonglong)uStack_54 << 0x20;
+  *(undefined4 *)((longlong)OutRotation + 8) = 0;
+  return;
+}
+
+// MIAGA_Player_FishingBase:OnEndMoveToFishingPoint   [adapter]
+// void OnEndMoveToFishingPoint()
+// Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp line 91
+// Body RVA 0xCC1170   Wrapper RVA 0xE72070
+// Replays the mapped fishing transitions. Game-specific input tasks, reaction timers and catch sequencing require runtime callbacks. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void MIAGA_Player_FishingBase__OnEndMoveToFishingPoint(MIAGA_Player_FishingBase *self)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  
+  lVar1 = *(longlong *)self;
+  uVar2 = FUN_1411f7cd0(self,uRam000000014467e990);
+                    /* WARNING: Could not recover jumptable at 0x000140e71b16. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(lVar1 + 0x210))(self,uVar2,0);
+  return;
+}
+
+// MIAGA_Player_FishingBase:OnEndPlayCastHook   [adapter]
+// void OnEndPlayCastHook()
+// Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp line 87
+// Body RVA 0xCC1180   Wrapper RVA 0xE72090
+// Replays the mapped fishing transitions. Game-specific input tasks, reaction timers and catch sequencing require runtime callbacks. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGA_Player_FishingBase__OnEndPlayCastHook(MIAGA_Player_FishingBase *self)
+
+{
+  longlong *plVar1;
+  char cVar2;
+  undefined8 uStackX_10;
+  longlong alStack_88 [16];
+  
+  plVar1 = self->RefPlayer;
+  uStackX_10 = _DAT_14466bff8;
+  cVar2 = (**(code **)(plVar1[0x98] + 0x18))(plVar1 + 0x98);
+  if (cVar2 == '\0') {
+    (**(code **)(*plVar1 + 0x8c0))(plVar1,uStackX_10);
+    alStack_88[4] = 0;
+    alStack_88[5] = 0;
+    alStack_88[6] = 0;
+    alStack_88[7] = 0;
+    alStack_88[0] = 0;
+    alStack_88[1] = 0;
+    alStack_88[2] = 0;
+    alStack_88[3] = 0;
+    FUN_142185f00(alStack_88,&uStackX_10);
+    (**(code **)(plVar1[0x98] + 0x10))(plVar1 + 0x98,alStack_88 + 4);
+    alStack_88[8] = 0;
+    alStack_88[9] = 0;
+    alStack_88[10] = 0;
+    alStack_88[0xb] = 0;
+    FUN_142185860(alStack_88 + 8,alStack_88);
+    alStack_88[0xc] = 0;
+    alStack_88[0xd] = 0;
+    alStack_88[0xe] = 0;
+    alStack_88[0xf] = 0;
+    FUN_142185860(alStack_88 + 0xc,alStack_88 + 4);
+    (**(code **)(*plVar1 + 0x900))(plVar1,alStack_88 + 0xc,alStack_88 + 8);
+    if (alStack_88[2] != 0) {
+      FUN_140f3d0b0();
+    }
+    if (alStack_88[0] != 0) {
+      FUN_140f3d0b0();
+    }
+    if (alStack_88[6] != 0) {
+      FUN_140f3d0b0();
+    }
+    if (alStack_88[4] != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return;
+}
+
+// MIAGA_Player_FishingBase:OnEndPlayCatchFish   [adapter]
+// void OnEndPlayCatchFish()
+// Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp line 78
+// Body RVA 0xCC11A0   Wrapper RVA 0xE720B0
+// Replays the mapped fishing transitions. Game-specific input tasks, reaction timers and catch sequencing require runtime callbacks. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGA_Player_FishingBase__OnEndPlayCatchFish(MIAGA_Player_FishingBase *self)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  void *pvVar3;
+  longlong lVar4;
+  undefined8 uStackX_8;
+  code *pcStack_18;
+  undefined4 uStack_10;
+  
+  MIASeekerBase__AddGameplayTagWithNotifyToAnimBP(self->RefPlayer,_DAT_14466bfe8);
+  uStackX_8 = 0;
+  pvVar3 = MIAAbilityTask_Tick__TickWithTimeLimit(self,0,_DAT_1434a0a74);
+  pcStack_18 = FUN_140cc12c0;
+  uStack_10 = 0;
+  lVar4 = func_0x000143281ae1(&UNK_1434e3e60,&UNK_143363698);
+  lVar2 = 0;
+  while (lVar1 = lVar4, lVar1 != 0) {
+    lVar4 = func_0x000143281ae1(lVar1 + 2,&UNK_143363698);
+    lVar2 = lVar1;
+  }
+  FUN_141037de0(&uStackX_8,lVar2 + 4,1);
+  FUN_14073e3e0((longlong)pvVar3 + 0x90,self,&pcStack_18,uStackX_8);
+  FUN_142b25400(pvVar3);
+  return;
+}
+
+// MIAGA_Player_FishingBase:OnEndPlayFailed   [adapter]
+// void OnEndPlayFailed()
+// Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp line 70
+// Body RVA 0xCC1280   Wrapper RVA 0xE720D0
+// Replays the mapped fishing transitions. Game-specific input tasks, reaction timers and catch sequencing require runtime callbacks.
+void MIAGA_Player_FishingBase__OnEndPlayFailed(MIAGA_Player_FishingBase *self)
+
+{
+  if (self->RefSpawner != (void *)0x0) {
+    FUN_140c8a1e0(self->RefSpawner);
+  }
+  if (self->field_0x5af != '\0') {
+    FUN_140d13340(self->RefPlayer);
+    self->field_0x5af = 0;
+  }
+  return;
+}
+
+// MIAGA_Player_FishingBase:OnEndPlayFishOn   [verified]
+// void OnEndPlayFishOn()
+// Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp line 67
+// Body RVA 0x5DD580   Wrapper RVA 0x991F70
+// Win64 returns immediately. Shared implementation typed as LibDebug:MarkPackageDirty. Review this method’s own wrapper. This address serves 12 catalog entries.
+void LibDebug__MarkPackageDirty(void *Actor)
+
+{
+  return;
+}

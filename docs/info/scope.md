@@ -1,10 +1,12 @@
 # SDK scope
 
-This is a recovered modding SDK, not the original developer project.
+This SDK is a reconstructed modding project based on the shipped game. The original developer project is unavailable.
 
 | Resource | What it tells you | What it does not guarantee |
 | --- | --- | --- |
 | Native declaration | Names, parameter types, inheritance and reflected flags | The original native implementation |
+| Reconstructed native method | A reviewed C++ representation of observed native behavior | Equivalence on untested inputs or live multiplayer |
+| SDK adapter | An editor-friendly implementation with documented substitutions for unavailable runtime state | Complete retail behavior |
 | Recovered Blueprint graph | Available editable nodes and connections | Complete original behavior or successful gameplay |
 | Reference shell | Known parent, properties and signatures | A functional replacement for the shipped asset |
 | AngelScript source | The script's readable logic | That every scenario has been tested with modified source |

@@ -1,0 +1,595 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGimmickBase:AddGameplayTag   [reconstructed]
+// void AddGameplayTag(FGameplayTag Tag)
+// Source/MadeInAbyss/Private/MIAGimmickBase.cpp line 152
+// Body RVA 0xD986B0   Wrapper RVA 0xE7CF90
+// 
+void MIAGimmickBase__AddGameplayTag(MIAGimmickBase *self,longlong Tag)
+
+{
+  longlong alStackX_10 [3];
+  
+  alStackX_10[0] = Tag;
+  FUN_142185f00(&self->field_0x278,alStackX_10);
+  return;
+}
+
+// MIAGimmickBase:DisableInteraction   [reconstructed]
+// void DisableInteraction()
+// Source/MadeInAbyss/Private/MIAGimmickBase.cpp line 137
+// Body RVA 0xD98A10   Wrapper RVA 0xE7D2B0
+// 
+void MIAGimmickBase__DisableInteraction(MIAGimmickBase *self)
+
+{
+  self->bInteractable = false;
+  return;
+}
+
+// MIAGimmickBase:HasRequiredItem   [adapter]
+// void HasRequiredItem(EItemKind RequiredKind, int32 RequiredId, int32 AlternateId, bool& bFound, int32& FoundId) const
+// Source/MadeInAbyss/Private/MIAGimmickBase.cpp line 112
+// Body RVA 0xD98BB0   Wrapper RVA 0xE7D460
+// Uses available player inventory and the actor transform. Positive durations dispatch the existing Blueprint movement events.
+void MIAGimmickBase__HasRequiredItem
+               (MIAGimmickBase *self,uchar RequiredKind,int RequiredId,int AlternateId,bool *bFound,
+               int *FoundId)
+
+{
+  char cVar1;
+  uint uVar2;
+  undefined8 uVar3;
+  MIASeekerBase *self_00;
+  longlong lVar4;
+  void *pvVar5;
+  
+  uVar3 = (**(code **)(*(longlong *)self + 0x150))();
+  self_00 = (MIASeekerBase *)FUN_1424f3900(uVar3,0);
+  if (self_00 != (MIASeekerBase *)0x0) {
+    lVar4 = FUN_140eb5be0();
+    if (((*(int *)(lVar4 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+        (*(longlong *)
+          (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+          (longlong)*(int *)(lVar4 + 0x38) * 8) == lVar4 + 0x30)) &&
+       (uVar2 = MIASeekerBase__GetCurrentHoldingItemId(self_00), uVar2 != 0)) {
+      if (RequiredKind == '\0') {
+        if (uVar2 == RequiredId) {
+          *bFound = true;
+          *FoundId = uVar2;
+          return;
+        }
+      }
+      else {
+        lVar4 = FUN_140d7c590((ulonglong)uVar2);
+        if ((lVar4 != 0) &&
+           ((*(uchar *)(lVar4 + 0x38) == RequiredKind || (*(uchar *)(lVar4 + 0x39) == RequiredKind))
+           )) {
+          *bFound = true;
+          *FoundId = uVar2;
+          return;
+        }
+      }
+    }
+  }
+  pvVar5 = MIAGameInstance__GetGameInstance();
+  if ((pvVar5 == (void *)0x0) ||
+     (cVar1 = (**(code **)(*(longlong *)((longlong)pvVar5 + 0x358) + 0x40))
+                        ((longlong *)((longlong)pvVar5 + 0x358),RequiredId), cVar1 == '\0')) {
+    *bFound = false;
+    *FoundId = AlternateId;
+    return;
+  }
+  *bFound = true;
+  *FoundId = RequiredId;
+  return;
+}
+
+// MIAGimmickBase:IsInteractable   [existing]
+// bool IsInteractable(EGimmickInput gimmickInput) const
+// Source/MadeInAbyss/Private/MIAGimmickBase.cpp line 92
+// Body RVA 0xD98CB0   Wrapper RVA 0xE7D700
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+bool MIAGimmickBase__IsInteractable(MIAGimmickBase *self,uchar gimmickInput)
+
+{
+  if (self->bInteractable != false) {
+    if (gimmickInput == '\0') {
+      return self->bUseActivate;
+    }
+    if (gimmickInput == '\x01') {
+      return self->bUseAltAction;
+    }
+    if (gimmickInput == '\x02') {
+      return self->bUseSpAction;
+    }
+    if ((gimmickInput == '\x05') &&
+       (((self->bUseActivate != false || (self->bUseAltAction != false)) ||
+        (self->bUseSpAction != false)))) {
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIAGimmickBase:MoveActor   [adapter]
+// void MoveActor(FVector& ToLocation, AActor* Actor, UObject* SelfObject, float Distance, float Time)
+// Source/MadeInAbyss/Private/MIAGimmickBase.cpp line 77
+// Body RVA 0xD98D50   Wrapper RVA 0xE7D860
+// Uses available player inventory and the actor transform. Positive durations dispatch the existing Blueprint movement events. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGimmickBase__MoveActor
+               (MIAGimmickBase *self,void *ToLocation,void *Actor,void *SelfObject,float Distance,
+               float Time)
+
+{
+  int iVar1;
+  uint uVar2;
+  longlong lVar3;
+  uint uVar4;
+  float fVar5;
+  float fVar6;
+  undefined1 auVar7 [16];
+  float fVar8;
+  float fVar9;
+  uint in_stack_ffffffffffffff78;
+  undefined8 uStack_78;
+  undefined4 uStack_70;
+  undefined8 uStack_68;
+  undefined4 uStack_60;
+  undefined8 uStack_58;
+  undefined4 uStack_50;
+  
+  if (Actor != (void *)0x0) {
+    iVar1 = *(int *)((longlong)Actor + 0xc);
+    if (iVar1 < _DAT_1447b8594) {
+      uVar4 = iVar1 >> 0x1f & 0xffff;
+      uVar2 = iVar1 + uVar4;
+      lVar3 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar2 >> 0x10) * 8) +
+              (longlong)(int)((uVar2 & 0xffff) - uVar4) * 0x18;
+    }
+    else {
+      lVar3 = 0;
+    }
+    if ((*(uint *)(lVar3 + 8) >> 0x1d & 1) == 0) {
+      lVar3 = *(longlong *)((longlong)Actor + 0x130);
+      if (lVar3 == 0) {
+        uStack_68 = CONCAT44(_DAT_144755ecc,_DAT_144755ec8);
+        uStack_60 = _DAT_144755ed0;
+      }
+      else {
+        uStack_68 = *(undefined8 *)(lVar3 + 0x1d0);
+        uStack_60 = *(undefined4 *)(lVar3 + 0x1d8);
+      }
+      uStack_58 = uStack_68;
+      uStack_50 = uStack_60;
+      FUN_140d98a40(self,&uStack_68,SelfObject);
+      if (Distance == 0.0) {
+        uStack_78 = uStack_68;
+      }
+      else {
+        fVar8 = (float)uStack_58 - (float)uStack_68;
+        fVar9 = uStack_58._4_4_ - uStack_68._4_4_;
+        fVar5 = fVar9 * fVar9 + fVar8 * fVar8;
+        if (fVar5 != _DAT_143343b74) {
+          if (_DAT_143358f60 <= fVar5) {
+            auVar7 = rsqrtss(ZEXT416((uint)fVar5),ZEXT416((uint)fVar5));
+            fVar6 = auVar7._0_4_;
+            fVar6 = fVar6 + fVar6 * (_DAT_143343b70 - fVar5 * _DAT_143343b70 * fVar6 * fVar6);
+            fVar6 = fVar6 + fVar6 * (_DAT_143343b70 - fVar5 * _DAT_143343b70 * fVar6 * fVar6);
+            fVar9 = fVar6 * fVar9;
+            fVar8 = fVar6 * fVar8;
+          }
+          else {
+            fVar8 = _DAT_144755ec8;
+            fVar9 = _DAT_144755ecc;
+          }
+        }
+        uStack_60 = uStack_50;
+        uStack_78 = CONCAT44(fVar9 * Distance + uStack_68._4_4_,fVar8 * Distance + (float)uStack_68)
+        ;
+      }
+      uStack_70 = uStack_60;
+      if (0.0 < Time) {
+        MIAGimmickBase__event_OnMoveActor(self,Actor,&uStack_58,&uStack_78,Time);
+      }
+      else {
+        FUN_1422a17a0(Actor,&uStack_78,1,0,in_stack_ffffffffffffff78 & 0xffffff00);
+      }
+      *(undefined8 *)ToLocation = uStack_78;
+      *(undefined4 *)((longlong)ToLocation + 8) = uStack_70;
+    }
+  }
+  return;
+}
+
+// MIAGimmickBase:SetBusy   [reconstructed]
+// void SetBusy(bool bBusy)
+// Source/MadeInAbyss/Private/MIAGimmickBase.cpp line 57
+// Body RVA 0xD99250   Wrapper RVA 0xE7DF00
+// 
+void MIAGimmickBase__SetBusy(MIAGimmickBase *self,bool bBusy)
+
+{
+  self->field_0x230 = bBusy;
+  return;
+}
+
+// MIAGimmickBase:Stop   [verified]
+// bool Stop(AActor* Actor)
+// Source/MadeInAbyss/Private/MIAGimmickBase.cpp line 40
+// Body RVA 0x5DD6D0   Wrapper RVA 0xE7E0B0
+// Win64 returns the same Boolean constant. Shared implementation typed as LibUtilities:IsHiddenEd. Review this method’s own wrapper. This address serves 8 catalog entries.
+bool LibUtilities__IsHiddenEd(void *Actor)
+
+{
+  return false;
+}
+
+// MIAGimmickBase:TurnActorToSelf   [adapter]
+// void TurnActorToSelf(AActor* Actor, UObject* SelfObject, float Time, float TurnRate)
+// Source/MadeInAbyss/Private/MIAGimmickBase.cpp line 36
+// Body RVA 0xD992E0   Wrapper RVA 0xE7E150
+// Uses available player inventory and the actor transform. Positive durations dispatch the existing Blueprint movement events. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGimmickBase__TurnActorToSelf
+               (MIAGimmickBase *self,void *Actor,void *SelfObject,float Time,float TurnRate)
+
+{
+  undefined1 auVar1 [16];
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  uint uVar6;
+  undefined4 uVar7;
+  int iVar8;
+  longlong lVar9;
+  undefined8 uVar10;
+  undefined8 *puVar11;
+  float *pfVar12;
+  uint uVar13;
+  undefined1 auVar14 [16];
+  undefined1 auVar15 [16];
+  float fVar16;
+  float fVar17;
+  float fVar18;
+  float fVar19;
+  float fVar20;
+  float fVar21;
+  float fVar22;
+  float fVar23;
+  undefined8 uStack_f8;
+  float fStack_f0;
+  undefined4 uStack_ec;
+  undefined8 uStack_e8;
+  undefined4 uStack_e0;
+  undefined8 uStack_d8;
+  float fStack_d0;
+  float fStack_cc;
+  undefined4 uStack_c8;
+  undefined4 uStack_c4;
+  undefined4 uStack_c0;
+  float fStack_b8;
+  float fStack_b4;
+  float fStack_b0;
+  uint uStack_ac;
+  undefined1 auStack_a8 [4];
+  undefined4 uStack_a4;
+  undefined1 auStack_98 [16];
+  undefined1 auStack_88 [16];
+  undefined1 auStack_78 [16];
+  undefined1 auStack_68 [96];
+  
+  if (Actor != (void *)0x0) {
+    iVar8 = *(int *)((longlong)Actor + 0xc);
+    if (iVar8 < _DAT_1447b8594) {
+      uVar13 = iVar8 >> 0x1f & 0xffff;
+      uVar6 = iVar8 + uVar13;
+      lVar9 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar6 >> 0x10) * 8) +
+              (longlong)(int)((uVar6 & 0xffff) - uVar13) * 0x18;
+    }
+    else {
+      lVar9 = 0;
+    }
+    if ((*(uint *)(lVar9 + 8) >> 0x1d & 1) == 0) {
+      lVar9 = *(longlong *)((longlong)Actor + 0x130);
+      if (lVar9 == 0) {
+        fStack_d0 = (float)_DAT_144755ed0;
+        puVar11 = &uStack_d8;
+        uStack_d8 = _DAT_144755ec8;
+      }
+      else {
+        puVar11 = &uStack_e8;
+        uStack_e0 = *(undefined4 *)(lVar9 + 0x1d8);
+        uStack_e8 = *(undefined8 *)(lVar9 + 0x1d0);
+      }
+      uVar10 = *puVar11;
+      fStack_f0 = *(float *)(puVar11 + 1);
+      FUN_140d98a40(self,&fStack_b8);
+      fStack_d0 = fStack_b0 - fStack_f0;
+      uStack_d8 = CONCAT44(fStack_b4 - (float)((ulonglong)uVar10 >> 0x20),fStack_b8 - (float)uVar10)
+      ;
+      uStack_f8 = uVar10;
+      uVar10 = FUN_140fba6a0(auStack_68,&uStack_d8);
+      uVar7 = FUN_140fbf600(uVar10,auStack_a8);
+      lVar9 = *(longlong *)((longlong)Actor + 0x130);
+      if (lVar9 == 0) {
+        uStack_c8 = (undefined4)_DAT_144755ed8;
+        uVar7 = (undefined4)((ulonglong)_DAT_144755ed8 >> 0x20);
+        fStack_f0 = (float)_DAT_144755ee0;
+      }
+      else {
+        fVar2 = *(float *)(lVar9 + 0x1c0);
+        uStack_d8 = *(undefined8 *)(lVar9 + 0x1c0);
+        fStack_d0 = *(float *)(lVar9 + 0x1c8);
+        fStack_cc = *(float *)(lVar9 + 0x1cc);
+        auVar15._4_4_ = -(uint)(*(float *)(lVar9 + 0x1c4) != *(float *)(lVar9 + 0x184));
+        auVar15._0_4_ = -(uint)(fVar2 != *(float *)(lVar9 + 0x180));
+        auVar15._8_4_ = -(uint)(fStack_d0 != *(float *)(lVar9 + 0x188));
+        auVar15._12_4_ = -(uint)(fStack_cc != *(float *)(lVar9 + 0x18c));
+        iVar8 = movmskps(uVar7,auVar15);
+        if (iVar8 != 0) {
+          *(float *)(lVar9 + 0x180) = fVar2;
+          *(float *)(lVar9 + 0x184) = *(float *)(lVar9 + 0x1c4);
+          *(float *)(lVar9 + 0x188) = fStack_d0;
+          *(float *)(lVar9 + 0x18c) = fStack_cc;
+          puVar11 = (undefined8 *)FUN_140fbf790(&uStack_d8,&uStack_f8);
+          *(undefined8 *)(lVar9 + 400) = *puVar11;
+          *(undefined4 *)(lVar9 + 0x198) = *(undefined4 *)(puVar11 + 1);
+        }
+        uStack_c8 = (undefined4)*(undefined8 *)(lVar9 + 400);
+        uVar7 = (undefined4)((ulonglong)*(undefined8 *)(lVar9 + 400) >> 0x20);
+        fStack_f0 = (float)*(undefined4 *)(lVar9 + 0x198);
+      }
+      uStack_f8 = CONCAT44(uVar7,uStack_c8);
+      uStack_c4 = uStack_a4;
+      uStack_e8 = uStack_f8;
+      uStack_e0 = fStack_f0;
+      uStack_c0 = fStack_f0;
+      if (0.0 < Time) {
+        MIAGimmickBase__event_OnTurnActor(self,Actor,&uStack_e8,&uStack_c8,Time,TurnRate);
+      }
+      else {
+        puVar11 = (undefined8 *)FUN_140fbeab0(&uStack_c8,auStack_98);
+        uStack_f8 = *puVar11;
+        fStack_f0 = *(float *)(puVar11 + 1);
+        uStack_ec = *(undefined4 *)((longlong)puVar11 + 0xc);
+        puVar11 = (undefined8 *)FUN_140fbeab0(&uStack_e8,auStack_88);
+        uStack_d8 = *puVar11;
+        fStack_d0 = *(float *)(puVar11 + 1);
+        fStack_cc = *(float *)((longlong)puVar11 + 0xc);
+        pfVar12 = (float *)FUN_140fc1090(auStack_78,&uStack_d8,&uStack_f8,TurnRate);
+        fVar2 = *pfVar12;
+        fVar3 = pfVar12[1];
+        fVar4 = pfVar12[2];
+        fVar5 = pfVar12[3];
+        auVar14._0_4_ = fVar2 * fVar2 + fVar4 * fVar4;
+        auVar14._4_4_ = fVar3 * fVar3 + fVar5 * fVar5;
+        auVar14._8_4_ = fVar4 * fVar4 + fVar2 * fVar2;
+        auVar14._12_4_ = fVar5 * fVar5 + fVar3 * fVar3;
+        fVar20 = auVar14._4_4_ + auVar14._0_4_;
+        fVar21 = auVar14._8_4_ + auVar14._4_4_;
+        fVar22 = auVar14._12_4_ + auVar14._8_4_;
+        fVar23 = auVar14._0_4_ + auVar14._12_4_;
+        auVar1._4_4_ = fVar21;
+        auVar1._0_4_ = fVar20;
+        auVar1._8_4_ = fVar22;
+        auVar1._12_4_ = fVar23;
+        auVar15 = rsqrtps(auVar14,auVar1);
+        fVar16 = auVar15._0_4_;
+        fVar17 = auVar15._4_4_;
+        fVar18 = auVar15._8_4_;
+        fVar19 = auVar15._12_4_;
+        fVar16 = (_DAT_14466dd60 - fVar16 * fVar16 * fVar20 * _DAT_14466dd60) * fVar16 + fVar16;
+        fVar17 = (fRam000000014466dd64 - fVar17 * fVar17 * fVar21 * fRam000000014466dd64) * fVar17 +
+                 fVar17;
+        fVar18 = (fRam000000014466dd68 - fVar18 * fVar18 * fVar22 * fRam000000014466dd68) * fVar18 +
+                 fVar18;
+        fVar19 = (fRam000000014466dd6c - fVar19 * fVar19 * fVar23 * fRam000000014466dd6c) * fVar19 +
+                 fVar19;
+        fStack_b8 = (float)(((uint)(((_DAT_14466dd60 - fVar16 * fVar16 * fVar20 * _DAT_14466dd60) *
+                                     fVar16 + fVar16) * fVar2) ^ _DAT_14466dd50) &
+                            -(uint)(_DAT_143343bc0 <= fVar20) ^ _DAT_14466dd50);
+        fStack_b4 = (float)(((uint)(((fRam000000014466dd64 -
+                                     fVar17 * fVar17 * fVar21 * fRam000000014466dd64) * fVar17 +
+                                    fVar17) * fVar3) ^ uRam000000014466dd54) &
+                            -(uint)(_UNK_143343bc4 <= fVar21) ^ uRam000000014466dd54);
+        fStack_b0 = (float)(((uint)(((fRam000000014466dd68 -
+                                     fVar18 * fVar18 * fVar22 * fRam000000014466dd68) * fVar18 +
+                                    fVar18) * fVar4) ^ uRam000000014466dd58) &
+                            -(uint)(_UNK_143343bc8 <= fVar22) ^ uRam000000014466dd58);
+        uStack_ac = ((uint)(((fRam000000014466dd6c - fVar19 * fVar19 * fVar23 * fRam000000014466dd6c
+                             ) * fVar19 + fVar19) * fVar5) ^ uRam000000014466dd5c) &
+                    -(uint)(_UNK_143343bcc <= fVar23) ^ uRam000000014466dd5c;
+        puVar11 = (undefined8 *)FUN_140fbf790(&fStack_b8,&uStack_d8);
+        uStack_f8 = *puVar11;
+        fStack_f0 = *(float *)(puVar11 + 1);
+        FUN_1422a22c0(Actor,&uStack_f8,0);
+      }
+    }
+  }
+  return;
+}
+
+// MIAGimmickBase:TurnActorToSelfWhileMoving   [adapter]
+// void TurnActorToSelfWhileMoving(AActor* Actor, UObject* SelfObject, const FVector& MoveTo, float Time, float TurnRate)
+// Source/MadeInAbyss/Private/MIAGimmickBase.cpp line 27
+// Body RVA 0xD99630   Wrapper RVA 0xE7E2A0
+// Uses available player inventory and the actor transform. Positive durations dispatch the existing Blueprint movement events. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGimmickBase__TurnActorToSelfWhileMoving
+               (MIAGimmickBase *self,void *Actor,void *SelfObject,void *MoveTo,float Time,
+               float TurnRate)
+
+{
+  undefined1 auVar1 [16];
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  uint uVar6;
+  undefined4 uVar7;
+  int iVar8;
+  longlong lVar9;
+  undefined8 uVar10;
+  undefined8 *puVar11;
+  float *pfVar12;
+  uint uVar13;
+  undefined1 auVar14 [16];
+  undefined1 auVar15 [16];
+  float fVar16;
+  float fVar17;
+  float fVar18;
+  float fVar19;
+  float fVar20;
+  float fVar21;
+  float fVar22;
+  float fVar23;
+  undefined8 uStack_e8;
+  float fStack_e0;
+  undefined4 uStack_dc;
+  float fStack_d8;
+  float fStack_d4;
+  float fStack_d0;
+  float fStack_cc;
+  undefined4 uStack_c8;
+  undefined4 uStack_c4;
+  undefined4 uStack_c0;
+  undefined8 uStack_b8;
+  undefined4 uStack_b0;
+  float fStack_a8;
+  float fStack_a4;
+  float fStack_a0;
+  uint uStack_9c;
+  undefined1 auStack_98 [4];
+  undefined4 uStack_94;
+  undefined1 auStack_88 [16];
+  undefined1 auStack_78 [16];
+  undefined1 auStack_68 [16];
+  undefined1 auStack_58 [80];
+  
+  if (Actor != (void *)0x0) {
+    iVar8 = *(int *)((longlong)Actor + 0xc);
+    if (iVar8 < _DAT_1447b8594) {
+      uVar13 = iVar8 >> 0x1f & 0xffff;
+      uVar6 = iVar8 + uVar13;
+      lVar9 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar6 >> 0x10) * 8) +
+              (longlong)(int)((uVar6 & 0xffff) - uVar13) * 0x18;
+    }
+    else {
+      lVar9 = 0;
+    }
+    if ((*(uint *)(lVar9 + 8) >> 0x1d & 1) == 0) {
+      fStack_e0 = *(float *)((longlong)MoveTo + 8);
+      uVar10 = *(undefined8 *)MoveTo;
+      FUN_140d98a40(self,&fStack_a8);
+      fStack_d8 = fStack_a8 - (float)uVar10;
+      fStack_d4 = fStack_a4 - (float)((ulonglong)uVar10 >> 0x20);
+      fStack_d0 = fStack_a0 - fStack_e0;
+      uStack_e8 = uVar10;
+      uVar10 = FUN_140fba6a0(auStack_58,&fStack_d8);
+      uVar7 = FUN_140fbf600(uVar10,auStack_98);
+      lVar9 = *(longlong *)((longlong)Actor + 0x130);
+      if (lVar9 == 0) {
+        uStack_c8 = (undefined4)_DAT_144755ed8;
+        uVar7 = (undefined4)((ulonglong)_DAT_144755ed8 >> 0x20);
+        fStack_e0 = (float)_DAT_144755ee0;
+      }
+      else {
+        fStack_d8 = *(float *)(lVar9 + 0x1c0);
+        fStack_d4 = *(float *)(lVar9 + 0x1c4);
+        fStack_d0 = *(float *)(lVar9 + 0x1c8);
+        fStack_cc = *(float *)(lVar9 + 0x1cc);
+        auVar15._4_4_ = -(uint)(*(float *)(lVar9 + 0x184) != fStack_d4);
+        auVar15._0_4_ = -(uint)(*(float *)(lVar9 + 0x180) != fStack_d8);
+        auVar15._8_4_ = -(uint)(*(float *)(lVar9 + 0x188) != fStack_d0);
+        auVar15._12_4_ = -(uint)(*(float *)(lVar9 + 0x18c) != fStack_cc);
+        iVar8 = movmskps(uVar7,auVar15);
+        if (iVar8 != 0) {
+          *(float *)(lVar9 + 0x180) = fStack_d8;
+          *(float *)(lVar9 + 0x184) = fStack_d4;
+          *(float *)(lVar9 + 0x188) = fStack_d0;
+          *(float *)(lVar9 + 0x18c) = fStack_cc;
+          puVar11 = (undefined8 *)FUN_140fbf790(&fStack_d8,&uStack_e8);
+          *(undefined8 *)(lVar9 + 400) = *puVar11;
+          *(undefined4 *)(lVar9 + 0x198) = *(undefined4 *)(puVar11 + 1);
+        }
+        uStack_c8 = (undefined4)*(undefined8 *)(lVar9 + 400);
+        uVar7 = (undefined4)((ulonglong)*(undefined8 *)(lVar9 + 400) >> 0x20);
+        fStack_e0 = (float)*(undefined4 *)(lVar9 + 0x198);
+      }
+      uStack_e8 = CONCAT44(uVar7,uStack_c8);
+      uStack_c4 = uStack_94;
+      uStack_c0 = fStack_e0;
+      uStack_b8 = uStack_e8;
+      uStack_b0 = fStack_e0;
+      if (0.0 < Time) {
+        MIAGimmickBase__event_OnTurnActor(self,Actor,&uStack_b8,&uStack_c8,Time,TurnRate);
+      }
+      else {
+        puVar11 = (undefined8 *)FUN_140fbeab0(&uStack_c8,auStack_88);
+        uStack_e8 = *puVar11;
+        fStack_e0 = *(float *)(puVar11 + 1);
+        uStack_dc = *(undefined4 *)((longlong)puVar11 + 0xc);
+        pfVar12 = (float *)FUN_140fbeab0(&uStack_b8,auStack_78);
+        fStack_d8 = *pfVar12;
+        fStack_d4 = pfVar12[1];
+        fStack_d0 = pfVar12[2];
+        fStack_cc = pfVar12[3];
+        pfVar12 = (float *)FUN_140fc1090(auStack_68,&fStack_d8,&uStack_e8,TurnRate);
+        fVar2 = *pfVar12;
+        fVar3 = pfVar12[1];
+        fVar4 = pfVar12[2];
+        fVar5 = pfVar12[3];
+        auVar14._0_4_ = fVar2 * fVar2 + fVar4 * fVar4;
+        auVar14._4_4_ = fVar3 * fVar3 + fVar5 * fVar5;
+        auVar14._8_4_ = fVar4 * fVar4 + fVar2 * fVar2;
+        auVar14._12_4_ = fVar5 * fVar5 + fVar3 * fVar3;
+        fVar20 = auVar14._4_4_ + auVar14._0_4_;
+        fVar21 = auVar14._8_4_ + auVar14._4_4_;
+        fVar22 = auVar14._12_4_ + auVar14._8_4_;
+        fVar23 = auVar14._0_4_ + auVar14._12_4_;
+        auVar1._4_4_ = fVar21;
+        auVar1._0_4_ = fVar20;
+        auVar1._8_4_ = fVar22;
+        auVar1._12_4_ = fVar23;
+        auVar15 = rsqrtps(auVar14,auVar1);
+        fVar16 = auVar15._0_4_;
+        fVar17 = auVar15._4_4_;
+        fVar18 = auVar15._8_4_;
+        fVar19 = auVar15._12_4_;
+        fVar16 = (_DAT_14466dd60 - fVar16 * fVar16 * fVar20 * _DAT_14466dd60) * fVar16 + fVar16;
+        fVar17 = (fRam000000014466dd64 - fVar17 * fVar17 * fVar21 * fRam000000014466dd64) * fVar17 +
+                 fVar17;
+        fVar18 = (fRam000000014466dd68 - fVar18 * fVar18 * fVar22 * fRam000000014466dd68) * fVar18 +
+                 fVar18;
+        fVar19 = (fRam000000014466dd6c - fVar19 * fVar19 * fVar23 * fRam000000014466dd6c) * fVar19 +
+                 fVar19;
+        fStack_a8 = (float)(((uint)(((_DAT_14466dd60 - fVar16 * fVar16 * fVar20 * _DAT_14466dd60) *
+                                     fVar16 + fVar16) * fVar2) ^ _DAT_14466dd50) &
+                            -(uint)(_DAT_143343bc0 <= fVar20) ^ _DAT_14466dd50);
+        fStack_a4 = (float)(((uint)(((fRam000000014466dd64 -
+                                     fVar17 * fVar17 * fVar21 * fRam000000014466dd64) * fVar17 +
+                                    fVar17) * fVar3) ^ uRam000000014466dd54) &
+                            -(uint)(_UNK_143343bc4 <= fVar21) ^ uRam000000014466dd54);
+        fStack_a0 = (float)(((uint)(((fRam000000014466dd68 -
+                                     fVar18 * fVar18 * fVar22 * fRam000000014466dd68) * fVar18 +
+                                    fVar18) * fVar4) ^ uRam000000014466dd58) &
+                            -(uint)(_UNK_143343bc8 <= fVar22) ^ uRam000000014466dd58);
+        uStack_9c = ((uint)(((fRam000000014466dd6c - fVar19 * fVar19 * fVar23 * fRam000000014466dd6c
+                             ) * fVar19 + fVar19) * fVar5) ^ uRam000000014466dd5c) &
+                    -(uint)(_UNK_143343bcc <= fVar23) ^ uRam000000014466dd5c;
+        puVar11 = (undefined8 *)FUN_140fbf790(&fStack_a8,&fStack_d8);
+        uStack_e8 = *puVar11;
+        fStack_e0 = *(float *)(puVar11 + 1);
+        FUN_1422a22c0(Actor,&uStack_e8,0);
+      }
+    }
+  }
+  return;
+}

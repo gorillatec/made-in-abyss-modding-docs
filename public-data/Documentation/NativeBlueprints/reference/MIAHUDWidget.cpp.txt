@@ -1,0 +1,232 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAHUDWidget:AnimeIn   [adapter]
+// void AnimeIn(const float DelayTime)
+// Source/MadeInAbyss/Private/MIAHUDWidget.cpp line 59
+// Body RVA 0xDE4ED0   Wrapper RVA 0xE92D50
+// Uses UE widget animation playback. Delays and finish notifications depend on the widget graph. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAHUDWidget__AnimeIn(MIAHUDWidget *self,float DelayTime)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  
+  self->bIsPlayOut = false;
+  cVar1 = FUN_14205bfd0();
+  if (cVar1 == '\0') {
+    self->bIsEndedInOutAnime = true;
+    return;
+  }
+  self->bIsEndedInOutAnime = false;
+  if (self->InOutRef != (void *)0x0) {
+    self->field_0x27d = 0;
+    uVar2 = FUN_1420699e0(self);
+    FUN_14206a3a0(self,self->InOutRef,uVar2,1,0,_DAT_143343b74,0);
+  }
+  return;
+}
+
+// MIAHUDWidget:AnimeOut   [adapter]
+// void AnimeOut(const float DelayTime)
+// Source/MadeInAbyss/Private/MIAHUDWidget.cpp line 53
+// Body RVA 0xDE4F60   Wrapper RVA 0xE6A530
+// Uses UE widget animation playback. Delays and finish notifications depend on the widget graph. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAHUDWidget__AnimeOut(MIAHUDWidget *self,float DelayTime)
+
+{
+  char cVar1;
+  float extraout_XMM0_Da;
+  float fVar2;
+  
+  self->bIsPlayOut = true;
+  cVar1 = FUN_14205bfd0();
+  if (cVar1 == '\0') {
+    self->bIsEndedInOutAnime = true;
+    return;
+  }
+  self->bIsEndedInOutAnime = false;
+  if (self->InOutRef != (void *)0x0) {
+    self->field_0x27d = 1;
+    cVar1 = FUN_14205ae80(self);
+    if (cVar1 != '\0') {
+      FUN_142050870(self->InOutRef);
+      fVar2 = (float)FUN_1420699e0(self,self->InOutRef);
+      FUN_14206a3a0(self,self->InOutRef,extraout_XMM0_Da - fVar2,1,1,_DAT_143343b74,0);
+      return;
+    }
+    FUN_14206a3a0(self,self->InOutRef,0,1,1,_DAT_143343b74,0);
+  }
+  return;
+}
+
+// MIAHUDWidget:AnimeSkipIn   [adapter]
+// void AnimeSkipIn()
+// Source/MadeInAbyss/Private/MIAHUDWidget.cpp line 47
+// Body RVA 0xDE5050   Wrapper RVA 0xE6A510
+// Uses UE widget animation playback. Delays and finish notifications depend on the widget graph. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAHUDWidget__AnimeSkipIn(MIAHUDWidget *self)
+
+{
+  char cVar1;
+  undefined4 extraout_XMM0_Da;
+  
+  self->bIsPlayOut = false;
+  cVar1 = FUN_14205bfd0();
+  if (cVar1 == '\0') {
+    self->bIsEndedInOutAnime = true;
+    return;
+  }
+  self->bIsEndedInOutAnime = false;
+  if (self->InOutRef != (void *)0x0) {
+    self->field_0x27d = 0;
+    FUN_142050870(self->InOutRef);
+    FUN_14206a3a0(self,self->InOutRef,extraout_XMM0_Da,1,0,_DAT_143343b74,0);
+  }
+  return;
+}
+
+// MIAHUDWidget:ForceHideProcess   [verified]
+// bool ForceHideProcess()
+// Source/MadeInAbyss/Private/MIAHUDWidget.cpp line 43
+// Body RVA 0x5DD6D0   Wrapper RVA 0xE92DD0
+// Win64 returns the same Boolean constant. Shared implementation typed as LibUtilities:IsHiddenEd. Review this method’s own wrapper. This address serves 8 catalog entries.
+bool LibUtilities__IsHiddenEd(void *Actor)
+
+{
+  return false;
+}
+
+// MIAHUDWidget:IsShowPlate   [reconstructed]
+// bool IsShowPlate() const
+// Source/MadeInAbyss/Private/MIAHUDWidget.cpp line 39
+// Body RVA 0xE92A00   Wrapper RVA 0xE92E00
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+bool MIAHUDWidget__IsShowPlate(MIAHUDWidget *self)
+
+{
+  return self->bHidedPlate == false;
+}
+
+// MIAHUDWidget:SetDisplayLimit   [reconstructed]
+// bool SetDisplayLimit(const bool bFlag)
+// Source/MadeInAbyss/Private/MIAHUDWidget.cpp line 33
+// Body RVA 0xDE5140   Wrapper RVA 0xE92E30
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAHUDWidget__SetDisplayLimit(MIAHUDWidget *self,bool bFlag)
+
+{
+  char cVar1;
+  undefined8 uVar2;
+  
+  self->bDisplayLimit = bFlag;
+  if (self->bRisingLoad == false) {
+    cVar1 = FUN_14205bfd0();
+    if ((bool)cVar1 == bFlag) {
+      self->bHidedPlate = bFlag;
+      uVar2 = 4;
+      if (bFlag) {
+        uVar2 = 1;
+      }
+      (**(code **)(*(longlong *)self + 0x270))(self,uVar2);
+      if ((!bFlag) && (self->field_0x27d != '\0')) {
+        FUN_140e92900(self);
+      }
+    }
+  }
+  return false;
+}
+
+// MIAHUDWidget:SetRisingLoad   [reconstructed]
+// bool SetRisingLoad(const bool bFlag)
+// Source/MadeInAbyss/Private/MIAHUDWidget.cpp line 24
+// Body RVA 0xDE51B0   Wrapper RVA 0xE92ED0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAHUDWidget__SetRisingLoad(MIAHUDWidget *self,bool bFlag)
+
+{
+  bool bVar1;
+  
+  self->bRisingLoad = bFlag;
+  if (self->bDisplayLimit == false) {
+    if (bFlag) {
+      bVar1 = self->bHidedPlate;
+      self->bHidedPlate = true;
+      self->field_0x27e = bVar1 == false;
+      (**(code **)(*(longlong *)self + 0x270))(self,1);
+    }
+    else if (self->field_0x27e != '\0') {
+      self->bHidedPlate = false;
+      (**(code **)(*(longlong *)self + 0x270))(self,4);
+      if (self->field_0x27d != '\0') {
+        FUN_140e92900(self);
+        return false;
+      }
+    }
+  }
+  return false;
+}
+
+// MIAHUDWidget:ShowPlate   [reconstructed]
+// void ShowPlate(const bool bDisplay)
+// Source/MadeInAbyss/Private/MIAHUDWidget.cpp line 18
+// Body RVA 0xDE5270   Wrapper RVA 0xE92F70
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAHUDWidget__ShowPlate(MIAHUDWidget *self,bool bDisplay)
+
+{
+  undefined8 uVar1;
+  bool bVar2;
+  
+  if (self->bDisplayLimit == false) {
+    if (self->bRisingLoad != false) {
+      self->field_0x27e = bDisplay;
+      return;
+    }
+    bVar2 = !bDisplay;
+    self->bHidedPlate = bVar2;
+    uVar1 = 4;
+    if (bVar2) {
+      uVar1 = 1;
+    }
+    (**(code **)(*(longlong *)self + 0x270))(self,uVar1);
+    if ((!bVar2) && (self->field_0x27d != '\0')) {
+      FUN_140e92900(self);
+    }
+  }
+  return;
+}
+
+// MIAHUDWidget:ShowPlateOmitAnime   [reconstructed]
+// void ShowPlateOmitAnime(const bool bDisplay)
+// Source/MadeInAbyss/Private/MIAHUDWidget.cpp line 13
+// Body RVA 0xDE5230   Wrapper RVA 0xE93000
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void MIAHUDWidget__ShowPlateOmitAnime(MIAHUDWidget *self,bool bDisplay)
+
+{
+  undefined4 uVar1;
+  
+  if (self->bDisplayLimit != false) {
+    return;
+  }
+  if (self->bRisingLoad != false) {
+    self->field_0x27e = bDisplay;
+    return;
+  }
+  self->bHidedPlate = !bDisplay;
+  uVar1 = 4;
+  if (!bDisplay) {
+    uVar1 = 1;
+  }
+                    /* WARNING: Could not recover jumptable at 0x000140de5265. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*(longlong *)self + 0x270))(self,uVar1);
+  return;
+}

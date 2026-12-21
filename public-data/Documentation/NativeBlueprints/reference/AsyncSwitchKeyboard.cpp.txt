@@ -1,0 +1,25 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// AsyncSwitchKeyboard:AsyncSwitchKeyboard   [adapter]
+// static UAsyncSwitchKeyboard* AsyncSwitchKeyboard(UObject* WorldContextObject, const uint8 InKeyboardType, const FText& InText)
+// Source/MadeInAbyss/Private/AsyncSwitchKeyboard.cpp line 6
+// Body RVA 0xDE0710   Wrapper RVA 0xDF77C0
+// Constructs the async action. The Win64 editor has no Switch keyboard. Completes as cancelled with original text.
+void * AsyncSwitchKeyboard__AsyncSwitchKeyboard
+                 (void *WorldContextObject,uchar InKeyboardType,void **InText)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  longlong *plVar3;
+  
+  uVar1 = func_0x0001411bf550();
+  FUN_1411f1300(uVar1,&UNK_143344b70);
+  uVar2 = FUN_140df7590();
+  plVar3 = (longlong *)FUN_141206070(uVar2,uVar1,0,0,0,0,0,0,0);
+  FUN_140607d40(plVar3 + 10,InText);
+  *(uint *)(plVar3 + 0xd) = (uint)InKeyboardType;
+  (**(code **)(*plVar3 + 0x270))(plVar3,WorldContextObject);
+  return plVar3;
+}

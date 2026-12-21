@@ -1,0 +1,1153 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGimmickState:GetAmakagameState   [reconstructed]
+// void GetAmakagameState(int32 Index, bool& bDefeated)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 458
+// Body RVA 0xDA2360   Wrapper RVA 0xE85600
+// 
+void MIAGimmickState__GetAmakagameState(MIAGimmickState *self,int Index,bool *bDefeated)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  if (0 < Index) {
+    piVar2 = *(int **)&self->field_0x128;
+    piVar1 = piVar2 + (longlong)*(int *)&self->field_0x130 * 2;
+    if (piVar2 != piVar1) {
+      while (*piVar2 != Index) {
+        piVar2 = piVar2 + 2;
+        if (piVar2 == piVar1) {
+          return;
+        }
+      }
+      *bDefeated = SUB41(piVar2[1],0);
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetAppleTreeState   [reconstructed]
+// void GetAppleTreeState(const int32 MapNo, const int32 Index, bool& bFound, TArray<bool>& AppleExists)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 448
+// Body RVA 0xDA23A0   Wrapper RVA 0xE856D0
+// 
+void MIAGimmickState__GetAppleTreeState
+               (MIAGimmickState *self,int MapNo,int Index,bool *bFound,void *AppleExists)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  if ((0 < MapNo) && (0 < Index)) {
+    piVar2 = *(int **)&self->field_0x118;
+    piVar1 = piVar2 + (longlong)*(int *)&self->field_0x120 * 6;
+    if (piVar2 != piVar1) {
+      while ((*piVar2 != MapNo || (piVar2[1] != Index))) {
+        piVar2 = piVar2 + 6;
+        if (piVar2 == piVar1) {
+          return;
+        }
+      }
+      FUN_140930740(AppleExists,piVar2 + 2);
+      *bFound = true;
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetBurnMarkForFecalState   [reconstructed]
+// void GetBurnMarkForFecalState(const int32 MapNo, const int32 Index, int32& FecalState)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 423
+// Body RVA 0xDA2520   Wrapper RVA 0xE85A30
+// 
+void MIAGimmickState__GetBurnMarkForFecalState
+               (MIAGimmickState *self,int MapNo,int Index,int *FecalState)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  if ((0 < MapNo) && (0 < Index)) {
+    piVar2 = *(int **)&self->field_0xe8;
+    piVar1 = piVar2 + (longlong)*(int *)&self->field_0xf0 * 3;
+    for (; piVar2 != piVar1; piVar2 = piVar2 + 3) {
+      if ((*piVar2 == MapNo) && (piVar2[1] == Index)) {
+        *FecalState = piVar2[2];
+        return;
+      }
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetCollectingState   [reconstructed]
+// void GetCollectingState(const int32 MapNo, const int32 Index, int32& CollectingState)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 414
+// Body RVA 0xDA2560   Wrapper RVA 0xE85B40
+// 
+void MIAGimmickState__GetCollectingState
+               (MIAGimmickState *self,int MapNo,int Index,int *CollectingState)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  if ((0 < MapNo) && (0 < Index)) {
+    piVar2 = *(int **)&self->field_0x108;
+    piVar1 = piVar2 + (longlong)*(int *)&self->field_0x110 * 3;
+    for (; piVar2 != piVar1; piVar2 = piVar2 + 3) {
+      if ((*piVar2 == MapNo) && (piVar2[1] == Index)) {
+        *CollectingState = piVar2[2];
+        return;
+      }
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetDominoStonesState   [reconstructed]
+// void GetDominoStonesState(int32 Index, int32& Direction)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 405
+// Body RVA 0xDA25A0   Wrapper RVA 0xE85C50
+// 
+void MIAGimmickState__GetDominoStonesState(MIAGimmickState *self,int Index,int *Direction)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  if (0 < Index) {
+    piVar2 = *(int **)&self->field_0x48;
+    piVar1 = piVar2 + (longlong)*(int *)&self->field_0x50 * 2;
+    if (piVar2 != piVar1) {
+      while (*piVar2 != Index) {
+        piVar2 = piVar2 + 2;
+        if (piVar2 == piVar1) {
+          return;
+        }
+      }
+      *Direction = piVar2[1];
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetDroppedItemIndex   [reconstructed]
+// void GetDroppedItemIndex(int32& Index)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 398
+// Body RVA 0xDA25D0   Wrapper RVA 0xE85D20
+// 
+void MIAGimmickState__GetDroppedItemIndex(MIAGimmickState *self,int *Index)
+
+{
+  code *pcVar1;
+  int *piVar2;
+  int iVar3;
+  int *piVar4;
+  int *piVar5;
+  ulonglong uVar6;
+  int *piStack_28;
+  int *piStack_20;
+  int *piStack_18;
+  
+  piVar4 = *(int **)&self->field_0xb8;
+  piVar5 = (int *)0x0;
+  piStack_28 = (int *)0x0;
+  piStack_20 = (int *)0x0;
+  piStack_18 = (int *)0x0;
+  piVar2 = piVar4 + (longlong)*(int *)&self->field_0xc0 * 9;
+  for (; piVar4 != piVar2; piVar4 = piVar4 + 9) {
+    if (piStack_20 == piVar5) {
+      FUN_140da0260(&piStack_28,piStack_20,piVar4);
+      piVar5 = piStack_18;
+    }
+    else {
+      *piStack_20 = *piVar4;
+      piStack_20 = piStack_20 + 1;
+    }
+  }
+  iVar3 = 0x3e9;
+  while (piVar2 = piStack_28, piStack_28 != piStack_20) {
+    while (*piVar2 != iVar3) {
+      piVar2 = piVar2 + 1;
+      if (piVar2 == piStack_20) goto LAB_140da266d;
+    }
+    if (piVar2 == piStack_20) break;
+    iVar3 = iVar3 + 1;
+  }
+LAB_140da266d:
+  *Index = iVar3;
+  if (piStack_28 != (int *)0x0) {
+    uVar6 = (longlong)piVar5 - (longlong)piStack_28 & 0xfffffffffffffffc;
+    piVar2 = piStack_28;
+    if (0xfff < uVar6) {
+      piVar2 = *(int **)(piStack_28 + -2);
+      uVar6 = uVar6 + 0x27;
+      if (0x1f < (ulonglong)((longlong)piStack_28 + (-8 - (longlong)piVar2))) {
+        _invalid_parameter_noinfo_noreturn();
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+    }
+    func_0x000140643500(piVar2,uVar6);
+  }
+  return;
+}
+
+// MIAGimmickState:GetDroppedItemStates   [reconstructed]
+// void GetDroppedItemStates(TArray<FMIADroppedItemState>& States)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 380
+// Body RVA 0xDA2750   Wrapper RVA 0xE85FF0
+// 
+void MIAGimmickState__GetDroppedItemStates(MIAGimmickState *self,void *States)
+
+{
+  undefined8 *puVar1;
+  undefined8 *puVar2;
+  int iVar3;
+  undefined8 uVar4;
+  undefined8 *puVar5;
+  
+  puVar5 = *(undefined8 **)&self->field_0xb8;
+  puVar1 = (undefined8 *)((longlong)puVar5 + (longlong)*(int *)&self->field_0xc0 * 0x24);
+  for (; puVar5 != puVar1; puVar5 = (undefined8 *)((longlong)puVar5 + 0x24)) {
+    iVar3 = *(int *)((longlong)States + 8);
+    *(int *)((longlong)States + 8) = iVar3 + 1;
+    if (*(int *)((longlong)States + 0xc) < iVar3 + 1) {
+      FUN_140ce74c0(States,iVar3);
+    }
+    uVar4 = puVar5[1];
+    puVar2 = (undefined8 *)(*(longlong *)States + (longlong)iVar3 * 0x24);
+    *puVar2 = *puVar5;
+    puVar2[1] = uVar4;
+    uVar4 = puVar5[3];
+    puVar2[2] = puVar5[2];
+    puVar2[3] = uVar4;
+    *(undefined4 *)(puVar2 + 4) = *(undefined4 *)(puVar5 + 4);
+  }
+  return;
+}
+
+// MIAGimmickState:GetGlassRockState   [reconstructed]
+// void GetGlassRockState(int32 Index, bool& bDestroyed)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 371
+// Body RVA 0xDA27F0   Wrapper RVA 0xE860A0
+// 
+void MIAGimmickState__GetGlassRockState(MIAGimmickState *self,int Index,bool *bDestroyed)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  if (0 < Index) {
+    piVar2 = *(int **)&self->field_0x88;
+    piVar1 = piVar2 + (longlong)*(int *)&self->field_0x90 * 2;
+    if (piVar2 != piVar1) {
+      while (*piVar2 != Index) {
+        piVar2 = piVar2 + 2;
+        if (piVar2 == piVar1) {
+          return;
+        }
+      }
+      *bDestroyed = SUB41(piVar2[1],0);
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetLaserAndMirrorState   [reconstructed]
+// void GetLaserAndMirrorState(int32 Index, bool& bFound, FVector& Location)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 344
+// Body RVA 0xDA2940   Wrapper RVA 0xE86350
+// 
+void MIAGimmickState__GetLaserAndMirrorState
+               (MIAGimmickState *self,int Index,bool *bFound,void *Location)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  *bFound = false;
+  if (0 < Index) {
+    piVar1 = *(int **)&self->field_0x78;
+    piVar2 = piVar1 + (longlong)*(int *)&self->field_0x80 * 4;
+    if (piVar1 != piVar2) {
+      while (*piVar1 != Index) {
+        piVar1 = piVar1 + 4;
+        if (piVar1 == piVar2) {
+          return;
+        }
+      }
+      *bFound = true;
+      *(undefined8 *)Location = *(undefined8 *)(piVar1 + 1);
+      *(int *)((longlong)Location + 8) = piVar1[3];
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetMiningPointState   [reconstructed]
+// void GetMiningPointState(int32 MapNo, int32 Index, int32& PickelCount, int32& ItemId)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 334
+// Body RVA 0xDA2990   Wrapper RVA 0xE86470
+// 
+void MIAGimmickState__GetMiningPointState
+               (MIAGimmickState *self,int MapNo,int Index,int *PickelCount,int *ItemId)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  if ((0 < MapNo) && (0 < Index)) {
+    piVar1 = *(int **)&self->field_0x28;
+    piVar2 = piVar1 + (longlong)*(int *)&self->field_0x30 * 4;
+    for (; piVar1 != piVar2; piVar1 = piVar1 + 4) {
+      if ((*piVar1 == MapNo) && (piVar1[1] == Index)) {
+        *PickelCount = piVar1[2];
+        *ItemId = piVar1[3];
+        return;
+      }
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetMiningPointStateCurrentMap   [reconstructed]
+// void GetMiningPointStateCurrentMap(int32 Index, int32& PickelCount, int32& ItemId)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 328
+// Body RVA 0xDA29D0   Wrapper RVA 0xE865D0
+// 
+void MIAGimmickState__GetMiningPointStateCurrentMap
+               (MIAGimmickState *self,int Index,int *PickelCount,int *ItemId)
+
+{
+  longlong lVar1;
+  int *piVar2;
+  int *piVar3;
+  
+  lVar1 = FUN_140d56000();
+  if (((lVar1 != 0) && (0 < *(int *)(lVar1 + 0x3e0))) && (0 < Index)) {
+    piVar2 = *(int **)&self->field_0x28;
+    piVar3 = piVar2 + (longlong)*(int *)&self->field_0x30 * 4;
+    for (; piVar2 != piVar3; piVar2 = piVar2 + 4) {
+      if ((*piVar2 == *(int *)(lVar1 + 0x3e0)) && (piVar2[1] == Index)) {
+        *PickelCount = piVar2[2];
+        *ItemId = piVar2[3];
+        return;
+      }
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetMovableRockState   [reconstructed]
+// void GetMovableRockState(int32 Index, bool& bFound, int32& RockState, FVector& Location, FVector& MeshLocation, FRotator& MeshRotation)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 314
+// Body RVA 0xDA2A60   Wrapper RVA 0xE866F0
+// 
+void MIAGimmickState__GetMovableRockState
+               (MIAGimmickState *self,int Index,bool *bFound,int *RockState,void *Location,
+               void *MeshLocation,void *MeshRotation)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  *bFound = false;
+  if (0 < Index) {
+    piVar1 = *(int **)&self->field_0x58;
+    piVar2 = piVar1 + (longlong)*(int *)&self->field_0x60 * 0xb;
+    if (piVar1 != piVar2) {
+      while (*piVar1 != Index) {
+        piVar1 = piVar1 + 0xb;
+        if (piVar1 == piVar2) {
+          return;
+        }
+      }
+      *bFound = true;
+      *RockState = piVar1[1];
+      *(undefined8 *)Location = *(undefined8 *)(piVar1 + 2);
+      *(int *)((longlong)Location + 8) = piVar1[4];
+      *(undefined8 *)MeshLocation = *(undefined8 *)(piVar1 + 5);
+      *(int *)((longlong)MeshLocation + 8) = piVar1[7];
+      *(undefined8 *)MeshRotation = *(undefined8 *)(piVar1 + 8);
+      *(int *)((longlong)MeshRotation + 8) = piVar1[10];
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetPlacedItemState   [reconstructed]
+// void GetPlacedItemState(const int32 MapNo, const int32 Index, bool& bPicked)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 305
+// Body RVA 0xDA2AE0   Wrapper RVA 0xE86930
+// 
+void MIAGimmickState__GetPlacedItemState(MIAGimmickState *self,int MapNo,int Index,bool *bPicked)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  if ((0 < MapNo) && (0 < Index)) {
+    piVar2 = *(int **)&self->field_0xf8;
+    piVar1 = piVar2 + (longlong)*(int *)&self->field_0x100 * 3;
+    for (; piVar2 != piVar1; piVar2 = piVar2 + 3) {
+      if ((*piVar2 == MapNo) && (piVar2[1] == Index)) {
+        *bPicked = SUB41(piVar2[2],0);
+        return;
+      }
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetSecretDoorRockState   [reconstructed]
+// void GetSecretDoorRockState(int32 Index, int32& PickelCount)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 296
+// Body RVA 0xDA2B20   Wrapper RVA 0xE86A40
+// 
+void MIAGimmickState__GetSecretDoorRockState(MIAGimmickState *self,int Index,int *PickelCount)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  if (0 < Index) {
+    piVar2 = *(int **)&self->field_0x38;
+    piVar1 = piVar2 + (longlong)*(int *)&self->field_0x40 * 2;
+    if (piVar2 != piVar1) {
+      while (*piVar2 != Index) {
+        piVar2 = piVar2 + 2;
+        if (piVar2 == piVar1) {
+          return;
+        }
+      }
+      *PickelCount = piVar2[1];
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:GetSeesawRockState   [reconstructed]
+// void GetSeesawRockState(int32 Index, bool& bFound, FVector& MeshLocation, FRotator& MeshRotation)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 284
+// Body RVA 0xDA2B50   Wrapper RVA 0xE86B10
+// 
+void MIAGimmickState__GetSeesawRockState
+               (MIAGimmickState *self,int Index,bool *bFound,void *MeshLocation,void *MeshRotation)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  *bFound = false;
+  if (0 < Index) {
+    piVar1 = *(int **)&self->field_0x68;
+    piVar2 = piVar1 + (longlong)*(int *)&self->field_0x70 * 7;
+    if (piVar1 != piVar2) {
+      while (*piVar1 != Index) {
+        piVar1 = piVar1 + 7;
+        if (piVar1 == piVar2) {
+          return;
+        }
+      }
+      *bFound = true;
+      *(undefined8 *)MeshLocation = *(undefined8 *)(piVar1 + 1);
+      *(int *)((longlong)MeshLocation + 8) = piVar1[3];
+      *(undefined8 *)MeshRotation = *(undefined8 *)(piVar1 + 4);
+      *(int *)((longlong)MeshRotation + 8) = piVar1[6];
+    }
+  }
+  return;
+}
+
+// MIAGimmickState:RemoveDroppedItemState   [reconstructed]
+// void RemoveDroppedItemState(const int32 Index)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 223
+// Body RVA 0xDA3050   Wrapper RVA 0xE86E10
+// 
+void MIAGimmickState__RemoveDroppedItemState(MIAGimmickState *self,int Index)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  int *piVar3;
+  ulonglong uVar4;
+  undefined8 uVar5;
+  int iVar6;
+  longlong lVar7;
+  undefined8 unaff_RBX;
+  int iVar8;
+  
+  iVar8 = 0;
+  if (*(int *)&self->field_0xc0 < 1) {
+    return;
+  }
+  puVar1 = &self->field_0xb8;
+  lVar7 = 0;
+  piVar3 = *(int **)puVar1;
+  do {
+    if (*piVar3 == Index) {
+      iVar6 = *(int *)&self->field_0xc0;
+      iVar2 = (iVar6 - iVar8) + -1;
+      if (iVar2 != 0) {
+        func_0x000143281acf(*(longlong *)puVar1 + (longlong)iVar8 * 0x24,
+                            *(longlong *)puVar1 + (longlong)(iVar8 + 1) * 0x24,
+                            (longlong)iVar2 * 0x24);
+        iVar6 = *(int *)&self->field_0xc0;
+      }
+      *(int *)&self->field_0xc0 = iVar6 + -1;
+      iVar8 = *(int *)&self->field_0xc4;
+      iVar6 = *(int *)&self->field_0xc0;
+      iVar2 = iVar8 - iVar6;
+      if (((0x3fff < (ulonglong)((longlong)iVar2 * 0x24)) || (iVar6 * 3 < iVar8 * 2)) &&
+         ((0x40 < iVar2 || (iVar6 == 0)))) {
+        if (0 < iVar6) {
+          uVar4 = func_0x000140f41d30((longlong)iVar6 * 0x24,0,(longlong)iVar6,iVar2,unaff_RBX);
+          iVar8 = *(int *)&self->field_0xc4;
+          iVar6 = (int)(uVar4 / 0x24);
+        }
+        if (iVar6 != iVar8) {
+          *(int *)&self->field_0xc4 = iVar6;
+          if ((*(longlong *)puVar1 != 0) || (iVar6 != 0)) {
+            uVar5 = FUN_140f42590(*(longlong *)puVar1,(longlong)iVar6 * 0x24,0);
+            *(undefined8 *)puVar1 = uVar5;
+          }
+        }
+      }
+      return;
+    }
+    iVar8 = iVar8 + 1;
+    lVar7 = lVar7 + 1;
+    piVar3 = piVar3 + 9;
+  } while (lVar7 < *(int *)&self->field_0xc0);
+  return;
+}
+
+// MIAGimmickState:SetAmakagameState   [reconstructed]
+// void SetAmakagameState(int32 Index, bool bDefeated)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 211
+// Body RVA 0xDA33E0   Wrapper RVA 0xE86E90
+// 
+void MIAGimmickState__SetAmakagameState(MIAGimmickState *self,int Index,bool bDefeated)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  int iVar3;
+  int *piVar4;
+  undefined4 uStackX_24;
+  
+  if (0 < Index) {
+    puVar1 = &self->field_0x128;
+    piVar4 = *(int **)puVar1;
+    iVar3 = *(int *)&self->field_0x130;
+    piVar2 = piVar4 + (longlong)iVar3 * 2;
+    for (; piVar4 != piVar2; piVar4 = piVar4 + 2) {
+      if (*piVar4 == Index) {
+        *(bool *)(piVar4 + 1) = bDefeated;
+        return;
+      }
+    }
+    uStackX_24 = CONCAT31(uStackX_24._1_3_,bDefeated);
+    *(int *)&self->field_0x130 = iVar3 + 1;
+    if (*(int *)&self->field_0x134 < iVar3 + 1) {
+      FUN_1405edaf0(puVar1,iVar3);
+    }
+    *(ulonglong *)((longlong)iVar3 * 8 + *(longlong *)puVar1) = CONCAT44(uStackX_24,Index);
+  }
+  return;
+}
+
+// MIAGimmickState:SetAppleTreeState   [reconstructed]
+// void SetAppleTreeState(const int32 MapNo, const int32 Index, const TArray<bool>& AppleExists)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 198
+// Body RVA 0xDA3470   Wrapper RVA 0xE86F50
+// 
+void MIAGimmickState__SetAppleTreeState(MIAGimmickState *self,int MapNo,int Index,void *AppleExists)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  int iVar5;
+  int *piVar6;
+  int *piVar7;
+  longlong lVar8;
+  undefined *puVar9;
+  undefined *puStack_30;
+  int iStack_28;
+  undefined4 uStack_24;
+  
+  if ((0 < MapNo) && (0 < Index)) {
+    puVar1 = &self->field_0x118;
+    piVar6 = *(int **)puVar1;
+    piVar7 = piVar6 + (longlong)*(int *)&self->field_0x120 * 6;
+    for (; piVar6 != piVar7; piVar6 = piVar6 + 6) {
+      if ((*piVar6 == MapNo) && (piVar6[1] == Index)) {
+        piVar7 = piVar6 + 2;
+        if (piVar7 != AppleExists) {
+          uVar3 = *(undefined8 *)AppleExists;
+          iVar2 = *(int *)((longlong)AppleExists + 8);
+          piVar6[4] = iVar2;
+          if ((iVar2 == 0) && (piVar6[5] == 0)) {
+            piVar6[5] = 0;
+            return;
+          }
+          puStack_30 = &UNK_14093078c;
+          FUN_140660380(piVar7,iVar2);
+          puStack_30 = &UNK_14093079a;
+          func_0x000143281ac9(*(undefined8 *)piVar7,uVar3,(longlong)iVar2);
+        }
+        return;
+      }
+    }
+    iStack_28 = *(int *)((longlong)AppleExists + 8);
+    lVar8 = (longlong)iStack_28;
+    uVar3 = *(undefined8 *)AppleExists;
+    puStack_30 = (undefined *)0x0;
+    if (iStack_28 == 0) {
+      puVar9 = (undefined *)0x0;
+      uStack_24 = 0;
+    }
+    else {
+      FUN_140660380(&puStack_30,iStack_28,0);
+      puVar9 = puStack_30;
+      func_0x000143281ac9(puStack_30,uVar3,lVar8);
+    }
+    iVar5 = iStack_28;
+    iVar2 = *(int *)&self->field_0x120;
+    lVar8 = (longlong)iVar2;
+    *(int *)&self->field_0x120 = iVar2 + 1;
+    if (*(int *)&self->field_0x124 < iVar2 + 1) {
+      FUN_1405edb70(puVar1,iVar2);
+    }
+    lVar4 = *(longlong *)puVar1;
+    *(int *)(lVar4 + lVar8 * 0x18) = MapNo;
+    *(int *)(lVar4 + 4 + lVar8 * 0x18) = Index;
+    *(undefined **)(lVar4 + 8 + lVar8 * 0x18) = puVar9;
+    *(int *)(lVar4 + 0x10 + lVar8 * 0x18) = iVar5;
+    *(undefined4 *)(lVar4 + 0x14 + lVar8 * 0x18) = uStack_24;
+  }
+  return;
+}
+
+// MIAGimmickState:SetBurnMarkForFecalState   [reconstructed]
+// void SetBurnMarkForFecalState(const int32 MapNo, const int32 Index, const int32 FecalState)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 165
+// Body RVA 0xDA3710   Wrapper RVA 0xE87230
+// 
+void MIAGimmickState__SetBurnMarkForFecalState
+               (MIAGimmickState *self,int MapNo,int Index,int FecalState)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  longlong lVar3;
+  int iVar4;
+  longlong lVar5;
+  int *piVar6;
+  
+  if ((0 < MapNo) && (0 < Index)) {
+    puVar1 = &self->field_0xe8;
+    piVar6 = *(int **)puVar1;
+    iVar4 = *(int *)&self->field_0xf0;
+    lVar3 = (longlong)iVar4 * 0xc;
+    piVar2 = piVar6 + (longlong)iVar4 * 3;
+    for (; piVar6 != piVar2; piVar6 = piVar6 + 3) {
+      if ((*piVar6 == MapNo) && (piVar6[1] == Index)) {
+        piVar6[2] = FecalState;
+        return;
+      }
+    }
+    *(int *)&self->field_0xf0 = iVar4 + 1;
+    if (*(int *)&self->field_0xf4 < iVar4 + 1) {
+      FUN_140707020(puVar1,iVar4);
+    }
+    lVar5 = *(longlong *)puVar1;
+    *(int *)(lVar5 + lVar3) = MapNo;
+    *(int *)(lVar5 + 4 + lVar3) = Index;
+    *(int *)(lVar5 + 8 + lVar3) = FecalState;
+  }
+  return;
+}
+
+// MIAGimmickState:SetCollectingState   [reconstructed]
+// void SetCollectingState(const int32 MapNo, const int32 Index, const int32 CollectingState)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 152
+// Body RVA 0xDA37C0   Wrapper RVA 0xE87330
+// 
+void MIAGimmickState__SetCollectingState
+               (MIAGimmickState *self,int MapNo,int Index,int CollectingState)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  longlong lVar3;
+  int iVar4;
+  longlong lVar5;
+  int *piVar6;
+  
+  if ((0 < MapNo) && (0 < Index)) {
+    puVar1 = &self->field_0x108;
+    piVar6 = *(int **)puVar1;
+    iVar4 = *(int *)&self->field_0x110;
+    lVar3 = (longlong)iVar4 * 0xc;
+    piVar2 = piVar6 + (longlong)iVar4 * 3;
+    for (; piVar6 != piVar2; piVar6 = piVar6 + 3) {
+      if ((*piVar6 == MapNo) && (piVar6[1] == Index)) {
+        piVar6[2] = CollectingState;
+        return;
+      }
+    }
+    *(int *)&self->field_0x110 = iVar4 + 1;
+    if (*(int *)&self->field_0x114 < iVar4 + 1) {
+      FUN_140707020(puVar1,iVar4);
+    }
+    lVar5 = *(longlong *)puVar1;
+    *(int *)(lVar5 + lVar3) = MapNo;
+    *(int *)(lVar5 + 4 + lVar3) = Index;
+    *(int *)(lVar5 + 8 + lVar3) = CollectingState;
+  }
+  return;
+}
+
+// MIAGimmickState:SetDominoStonesState   [reconstructed]
+// void SetDominoStonesState(int32 Index, int32 Direction)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 140
+// Body RVA 0xDA3870   Wrapper RVA 0xE87430
+// 
+void MIAGimmickState__SetDominoStonesState(MIAGimmickState *self,int Index,int Direction)
+
+{
+  int *piVar1;
+  int iVar2;
+  int *piVar3;
+  
+  if (0 < Index) {
+    piVar3 = *(int **)&self->field_0x48;
+    iVar2 = *(int *)&self->field_0x50;
+    piVar1 = piVar3 + (longlong)iVar2 * 2;
+    for (; piVar3 != piVar1; piVar3 = piVar3 + 2) {
+      if (*piVar3 == Index) {
+        piVar3[1] = Direction;
+        return;
+      }
+    }
+    *(int *)&self->field_0x50 = iVar2 + 1;
+    if (*(int *)&self->field_0x54 < iVar2 + 1) {
+      FUN_1405edaf0(&self->field_0x48,iVar2);
+    }
+    *(ulonglong *)((longlong)iVar2 * 8 + *(longlong *)&self->field_0x48) = CONCAT44(Direction,Index)
+    ;
+  }
+  return;
+}
+
+// MIAGimmickState:SetDroppedItemState   [reconstructed]
+// void SetDroppedItemState(const int32 Index, const int32 ItemId, const float ElapsedTime, const FVector& Location, const FRotator& Rotation)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 125
+// Body RVA 0xDA3900   Wrapper RVA 0xE874F0
+// 
+void MIAGimmickState__SetDroppedItemState
+               (MIAGimmickState *self,int Index,int ItemId,float ElapsedTime,void *Location,
+               void *Rotation)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  undefined8 *puVar3;
+  undefined8 uVar4;
+  int iVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  longlong lVar8;
+  int *piVar9;
+  longlong lVar10;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  
+  if (0 < Index) {
+    puVar1 = &self->field_0xb8;
+    piVar9 = *(int **)puVar1;
+    iVar5 = *(int *)&self->field_0xc0;
+    lVar10 = (longlong)iVar5;
+    piVar2 = piVar9 + lVar10 * 9;
+    for (; piVar9 != piVar2; piVar9 = piVar9 + 9) {
+      if (*piVar9 == Index) {
+        piVar9[2] = (int)ElapsedTime;
+        piVar9[1] = ItemId;
+        *(undefined8 *)(piVar9 + 3) = *(undefined8 *)Location;
+        piVar9[5] = *(int *)((longlong)Location + 8);
+        *(undefined8 *)(piVar9 + 6) = *(undefined8 *)Rotation;
+        piVar9[8] = *(int *)((longlong)Rotation + 8);
+        return;
+      }
+    }
+    uVar6 = *(undefined4 *)((longlong)Location + 8);
+    uStack_2c = (undefined4)*(undefined8 *)Location;
+    uStack_28 = (undefined4)((ulonglong)*(undefined8 *)Location >> 0x20);
+    uVar4 = *(undefined8 *)Rotation;
+    uVar7 = *(undefined4 *)((longlong)Rotation + 8);
+    *(int *)&self->field_0xc0 = iVar5 + 1;
+    if (*(int *)&self->field_0xc4 < iVar5 + 1) {
+      FUN_140ce74c0(puVar1,iVar5);
+    }
+    lVar8 = *(longlong *)puVar1;
+    puVar3 = (undefined8 *)(lVar8 + lVar10 * 0x24);
+    *puVar3 = CONCAT44(ItemId,Index);
+    puVar3[1] = CONCAT44(uStack_2c,ElapsedTime);
+    puVar3 = (undefined8 *)(lVar8 + 0x10 + lVar10 * 0x24);
+    *puVar3 = CONCAT44(uVar6,uStack_28);
+    puVar3[1] = uVar4;
+    *(undefined4 *)(lVar8 + 0x20 + lVar10 * 0x24) = uVar7;
+  }
+  return;
+}
+
+// MIAGimmickState:SetGlassRockState   [reconstructed]
+// void SetGlassRockState(int32 Index, bool bDestroyed)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 113
+// Body RVA 0xDA3A10   Wrapper RVA 0xE876B0
+// 
+void MIAGimmickState__SetGlassRockState(MIAGimmickState *self,int Index,bool bDestroyed)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  int iVar3;
+  int *piVar4;
+  undefined4 uStackX_24;
+  
+  if (0 < Index) {
+    puVar1 = &self->field_0x88;
+    piVar4 = *(int **)puVar1;
+    iVar3 = *(int *)&self->field_0x90;
+    piVar2 = piVar4 + (longlong)iVar3 * 2;
+    for (; piVar4 != piVar2; piVar4 = piVar4 + 2) {
+      if (*piVar4 == Index) {
+        *(bool *)(piVar4 + 1) = bDestroyed;
+        return;
+      }
+    }
+    uStackX_24 = CONCAT31(uStackX_24._1_3_,bDestroyed);
+    *(int *)&self->field_0x90 = iVar3 + 1;
+    if (*(int *)&self->field_0x94 < iVar3 + 1) {
+      FUN_1405edaf0(puVar1,iVar3);
+    }
+    *(ulonglong *)((longlong)iVar3 * 8 + *(longlong *)puVar1) = CONCAT44(uStackX_24,Index);
+  }
+  return;
+}
+
+// MIAGimmickState:SetLaserAndMirrorState   [reconstructed]
+// void SetLaserAndMirrorState(int32 Index, const FVector& Location)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 81
+// Body RVA 0xDA3C10   Wrapper RVA 0xE87930
+// 
+void MIAGimmickState__SetLaserAndMirrorState(MIAGimmickState *self,int Index,void *Location)
+
+{
+  int *piVar1;
+  undefined8 *puVar2;
+  int iVar3;
+  undefined4 uVar4;
+  int *piVar5;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  
+  if (0 < Index) {
+    piVar5 = *(int **)&self->field_0x78;
+    iVar3 = *(int *)&self->field_0x80;
+    piVar1 = piVar5 + (longlong)iVar3 * 4;
+    for (; piVar5 != piVar1; piVar5 = piVar5 + 4) {
+      if (*piVar5 == Index) {
+        *(undefined8 *)(piVar5 + 1) = *(undefined8 *)Location;
+        piVar5[3] = *(int *)((longlong)Location + 8);
+        return;
+      }
+    }
+    uVar4 = *(undefined4 *)((longlong)Location + 8);
+    uStack_14 = (undefined4)*(undefined8 *)Location;
+    uStack_10 = (undefined4)((ulonglong)*(undefined8 *)Location >> 0x20);
+    *(int *)&self->field_0x80 = iVar3 + 1;
+    if (*(int *)&self->field_0x84 < iVar3 + 1) {
+      FUN_1405edd10(&self->field_0x78,iVar3);
+    }
+    puVar2 = (undefined8 *)(*(longlong *)&self->field_0x78 + (longlong)iVar3 * 0x10);
+    *puVar2 = CONCAT44(uStack_14,Index);
+    puVar2[1] = CONCAT44(uVar4,uStack_10);
+  }
+  return;
+}
+
+// MIAGimmickState:SetMiningPointState   [reconstructed]
+// void SetMiningPointState(int32 MapNo, int32 Index, int32 PickelCount, int32 ItemId)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 67
+// Body RVA 0xDA3CC0   Wrapper RVA 0xE87A00
+// 
+void MIAGimmickState__SetMiningPointState
+               (MIAGimmickState *self,int MapNo,int Index,int PickelCount,int ItemId)
+
+{
+  int iVar1;
+  int *piVar2;
+  int *piVar3;
+  
+  if ((0 < MapNo) && (0 < Index)) {
+    piVar2 = *(int **)&self->field_0x28;
+    iVar1 = *(int *)&self->field_0x30;
+    piVar3 = piVar2 + (longlong)iVar1 * 4;
+    for (; piVar2 != piVar3; piVar2 = piVar2 + 4) {
+      if ((*piVar2 == MapNo) && (piVar2[1] == Index)) {
+        piVar2[3] = ItemId;
+        piVar2[2] = PickelCount;
+        return;
+      }
+    }
+    *(int *)&self->field_0x30 = iVar1 + 1;
+    if (*(int *)&self->field_0x34 < iVar1 + 1) {
+      FUN_1405edd10(&self->field_0x28);
+    }
+    piVar3 = (int *)(*(longlong *)&self->field_0x28 + (longlong)iVar1 * 0x10);
+    *piVar3 = MapNo;
+    piVar3[1] = Index;
+    piVar3[2] = PickelCount;
+    piVar3[3] = ItemId;
+  }
+  return;
+}
+
+// MIAGimmickState:SetMiningPointStateCurrentMap   [reconstructed]
+// void SetMiningPointStateCurrentMap(int32 Index, int32 PickelCount, int32 ItemId)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 61
+// Body RVA 0xDA3D70   Wrapper RVA 0xE87B40
+// 
+void MIAGimmickState__SetMiningPointStateCurrentMap
+               (MIAGimmickState *self,int Index,int PickelCount,int ItemId)
+
+{
+  int *piVar1;
+  int iVar2;
+  longlong lVar3;
+  int iVar4;
+  longlong lVar5;
+  int *piVar6;
+  
+  lVar5 = FUN_140d56000();
+  if (((lVar5 != 0) && (iVar2 = *(int *)(lVar5 + 0x3e0), 0 < iVar2)) && (0 < Index)) {
+    piVar6 = *(int **)&self->field_0x28;
+    lVar5 = (longlong)*(int *)&self->field_0x30;
+    piVar1 = piVar6 + lVar5 * 4;
+    for (; piVar6 != piVar1; piVar6 = piVar6 + 4) {
+      if ((*piVar6 == iVar2) && (piVar6[1] == Index)) {
+        piVar6[2] = PickelCount;
+        piVar6[3] = ItemId;
+        return;
+      }
+    }
+    iVar4 = *(int *)&self->field_0x30 + 1;
+    *(int *)&self->field_0x30 = iVar4;
+    if (*(int *)&self->field_0x34 < iVar4) {
+      FUN_1405edd10(&self->field_0x28);
+    }
+    lVar3 = *(longlong *)&self->field_0x28;
+    *(int *)(lVar3 + lVar5 * 0x10) = iVar2;
+    *(int *)(lVar3 + 4 + lVar5 * 0x10) = Index;
+    *(int *)(lVar3 + 8 + lVar5 * 0x10) = PickelCount;
+    *(int *)(lVar3 + 0xc + lVar5 * 0x10) = ItemId;
+  }
+  return;
+}
+
+// MIAGimmickState:SetMovableRockState   [reconstructed]
+// void SetMovableRockState(int32 Index, int32 RockState, const FVector& Location, const FVector& MeshLocation, const FRotator& MeshRotation)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 46
+// Body RVA 0xDA3E20   Wrapper RVA 0xE87C40
+// 
+void MIAGimmickState__SetMovableRockState
+               (MIAGimmickState *self,int Index,int RockState,void *Location,void *MeshLocation,
+               void *MeshRotation)
+
+{
+  int *piVar1;
+  undefined8 *puVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  int iVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  longlong lVar9;
+  int *piVar10;
+  longlong lVar11;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  
+  if (0 < Index) {
+    piVar10 = *(int **)&self->field_0x58;
+    iVar5 = *(int *)&self->field_0x60;
+    lVar11 = (longlong)iVar5 * 0x2c;
+    piVar1 = piVar10 + (longlong)iVar5 * 0xb;
+    for (; piVar10 != piVar1; piVar10 = piVar10 + 0xb) {
+      if (*piVar10 == Index) {
+        piVar10[1] = RockState;
+        *(undefined8 *)(piVar10 + 2) = *(undefined8 *)Location;
+        piVar10[4] = *(int *)((longlong)Location + 8);
+        *(undefined8 *)(piVar10 + 5) = *(undefined8 *)MeshLocation;
+        piVar10[7] = *(int *)((longlong)MeshLocation + 8);
+        *(undefined8 *)(piVar10 + 8) = *(undefined8 *)MeshRotation;
+        piVar10[10] = *(int *)((longlong)MeshRotation + 8);
+        return;
+      }
+    }
+    uVar6 = *(undefined4 *)((longlong)Location + 8);
+    uVar3 = *(undefined8 *)Location;
+    uVar7 = *(undefined4 *)((longlong)MeshLocation + 8);
+    uStack_2c = (undefined4)*(undefined8 *)MeshLocation;
+    uStack_28 = (undefined4)((ulonglong)*(undefined8 *)MeshLocation >> 0x20);
+    uVar4 = *(undefined8 *)MeshRotation;
+    uVar8 = *(undefined4 *)((longlong)MeshRotation + 8);
+    *(int *)&self->field_0x60 = iVar5 + 1;
+    if (*(int *)&self->field_0x64 < iVar5 + 1) {
+      FUN_140da3100(&self->field_0x58,iVar5);
+    }
+    lVar9 = *(longlong *)&self->field_0x58;
+    *(undefined8 *)(lVar9 + lVar11) = CONCAT44(RockState,Index);
+    ((undefined8 *)(lVar9 + lVar11))[1] = uVar3;
+    puVar2 = (undefined8 *)(lVar9 + 0x10 + lVar11);
+    *puVar2 = CONCAT44(uStack_2c,uVar6);
+    puVar2[1] = CONCAT44(uVar7,uStack_28);
+    *(undefined8 *)(lVar9 + 0x20 + lVar11) = uVar4;
+    *(undefined4 *)(lVar9 + 0x28 + lVar11) = uVar8;
+  }
+  return;
+}
+
+// MIAGimmickState:SetPlacedItemState   [reconstructed]
+// void SetPlacedItemState(const int32 MapNo, const int32 Index, const bool bPicked)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 33
+// Body RVA 0xDA3F60   Wrapper RVA 0xE87E00
+// 
+void MIAGimmickState__SetPlacedItemState(MIAGimmickState *self,int MapNo,int Index,bool bPicked)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  longlong lVar3;
+  int iVar4;
+  longlong lVar5;
+  int *piVar6;
+  undefined4 uStack_10;
+  
+  if ((0 < MapNo) && (0 < Index)) {
+    puVar1 = &self->field_0xf8;
+    piVar6 = *(int **)puVar1;
+    iVar4 = *(int *)&self->field_0x100;
+    lVar3 = (longlong)iVar4 * 0xc;
+    piVar2 = piVar6 + (longlong)iVar4 * 3;
+    for (; piVar6 != piVar2; piVar6 = piVar6 + 3) {
+      if ((*piVar6 == MapNo) && (piVar6[1] == Index)) {
+        *(bool *)(piVar6 + 2) = bPicked;
+        return;
+      }
+    }
+    uStack_10 = CONCAT31(uStack_10._1_3_,bPicked);
+    *(int *)&self->field_0x100 = iVar4 + 1;
+    if (*(int *)&self->field_0x104 < iVar4 + 1) {
+      FUN_140707020(puVar1,iVar4);
+    }
+    lVar5 = *(longlong *)puVar1;
+    *(ulonglong *)(lVar5 + lVar3) = CONCAT44(Index,MapNo);
+    *(undefined4 *)(lVar5 + 8 + lVar3) = uStack_10;
+  }
+  return;
+}
+
+// MIAGimmickState:SetSecretDoorRockState   [reconstructed]
+// void SetSecretDoorRockState(int32 Index, int32 PickelCount)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 21
+// Body RVA 0xDA4020   Wrapper RVA 0xE87F00
+// 
+void MIAGimmickState__SetSecretDoorRockState(MIAGimmickState *self,int Index,int PickelCount)
+
+{
+  int *piVar1;
+  int iVar2;
+  int *piVar3;
+  
+  if (0 < Index) {
+    piVar3 = *(int **)&self->field_0x38;
+    iVar2 = *(int *)&self->field_0x40;
+    piVar1 = piVar3 + (longlong)iVar2 * 2;
+    for (; piVar3 != piVar1; piVar3 = piVar3 + 2) {
+      if (*piVar3 == Index) {
+        piVar3[1] = PickelCount;
+        return;
+      }
+    }
+    *(int *)&self->field_0x40 = iVar2 + 1;
+    if (*(int *)&self->field_0x44 < iVar2 + 1) {
+      FUN_1405edaf0(&self->field_0x38,iVar2);
+    }
+    *(ulonglong *)((longlong)iVar2 * 8 + *(longlong *)&self->field_0x38) =
+         CONCAT44(PickelCount,Index);
+  }
+  return;
+}
+
+// MIAGimmickState:SetSeesawRockState   [reconstructed]
+// void SetSeesawRockState(int32 Index, const FVector& MeshLocation, const FRotator& MeshRotation)
+// Source/MadeInAbyss/Private/MIAGimmickState.cpp line 8
+// Body RVA 0xDA40B0   Wrapper RVA 0xE87FC0
+// 
+void MIAGimmickState__SetSeesawRockState
+               (MIAGimmickState *self,int Index,void *MeshLocation,void *MeshRotation)
+
+{
+  int *piVar1;
+  undefined8 uVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  longlong lVar6;
+  int *piVar7;
+  longlong lVar8;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  
+  if (0 < Index) {
+    piVar7 = *(int **)&self->field_0x68;
+    iVar3 = *(int *)&self->field_0x70;
+    lVar8 = (longlong)iVar3 * 0x1c;
+    piVar1 = piVar7 + (longlong)iVar3 * 7;
+    for (; piVar7 != piVar1; piVar7 = piVar7 + 7) {
+      if (*piVar7 == Index) {
+        *(undefined8 *)(piVar7 + 1) = *(undefined8 *)MeshLocation;
+        piVar7[3] = *(int *)((longlong)MeshLocation + 8);
+        *(undefined8 *)(piVar7 + 4) = *(undefined8 *)MeshRotation;
+        piVar7[6] = *(int *)((longlong)MeshRotation + 8);
+        return;
+      }
+    }
+    uVar4 = *(undefined4 *)((longlong)MeshLocation + 8);
+    uStack_2c = (undefined4)*(undefined8 *)MeshLocation;
+    uStack_28 = (undefined4)((ulonglong)*(undefined8 *)MeshLocation >> 0x20);
+    uVar2 = *(undefined8 *)MeshRotation;
+    uVar5 = *(undefined4 *)((longlong)MeshRotation + 8);
+    *(int *)&self->field_0x70 = iVar3 + 1;
+    if (*(int *)&self->field_0x74 < iVar3 + 1) {
+      FUN_1408d7bd0(&self->field_0x68,iVar3);
+    }
+    lVar6 = *(longlong *)&self->field_0x68;
+    *(undefined8 *)(lVar6 + lVar8) = CONCAT44(uStack_2c,Index);
+    ((undefined8 *)(lVar6 + lVar8))[1] = CONCAT44(uVar4,uStack_28);
+    *(undefined8 *)(lVar6 + 0x10 + lVar8) = uVar2;
+    *(undefined4 *)(lVar6 + 0x18 + lVar8) = uVar5;
+  }
+  return;
+}

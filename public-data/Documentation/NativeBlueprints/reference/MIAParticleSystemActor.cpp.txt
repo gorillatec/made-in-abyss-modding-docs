@@ -1,0 +1,82 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAParticleSystemActor:FadeOut   [adapter]
+// void FadeOut(FName ParamName, float FadeTime, bool inbFadeOutAutoDestroy)
+// Source/MadeInAbyss/Private/MIAParticleSystemActor.cpp line 32
+// Body RVA 0xD33DB0   Wrapper RVA 0xEB2370
+// UE particle components with linear parameter fade using a world timer. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAParticleSystemActor__FadeOut
+               (MIAParticleSystemActor *self,longlong ParamName,float FadeTime,
+               bool inbFadeOutAutoDestroy)
+
+{
+  float fVar1;
+  char cVar2;
+  float fVar3;
+  
+  *(longlong *)&self->field_0x268 = ParamName;
+  fVar1 = _DAT_143358f60;
+  fVar3 = (float)((uint)FadeTime & _DAT_143343d70);
+  self->field_0x270 = inbFadeOutAutoDestroy;
+  *(undefined8 *)&self->field_0x248 = 0x3f800000;
+  *(undefined4 *)&self->field_0x250 = 0x3f800000;
+  if (fVar3 <= fVar1) {
+    *(undefined4 *)&self->field_0x250 = 0;
+    FadeTime = 0.0;
+  }
+  *(float *)&self->field_0x258 = FadeTime;
+  *(undefined4 *)&self->field_0x254 = 0;
+  self->field_0x25c = 0;
+  if ((self->field_0x32 & 2) != 0) {
+    cVar2 = func_0x0001411fbd60(fVar3,0x30);
+    if (cVar2 == '\0') {
+      FUN_142896950(&self->field_0x28,1);
+    }
+  }
+  return;
+}
+
+// MIAParticleSystemActor:SpawnParticleAttached   [adapter]
+// UParticleSystemComponent* SpawnParticleAttached(UParticleSystem* inParticleTemplate, USceneComponent* AttachToComponent, FName AttachPointName, TEnumAsByte<EAttachLocation::Type> LocationType, FVector Location, FRotator Rotation, FVector Scale)
+// Source/MadeInAbyss/Private/MIAParticleSystemActor.cpp line 15
+// Body RVA 0xD33EC0   Wrapper RVA 0xEB2580
+// UE particle components with linear parameter fade using a world timer.
+void * MIAParticleSystemActor__SpawnParticleAttached
+                 (MIAParticleSystemActor *self,void *inParticleTemplate,void *AttachToComponent,
+                 longlong AttachPointName,uchar LocationType,void *Location,void *Rotation,
+                 void *Scale)
+
+{
+  int iVar1;
+  void *pvVar2;
+  undefined3 in_stack_00000029;
+  undefined8 uStack_38;
+  undefined4 uStack_30;
+  undefined8 uStack_28;
+  undefined4 uStack_20;
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  
+  if ((inParticleTemplate == (void *)0x0) &&
+     (inParticleTemplate = self->ParticleTemplate, inParticleTemplate == (void *)0x0)) {
+    return (void *)0x0;
+  }
+  uStack_38 = *(undefined8 *)Scale;
+  uStack_30 = *(undefined4 *)((longlong)Scale + 8);
+  uStack_28 = *(undefined8 *)Rotation;
+  uStack_20 = *(undefined4 *)((longlong)Rotation + 8);
+  uStack_18 = *(undefined8 *)Location;
+  uStack_10 = *(undefined4 *)((longlong)Location + 8);
+  pvVar2 = (void *)FUN_142507980(inParticleTemplate,AttachToComponent,AttachPointName,&uStack_18,
+                                 &uStack_28,&uStack_38,_LocationType,1,0,1);
+  iVar1 = *(int *)&self->field_0x238;
+  *(int *)&self->field_0x238 = iVar1 + 1;
+  if (*(int *)&self->field_0x23c < iVar1 + 1) {
+    FUN_1405edaf0(&self->field_0x230,iVar1);
+  }
+  *(void **)(*(longlong *)&self->field_0x230 + (longlong)iVar1 * 8) = pvVar2;
+  return pvVar2;
+}

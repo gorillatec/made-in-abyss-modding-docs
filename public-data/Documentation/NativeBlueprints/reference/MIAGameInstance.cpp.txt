@@ -1,0 +1,2079 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGameInstance:AddQuest   [adapter]
+// void AddQuest(const int32 ID)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 772
+// Body RVA 0xD547F0   Wrapper RVA 0xE60F80
+// Uses the reflected quest lists and a mark-refresh delegate for the editor. Script-specific quest events and display markers depend on level actors.
+void MIAGameInstance__AddQuest(MIAGameInstance *self,int ID)
+
+{
+  undefined4 *puVar1;
+  byte bVar2;
+  uint uVar3;
+  int iVar4;
+  int *piVar5;
+  int *piVar6;
+  undefined1 *puVar7;
+  longlong lVar8;
+  longlong lVar9;
+  int iVar10;
+  ulonglong uVar11;
+  undefined1 uStack_30;
+  longlong lStack_28;
+  int iStack_20;
+  int iStack_1c;
+  
+  puVar7 = &self->field_0x3b0;
+  iVar10 = 0;
+  if (0 < *(int *)&self->field_0x3b8) {
+    lVar9 = 0;
+    piVar5 = *(int **)puVar7;
+    do {
+      if (*piVar5 == ID) {
+        if (iVar10 != -1) {
+          return;
+        }
+        break;
+      }
+      iVar10 = iVar10 + 1;
+      lVar9 = lVar9 + 1;
+      piVar5 = piVar5 + 8;
+    } while (lVar9 < *(int *)&self->field_0x3b8);
+  }
+  lVar9 = FUN_140d7d4c0((ulonglong)(uint)ID);
+  if (lVar9 != 0) {
+    bVar2 = *(byte *)(lVar9 + 0x2e);
+    iStack_20 = 0;
+    uStack_30 = 0;
+    lStack_28 = 0;
+    iStack_1c = 0;
+    lVar8 = 0;
+    if ((bVar2 < 0x11) && ((0x1e804U >> (bVar2 & 0x1f) & 1) != 0)) {
+      uVar3 = *(uint *)(lVar9 + 0x50);
+      if ((int)uVar3 < 1) {
+        uStack_30 = 1;
+      }
+      else {
+        FUN_1406c6700(&lStack_28,uVar3);
+        uVar11 = (ulonglong)uVar3;
+        lVar8 = lStack_28;
+        do {
+          lVar9 = (longlong)iStack_20;
+          iVar10 = iStack_20 + 1;
+          if (iStack_1c < iVar10) {
+            iVar4 = iStack_20;
+            iStack_20 = iVar10;
+            FUN_1405eda70(&lStack_28,iVar4);
+            lVar8 = lStack_28;
+            iVar10 = iStack_20;
+          }
+          iStack_20 = iVar10;
+          puVar1 = (undefined4 *)(lVar8 + lVar9 * 4);
+          if (puVar1 != (undefined4 *)0x0) {
+            *puVar1 = 0;
+          }
+          uVar11 = uVar11 - 1;
+        } while (uVar11 != 0);
+      }
+    }
+    else if ((bVar2 == 3) || (bVar2 == 8)) {
+      FUN_1406c6700(&lStack_28,1);
+      iVar10 = iStack_20;
+      lVar9 = (longlong)iStack_20;
+      iStack_20 = iStack_20 + 1;
+      if (iStack_1c < iStack_20) {
+        FUN_1405eda70(&lStack_28,iVar10);
+      }
+      puVar1 = (undefined4 *)(lStack_28 + lVar9 * 4);
+      lVar8 = lStack_28;
+      if (puVar1 != (undefined4 *)0x0) {
+        *puVar1 = 0;
+      }
+    }
+    iVar4 = iStack_20;
+    iVar10 = *(int *)&self->field_0x3b8;
+    *(int *)&self->field_0x3b8 = iVar10 + 1;
+    if (*(int *)&self->field_0x3bc < iVar10 + 1) {
+      FUN_140660640(puVar7,iVar10);
+    }
+    piVar6 = (int *)((longlong)iVar10 * 0x20 + *(longlong *)puVar7);
+    *piVar6 = ID;
+    piVar5 = piVar6 + 4;
+    piVar6[1] = (uint)bVar2;
+    *(undefined1 *)(piVar6 + 2) = uStack_30;
+    piVar5[0] = 0;
+    piVar5[1] = 0;
+    piVar6[6] = iVar4;
+    if (iVar4 == 0) {
+      piVar6[7] = 0;
+    }
+    else {
+      FUN_1406c5e50(piVar5,iVar4,0);
+      func_0x000143281ac9(*(undefined8 *)piVar5,lVar8,(longlong)iVar4 << 2);
+    }
+    if (lVar8 != 0) {
+      FUN_140f3d0b0(lVar8);
+    }
+  }
+  return;
+}
+
+// MIAGameInstance:AddTempBackLog   [reconstructed]
+// void AddTempBackLog(const int32 ID, const int32 Work)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 765
+// Body RVA 0xD54800   Wrapper RVA 0xE61000
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAGameInstance__AddTempBackLog(MIAGameInstance *self,int ID,int Work)
+
+{
+  int iVar1;
+  undefined1 auStack_48 [8];
+  int iStack_40;
+  int iStack_3c;
+  
+  if (199 < *(int *)&self->field_0x438) {
+    iVar1 = *(int *)&self->field_0x438;
+    if (iVar1 + -1 != 0) {
+      func_0x000143281acf(*(longlong *)&self->field_0x430,*(longlong *)&self->field_0x430 + 8,
+                          (longlong)(iVar1 + -1) << 3);
+      iVar1 = *(int *)&self->field_0x438;
+    }
+    *(int *)&self->field_0x438 = iVar1 + -1;
+    FUN_140a3fd80(&self->field_0x430);
+  }
+  if (0 < ID) {
+    MIADatabaseFunctionLibrary__GetEventMessage(auStack_48,ID);
+    if ((iStack_3c == 0) || (iStack_40 == -2)) {
+      ID = -ID;
+    }
+    FUN_140d53750(auStack_48);
+  }
+  iVar1 = *(int *)&self->field_0x438;
+  *(int *)&self->field_0x438 = iVar1 + 1;
+  if (*(int *)&self->field_0x43c < iVar1 + 1) {
+    FUN_1405edaf0(&self->field_0x430,iVar1);
+  }
+  *(ulonglong *)(*(longlong *)&self->field_0x430 + (longlong)iVar1 * 8) = CONCAT44(Work,ID);
+  return;
+}
+
+// MIAGameInstance:ChangeDisplayLanguage   [verified]
+// bool ChangeDisplayLanguage()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 703
+// Body RVA 0x5DD6D0   Wrapper RVA 0xE611C0
+// Win64 returns the same Boolean constant. Shared implementation typed as LibUtilities:IsHiddenEd. Review this method’s own wrapper. This address serves 8 catalog entries.
+bool LibUtilities__IsHiddenEd(void *Actor)
+
+{
+  return false;
+}
+
+// MIAGameInstance:CleanupSaveData   [reconstructed]
+// void CleanupSaveData()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 698
+// Body RVA 0xD553F0   Wrapper RVA 0xE611F0
+// 
+void MIAGameInstance__CleanupSaveData(MIAGameInstance *self)
+
+{
+  self->CurrentSaveGame = (void *)0x0;
+  return;
+}
+
+// MIAGameInstance:DeleteGame   [adapter]
+// void DeleteGame(const int32 SlotNo, const bool bIsHello)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 688
+// Body RVA 0xD554C0   Wrapper RVA 0xE61230
+// UE editor slots use a dedicated MadeInAbyss_SDK_Preview prefix and reflected fields only. Synchronous callbacks replace retail async storage. Preview files are incompatible with game saves.
+void MIAGameInstance__DeleteGame(MIAGameInstance *self,int SlotNo,bool bIsHello)
+
+{
+  undefined8 *puVar1;
+  undefined8 uVar2;
+  undefined8 *puStack_38;
+  undefined4 uStack_30;
+  undefined8 uStack_28;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  longlong alStack_18 [2];
+  
+  self->bSaveLoadCompleted = false;
+  *(char *)((longlong)self->DeleteSaveGame + 0x31) = (char)SlotNo;
+  FUN_140f12aa0(alStack_18,&UNK_14350d748,SlotNo + (bIsHello ^ 1) * 4);
+  uStack_28 = FUN_140d551b0;
+  uStack_20 = 0;
+  puStack_38 = (undefined8 *)0x0;
+  puVar1 = (undefined8 *)FUN_140f42590(0,0x30,0);
+  uStack_30 = 3;
+  puStack_38 = puVar1;
+  if (puVar1 != (undefined8 *)0x0) {
+    *puVar1 = &UNK_14350d898;
+    FUN_141212650(puVar1 + 1,self);
+    *(undefined4 *)(puVar1 + 2) = (undefined4)uStack_28;
+    *(undefined4 *)((longlong)puVar1 + 0x14) = uStack_28._4_4_;
+    *(undefined4 *)(puVar1 + 3) = uStack_20;
+    *(undefined4 *)((longlong)puVar1 + 0x1c) = uStack_1c;
+    uVar2 = func_0x000140f08080();
+    puVar1[5] = uVar2;
+    *puVar1 = &UNK_14350d8f0;
+  }
+  FUN_1424e7650(self->DeleteSaveGame,alStack_18,0,&puStack_38);
+  if (alStack_18[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// MIAGameInstance:EventFlagOn   [reconstructed]
+// void EventFlagOn(const int32 FlagNo)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 644
+// Body RVA 0xD55680   Wrapper RVA 0xE61430
+// 
+void MIAGameInstance__EventFlagOn(MIAGameInstance *self,int FlagNo)
+
+{
+  uint uVar1;
+  uint uVar2;
+  longlong lVar3;
+  
+  uVar2 = FlagNo >> 0x1f & 7;
+  uVar1 = FlagNo + uVar2;
+  lVar3 = (longlong)((int)uVar1 >> 3);
+  *(byte *)(*(longlong *)&self->field_0x3f0 + lVar3) =
+       *(byte *)(*(longlong *)&self->field_0x3f0 + lVar3) |
+       (byte)(1 << ((uVar1 & 7) - uVar2 & 0x1f));
+  return;
+}
+
+// MIAGameInstance:FTextReplacePlayerName   [reconstructed]
+// FText FTextReplacePlayerName(const FText Text) const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 601
+// Body RVA 0xD55C80   Wrapper RVA 0xE619A0
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAGameInstance__FTextReplacePlayerName(MIAGameInstance *self,void *resultBuffer,void *Text)
+
+{
+  int *piVar1;
+  longlong *plVar2;
+  int iVar3;
+  undefined8 uVar4;
+  void *pvVar5;
+  undefined **ppuVar6;
+  undefined8 *puVar7;
+  longlong *plVar8;
+  longlong lVar9;
+  undefined *puVar10;
+  longlong lStack_68;
+  int iStack_60;
+  undefined4 uStack_5c;
+  undefined *puStack_58;
+  int iStack_50;
+  int iStack_4c;
+  longlong alStack_48 [3];
+  longlong *plStack_30;
+  
+  FUN_140dde5e0(&puStack_58,&self->field_0x238);
+  if (*(uint *)&self->field_0x248 != (uint)(byte)self->field_0x1b1) {
+    pvVar5 = MIAGameInstance__event_GetDefaultName(self);
+    ppuVar6 = (undefined **)FUN_140f7fa80(pvVar5);
+    if (&puStack_58 != ppuVar6) {
+      iStack_50 = *(int *)(ppuVar6 + 1);
+      lVar9 = (longlong)iStack_50;
+      puVar10 = *ppuVar6;
+      if ((iStack_50 == 0) && (iStack_4c == 0)) {
+        iStack_4c = 0;
+      }
+      else {
+        FUN_1405ed9f0(&puStack_58,iStack_50);
+        func_0x000143281ac9(puStack_58,puVar10,lVar9 * 2);
+      }
+    }
+    if (plStack_30 != (longlong *)0x0) {
+      LOCK();
+      plVar8 = plStack_30 + 1;
+      lVar9 = *plVar8;
+      *(int *)plVar8 = (int)*plVar8 + -1;
+      UNLOCK();
+      if ((int)lVar9 == 1) {
+        (**(code **)*plStack_30)(plStack_30);
+        LOCK();
+        piVar1 = (int *)((longlong)plStack_30 + 0xc);
+        iVar3 = *piVar1;
+        *piVar1 = *piVar1 + -1;
+        UNLOCK();
+        if (iVar3 == 1) {
+          (**(code **)(*plStack_30 + 8))(plStack_30,1);
+        }
+      }
+    }
+  }
+  puVar7 = (undefined8 *)FUN_140f7fa80(Text);
+  lStack_68 = 0;
+  iStack_60 = *(int *)(puVar7 + 1);
+  lVar9 = (longlong)iStack_60;
+  uVar4 = *puVar7;
+  if (iStack_60 == 0) {
+    uStack_5c = 0;
+  }
+  else {
+    FUN_1405ed9f0(&lStack_68,iStack_60,0);
+    func_0x000143281ac9(lStack_68,uVar4,lVar9 * 2);
+  }
+  puVar10 = &UNK_143344a50;
+  if (iStack_50 != 0) {
+    puVar10 = puStack_58;
+  }
+  plVar8 = (longlong *)FUN_140f150f0(&lStack_68,alStack_48,&UNK_14350d718,puVar10,0);
+  if (&lStack_68 != plVar8) {
+    if (lStack_68 != 0) {
+      FUN_140f3d0b0();
+    }
+    lStack_68 = *plVar8;
+    *plVar8 = 0;
+    iStack_60 = (int)plVar8[1];
+    uStack_5c = *(undefined4 *)((longlong)plVar8 + 0xc);
+    plVar8[1] = 0;
+  }
+  if (alStack_48[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  FUN_140f68ae0(resultBuffer,&lStack_68);
+  if (lStack_68 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (puStack_58 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  plVar8 = *(longlong **)((longlong)Text + 8);
+  if (plVar8 != (longlong *)0x0) {
+    LOCK();
+    plVar2 = plVar8 + 1;
+    lVar9 = *plVar2;
+    *(int *)plVar2 = (int)*plVar2 + -1;
+    UNLOCK();
+    if ((int)lVar9 == 1) {
+      (**(code **)*plVar8)(plVar8);
+      LOCK();
+      piVar1 = (int *)((longlong)plVar8 + 0xc);
+      iVar3 = *piVar1;
+      *piVar1 = *piVar1 + -1;
+      UNLOCK();
+      if (iVar3 == 1) {
+        (**(code **)(*plVar8 + 8))(plVar8,1);
+      }
+    }
+  }
+  return resultBuffer;
+}
+
+// MIAGameInstance:GetAbyssTime   [reconstructed]
+// void GetAbyssTime(int32& Hour, int32& Minute)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 591
+// Body RVA 0xD55ED0   Wrapper RVA 0xE61B70
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGameInstance__GetAbyssTime(MIAGameInstance *self,int *Hour,int *Minute)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  int iVar3;
+  float fVar4;
+  
+  uVar1 = _DAT_14349b074;
+  fVar4 = *(float *)&self->field_0x464 * _DAT_1434fa7ac;
+  iVar3 = (int)ROUND((fVar4 + fVar4) - _DAT_143343b70) >> 1;
+  if (iVar3 < 0) {
+    iVar2 = 0;
+  }
+  else {
+    iVar2 = 0x17;
+    if (iVar3 < 0x17) {
+      iVar2 = iVar3;
+    }
+  }
+  *Hour = iVar2;
+  fVar4 = (float)FUN_140f2af60(*(undefined4 *)&self->field_0x464,uVar1);
+  iVar3 = (int)ROUND((fVar4 * _DAT_143376ee0 + fVar4 * _DAT_143376ee0) - _DAT_143343b70) >> 1;
+  if (iVar3 < 0) {
+    *Minute = 0;
+    return;
+  }
+  iVar2 = 0x3b;
+  if (iVar3 < 0x3b) {
+    iVar2 = iVar3;
+  }
+  *Minute = iVar2;
+  return;
+}
+
+// MIAGameInstance:GetEventValue   [reconstructed]
+// int32 GetEventValue(const int32 FlagNo)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 578
+// Body RVA 0xD55F80   Wrapper RVA 0xE61CC0
+// 
+int MIAGameInstance__GetEventValue(MIAGameInstance *self,int FlagNo)
+
+{
+  return *(int *)(*(longlong *)&self->field_0x400 + (longlong)FlagNo * 4);
+}
+
+// MIAGameInstance:GetFastTravelParam   [reconstructed]
+// void GetFastTravelParam(float& OutMaxLife, float& OutOldLife, float& OutNowLife, float& OutOldSatiety, float& OutNowSatiety)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 570
+// Body RVA 0xD55F90   Wrapper RVA 0xE61D50
+// 
+void MIAGameInstance__GetFastTravelParam
+               (MIAGameInstance *self,float *OutMaxLife,float *OutOldLife,float *OutNowLife,
+               float *OutOldSatiety,float *OutNowSatiety)
+
+{
+  float fVar1;
+  
+  *OutMaxLife = *(float *)&self->field_0x4cc;
+  *OutOldLife = *(float *)&self->field_0x4c8;
+  fVar1 = *(float *)&self->field_0x4c8 - *(float *)&self->field_0x4d0;
+  if (fVar1 <= 0.0) {
+    fVar1 = 0.0;
+  }
+  *OutNowLife = fVar1;
+  *OutOldSatiety = *(float *)&self->field_0x4d4;
+  fVar1 = *(float *)&self->field_0x4d4 - *(float *)&self->field_0x4d8;
+  if (fVar1 <= 0.0) {
+    fVar1 = 0.0;
+  }
+  *OutNowSatiety = fVar1;
+  return;
+}
+
+// MIAGameInstance:GetFlagManager   [reconstructed]
+// UMIAFlagManagerSubsystem* GetFlagManager() const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 566
+// Body RVA 0xD55FF0   Wrapper RVA 0xE61F50
+// 
+void * MIAGameInstance__GetFlagManager(MIAGameInstance *self)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  void *pvVar3;
+  
+  lVar1 = FUN_140e572c0();
+  if (lVar1 != 0) {
+    lVar2 = FUN_140e572c0();
+    if (lVar2 != 0) {
+      if ((*(int *)(lVar2 + 0x38) <= *(int *)(lVar1 + 0x38)) &&
+         (*(longlong *)(*(longlong *)(lVar1 + 0x30) + (longlong)*(int *)(lVar2 + 0x38) * 8) ==
+          lVar2 + 0x30)) goto code_r0x000140d2f830;
+    }
+  }
+  lVar1 = 0;
+code_r0x000140d2f830:
+  pvVar3 = (void *)FUN_14287a040(&self->field_0xd0,lVar1);
+  if (pvVar3 != (void *)0x0) {
+    lVar1 = FUN_140e572c0();
+    if ((*(int *)(lVar1 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar3 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar3 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar1 + 0x38) * 8) == lVar1 + 0x30)) {
+      return pvVar3;
+    }
+  }
+  return (void *)0x0;
+}
+
+// MIAGameInstance:GetGameInstance   [existing]
+// static UMIAGameInstance* GetGameInstance()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 558
+// Body RVA 0xD56000   Wrapper RVA 0xE61F80
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIAGameInstance__GetGameInstance(void)
+
+{
+  void *pvVar1;
+  longlong lVar2;
+  
+  if ((_DAT_1448f61a8 != 0) && (*(longlong *)(_DAT_1448f61a8 + 0x788) != 0)) {
+    lVar2 = FUN_1428aaee0(_DAT_1448f61a8,*(longlong *)(_DAT_1448f61a8 + 0x788));
+    if (lVar2 != 0) {
+      pvVar1 = *(void **)(lVar2 + 0x218);
+      if (pvVar1 != (void *)0x0) {
+        lVar2 = FUN_140e5eb50();
+        if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+             (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+          return pvVar1;
+        }
+      }
+      return (void *)0x0;
+    }
+  }
+  return (void *)0x0;
+}
+
+// MIAGameInstance:GetLastSaveSlot   [adapter]
+// int32 GetLastSaveSlot(const bool bIsSkipAuto, bool& bIsHello)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 545
+// Body RVA 0xD56080   Wrapper RVA 0xE61FB0
+// UE editor slots use a dedicated MadeInAbyss_SDK_Preview prefix and reflected fields only. Synchronous callbacks replace retail async storage. Preview files are incompatible with game saves. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Removing unreachable block (ram,0x000140d56195) */
+
+int MIAGameInstance__GetLastSaveSlot(MIAGameInstance *self,bool bIsSkipAuto,bool *bIsHello)
+
+{
+  char *pcVar1;
+  longlong lVar2;
+  uint uVar3;
+  
+  pcVar1 = *(char **)&self->field_0x528;
+  uVar3 = (uint)bIsSkipAuto;
+  if (((bIsSkipAuto) || (*pcVar1 != '\x01')) || (lVar2 = *(longlong *)(pcVar1 + 8), lVar2 < 1)) {
+    lVar2 = 0;
+  }
+  else {
+    uVar3 = 0;
+  }
+  if ((pcVar1[0x88] == '\x01') && (lVar2 < *(longlong *)(pcVar1 + 0x90))) {
+    uVar3 = 1;
+    lVar2 = *(longlong *)(pcVar1 + 0x90);
+  }
+  if ((pcVar1[0x110] == '\x01') && (lVar2 < *(longlong *)(pcVar1 + 0x118))) {
+    uVar3 = 2;
+    lVar2 = *(longlong *)(pcVar1 + 0x118);
+  }
+  if ((pcVar1[0x198] == '\x01') && (lVar2 < *(longlong *)(pcVar1 + 0x1a0))) {
+    uVar3 = 3;
+    lVar2 = *(longlong *)(pcVar1 + 0x1a0);
+  }
+  if (((!bIsSkipAuto) && (pcVar1[0x220] == '\x01')) && (lVar2 < *(longlong *)(pcVar1 + 0x228))) {
+    uVar3 = 4;
+    lVar2 = *(longlong *)(pcVar1 + 0x228);
+  }
+  if ((pcVar1[0x2a8] == '\x01') && (lVar2 < *(longlong *)(pcVar1 + 0x2b0))) {
+    uVar3 = 5;
+    lVar2 = *(longlong *)(pcVar1 + 0x2b0);
+  }
+  if ((pcVar1[0x330] == '\x01') && (lVar2 < *(longlong *)(pcVar1 + 0x338))) {
+    uVar3 = 6;
+    lVar2 = *(longlong *)(pcVar1 + 0x338);
+  }
+  if ((pcVar1[0x3b8] == '\x01') && (lVar2 < *(longlong *)(pcVar1 + 0x3c0))) {
+    uVar3 = 7;
+  }
+  *bIsHello = uVar3 < 4;
+  return uVar3 & 0x80000003;
+}
+
+// MIAGameInstance:GetOptionHelpGuide   [reconstructed]
+// int32 GetOptionHelpGuide() const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 541
+// Body RVA 0xE5F2C0   Wrapper RVA 0xE62090
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int MIAGameInstance__GetOptionHelpGuide(MIAGameInstance *self)
+
+{
+  return (int)(byte)self->field_0x1d6;
+}
+
+// MIAGameInstance:GetStageFloorNo   [reconstructed]
+// int32 GetStageFloorNo() const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 514
+// Body RVA 0xD56350   Wrapper RVA 0xE622F0
+// 
+int MIAGameInstance__GetStageFloorNo(MIAGameInstance *self)
+
+{
+  int iVar1;
+  
+  iVar1 = self->PlayMapNo;
+  if (0x26 < iVar1) {
+    return 5;
+  }
+  if (0x1d < iVar1) {
+    return 4;
+  }
+  if (iVar1 < 0x15) {
+    return (9 < iVar1) + 1;
+  }
+  return 3;
+}
+
+// MIAGameInstance:GetSupporterIndex   [reconstructed]
+// int32 GetSupporterIndex(const int32 SupporterID) const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 510
+// Body RVA 0xD56390   Wrapper RVA 0xE62320
+// 
+int MIAGameInstance__GetSupporterIndex(MIAGameInstance *self,int SupporterID)
+
+{
+  int *piVar1;
+  longlong lVar2;
+  int iVar3;
+  
+  iVar3 = 0;
+  if (0 < *(int *)&self->field_0x398) {
+    lVar2 = 0;
+    piVar1 = *(int **)&self->field_0x390;
+    do {
+      if (*piVar1 == SupporterID) {
+        return iVar3;
+      }
+      iVar3 = iVar3 + 1;
+      lVar2 = lVar2 + 1;
+      piVar1 = piVar1 + 1;
+    } while (lVar2 < *(int *)&self->field_0x398);
+  }
+  return -1;
+}
+
+// MIAGameInstance:GetUserNameOfDisplayLanguage   [reconstructed]
+// FText GetUserNameOfDisplayLanguage() const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 500
+// Body RVA 0xD564F0   Wrapper RVA 0xE623E0
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAGameInstance__GetUserNameOfDisplayLanguage(MIAGameInstance *self,void *resultBuffer)
+
+{
+  if (*(uint *)&self->field_0x248 == (uint)(byte)self->field_0x1b1) {
+    FUN_140f68ae0(resultBuffer,&self->field_0x238);
+    return resultBuffer;
+  }
+  MIAGameInstance__event_GetDefaultName(self);
+  return resultBuffer;
+}
+
+// MIAGameInstance:GoToAbyss   [adapter]
+// void GoToAbyss()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 489
+// Body RVA 0xD56530   Wrapper RVA 0xE624C0
+// Uses an SDK snapshot for travel, tutorials and player initialization. Level streaming, scripted cutscenes and retail defaults require game data.
+void MIAGameInstance__GoToAbyss(MIAGameInstance *self)
+
+{
+  undefined1 *puVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  longlong lVar4;
+  
+  if (self->GimmickState != (MIAGimmickState *)0x0) {
+    MIAGimmickState__InitAbyssStates(self->GimmickState);
+  }
+  puVar1 = &self->field_0x3c8;
+  lVar4 = 0x32;
+  *(undefined4 *)&self->field_0x3d0 = 0;
+  if (*(int *)&self->field_0x3d4 != 0x32) {
+    FUN_1406c6700(puVar1,0x32);
+  }
+  do {
+    iVar3 = *(int *)&self->field_0x3d0;
+    *(int *)&self->field_0x3d0 = iVar3 + 1;
+    if (*(int *)&self->field_0x3d4 < iVar3 + 1) {
+      FUN_1405eda70(puVar1,iVar3);
+    }
+    puVar2 = (undefined4 *)(*(longlong *)puVar1 + (longlong)iVar3 * 4);
+    if (puVar2 != (undefined4 *)0x0) {
+      *puVar2 = 0;
+    }
+    lVar4 = lVar4 + -1;
+  } while (lVar4 != 0);
+  self->RetireSaveGame = (void *)0x0;
+  MIAGameInstance__MakeSaveData(self,false);
+  self->RetireSaveGame = self->CurrentSaveGame;
+  self->CurrentSaveGame = (void *)0x0;
+  return;
+}
+
+// MIAGameInstance:GoToOrth   [adapter]
+// void GoToOrth()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 479
+// Body RVA 0xD565F0   Wrapper RVA 0xE624E0
+// Uses an SDK snapshot for travel, tutorials and player initialization. Level streaming, scripted cutscenes and retail defaults require game data. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGameInstance__GoToOrth(MIAGameInstance *self)
+
+{
+  undefined8 *puVar1;
+  MIAPlayerBase *self_00;
+  int iVar2;
+  MIAFlagManagerSubsystem *self_01;
+  undefined8 uVar3;
+  MIAGameModeBase *self_02;
+  longlong lVar4;
+  void *pvVar5;
+  undefined8 *puVar6;
+  float fVar7;
+  undefined8 *puStack_18;
+  undefined8 uStack_10;
+  
+  self_01 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(self);
+  if (self_01 != (MIAFlagManagerSubsystem *)0x0) {
+    MIAFlagManagerSubsystem__ReturnOrth(self_01);
+  }
+  if (self->GimmickState != (MIAGimmickState *)0x0) {
+    MIAGimmickState__ClearAbyssStates(self->GimmickState);
+  }
+  if (self->SetupItemManager != (void *)0x0) {
+    FUN_140dbf000(self->SetupItemManager);
+  }
+  fVar7 = _DAT_14350d964 - *(float *)&self->field_0x464;
+  *(undefined4 *)&self->field_0x464 = 0x454e4000;
+  *(float *)&self->field_0x468 = fVar7 + *(float *)&self->field_0x468;
+  uVar3 = FUN_1424f4f50(self);
+  self_02 = (MIAGameModeBase *)FUN_1424f2900(uVar3);
+  if (self_02 != (MIAGameModeBase *)0x0) {
+    lVar4 = FUN_140e63e70();
+    if ((*(int *)(lVar4 + 0x38) <= *(int *)(*(longlong *)&self_02->field_0x10 + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)&self_02->field_0x10 + 0x30) +
+         (longlong)*(int *)(lVar4 + 0x38) * 8) == lVar4 + 0x30)) {
+      puStack_18 = (undefined8 *)0x0;
+      uStack_10 = 0;
+      iVar2 = MIAGameModeBase__GetParty(self_02,false,&puStack_18);
+      if (iVar2 != 0) {
+        puVar1 = puStack_18 + (int)uStack_10;
+        for (puVar6 = puStack_18; puVar6 != puVar1; puVar6 = puVar6 + 1) {
+          self_00 = (MIAPlayerBase *)*puVar6;
+          if (self_00 != (MIAPlayerBase *)0x0) {
+            lVar4 = FUN_140eb5be0();
+            if ((*(int *)(lVar4 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+               (*(longlong *)
+                 (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+                 (longlong)*(int *)(lVar4 + 0x38) * 8) == lVar4 + 0x30)) {
+              if (self_00->StatusManager != (void *)0x0) {
+                FUN_140d54050(&self->field_0x238,(longlong)self_00->StatusManager + 0x138);
+              }
+              pvVar5 = MIAPlayerBase__GetBackPackComponent(self_00);
+              if (pvVar5 != (void *)0x0) {
+                FUN_140d53d80(&self->field_0x300,(longlong)pvVar5 + 0xb8);
+                *(undefined4 *)&self->field_0x320 = *(undefined4 *)((longlong)pvVar5 + 0xd8);
+                *(undefined4 *)&self->field_0x324 = *(undefined4 *)((longlong)pvVar5 + 0xdc);
+                FUN_140dcfaa0(&self->field_0x300);
+              }
+            }
+          }
+        }
+      }
+      if (puStack_18 != (undefined8 *)0x0) {
+        FUN_140f3d0b0(puStack_18);
+      }
+    }
+  }
+  return;
+}
+
+// MIAGameInstance:InitFastTravelParam   [reconstructed]
+// void InitFastTravelParam()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 452
+// Body RVA 0xD56FF0   Wrapper RVA 0xE62900
+// 
+void MIAGameInstance__InitFastTravelParam(MIAGameInstance *self)
+
+{
+  *(undefined8 *)&self->field_0x4c8 = 0;
+  *(undefined8 *)&self->field_0x4d0 = 0;
+  *(undefined4 *)&self->field_0x4d8 = 0;
+  return;
+}
+
+// MIAGameInstance:InitializeHelloParamater   [adapter]
+// void InitializeHelloParamater(const FMIAHelloParamater& Paramater)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 439
+// Body RVA 0xD574C0   Wrapper RVA 0xE62920
+// Uses an SDK snapshot for travel, tutorials and player initialization. Level streaming, scripted cutscenes and retail defaults require game data.
+void MIAGameInstance__InitializeHelloParamater(MIAGameInstance *self,void *Paramater)
+
+{
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  longlong lVar5;
+  int aiStackX_10 [4];
+  
+  func_0x000140ddd5e0(&self->field_0x274,*(undefined4 *)Paramater);
+  iVar4 = 0;
+  if (0 < *(int *)((longlong)Paramater + 0x10)) {
+    lVar5 = 0;
+    do {
+      aiStackX_10[0] = *(int *)(lVar5 + *(longlong *)((longlong)Paramater + 8));
+      if (-1 < aiStackX_10[0]) {
+        uVar3 = aiStackX_10[0] >> 0x1f & 7;
+        uVar1 = aiStackX_10[0] + uVar3;
+        iVar2 = (int)uVar1 >> 3;
+        if (iVar2 < *(int *)&self->field_0x2e8) {
+          *(byte *)(*(longlong *)&self->field_0x2e0 + (longlong)iVar2) =
+               *(byte *)(*(longlong *)&self->field_0x2e0 + (longlong)iVar2) |
+               (byte)(1 << ((uVar1 & 7) - uVar3 & 0x1f));
+          FUN_140601d80(&self->field_0x2c0,aiStackX_10);
+        }
+      }
+      iVar4 = iVar4 + 1;
+      lVar5 = lVar5 + 4;
+    } while (iVar4 < *(int *)((longlong)Paramater + 0x10));
+  }
+  return;
+}
+
+// MIAGameInstance:InitializeMapGimmicks   [verified]
+// bool InitializeMapGimmicks(const int32 MapId)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 435
+// Body RVA 0x5DD6D0   Wrapper RVA 0xE629D0
+// Win64 returns the same Boolean constant. Shared implementation typed as LibUtilities:IsHiddenEd. Review this method’s own wrapper. This address serves 8 catalog entries.
+bool LibUtilities__IsHiddenEd(void *Actor)
+
+{
+  return false;
+}
+
+// MIAGameInstance:InitializeNewGame   [adapter]
+// bool InitializeNewGame(bool bKeepPlayTime)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 414
+// Body RVA 0xD574D0   Wrapper RVA 0xE62A70
+// Uses an SDK snapshot for travel, tutorials and player initialization. Level streaming, scripted cutscenes and retail defaults require game data.
+bool MIAGameInstance__InitializeNewGame(MIAGameInstance *self,bool bKeepPlayTime)
+
+{
+  undefined1 *puVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  MIAFlagManagerSubsystem *self_00;
+  undefined8 *puVar4;
+  undefined *puStack_118;
+  longlong lStack_110;
+  longlong lStack_f8;
+  longlong alStack_e8 [9];
+  longlong lStack_a0;
+  longlong lStack_90;
+  longlong lStack_80;
+  longlong lStack_70;
+  longlong lStack_60;
+  longlong lStack_50;
+  longlong lStack_40;
+  
+  if (!bKeepPlayTime) {
+    self->PlayTime = 0.0;
+  }
+  self->PlayCount = 1;
+  self->EventProgress = 0;
+  self->MenuIndex = 1;
+  uVar2 = FUN_140dd3d70(alStack_e8);
+  FUN_140d53e10(&self->field_0x238,uVar2);
+  if (lStack_40 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (lStack_50 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (lStack_60 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (lStack_70 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (lStack_80 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (lStack_90 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (lStack_a0 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (alStack_e8[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  FUN_140dd4540(&self->field_0x238,self->bIsHelloMode);
+  *(uint *)&self->field_0x248 = (uint)(byte)self->field_0x1b1;
+  FUN_140d57010(self,self->bIsHelloMode);
+  self->Money = -(uint)(self->bIsHelloMode != false) & 1000;
+  lVar3 = FUN_140dd2140(&puStack_118);
+  FUN_140d53d80(&self->field_0x330,lVar3);
+  *(undefined4 *)&self->field_0x350 = *(undefined4 *)(lVar3 + 0x20);
+  puStack_118 = &UNK_14350d218;
+  if (lStack_110 != 0) {
+    FUN_140f3d0b0();
+  }
+  lVar3 = FUN_140dd1d00(&puStack_118);
+  FUN_140d53d80(&self->field_0x358,lVar3);
+  puVar4 = (undefined8 *)(lVar3 + 0x20);
+  puVar1 = &self->field_0x378;
+  if ((undefined8 *)puVar1 != puVar4) {
+    if (*(longlong *)puVar1 != 0) {
+      FUN_140f3d0b0();
+    }
+    *(undefined8 *)puVar1 = *puVar4;
+    *puVar4 = 0;
+    *(undefined4 *)&self->field_0x380 = *(undefined4 *)(lVar3 + 0x28);
+    *(undefined4 *)&self->field_0x384 = *(undefined4 *)(lVar3 + 0x2c);
+    *(undefined8 *)(lVar3 + 0x28) = 0;
+  }
+  if (lStack_f8 != 0) {
+    FUN_140f3d0b0();
+  }
+  puStack_118 = &UNK_14350d218;
+  if (lStack_110 != 0) {
+    FUN_140f3d0b0();
+  }
+  FUN_140dd20f0(&self->field_0x358);
+  FUN_140d572f0(self);
+  self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(self);
+  if (self_00 != (MIAFlagManagerSubsystem *)0x0) {
+    MIAFlagManagerSubsystem__InitFlagManager(self_00);
+    FUN_140d57710(self);
+  }
+  return false;
+}
+
+// MIAGameInstance:IsActiveEventSkip   [reconstructed]
+// bool IsActiveEventSkip(const bool bIsSequence) const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 407
+// Body RVA 0xD577D0   Wrapper RVA 0xE62B10
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAGameInstance__IsActiveEventSkip(MIAGameInstance *self,bool bIsSequence)
+
+{
+  bool bVar1;
+  void *WorldContextObject;
+  longlong lVar2;
+  longlong lVar3;
+  
+  WorldContextObject = (void *)FUN_1424f4f50(self);
+  if ((self->field_0x1b3 != '\0') || (bIsSequence)) {
+    bVar1 = LibFade__IsFadeOut(WorldContextObject);
+    if (bVar1) {
+      return false;
+    }
+    bVar1 = LibFade__IsFaded(WorldContextObject);
+    if (!bVar1) {
+      return false;
+    }
+  }
+  lVar2 = FUN_1424f4f50(self);
+  if ((lVar2 != 0) && (lVar2 = FUN_1428ff020(lVar2), lVar2 != 0)) {
+    lVar3 = FUN_140ebb4b0();
+    if ((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)(lVar2 + 0x10) + 0x38)) &&
+       ((*(longlong *)
+          (*(longlong *)(*(longlong *)(lVar2 + 0x10) + 0x30) + (longlong)*(int *)(lVar3 + 0x38) * 8)
+         == lVar3 + 0x30 && (*(char *)(lVar2 + 0x5a7) != '\0')))) {
+      return false;
+    }
+  }
+  return true;
+}
+
+// MIAGameInstance:IsFastTravelParam   [reconstructed]
+// bool IsFastTravelParam() const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 394
+// Body RVA 0xD578D0   Wrapper RVA 0xE62CF0
+// 
+bool MIAGameInstance__IsFastTravelParam(MIAGameInstance *self)
+
+{
+  if ((*(float *)&self->field_0x4d0 == 0.0) && (*(float *)&self->field_0x4d8 == 0.0)) {
+    return false;
+  }
+  return true;
+}
+
+// MIAGameInstance:IsOrthMap   [reconstructed]
+// bool IsOrthMap() const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 378
+// Body RVA 0xD57940   Wrapper RVA 0xE62DB0
+// 
+bool MIAGameInstance__IsOrthMap(MIAGameInstance *self)
+
+{
+  int iVar1;
+  undefined *puVar2;
+  undefined *puStack_18;
+  int iStack_10;
+  
+  FUN_1424f2270(&puStack_18,self,1);
+  puVar2 = &UNK_143344a50;
+  if (iStack_10 != 0) {
+    puVar2 = puStack_18;
+  }
+  iVar1 = func_0x000140f36500(puVar2,&UNK_14350d6e8);
+  if (puStack_18 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return iVar1 == 0;
+}
+
+// MIAGameInstance:IsPlayEvent   [reconstructed]
+// bool IsPlayEvent() const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 373
+// Body RVA 0xD579A0   Wrapper RVA 0xE62DE0
+// 
+bool MIAGameInstance__IsPlayEvent(MIAGameInstance *self)
+
+{
+  longlong lVar1;
+  
+  lVar1 = FUN_140d62800();
+  if ((*(longlong *)(lVar1 + 0x48) == 0) || (*(char *)(*(longlong *)(lVar1 + 0x48) + 0x228) == '\0')
+     ) {
+    return false;
+  }
+  return true;
+}
+
+// MIAGameInstance:IsRetireHide   [reconstructed]
+// bool IsRetireHide() const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 369
+// Body RVA 0xD579D0   Wrapper RVA 0xE62E10
+// 
+bool MIAGameInstance__IsRetireHide(MIAGameInstance *self)
+
+{
+  if ((self->bIsHelloMode == false) || (self->PlayEventNo < 0x18863)) {
+    return false;
+  }
+  return true;
+}
+
+// MIAGameInstance:IsTutorialViewed   [adapter]
+// bool IsTutorialViewed(const int32 ID)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 363
+// Body RVA 0xD579F0   Wrapper RVA 0xE62E40
+// Uses an SDK snapshot for travel, tutorials and player initialization. Level streaming, scripted cutscenes and retail defaults require game data.
+bool MIAGameInstance__IsTutorialViewed(MIAGameInstance *self,int ID)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  int iVar3;
+  byte bVar4;
+  longlong lVar5;
+  int iVar6;
+  uint uVar7;
+  undefined1 auStack_58 [12];
+  int iStack_4c;
+  longlong *plStack_38;
+  longlong *plStack_18;
+  
+  MIADatabaseFunctionLibrary__GetTutorialInfo(auStack_58,ID);
+  uVar7 = iStack_4c >> 0x1f & 7;
+  iVar6 = iStack_4c + uVar7;
+  bVar4 = *(byte *)((longlong)(iVar6 >> 3) + *(longlong *)&self->field_0x538);
+  if (plStack_18 != (longlong *)0x0) {
+    LOCK();
+    plVar1 = plStack_18 + 1;
+    lVar5 = *plVar1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    UNLOCK();
+    if ((int)lVar5 == 1) {
+      (**(code **)*plStack_18)(plStack_18);
+      LOCK();
+      piVar2 = (int *)((longlong)plStack_18 + 0xc);
+      iVar3 = *piVar2;
+      *piVar2 = *piVar2 + -1;
+      UNLOCK();
+      if (iVar3 == 1) {
+        (**(code **)(*plStack_18 + 8))(plStack_18,1);
+      }
+    }
+  }
+  if (plStack_38 != (longlong *)0x0) {
+    LOCK();
+    plVar1 = plStack_38 + 1;
+    lVar5 = *plVar1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    UNLOCK();
+    if ((int)lVar5 == 1) {
+      (**(code **)*plStack_38)(plStack_38);
+      LOCK();
+      piVar2 = (int *)((longlong)plStack_38 + 0xc);
+      iVar3 = *piVar2;
+      *piVar2 = *piVar2 + -1;
+      UNLOCK();
+      if (iVar3 == 1) {
+        (**(code **)(*plStack_38 + 8))(plStack_38,1);
+      }
+    }
+  }
+  return ((byte)(1 << (((byte)iVar6 & 7) - (char)uVar7 & 0x1f)) & bVar4) != 0;
+}
+
+// MIAGameInstance:ListupSaveData   [adapter]
+// void ListupSaveData()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 346
+// Body RVA 0xD57AD0   Wrapper RVA 0xE62ED0
+// UE editor slots use a dedicated MadeInAbyss_SDK_Preview prefix and reflected fields only. Synchronous callbacks replace retail async storage. Preview files are incompatible with game saves.
+void MIAGameInstance__ListupSaveData(MIAGameInstance *self)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  undefined1 *puVar3;
+  int iVar4;
+  longlong *plVar5;
+  longlong lVar6;
+  undefined8 *puVar7;
+  undefined8 uVar8;
+  int iVar9;
+  longlong *plVar10;
+  undefined *puVar11;
+  undefined8 uVar12;
+  undefined1 auStackY_f423d [999925];
+  undefined8 *puStack_38;
+  undefined8 uStack_30;
+  undefined *puStack_28;
+  int iStack_20;
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  puVar3 = &self->field_0x528;
+  self->bSaveLoadCompleted = false;
+  iVar9 = *(int *)&self->field_0x530;
+  if (iVar9 != 0) {
+    plVar10 = (longlong *)(*(longlong *)puVar3 + 0x68);
+    do {
+      if (plVar10[2] != 0) {
+        uStack_30 = &LAB_140d57b1e;
+        FUN_140f3d0b0();
+      }
+      plVar5 = (longlong *)*plVar10;
+      if (plVar5 != (longlong *)0x0) {
+        LOCK();
+        plVar1 = plVar5 + 1;
+        lVar6 = *plVar1;
+        *(int *)plVar1 = (int)*plVar1 + -1;
+        UNLOCK();
+        if ((int)lVar6 == 1) {
+          uStack_30 = (undefined1 *)0x140d57b3d;
+          (**(code **)*plVar5)(plVar5);
+          LOCK();
+          piVar2 = (int *)((longlong)plVar5 + 0xc);
+          iVar4 = *piVar2;
+          *piVar2 = *piVar2 + -1;
+          UNLOCK();
+          if (iVar4 == 1) {
+            uStack_30 = &LAB_140d57b5a;
+            (**(code **)(*plVar5 + 8))(plVar5,1);
+          }
+        }
+      }
+      if (plVar10[-3] != 0) {
+        uStack_30 = &LAB_140d57b68;
+        FUN_140f3d0b0();
+      }
+      if (plVar10[-5] != 0) {
+        uStack_30 = &LAB_140d57b76;
+        FUN_140f3d0b0();
+      }
+      if (plVar10[-10] != 0) {
+        uStack_30 = &LAB_140d57b84;
+        FUN_140f3d0b0();
+      }
+      plVar10 = plVar10 + 0x11;
+      iVar9 = iVar9 + -1;
+    } while (iVar9 != 0);
+  }
+  *(undefined4 *)&self->field_0x530 = 0;
+  iVar9 = 0;
+  if (*(int *)&self->field_0x534 != 0) {
+    uStack_30 = (undefined1 *)0x140d57bb9;
+    FUN_1405ee110(puVar3,0);
+    iVar9 = *(int *)&self->field_0x534;
+  }
+  if (iVar9 < 8) {
+    uStack_30 = &LAB_140d57bcf;
+    FUN_1405ee110(puVar3,8);
+  }
+  FUN_140f12aa0(&puStack_28,&UNK_14350d748,0);
+  if (plRam0000000144644040 == (longlong *)0x0) {
+    lVar6 = FUN_1410432a0();
+    if (lVar6 == 0) {
+      plRam0000000144644040 = (longlong *)func_0x000140df6b70(8);
+      if (plRam0000000144644040 == (longlong *)0x0) {
+        plRam0000000144644040 = (longlong *)0x0;
+      }
+      else {
+        *plRam0000000144644040 = (longlong)&UNK_143344e00;
+      }
+    }
+    else {
+      puVar7 = (undefined8 *)FUN_141037de0(auStackY_f423d + 0xf4255,lVar6,1);
+      uVar12 = *puVar7;
+      uVar8 = func_0x000141026110();
+      plRam0000000144644040 = (longlong *)func_0x000141028640(uVar8,uVar12);
+    }
+  }
+  plVar10 = (longlong *)(**(code **)(*plRam0000000144644040 + 0x40))();
+  puVar11 = &UNK_143344a50;
+  if (iStack_20 != 0) {
+    puVar11 = puStack_28;
+  }
+  iVar9 = (**(code **)(*plVar10 + 0x10))(plVar10,puVar11,0);
+  if (iVar9 == 0) {
+    uStack_10 = 0;
+    puStack_38 = (undefined8 *)0x0;
+    uStack_18 = FUN_140d54a20;
+    puVar7 = (undefined8 *)FUN_140f42590(0,0x30);
+    uStack_30 = (undefined1 *)CONCAT44(uStack_30._4_4_,3);
+    puStack_38 = puVar7;
+    if (puVar7 != (undefined8 *)0x0) {
+      *puVar7 = &UNK_14350d7e8;
+      FUN_141212650(puVar7 + 1,self);
+      *(undefined4 *)(puVar7 + 2) = (undefined4)uStack_18;
+      *(undefined4 *)((longlong)puVar7 + 0x14) = uStack_18._4_4_;
+      *(undefined4 *)(puVar7 + 3) = uStack_10;
+      *(undefined4 *)((longlong)puVar7 + 0x1c) = uStack_c;
+      uVar12 = func_0x000140f08080();
+      puVar7[5] = uVar12;
+      *puVar7 = &UNK_14350d840;
+    }
+    FUN_1424e7520(&puStack_28,0,&puStack_38);
+  }
+  else {
+    if (iVar9 == 1) {
+      puStack_38 = (undefined8 *)0x0;
+      uStack_30 = (undefined1 *)0x0;
+      FUN_1405dd520(&puStack_38,0xd);
+      iVar9 = (int)uStack_30 + 0xd;
+      uStack_30 = (undefined1 *)CONCAT44(uStack_30._4_4_,iVar9);
+      if (uStack_30._4_4_ < iVar9) {
+        FUN_1405dd4a0(&puStack_38);
+      }
+      uVar12 = 0xd;
+      puVar11 = &UNK_14350d760;
+    }
+    else {
+      if ((iVar9 != 2) && (iVar9 != 3)) goto code_r0x000140d57ef0;
+      puStack_38 = (undefined8 *)0x0;
+      uStack_30 = (undefined1 *)0x0;
+      FUN_1405dd520(&puStack_38,8);
+      iVar9 = (int)uStack_30 + 8;
+      uStack_30 = (undefined1 *)CONCAT44(uStack_30._4_4_,iVar9);
+      if (uStack_30._4_4_ < iVar9) {
+        FUN_1405dd4a0(&puStack_38);
+      }
+      uVar12 = 8;
+      puVar11 = &UNK_14350d770;
+    }
+    puVar7 = puStack_38;
+    FUN_1405feb50(puStack_38,uVar12,puVar11,uVar12,0x3f);
+    FUN_140d54a20(self,&puStack_38,0,0);
+    if (puVar7 != (undefined8 *)0x0) {
+      FUN_140f3d0b0(puVar7);
+    }
+  }
+code_r0x000140d57ef0:
+  if (puStack_28 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// MIAGameInstance:LoadGame   [adapter]
+// void LoadGame(const int32 SlotNo, const bool bIsHello)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 336
+// Body RVA 0xD57BF0   Wrapper RVA 0xE62EF0
+// UE editor slots use a dedicated MadeInAbyss_SDK_Preview prefix and reflected fields only. Synchronous callbacks replace retail async storage. Preview files are incompatible with game saves.
+void MIAGameInstance__LoadGame(MIAGameInstance *self,int SlotNo,bool bIsHello)
+
+{
+  char cVar1;
+  undefined8 *puVar2;
+  undefined8 uVar3;
+  undefined1 auStackX_18 [16];
+  undefined8 *puStack_38;
+  undefined4 uStack_30;
+  longlong alStack_28 [2];
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  self->bSaveLoadCompleted = false;
+  self->CurrentSaveGame = (void *)0x0;
+  FUN_140f12aa0(alStack_28,&UNK_14350d748,SlotNo + (bIsHello ^ 1) * 4);
+  cVar1 = FUN_1424ebf40(alStack_28,0);
+  if (cVar1 == '\0') {
+    auStackX_18[0] = 0;
+    FUN_140601d80(&self->field_0x590,auStackX_18);
+  }
+  else {
+    uStack_10 = 0;
+    uStack_18 = FUN_140d54fd0;
+    puStack_38 = (undefined8 *)0x0;
+    puVar2 = (undefined8 *)FUN_140f42590(0,0x30,0);
+    uStack_30 = 3;
+    puStack_38 = puVar2;
+    if (puVar2 != (undefined8 *)0x0) {
+      *puVar2 = &UNK_14350d7e8;
+      FUN_141212650(puVar2 + 1,self);
+      *(undefined4 *)(puVar2 + 2) = (undefined4)uStack_18;
+      *(undefined4 *)((longlong)puVar2 + 0x14) = uStack_18._4_4_;
+      *(undefined4 *)(puVar2 + 3) = uStack_10;
+      *(undefined4 *)((longlong)puVar2 + 0x1c) = uStack_c;
+      uVar3 = func_0x000140f08080();
+      puVar2[5] = uVar3;
+      *puVar2 = &UNK_14350d840;
+    }
+    FUN_1424e7520(alStack_28,0,&puStack_38);
+  }
+  if (alStack_28[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// MIAGameInstance:LoadSystemData   [adapter]
+// void LoadSystemData()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 320
+// Body RVA 0xD57F20   Wrapper RVA 0xE62FB0
+// UE editor slots use a dedicated MadeInAbyss_SDK_Preview prefix and reflected fields only. Synchronous callbacks replace retail async storage. Preview files are incompatible with game saves.
+void MIAGameInstance__LoadSystemData(MIAGameInstance *self)
+
+{
+  char cVar1;
+  undefined8 *puVar2;
+  undefined8 uVar3;
+  undefined1 auStackX_10 [24];
+  undefined8 *puStack_38;
+  undefined4 uStack_30;
+  longlong alStack_28 [2];
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  FUN_140f12aa0(alStack_28,&UNK_1433b15d8);
+  cVar1 = FUN_1424ebf40(alStack_28,0);
+  if (cVar1 == '\0') {
+    auStackX_10[0] = 0;
+    FUN_140601d80(&self->field_0x570,auStackX_10);
+    uVar3 = FUN_1424f4f50(self);
+    FUN_140d32c20(&self->field_0x1b0,uVar3,0);
+  }
+  else {
+    uStack_18 = FUN_140d551e0;
+    uStack_10 = 0;
+    puStack_38 = (undefined8 *)0x0;
+    puVar2 = (undefined8 *)FUN_140f42590(0,0x30,0);
+    uStack_30 = 3;
+    puStack_38 = puVar2;
+    if (puVar2 != (undefined8 *)0x0) {
+      *puVar2 = &UNK_14350d7e8;
+      FUN_141212650(puVar2 + 1,self);
+      *(undefined4 *)(puVar2 + 2) = (undefined4)uStack_18;
+      *(undefined4 *)((longlong)puVar2 + 0x14) = uStack_18._4_4_;
+      *(undefined4 *)(puVar2 + 3) = uStack_10;
+      *(undefined4 *)((longlong)puVar2 + 0x1c) = uStack_c;
+      uVar3 = func_0x000140f08080();
+      puVar2[5] = uVar3;
+      *puVar2 = &UNK_14350d840;
+    }
+    FUN_1424e7520(alStack_28,0,&puStack_38);
+  }
+  if (alStack_28[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// MIAGameInstance:MakeBackLogList   [reconstructed]
+// TArray<FMIALog> MakeBackLogList() const
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 314
+// Body RVA 0xD58030   Wrapper RVA 0xE62FD0
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAGameInstance__MakeBackLogList(MIAGameInstance *self,void *resultBuffer)
+
+{
+  undefined8 *puVar1;
+  longlong lVar2;
+  int iVar3;
+  int iVar4;
+  longlong lVar5;
+  
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  FUN_140660ed0(resultBuffer,200);
+  iVar3 = *(int *)&self->field_0x438 + *(int *)&self->field_0x428;
+  iVar4 = iVar3 + -200;
+  if (iVar3 < 200) {
+    iVar4 = 0;
+  }
+  if (iVar4 < *(int *)&self->field_0x428) {
+    lVar5 = (longlong)iVar4 * 8;
+    do {
+      iVar3 = *(int *)((longlong)resultBuffer + 8);
+      lVar2 = *(longlong *)&self->field_0x420;
+      *(int *)((longlong)resultBuffer + 8) = iVar3 + 1;
+      if (*(int *)((longlong)resultBuffer + 0xc) < iVar3 + 1) {
+        FUN_1405edaf0(resultBuffer,iVar3);
+      }
+      puVar1 = (undefined8 *)(lVar2 + lVar5);
+      iVar4 = iVar4 + 1;
+      lVar5 = lVar5 + 8;
+      *(undefined8 *)(*(longlong *)resultBuffer + (longlong)iVar3 * 8) = *puVar1;
+    } while (iVar4 < *(int *)&self->field_0x428);
+  }
+  iVar4 = *(int *)&self->field_0x438;
+  if (iVar4 != 0) {
+    iVar3 = *(int *)((longlong)resultBuffer + 8);
+    if (*(int *)((longlong)resultBuffer + 0xc) < iVar3 + iVar4) {
+      FUN_140660ed0(resultBuffer);
+      iVar3 = *(int *)((longlong)resultBuffer + 8);
+    }
+    func_0x000143281ac9(*(longlong *)resultBuffer + (longlong)iVar3 * 8,
+                        *(undefined8 *)&self->field_0x430,(longlong)iVar4 << 3);
+    *(int *)((longlong)resultBuffer + 8) = *(int *)((longlong)resultBuffer + 8) + iVar4;
+  }
+  return resultBuffer;
+}
+
+// MIAGameInstance:MakeSaveData   [adapter]
+// void MakeSaveData(const bool LevelSave)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 255
+// Body RVA 0xD58130   Wrapper RVA 0xE63050
+// Stores the save version and the level-save marker. The SDK keeps preview player and map state in memory to support ApplyLoadData. See the Native522 notes for editor limitations.
+void MIAGameInstance__MakeSaveData(MIAGameInstance *self,bool LevelSave)
+
+{
+  int *piVar1;
+  int iVar2;
+  undefined8 uVar3;
+  void *pvVar4;
+  longlong lVar5;
+  undefined8 *puVar6;
+  longlong lVar7;
+  longlong *plVar8;
+  undefined1 uVar9;
+  undefined1 auStackX_8 [8];
+  undefined1 auStack_38 [8];
+  longlong *plStack_30;
+  
+  self->CurrentSaveGame = (void *)0x0;
+  uVar3 = FUN_140ecb150();
+  pvVar4 = (void *)FUN_1424eb560(uVar3);
+  if (pvVar4 == (void *)0x0) {
+LAB_140d5818d:
+    pvVar4 = (void *)0x0;
+  }
+  else {
+    lVar5 = FUN_140ecb150();
+    if ((*(int *)(*(longlong *)((longlong)pvVar4 + 0x10) + 0x38) < *(int *)(lVar5 + 0x38)) ||
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar4 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar5 + 0x38) * 8) != lVar5 + 0x30)) goto LAB_140d5818d;
+  }
+  self->CurrentSaveGame = pvVar4;
+  *(undefined4 *)((longlong)pvVar4 + 0x28) = 1;
+  pvVar4 = self->CurrentSaveGame;
+  *(undefined1 *)((longlong)pvVar4 + 0x30) = 1;
+  *(bool *)((longlong)pvVar4 + 0x32) = LevelSave;
+  puVar6 = (undefined8 *)FUN_140fdf4b0(auStackX_8);
+  *(undefined8 *)((longlong)pvVar4 + 0x38) = *puVar6;
+  *(bool *)((longlong)pvVar4 + 0x40) = self->bIsHelloMode;
+  if ((self->PlayMapNo != 0x3c) && (self->PlayMapNo != 0x50)) {
+    uVar3 = FUN_1424f4f50(self);
+    lVar5 = FUN_1424f3590(uVar3,0);
+    if (lVar5 != 0) {
+      lVar7 = FUN_140eb5be0();
+      if (((*(int *)(lVar7 + 0x38) <= *(int *)(*(longlong *)(lVar5 + 0x10) + 0x38)) &&
+          (*(longlong *)
+            (*(longlong *)(*(longlong *)(lVar5 + 0x10) + 0x30) +
+            (longlong)*(int *)(lVar7 + 0x38) * 8) == lVar7 + 0x30)) &&
+         (*(longlong *)(lVar5 + 0xde0) != 0)) {
+        uVar9 = (undefined1)*(undefined4 *)(*(longlong *)(lVar5 + 0xde0) + 0x174);
+        goto LAB_140d5822c;
+      }
+    }
+  }
+  uVar9 = (undefined1)*(undefined4 *)&self->field_0x274;
+LAB_140d5822c:
+  *(undefined1 *)((longlong)pvVar4 + 0x41) = uVar9;
+  *(undefined1 *)((longlong)pvVar4 + 0x42) = self->field_0x270;
+  if (*(uint *)&self->field_0x248 == (uint)(byte)self->field_0x1b1) {
+    FUN_140f68ae0(auStack_38,&self->field_0x238);
+  }
+  else {
+    MIAGameInstance__event_GetDefaultName(self);
+  }
+  uVar3 = FUN_140f7fa80(auStack_38);
+  FUN_1405e0b70((longlong)pvVar4 + 0x48,uVar3);
+  if (plStack_30 != (longlong *)0x0) {
+    LOCK();
+    plVar8 = plStack_30 + 1;
+    lVar5 = *plVar8;
+    *(int *)plVar8 = (int)*plVar8 + -1;
+    UNLOCK();
+    if ((int)lVar5 == 1) {
+      (**(code **)*plStack_30)(plStack_30);
+      LOCK();
+      piVar1 = (int *)((longlong)plStack_30 + 0xc);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + -1;
+      UNLOCK();
+      if (iVar2 == 1) {
+        (**(code **)(*plStack_30 + 8))(plStack_30,1);
+      }
+    }
+  }
+  *(char *)((longlong)pvVar4 + 0x58) = (char)self->PlayMapNo;
+  *(int *)((longlong)pvVar4 + 0x5c) = self->PlayEventNo;
+  *(double *)((longlong)pvVar4 + 0x60) = self->PlayTime;
+  *(char *)((longlong)pvVar4 + 0x68) = (char)self->PlayCount;
+  *(char *)((longlong)pvVar4 + 0x69) = (char)self->EventProgress;
+  FUN_140930740((longlong)pvVar4 + 0x70,&self->field_0x538);
+  pvVar4 = self->CurrentSaveGame;
+  *(undefined4 *)((longlong)pvVar4 + 0x168) = 0;
+  if (*(int *)((longlong)pvVar4 + 0x16c) != 0) {
+    FUN_140660e70((longlong)pvVar4 + 0x160,0);
+  }
+  FUN_140d58dd0(self,(longlong)self->CurrentSaveGame + 0xb8);
+  pvVar4 = self->CurrentSaveGame;
+  *(undefined4 *)((longlong)pvVar4 + 0x220) = 0;
+  if (*(int *)((longlong)pvVar4 + 0x224) != 0) {
+    FUN_140660e70((longlong)pvVar4 + 0x218,0);
+  }
+  uVar3 = FUN_1424f4f50(self);
+  plVar8 = (longlong *)FUN_1424f3900(uVar3,0);
+  if (plVar8 != (longlong *)0x0) {
+    lVar5 = FUN_140e31d70();
+    if ((*(int *)(lVar5 + 0x38) <= *(int *)(plVar8[2] + 0x38)) &&
+       (*(longlong *)(*(longlong *)(plVar8[2] + 0x30) + (longlong)*(int *)(lVar5 + 0x38) * 8) ==
+        lVar5 + 0x30)) {
+      (**(code **)(*plVar8 + 0x878))(plVar8,(longlong)self->CurrentSaveGame + 0x170);
+    }
+  }
+  if (!LevelSave) {
+    pvVar4 = self->CurrentSaveGame;
+    *(undefined4 *)((longlong)pvVar4 + 0x2d8) = 0;
+    if (*(int *)((longlong)pvVar4 + 0x2dc) != 0) {
+      FUN_140660e70((longlong)pvVar4 + 0x2d0,0);
+    }
+    if (self->SpawnManager != (void *)0x0) {
+      FUN_140d923d0(self->SpawnManager,(longlong)self->CurrentSaveGame + 0x228);
+    }
+    if (self->RetireSaveGame != (void *)0x0) {
+      FUN_1408f8f80((longlong)self->CurrentSaveGame + 0x2e0,(longlong)self->RetireSaveGame + 0x160);
+      FUN_1408f8f80((longlong)self->CurrentSaveGame + 0x2e0,(longlong)self->RetireSaveGame + 0x218);
+      FUN_1408f8f80((longlong)self->CurrentSaveGame + 0x2e0,(longlong)self->RetireSaveGame + 0x2d0);
+    }
+  }
+  return;
+}
+
+// MIAGameInstance:PlayTutorial   [adapter]
+// bool PlayTutorial(int32 tutorialId, bool bUseQueue)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 238
+// Body RVA 0xD586B0   Wrapper RVA 0xE63180
+// Uses an SDK snapshot for travel, tutorials and player initialization. Level streaming, scripted cutscenes and retail defaults require game data.
+bool MIAGameInstance__PlayTutorial(MIAGameInstance *self,int tutorialId,bool bUseQueue)
+
+{
+  int iVar1;
+  bool bVar2;
+  void *pvVar3;
+  undefined8 in_0;
+  MIAPlayerController *self_00;
+  longlong lVar4;
+  uint uVar5;
+  undefined1 auStack_58 [12];
+  int iStack_4c;
+  
+  MIADatabaseFunctionLibrary__GetTutorialInfo(auStack_58,tutorialId);
+  uVar5 = iStack_4c >> 0x1f & 7;
+  iStack_4c = iStack_4c + uVar5;
+  if (((byte)(1 << (((byte)iStack_4c & 7) - (char)uVar5 & 0x1f)) &
+      *(byte *)((longlong)(iStack_4c >> 3) + *(longlong *)&self->field_0x538)) == 0) {
+    FUN_140d53930(auStack_58);
+    pvVar3 = MIASingletonObject__GetInstance();
+    pvVar3 = *(void **)((longlong)pvVar3 + 0x48);
+    if (pvVar3 != (void *)0x0) {
+      in_0 = FUN_1424f4f50(self);
+      self_00 = (MIAPlayerController *)FUN_1428ff020(in_0);
+      if (self_00 != (MIAPlayerController *)0x0) {
+        lVar4 = FUN_140ebb4b0();
+        if (((((*(int *)(lVar4 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+              (*(longlong *)
+                (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+                (longlong)*(int *)(lVar4 + 0x38) * 8) == lVar4 + 0x30)) &&
+             (bVar2 = MIAGameInstance__IsPlayEvent(self), !bVar2)) &&
+            ((bVar2 = MIAPlayerController__IsRegdButtonPressed(self_00,'\x0f'), !bVar2 &&
+             (bVar2 = MIAPlayerController__IsRegdButtonPressed(self_00,'\x0e'), !bVar2)))) &&
+           ((self_00->bOpenedSystemMenu == false &&
+            ((self_00->bShowedMenu == false &&
+             (bVar2 = MIAAngelScriptLevel__event_IsShowedTutorial(pvVar3,tutorialId,true), bVar2))))
+           )) {
+          bVar2 = MIAAngelScriptLevel__event_ExtraEvent(pvVar3,'\x06',tutorialId);
+          return bVar2;
+        }
+      }
+      if (bUseQueue) {
+        iVar1 = *(int *)&self->field_0x508;
+        *(int *)&self->field_0x508 = iVar1 + 1;
+        if (*(int *)&self->field_0x50c < iVar1 + 1) {
+          FUN_1405eda70(&self->field_0x500,iVar1);
+        }
+        *(int *)(*(longlong *)&self->field_0x500 + (longlong)iVar1 * 4) = tutorialId;
+        return true;
+      }
+    }
+  }
+  else {
+    FUN_140d53930(auStack_58);
+  }
+  return false;
+}
+
+// MIAGameInstance:RemoveSupporter   [reconstructed]
+// bool RemoveSupporter(const int32 Index)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 218
+// Body RVA 0xD58C60   Wrapper RVA 0xE63320
+// 
+bool MIAGameInstance__RemoveSupporter(MIAGameInstance *self,int Index)
+
+{
+  if ((-1 < Index) && (Index < *(int *)&self->field_0x398)) {
+    if (0 < *(int *)(*(longlong *)&self->field_0x390 + (longlong)Index * 4)) {
+      *(undefined4 *)(*(longlong *)&self->field_0x390 + (longlong)Index * 4) = 0;
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIAGameInstance:ReturnSysMenuOrth   [adapter]
+// void ReturnSysMenuOrth()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 211
+// Body RVA 0xD58C90   Wrapper RVA 0xE633B0
+// Uses an SDK snapshot for travel, tutorials and player initialization. Level streaming, scripted cutscenes and retail defaults require game data. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGameInstance__ReturnSysMenuOrth(MIAGameInstance *self)
+
+{
+  void **ppvVar1;
+  longlong lVar2;
+  undefined8 uVar3;
+  void *pvVar4;
+  undefined1 auStackX_8 [8];
+  undefined1 auStack_b8 [160];
+  undefined1 auStack_18 [16];
+  
+  pvVar4 = self->RetireSaveGame;
+  self->CurrentSaveGame = pvVar4;
+  self->RetireSaveGame = (void *)0x0;
+  if (pvVar4 != (void *)0x0) {
+    lVar2 = FUN_140ecb150(self,auStack_18,0);
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar4 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar4 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      ppvVar1 = &self->CurrentSaveGame;
+      *ppvVar1 = pvVar4;
+      if (*(char *)((longlong)pvVar4 + 0x32) == '\0') {
+        FUN_140c93a40(_DAT_143343b70,0xffffffff);
+        pvVar4 = *ppvVar1;
+      }
+      if (*(int *)((longlong)pvVar4 + 0x168) != 0) {
+        FUN_140604750(auStack_b8,(longlong)pvVar4 + 0x160,1);
+        FUN_140d58dd0(self,auStack_b8);
+        FUN_14101e3a0(auStack_b8);
+        pvVar4 = *ppvVar1;
+      }
+      if ((*(char *)((longlong)pvVar4 + 0x32) != '\0') || (*(int *)((longlong)pvVar4 + 0x390) < 1))
+      goto code_r0x000140d5516a;
+      if (self->RetireSaveGame == (void *)0x0) {
+        uVar3 = FUN_140ecb150();
+        pvVar4 = (void *)FUN_1424eb560(uVar3);
+        if (pvVar4 == (void *)0x0) {
+code_r0x000140d550d1:
+          pvVar4 = (void *)0x0;
+        }
+        else {
+          lVar2 = FUN_140ecb150();
+          if ((*(int *)(*(longlong *)((longlong)pvVar4 + 0x10) + 0x38) < *(int *)(lVar2 + 0x38)) ||
+             (*(longlong *)
+               (*(longlong *)(*(longlong *)((longlong)pvVar4 + 0x10) + 0x30) +
+               (longlong)*(int *)(lVar2 + 0x38) * 8) != lVar2 + 0x30)) goto code_r0x000140d550d1;
+        }
+        self->RetireSaveGame = pvVar4;
+        *(undefined4 *)((longlong)pvVar4 + 0x28) = *(undefined4 *)((longlong)*ppvVar1 + 0x28);
+        pvVar4 = *ppvVar1;
+      }
+      FUN_140604750(auStack_b8,(longlong)pvVar4 + 0x388,1);
+      *(undefined1 *)((longlong)self->RetireSaveGame + 0x32) = 0;
+      FUN_1408f8f80(auStack_b8,(longlong)self->RetireSaveGame + 0x160);
+      FUN_1408f8f80(auStack_b8,(longlong)self->RetireSaveGame + 0x218);
+      FUN_1408f8f80(auStack_b8,(longlong)self->RetireSaveGame + 0x2d0);
+      FUN_14101e3a0(auStack_b8);
+      goto code_r0x000140d5516a;
+    }
+  }
+  self->CurrentSaveGame = (void *)0x0;
+code_r0x000140d5516a:
+  auStackX_8[0] = self->CurrentSaveGame != (void *)0x0;
+  self->bSaveLoadCompleted = true;
+  FUN_140601d80(&self->field_0x590,auStackX_8);
+  return;
+}
+
+// MIAGameInstance:SaveGame   [adapter]
+// void SaveGame(const int32 SlotNo, const bool bIsHello)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 197
+// Body RVA 0xD58CC0   Wrapper RVA 0xE633D0
+// UE editor slots use a dedicated MadeInAbyss_SDK_Preview prefix and reflected fields only. Synchronous callbacks replace retail async storage. Preview files are incompatible with game saves.
+void MIAGameInstance__SaveGame(MIAGameInstance *self,int SlotNo,bool bIsHello)
+
+{
+  void *pvVar1;
+  undefined8 *puVar2;
+  undefined8 uVar3;
+  undefined1 auStackX_18 [16];
+  undefined8 *puStack_38;
+  undefined4 uStack_30;
+  undefined8 uStack_28;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  longlong alStack_18 [2];
+  
+  pvVar1 = self->CurrentSaveGame;
+  self->bSaveLoadCompleted = false;
+  if (pvVar1 == (void *)0x0) {
+    auStackX_18[0] = 0;
+    FUN_140601d80(&self->field_0x5a0,auStackX_18);
+    pvVar1 = self->CurrentSaveGame;
+  }
+  *(char *)((longlong)pvVar1 + 0x31) = (char)SlotNo;
+  FUN_140f12aa0(alStack_18,&UNK_14350d748,SlotNo + (bIsHello ^ 1) * 4);
+  uStack_28 = FUN_140d551b0;
+  uStack_20 = 0;
+  puStack_38 = (undefined8 *)0x0;
+  puVar2 = (undefined8 *)FUN_140f42590(0,0x30,0);
+  uStack_30 = 3;
+  puStack_38 = puVar2;
+  if (puVar2 != (undefined8 *)0x0) {
+    *puVar2 = &UNK_14350d898;
+    FUN_141212650(puVar2 + 1,self);
+    *(undefined4 *)(puVar2 + 2) = (undefined4)uStack_28;
+    *(undefined4 *)((longlong)puVar2 + 0x14) = uStack_28._4_4_;
+    *(undefined4 *)(puVar2 + 3) = uStack_20;
+    *(undefined4 *)((longlong)puVar2 + 0x1c) = uStack_1c;
+    uVar3 = func_0x000140f08080();
+    puVar2[5] = uVar3;
+    *puVar2 = &UNK_14350d8f0;
+  }
+  FUN_1424e7650(self->CurrentSaveGame,alStack_18,0,&puStack_38);
+  if (alStack_18[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// MIAGameInstance:SaveSystemData   [adapter]
+// void SaveSystemData()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 186
+// Body RVA 0xD59480   Wrapper RVA 0xE63490
+// UE editor slots use a dedicated MadeInAbyss_SDK_Preview prefix and reflected fields only. Synchronous callbacks replace retail async storage. Preview files are incompatible with game saves.
+void MIAGameInstance__SaveSystemData(MIAGameInstance *self)
+
+{
+  undefined8 uVar1;
+  void *pvVar2;
+  longlong lVar3;
+  undefined8 *puVar4;
+  undefined8 *puStack_38;
+  undefined4 uStack_30;
+  undefined8 uStack_28;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  longlong alStack_18 [2];
+  
+  uVar1 = FUN_140ecb090();
+  pvVar2 = (void *)FUN_1424eb560(uVar1);
+  if (pvVar2 != (void *)0x0) {
+    lVar3 = FUN_140ecb090();
+    if ((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar2 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar2 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar3 + 0x38) * 8) == lVar3 + 0x30)) goto LAB_140d594c7;
+  }
+  pvVar2 = (void *)0x0;
+LAB_140d594c7:
+  self->SystemSaveGame = pvVar2;
+  FUN_140f12aa0(alStack_18,&UNK_1433b15d8);
+  uStack_20 = 0;
+  puStack_38 = (undefined8 *)0x0;
+  uStack_28 = FUN_140d55270;
+  puVar4 = (undefined8 *)FUN_140f42590(0,0x30);
+  uStack_30 = 3;
+  puStack_38 = puVar4;
+  if (puVar4 != (undefined8 *)0x0) {
+    *puVar4 = &UNK_14350d898;
+    FUN_141212650(puVar4 + 1,self);
+    *(undefined4 *)(puVar4 + 2) = (undefined4)uStack_28;
+    *(undefined4 *)((longlong)puVar4 + 0x14) = uStack_28._4_4_;
+    *(undefined4 *)(puVar4 + 3) = uStack_20;
+    *(undefined4 *)((longlong)puVar4 + 0x1c) = uStack_1c;
+    uVar1 = func_0x000140f08080();
+    puVar4[5] = uVar1;
+    *puVar4 = &UNK_14350d8f0;
+  }
+  FUN_1424e7650(self->SystemSaveGame,alStack_18,0,&puStack_38);
+  if (alStack_18[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// MIAGameInstance:SetAbyssTime   [reconstructed]
+// void SetAbyssTime(const int32 Hour, const int32 Minute)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 179
+// Body RVA 0xD59590   Wrapper RVA 0xE634B0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGameInstance__SetAbyssTime(MIAGameInstance *self,int Hour,int Minute)
+
+{
+  float fVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  
+  fVar1 = *(float *)&self->field_0x464;
+  fVar2 = 0.0;
+  fVar3 = (float)Hour;
+  if (0.0 <= fVar3) {
+    if (_DAT_14350d958 <= fVar3) {
+      fVar3 = _DAT_14350d958;
+    }
+  }
+  else {
+    fVar3 = 0.0;
+  }
+  fVar4 = (float)Minute;
+  if ((0.0 <= fVar4) && (fVar2 = fVar4, _DAT_14350d95c <= fVar4)) {
+    fVar2 = _DAT_14350d95c;
+  }
+  fVar2 = fVar2 * _DAT_14350d948 + fVar3 * _DAT_14349b074;
+  *(float *)&self->field_0x464 = fVar2;
+  *(float *)&self->field_0x468 = (fVar2 - fVar1) + *(float *)&self->field_0x468;
+  return;
+}
+
+// MIAGameInstance:SetEventValue   [reconstructed]
+// void SetEventValue(const int32 FlagNo, const int32 Value)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 175
+// Body RVA 0xD59600   Wrapper RVA 0xE63570
+// 
+void MIAGameInstance__SetEventValue(MIAGameInstance *self,int FlagNo,int Value)
+
+{
+  *(int *)(*(longlong *)&self->field_0x400 + (longlong)FlagNo * 4) = Value;
+  return;
+}
+
+// MIAGameInstance:SetQuestSubjugation   [adapter]
+// void SetQuestSubjugation(const int32 EnemyId, const EWeaponKind WeaponKind)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 131
+// Body RVA 0xD596F0   Wrapper RVA 0xE63A90
+// Uses the reflected quest lists and a mark-refresh delegate for the editor. Script-specific quest events and display markers depend on level actors.
+void MIAGameInstance__SetQuestSubjugation(MIAGameInstance *self,int EnemyId,uchar WeaponKind)
+
+{
+  char cVar1;
+  longlong lVar2;
+  void *pvVar3;
+  undefined8 uVar4;
+  undefined4 in_register_00000014;
+  int iVar5;
+  undefined1 uVar6;
+  int Number;
+  undefined7 in_register_00000081;
+  
+  cVar1 = FUN_140d34fc0(&self->field_0x3b0,CONCAT44(in_register_00000014,EnemyId),
+                        CONCAT71(in_register_00000081,WeaponKind));
+  if (cVar1 == '\0') {
+    return;
+  }
+  Number = 0;
+  if ((self->PlayMapNo == 0x3c) || (self->PlayMapNo == 0x50)) {
+    uVar6 = 0;
+  }
+  else {
+    uVar6 = 1;
+  }
+  iVar5 = 0;
+  if (0 < *(int *)&self->field_0x3b8) {
+    do {
+      cVar1 = FUN_140d55300(self,iVar5,uVar6);
+      if (cVar1 != '\0') {
+        Number = Number + 1;
+      }
+      iVar5 = iVar5 + 1;
+    } while (iVar5 < *(int *)&self->field_0x3b8);
+  }
+  lVar2 = FUN_1424f4f50(self);
+  if ((lVar2 != 0) && (pvVar3 = (void *)FUN_1428ff020(lVar2), pvVar3 != (void *)0x0)) {
+    lVar2 = FUN_140ebb4b0();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar3 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar3 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      uVar4 = FUN_140ec7b70();
+      cVar1 = FUN_1410c1ee0(*(undefined8 *)((longlong)pvVar3 + 0x10),uVar4);
+      if (cVar1 != '\0') {
+        MIAQuestMarkInterface__event_SetNumber(pvVar3,Number);
+        pvVar3 = MIASingletonObject__GetInstance();
+        pvVar3 = *(void **)((longlong)pvVar3 + 0x48);
+        if ((pvVar3 != (void *)0x0) && (*(char *)((longlong)pvVar3 + 0x228) == '\0')) {
+          MIAAngelScriptLevel__event_ExtraEvent(pvVar3,'\x03',0);
+        }
+      }
+    }
+  }
+  return;
+}
+
+// MIAGameInstance:SetQuestSurveyCountup   [adapter]
+// void SetQuestSurveyCountup()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 120
+// Body RVA 0xD59720   Wrapper RVA 0xE63B50
+// Uses the reflected quest lists and a mark-refresh delegate for the editor. Script-specific quest events and display markers depend on level actors.
+void MIAGameInstance__SetQuestSurveyCountup(MIAGameInstance *self)
+
+{
+  char cVar1;
+  longlong lVar2;
+  void *pvVar3;
+  undefined8 uVar4;
+  int iVar5;
+  undefined1 uVar6;
+  int Number;
+  
+  cVar1 = FUN_140d35280(&self->field_0x3b0,self->PlayMapNo);
+  if (cVar1 == '\0') {
+    return;
+  }
+  Number = 0;
+  if ((self->PlayMapNo == 0x3c) || (self->PlayMapNo == 0x50)) {
+    uVar6 = 0;
+  }
+  else {
+    uVar6 = 1;
+  }
+  iVar5 = 0;
+  if (0 < *(int *)&self->field_0x3b8) {
+    do {
+      cVar1 = FUN_140d55300(self,iVar5,uVar6);
+      if (cVar1 != '\0') {
+        Number = Number + 1;
+      }
+      iVar5 = iVar5 + 1;
+    } while (iVar5 < *(int *)&self->field_0x3b8);
+  }
+  lVar2 = FUN_1424f4f50(self);
+  if ((lVar2 != 0) && (pvVar3 = (void *)FUN_1428ff020(lVar2), pvVar3 != (void *)0x0)) {
+    lVar2 = FUN_140ebb4b0();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar3 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar3 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      uVar4 = FUN_140ec7b70();
+      cVar1 = FUN_1410c1ee0(*(undefined8 *)((longlong)pvVar3 + 0x10),uVar4);
+      if (cVar1 != '\0') {
+        MIAQuestMarkInterface__event_SetNumber(pvVar3,Number);
+        pvVar3 = MIASingletonObject__GetInstance();
+        pvVar3 = *(void **)((longlong)pvVar3 + 0x48);
+        if ((pvVar3 != (void *)0x0) && (*(char *)((longlong)pvVar3 + 0x228) == '\0')) {
+          MIAAngelScriptLevel__event_ExtraEvent(pvVar3,'\x03',0);
+        }
+      }
+    }
+  }
+  return;
+}
+
+// MIAGameInstance:SetSupporter   [reconstructed]
+// int32 SetSupporter(const int32 SupporterID)
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 110
+// Body RVA 0xD59780   Wrapper RVA 0xE63C30
+// 
+int MIAGameInstance__SetSupporter(MIAGameInstance *self,int SupporterID)
+
+{
+  longlong lVar1;
+  int iVar2;
+  
+  iVar2 = 0;
+  if (0 < *(int *)&self->field_0x398) {
+    lVar1 = 0;
+    do {
+      if (*(int *)(*(longlong *)&self->field_0x390 + lVar1 * 4) == 0) {
+        *(int *)(*(longlong *)&self->field_0x390 + (longlong)iVar2 * 4) = SupporterID;
+        return iVar2;
+      }
+      iVar2 = iVar2 + 1;
+      lVar1 = lVar1 + 1;
+    } while (lVar1 < *(int *)&self->field_0x398);
+  }
+  return -1;
+}
+
+// MIAGameInstance:UpdateQuestMark   [adapter]
+// void UpdateQuestMark()
+// Source/MadeInAbyss/Private/MIAGameInstance.cpp line 89
+// Body RVA 0xD59A50   Wrapper RVA 0xE63DD0
+// Uses the reflected quest lists and a mark-refresh delegate for the editor. Script-specific quest events and display markers depend on level actors.
+void MIAGameInstance__UpdateQuestMark(MIAGameInstance *self)
+
+{
+  char cVar1;
+  longlong lVar2;
+  void *pvVar3;
+  undefined8 uVar4;
+  int iVar5;
+  undefined1 uVar6;
+  int Number;
+  
+  Number = 0;
+  if ((self->PlayMapNo == 0x3c) || (self->PlayMapNo == 0x50)) {
+    uVar6 = 0;
+  }
+  else {
+    uVar6 = 1;
+  }
+  iVar5 = 0;
+  if (0 < *(int *)&self->field_0x3b8) {
+    do {
+      cVar1 = FUN_140d55300(self,iVar5,uVar6);
+      if (cVar1 != '\0') {
+        Number = Number + 1;
+      }
+      iVar5 = iVar5 + 1;
+    } while (iVar5 < *(int *)&self->field_0x3b8);
+  }
+  lVar2 = FUN_1424f4f50(self);
+  if ((lVar2 != 0) && (pvVar3 = (void *)FUN_1428ff020(lVar2), pvVar3 != (void *)0x0)) {
+    lVar2 = FUN_140ebb4b0();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar3 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar3 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      uVar4 = FUN_140ec7b70();
+      cVar1 = FUN_1410c1ee0(*(undefined8 *)((longlong)pvVar3 + 0x10),uVar4);
+      if (cVar1 != '\0') {
+        MIAQuestMarkInterface__event_SetNumber(pvVar3,Number);
+        pvVar3 = MIASingletonObject__GetInstance();
+        pvVar3 = *(void **)((longlong)pvVar3 + 0x48);
+        if ((pvVar3 != (void *)0x0) && (*(char *)((longlong)pvVar3 + 0x228) == '\0')) {
+          MIAAngelScriptLevel__event_ExtraEvent(pvVar3,'\x03',0);
+        }
+      }
+    }
+  }
+  return;
+}

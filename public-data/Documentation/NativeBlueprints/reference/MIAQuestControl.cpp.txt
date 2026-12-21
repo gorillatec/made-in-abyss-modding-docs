@@ -1,0 +1,1078 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAQuestControl:CancelQuest   [adapter]
+// bool CancelQuest(const int32 ID)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 176
+// Body RVA 0xDEFD80   Wrapper RVA 0xEC6260
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+bool MIAQuestControl__CancelQuest(MIAQuestControl *self,int ID)
+
+{
+  undefined1 uVar1;
+  void *pvVar2;
+  
+  pvVar2 = MIAGameInstance__GetGameInstance();
+  if (pvVar2 == (void *)0x0) {
+    return false;
+  }
+  uVar1 = FUN_140d553a0(pvVar2,ID,self->field_0x38);
+  FUN_140d34b60((longlong)pvVar2 + 0x3b0,ID);
+  return (bool)uVar1;
+}
+
+// MIAQuestControl:CreateAcceptQuestList   [adapter]
+// FSimpleTabInfo CreateAcceptQuestList(UObject* Owner, const int32 InPageSize, const int32 InListIndex)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 168
+// Body RVA 0xDEFDF0   Wrapper RVA 0xEC62F0
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+void * MIAQuestControl__CreateAcceptQuestList
+                 (MIAQuestControl *self,void *resultBuffer,void *Owner,int InPageSize,
+                 int InListIndex)
+
+{
+  undefined8 *puVar1;
+  undefined8 uVar2;
+  ListCursor *self_00;
+  longlong alStack_28 [2];
+  
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  *(undefined8 *)((longlong)resultBuffer + 0x10) = 0;
+  puVar1 = (undefined8 *)FUN_140df0050(self,alStack_28,0);
+  if (resultBuffer != puVar1) {
+    if (*(longlong *)resultBuffer != 0) {
+      FUN_140f3d0b0();
+    }
+    *(undefined8 *)resultBuffer = *puVar1;
+    *puVar1 = 0;
+    *(undefined4 *)((longlong)resultBuffer + 8) = *(undefined4 *)(puVar1 + 1);
+    *(undefined4 *)((longlong)resultBuffer + 0xc) = *(undefined4 *)((longlong)puVar1 + 0xc);
+    puVar1[1] = 0;
+  }
+  if (alStack_28[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  FUN_1411f1300(Owner,&UNK_143344b70);
+  uVar2 = FUN_140e06d70();
+  self_00 = (ListCursor *)FUN_141206070(uVar2,Owner,0,0,0,0,0,0,0);
+  *(ListCursor **)((longlong)resultBuffer + 0x10) = self_00;
+  if (self_00 != (ListCursor *)0x0) {
+    ListCursor__Initialize(self_00,*(int *)((longlong)resultBuffer + 8),InPageSize,InListIndex);
+  }
+  return resultBuffer;
+}
+
+// MIAQuestControl:CreateQuestTabInfo   [adapter]
+// void CreateQuestTabInfo(const EQuestTabKind Kind, UObject* Owner, const int32 InPageSize, const int32 AttentionId, FSimpleTabInfo& TabInfo, bool& bChangeIndex)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 159
+// Body RVA 0xDEFEE0   Wrapper RVA 0xEC6450
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+void MIAQuestControl__CreateQuestTabInfo
+               (MIAQuestControl *self,uchar Kind,void *Owner,int InPageSize,int AttentionId,
+               void *TabInfo,bool *bChangeIndex)
+
+{
+  int iVar1;
+  undefined8 *puVar2;
+  undefined8 uVar3;
+  ListCursor *self_00;
+  int *piVar4;
+  undefined7 in_register_00000011;
+  int ListIndex;
+  longlong alStack_48 [4];
+  
+  if (TabInfo != alStack_48) {
+    if (*(longlong *)TabInfo != 0) {
+      FUN_140f3d0b0(*(longlong *)TabInfo,CONCAT71(in_register_00000011,Kind));
+    }
+    *(undefined8 *)TabInfo = 0;
+    *(undefined8 *)((longlong)TabInfo + 8) = 0;
+  }
+  *(undefined8 *)((longlong)TabInfo + 0x10) = 0;
+  ListIndex = 0;
+  *bChangeIndex = false;
+  puVar2 = (undefined8 *)FUN_140df0550(self,alStack_48,Kind);
+  if (TabInfo != puVar2) {
+    if (*(longlong *)TabInfo != 0) {
+      FUN_140f3d0b0();
+    }
+    *(undefined8 *)TabInfo = *puVar2;
+    *puVar2 = 0;
+    *(undefined4 *)((longlong)TabInfo + 8) = *(undefined4 *)(puVar2 + 1);
+    *(undefined4 *)((longlong)TabInfo + 0xc) = *(undefined4 *)((longlong)puVar2 + 0xc);
+    puVar2[1] = 0;
+  }
+  if (alStack_48[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  if (AttentionId != 0) {
+    iVar1 = 0;
+    if (0 < *(int *)((longlong)TabInfo + 8)) {
+      piVar4 = *(int **)TabInfo;
+      do {
+        if (*piVar4 == AttentionId) {
+          *bChangeIndex = true;
+          ListIndex = iVar1;
+          break;
+        }
+        iVar1 = iVar1 + 1;
+        piVar4 = piVar4 + 1;
+      } while (iVar1 < *(int *)((longlong)TabInfo + 8));
+    }
+  }
+  FUN_1411f1300(Owner,&UNK_143344b70);
+  uVar3 = FUN_140e06d70();
+  self_00 = (ListCursor *)FUN_141206070(uVar3,Owner,0,0,0,0,0,0,0);
+  *(ListCursor **)((longlong)TabInfo + 0x10) = self_00;
+  if (self_00 != (ListCursor *)0x0) {
+    ListCursor__Initialize(self_00,*(int *)((longlong)TabInfo + 8),InPageSize,ListIndex);
+  }
+  return;
+}
+
+// MIAQuestControl:GetExplorerInfo   [adapter]
+// void GetExplorerInfo(int32& Lv, int32& Exp, EWhistleRank& Whistle)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 151
+// Body RVA 0xDF04B0   Wrapper RVA 0xEC6640
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+void MIAQuestControl__GetExplorerInfo(MIAQuestControl *self,int *Lv,int *Exp,uchar *Whistle)
+
+{
+  longlong lVar1;
+  void *pvVar2;
+  
+  *Lv = 1;
+  *Exp = 0;
+  *Whistle = '\x02';
+  if (self->field_0x38 == '\0') {
+    pvVar2 = MIAGameInstance__GetGameInstance();
+    if (pvVar2 != (void *)0x0) {
+      *Lv = *(int *)((longlong)pvVar2 + 0x274);
+      *Exp = *(int *)((longlong)pvVar2 + 0x278);
+      *Whistle = *(uchar *)((longlong)pvVar2 + 0x270);
+    }
+  }
+  else {
+    lVar1 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar1 != 0) {
+      *Lv = *(int *)(lVar1 + 0x174);
+      *Exp = *(int *)(lVar1 + 0x178);
+      *Whistle = *(uchar *)(lVar1 + 0x170);
+      return;
+    }
+  }
+  return;
+}
+
+// MIAQuestControl:GetQuestListInfo   [adapter]
+// void GetQuestListInfo(const int32 ID, EQuestKindIcon& IcKind, bool& bCleared)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 144
+// Body RVA 0xDF0920   Wrapper RVA 0xEC6780
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+void MIAQuestControl__GetQuestListInfo(MIAQuestControl *self,int ID,uchar *IcKind,bool *bCleared)
+
+{
+  bool bVar1;
+  void *in_0;
+  longlong lVar2;
+  MIAFlagManagerSubsystem *self_00;
+  
+  *IcKind = '\x03';
+  *bCleared = false;
+  if (-1 < ID) {
+    if ((((int)((uint)ID >> 3) < *(int *)&self->field_0x48) &&
+        (((byte)(1 << ((byte)ID & 7)) &
+         *(byte *)((ulonglong)((uint)ID >> 3) + *(longlong *)&self->field_0x40)) != 0)) &&
+       (in_0 = MIAGameInstance__GetGameInstance(), in_0 != (void *)0x0)) {
+      lVar2 = FUN_140d7d4c0((ulonglong)(uint)ID);
+      self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0);
+      if ((lVar2 != 0) &&
+         (*IcKind = *(uchar *)(lVar2 + 0x31), self_00 != (MIAFlagManagerSubsystem *)0x0)) {
+        bVar1 = MIAFlagManagerSubsystem__IsClearedQuest(self_00,ID);
+        if ((bVar1) && (*(char *)(lVar2 + 0x30) == '\0')) {
+          bVar1 = true;
+        }
+        else {
+          bVar1 = false;
+        }
+        *bCleared = bVar1;
+      }
+    }
+  }
+  return;
+}
+
+// MIAQuestControl:GetQuestListState   [adapter]
+// void GetQuestListState(const int32 ID, bool& bNewed, ECUHInfoIcon& Icon)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 135
+// Body RVA 0xDF09F0   Wrapper RVA 0xEC68A0
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+void MIAQuestControl__GetQuestListState(MIAQuestControl *self,int ID,bool *bNewed,uchar *Icon)
+
+{
+  char cVar1;
+  void *pvVar2;
+  bool bVar3;
+  uint uVar4;
+  byte bVar5;
+  
+  *bNewed = false;
+  *Icon = '\x02';
+  if (-1 < ID) {
+    uVar4 = (uint)ID >> 3;
+    if ((((int)uVar4 < *(int *)&self->field_0x48) &&
+        (bVar5 = (byte)(1 << ((byte)ID & 7)),
+        (*(byte *)(*(longlong *)&self->field_0x40 + (ulonglong)uVar4) & bVar5) != 0)) &&
+       (pvVar2 = MIAGameInstance__GetGameInstance(), pvVar2 != (void *)0x0)) {
+      if (((int)uVar4 < *(int *)&self->field_0x58) &&
+         ((*(byte *)(*(longlong *)&self->field_0x50 + (ulonglong)uVar4) & bVar5) != 0)) {
+        bVar3 = true;
+      }
+      else {
+        bVar3 = false;
+      }
+      *bNewed = bVar3;
+      cVar1 = func_0x000140d34e50((longlong)pvVar2 + 0x3b0,ID);
+      if (cVar1 != '\0') {
+        *Icon = '\0';
+        cVar1 = FUN_140d553a0(pvVar2,ID,self->field_0x38);
+        if (cVar1 != '\0') {
+          *Icon = '\x01';
+        }
+      }
+      if (*bNewed != false) {
+        if (self->field_0x39 == '\0') {
+          if (*Icon != '\x01') {
+            *Icon = '\x02';
+            return;
+          }
+        }
+        else if (*Icon == '\x02') {
+          return;
+        }
+        *bNewed = false;
+      }
+    }
+  }
+  return;
+}
+
+// MIAQuestControl:GetQuestTarget   [adapter]
+// TArray<FMIADrawTargetInfo> GetQuestTarget(const int32 ID) const
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 110
+// Body RVA 0xDF0AE0   Wrapper RVA 0xEC69C0
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+void * MIAQuestControl__GetQuestTarget(MIAQuestControl *self,void *resultBuffer,int ID)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  undefined4 *puVar3;
+  int iVar4;
+  uint uVar5;
+  undefined8 uVar6;
+  bool bVar7;
+  bool bVar8;
+  int iVar9;
+  int iVar10;
+  undefined4 uVar11;
+  longlong lVar12;
+  void *pvVar13;
+  MIAFlagManagerSubsystem *self_00;
+  longlong lVar14;
+  undefined8 *puVar15;
+  int iVar16;
+  longlong *plVar17;
+  longlong lVar18;
+  char cStackX_20;
+  undefined8 uStack_110;
+  longlong *plStack_108;
+  int iStack_100;
+  undefined8 uStack_f8;
+  int iStack_f0;
+  undefined8 uStack_e8;
+  longlong *plStack_e0;
+  int iStack_d8;
+  undefined8 uStack_d0;
+  undefined4 uStack_c8;
+  undefined8 uStack_c0;
+  longlong *plStack_b8;
+  undefined4 uStack_b0;
+  undefined8 uStack_a8;
+  undefined4 uStack_a0;
+  undefined8 uStack_98;
+  longlong *plStack_90;
+  undefined4 uStack_88;
+  undefined4 uStack_80;
+  undefined4 uStack_7c;
+  undefined1 auStack_78 [8];
+  longlong *plStack_70;
+  undefined1 auStack_60 [8];
+  longlong *plStack_58;
+  
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  FUN_140660fc0(resultBuffer,3);
+  lVar12 = FUN_140d7d4c0((ulonglong)(uint)ID);
+  if (lVar12 == 0) {
+    return resultBuffer;
+  }
+  pvVar13 = MIAGameInstance__GetGameInstance();
+  self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(pvVar13);
+  bVar7 = false;
+  if (self_00 != (MIAFlagManagerSubsystem *)0x0) {
+    bVar8 = MIAFlagManagerSubsystem__IsClearedQuest(self_00,ID);
+    bVar7 = false;
+    if ((bVar8) && (*(char *)(lVar12 + 0x30) == '\0')) {
+      bVar7 = true;
+    }
+  }
+  switch(*(undefined1 *)(lVar12 + 0x2e)) {
+  case 1:
+    iVar16 = 0;
+    if (0 < *(int *)(lVar12 + 0x40)) {
+      lVar18 = 0;
+      do {
+        FUN_140f4f560(&uStack_110);
+        uStack_f8 = 0;
+        iVar4 = *(int *)(lVar18 + *(longlong *)(lVar12 + 0x38));
+        puVar15 = MIADatabaseFunctionLibrary__GetItemName(auStack_78,iVar4);
+        plVar1 = plStack_70;
+        uVar6 = *puVar15;
+        plVar17 = (longlong *)puVar15[1];
+        *puVar15 = uStack_110;
+        puVar15[1] = plStack_108;
+        iStack_100 = *(int *)(puVar15 + 2);
+        uStack_110 = uVar6;
+        plStack_108 = plVar17;
+        if (plStack_70 != (longlong *)0x0) {
+          LOCK();
+          plVar17 = plStack_70 + 1;
+          lVar14 = *plVar17;
+          *(int *)plVar17 = (int)*plVar17 + -1;
+          UNLOCK();
+          if ((int)lVar14 == 1) {
+            (**(code **)*plStack_70)(plStack_70);
+            LOCK();
+            piVar2 = (int *)((longlong)plVar1 + 0xc);
+            iVar9 = *piVar2;
+            *piVar2 = *piVar2 + -1;
+            UNLOCK();
+            if (iVar9 == 1) {
+              (**(code **)(*plVar1 + 8))(plVar1,1);
+            }
+          }
+        }
+        uVar11 = *(undefined4 *)(lVar18 + 4 + *(longlong *)(lVar12 + 0x38));
+        uStack_f8 = CONCAT44(uVar11,(int)uStack_f8);
+        if (bVar7) {
+          uStack_f8 = CONCAT44(uVar11,uVar11);
+        }
+        else {
+          iVar9 = 0;
+          bVar8 = MIADatabaseFunctionLibrary__IsImportantItem(iVar4);
+          if (bVar8) {
+            pvVar13 = MIAGameInstance__GetGameInstance();
+            if (pvVar13 != (void *)0x0) {
+              iVar9 = func_0x000140dd1830((longlong)pvVar13 + 0x358,iVar4);
+            }
+          }
+          else {
+            lVar14 = FUN_140de8700(self);
+            if (lVar14 != 0) {
+              iVar9 = func_0x000140dcf480(lVar14,iVar4);
+            }
+          }
+          iVar10 = uStack_f8._4_4_;
+          if (iVar9 <= uStack_f8._4_4_) {
+            iVar10 = iVar9;
+          }
+          uStack_f8 = CONCAT44(uStack_f8._4_4_,iVar10);
+        }
+        iVar9 = *(int *)((longlong)resultBuffer + 8);
+        *(int *)((longlong)resultBuffer + 8) = iVar9 + 1;
+        if (*(int *)((longlong)resultBuffer + 0xc) < iVar9 + 1) {
+          FUN_1406606c0(resultBuffer,iVar9);
+        }
+        plVar17 = plStack_108;
+        piVar2 = (int *)(*(longlong *)resultBuffer + (longlong)iVar9 * 0x28);
+        *piVar2 = iVar4;
+        *(undefined8 *)(piVar2 + 2) = uStack_110;
+        *(longlong **)(piVar2 + 4) = plStack_108;
+        if (plStack_108 != (longlong *)0x0) {
+          LOCK();
+          *(int *)(plStack_108 + 1) = (int)plStack_108[1] + 1;
+          UNLOCK();
+        }
+        piVar2[6] = iStack_100;
+        piVar2[8] = (int)uStack_f8;
+        piVar2[9] = uStack_f8._4_4_;
+        if (plStack_108 != (longlong *)0x0) {
+          LOCK();
+          plVar1 = plStack_108 + 1;
+          lVar14 = *plVar1;
+          *(int *)plVar1 = (int)*plVar1 + -1;
+          UNLOCK();
+          if ((int)lVar14 == 1) {
+            (**(code **)*plStack_108)(plStack_108);
+            LOCK();
+            piVar2 = (int *)((longlong)plVar17 + 0xc);
+            iVar4 = *piVar2;
+            *piVar2 = *piVar2 + -1;
+            UNLOCK();
+            if (iVar4 == 1) {
+              (**(code **)(*plVar17 + 8))(plVar17,1);
+            }
+          }
+        }
+        iVar16 = iVar16 + 1;
+        lVar18 = lVar18 + 8;
+      } while (iVar16 < *(int *)(lVar12 + 0x40));
+    }
+    break;
+  case 2:
+  case 0xb:
+  case 0xd:
+  case 0xe:
+  case 0xf:
+  case 0x10:
+    if (pvVar13 == (void *)0x0) {
+      cStackX_20 = '\0';
+    }
+    else {
+      cStackX_20 = func_0x000140d34e50((longlong)pvVar13 + 0x3b0,ID);
+    }
+    iVar16 = 0;
+    if (0 < *(int *)(lVar12 + 0x50)) {
+      lVar18 = 0;
+      do {
+        iStack_f0 = 0;
+        FUN_140f4f560(&uStack_e8);
+        uStack_d0 = 0;
+        iStack_f0 = *(int *)(lVar18 + *(longlong *)(lVar12 + 0x48));
+        puVar15 = MIADatabaseFunctionLibrary__GetMonsterName(auStack_60,iStack_f0);
+        plVar1 = plStack_58;
+        uVar6 = *puVar15;
+        plVar17 = (longlong *)puVar15[1];
+        *puVar15 = uStack_e8;
+        puVar15[1] = plStack_e0;
+        iStack_d8 = *(int *)(puVar15 + 2);
+        uStack_e8 = uVar6;
+        plStack_e0 = plVar17;
+        if (plStack_58 != (longlong *)0x0) {
+          LOCK();
+          plVar17 = plStack_58 + 1;
+          lVar14 = *plVar17;
+          *(int *)plVar17 = (int)*plVar17 + -1;
+          UNLOCK();
+          if ((int)lVar14 == 1) {
+            (**(code **)*plStack_58)(plStack_58);
+            LOCK();
+            piVar2 = (int *)((longlong)plVar1 + 0xc);
+            iVar4 = *piVar2;
+            *piVar2 = *piVar2 + -1;
+            UNLOCK();
+            if (iVar4 == 1) {
+              (**(code **)(*plVar1 + 8))(plVar1,1);
+            }
+          }
+        }
+        uVar11 = *(undefined4 *)(lVar18 + 4 + *(longlong *)(lVar12 + 0x48));
+        uStack_d0 = CONCAT44(uVar11,(int)uStack_d0);
+        if (bVar7) {
+          uStack_d0 = CONCAT44(uVar11,uVar11);
+        }
+        else if (cStackX_20 != '\0') {
+          uVar11 = func_0x000140d34d80((longlong)pvVar13 + 0x3b0,ID,iVar16);
+          uStack_d0 = CONCAT44(uStack_d0._4_4_,uVar11);
+        }
+        iVar4 = *(int *)((longlong)resultBuffer + 8);
+        *(int *)((longlong)resultBuffer + 8) = iVar4 + 1;
+        if (*(int *)((longlong)resultBuffer + 0xc) < iVar4 + 1) {
+          FUN_1406606c0(resultBuffer,iVar4);
+        }
+        plVar17 = plStack_e0;
+        piVar2 = (int *)(*(longlong *)resultBuffer + (longlong)iVar4 * 0x28);
+        *piVar2 = iStack_f0;
+        *(undefined8 *)(piVar2 + 2) = uStack_e8;
+        *(longlong **)(piVar2 + 4) = plStack_e0;
+        if (plStack_e0 != (longlong *)0x0) {
+          LOCK();
+          *(int *)(plStack_e0 + 1) = (int)plStack_e0[1] + 1;
+          UNLOCK();
+        }
+        piVar2[6] = iStack_d8;
+        piVar2[8] = (int)uStack_d0;
+        piVar2[9] = uStack_d0._4_4_;
+        if (plStack_e0 != (longlong *)0x0) {
+          LOCK();
+          plVar1 = plStack_e0 + 1;
+          lVar14 = *plVar1;
+          *(int *)plVar1 = (int)*plVar1 + -1;
+          UNLOCK();
+          if ((int)lVar14 == 1) {
+            (**(code **)*plStack_e0)(plStack_e0);
+            LOCK();
+            piVar2 = (int *)((longlong)plVar17 + 0xc);
+            iVar4 = *piVar2;
+            *piVar2 = *piVar2 + -1;
+            UNLOCK();
+            if (iVar4 == 1) {
+              (**(code **)(*plVar17 + 8))(plVar17,1);
+            }
+          }
+        }
+        iVar16 = iVar16 + 1;
+        lVar18 = lVar18 + 8;
+      } while (iVar16 < *(int *)(lVar12 + 0x50));
+    }
+    break;
+  case 3:
+    uStack_a0 = 0;
+    FUN_140f4f560(&uStack_98);
+    uVar11 = *(undefined4 *)(lVar12 + 0x5c);
+    uStack_80 = 0;
+    uStack_7c = uVar11;
+    if (!bVar7) {
+      uVar11 = func_0x000140d34d80((longlong)pvVar13 + 0x3b0,ID,0);
+    }
+    iVar16 = *(int *)((longlong)resultBuffer + 8);
+    *(int *)((longlong)resultBuffer + 8) = iVar16 + 1;
+    uStack_80 = uVar11;
+    if (*(int *)((longlong)resultBuffer + 0xc) < iVar16 + 1) {
+      FUN_1406606c0(resultBuffer,iVar16);
+    }
+    puVar3 = (undefined4 *)(*(longlong *)resultBuffer + (longlong)iVar16 * 0x28);
+    *puVar3 = uStack_a0;
+    *(undefined8 *)(puVar3 + 2) = uStack_98;
+    *(longlong **)(puVar3 + 4) = plStack_90;
+    if (plStack_90 != (longlong *)0x0) {
+      LOCK();
+      *(int *)(plStack_90 + 1) = (int)plStack_90[1] + 1;
+      UNLOCK();
+    }
+    puVar3[6] = uStack_88;
+    puVar3[8] = uStack_80;
+    puVar3[9] = uStack_7c;
+    plVar17 = plStack_90;
+code_r0x000140df1031:
+    if (plVar17 != (longlong *)0x0) {
+      LOCK();
+      plVar1 = plVar17 + 1;
+      lVar12 = *plVar1;
+      *(int *)plVar1 = (int)*plVar1 + -1;
+      UNLOCK();
+      if ((int)lVar12 == 1) {
+        (**(code **)*plVar17)(plVar17);
+        LOCK();
+        piVar2 = (int *)((longlong)plVar17 + 0xc);
+        iVar16 = *piVar2;
+        *piVar2 = *piVar2 + -1;
+        UNLOCK();
+        if (iVar16 == 1) {
+          (**(code **)(*plVar17 + 8))(plVar17,1);
+        }
+      }
+    }
+    break;
+  case 4:
+  case 5:
+  case 6:
+  case 7:
+  case 9:
+  case 10:
+  case 0xc:
+    break;
+  case 8:
+    if (0 < *(int *)(lVar12 + 0x40)) {
+      uStack_c8 = 0;
+      FUN_140f4f560(&uStack_c0);
+      uVar5 = *(uint *)(*(longlong *)(lVar12 + 0x38) + 4);
+      uStack_a8 = (ulonglong)uVar5 << 0x20;
+      if (bVar7) {
+        uStack_a8 = CONCAT44(uVar5,uVar5);
+      }
+      else {
+        uVar11 = func_0x000140d34d80((longlong)pvVar13 + 0x3b0,ID,0);
+        uStack_a8 = CONCAT44(uStack_a8._4_4_,uVar11);
+      }
+      iVar16 = *(int *)((longlong)resultBuffer + 8);
+      *(int *)((longlong)resultBuffer + 8) = iVar16 + 1;
+      if (*(int *)((longlong)resultBuffer + 0xc) < iVar16 + 1) {
+        FUN_1406606c0(resultBuffer,iVar16);
+      }
+      puVar3 = (undefined4 *)(*(longlong *)resultBuffer + (longlong)iVar16 * 0x28);
+      *puVar3 = uStack_c8;
+      *(undefined8 *)(puVar3 + 2) = uStack_c0;
+      *(longlong **)(puVar3 + 4) = plStack_b8;
+      if (plStack_b8 != (longlong *)0x0) {
+        LOCK();
+        *(int *)(plStack_b8 + 1) = (int)plStack_b8[1] + 1;
+        UNLOCK();
+      }
+      puVar3[6] = uStack_b0;
+      puVar3[8] = (undefined4)uStack_a8;
+      puVar3[9] = uStack_a8._4_4_;
+      plVar17 = plStack_b8;
+      goto code_r0x000140df1031;
+    }
+    break;
+  default:
+    goto LAB_140df107c;
+  }
+LAB_140df107c:
+  return resultBuffer;
+}
+
+// MIAQuestControl:Initialize   [adapter]
+// void Initialize(UMIACharacterStatus* InStatus, UObject* InBackPack, const bool bInIsAbyss, const bool bInIsUnion)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 85
+// Body RVA 0xDF10D0   Wrapper RVA 0xEC6B50
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+void MIAQuestControl__Initialize
+               (MIAQuestControl *self,void *InStatus,void *InBackPack,bool bInIsAbyss,
+               bool bInIsUnion)
+
+{
+  FUN_141212650(&self->field_0x28);
+  FUN_141212650(&self->field_0x30,InBackPack);
+  self->field_0x38 = bInIsAbyss;
+  self->field_0x39 = bInIsUnion;
+  return;
+}
+
+// MIAQuestControl:IsQuestTearmsTarget   [reconstructed]
+// bool IsQuestTearmsTarget(const int32 ID) const
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 76
+// Body RVA 0xDF1160   Wrapper RVA 0xEC6D30
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAQuestControl__IsQuestTearmsTarget(MIAQuestControl *self,int ID)
+
+{
+  char cVar1;
+  longlong lVar2;
+  
+  lVar2 = FUN_140d7d4c0((ulonglong)(uint)ID);
+  if (lVar2 == 0) {
+    return true;
+  }
+  cVar1 = FUN_140f737b0(lVar2 + 0x60);
+  return cVar1 == '\x01';
+}
+
+// MIAQuestControl:IsReleasedQuest   [reconstructed]
+// bool IsReleasedQuest(const int32 ID) const
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 72
+// Body RVA 0xDF1190   Wrapper RVA 0xEC6DC0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAQuestControl__IsReleasedQuest(MIAQuestControl *self,int ID)
+
+{
+  if (-1 < ID) {
+    if (((int)((uint)ID >> 3) < *(int *)&self->field_0x48) &&
+       (((byte)(1 << ((byte)ID & 7)) &
+        *(byte *)((ulonglong)((uint)ID >> 3) + *(longlong *)&self->field_0x40)) != 0)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIAQuestControl:LiquidateQuest   [adapter]
+// void LiquidateQuest(const int32 ID, const bool bSubtraction)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 43
+// Body RVA 0xDF11D0   Wrapper RVA 0xEC6E50
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+void MIAQuestControl__LiquidateQuest(MIAQuestControl *self,int ID,bool bSubtraction)
+
+{
+  byte *pbVar1;
+  int iVar2;
+  longlong *plVar3;
+  bool bVar4;
+  char cVar5;
+  int iVar6;
+  MIAGameInstance *self_00;
+  longlong lVar7;
+  void *pvVar8;
+  longlong lVar9;
+  MIACharacterStatus *pMVar10;
+  undefined8 uVar11;
+  MIAFlagManagerSubsystem *self_01;
+  int iVar12;
+  longlong lVar13;
+  int iVar14;
+  
+  self_00 = MIAGameInstance__GetGameInstance();
+  if ((self_00 != (MIAGameInstance *)0x0) &&
+     (lVar7 = FUN_140d7d4c0((ulonglong)(uint)ID), lVar7 != 0)) {
+    bVar4 = false;
+    iVar14 = 0;
+    if ((*(char *)(lVar7 + 0x2e) == '\x01') &&
+       ((bSubtraction && (iVar12 = 0, 0 < *(int *)(lVar7 + 0x40))))) {
+      lVar13 = 0;
+      do {
+        iVar2 = *(int *)(*(longlong *)(lVar7 + 0x38) + lVar13);
+        if (0 < iVar2) {
+          if (*(int *)(*(longlong *)(lVar7 + 0x38) + 4 + lVar13) != 0) {
+            bVar4 = MIADatabaseFunctionLibrary__IsImportantItem(iVar2);
+            if (bVar4) {
+              pvVar8 = MIAGameInstance__GetGameInstance();
+              if (pvVar8 != (void *)0x0) {
+                (**(code **)(*(longlong *)((longlong)pvVar8 + 0x358) + 0xa0))
+                          ((longlong *)((longlong)pvVar8 + 0x358),iVar2);
+              }
+            }
+            else {
+              lVar9 = FUN_140de8700(self);
+              if (lVar9 != 0) {
+                FUN_140dcec10(lVar9,iVar2);
+                if (self->field_0x38 == '\0') {
+                  iVar6 = func_0x000140dcf480(lVar9,iVar2);
+                  if (iVar6 < 1) {
+                    if (self->field_0x38 == '\0') {
+                      pvVar8 = MIAGameInstance__GetGameInstance();
+                      if (pvVar8 != (void *)0x0) {
+                        lVar9 = (longlong)pvVar8 + 0x2b0;
+                        goto LAB_140df132d;
+                      }
+                    }
+                    else {
+                      lVar9 = func_0x0001412147f0(&self->field_0x28);
+                      if (lVar9 != 0) {
+                        lVar9 = lVar9 + 0x1b0;
+LAB_140df132d:
+                        if (lVar9 != 0) {
+                          func_0x000140ddd470(lVar9,iVar2);
+                        }
+                      }
+                    }
+                  }
+                }
+                else {
+                  pMVar10 = (MIACharacterStatus *)func_0x0001412147f0(&self->field_0x28);
+                  if (pMVar10 != (MIACharacterStatus *)0x0) {
+                    MIACharacterStatus__UpdateSelectItemInfo(pMVar10,iVar2,true);
+                  }
+                }
+              }
+            }
+          }
+          bVar4 = true;
+        }
+        iVar12 = iVar12 + 1;
+        lVar13 = lVar13 + 8;
+      } while (iVar12 < *(int *)(lVar7 + 0x40));
+    }
+    if (0 < *(int *)(lVar7 + 0x78)) {
+      MIAGameInstance__AddMoney(self_00,*(int *)(lVar7 + 0x78));
+    }
+    iVar12 = *(int *)(lVar7 + 0x7c);
+    if ((0 < iVar12) &&
+       ((pvVar8 = MIAGameInstance__GetGameInstance(), pvVar8 == (void *)0x0 ||
+        (*(char *)((longlong)pvVar8 + 0x388) == '\0')))) {
+      if (self->field_0x38 == '\0') {
+        if (pvVar8 != (void *)0x0) {
+          FUN_140dd41e0((longlong)pvVar8 + 0x238,iVar12);
+        }
+      }
+      else {
+        pMVar10 = (MIACharacterStatus *)func_0x0001412147f0(&self->field_0x28);
+        if (pMVar10 != (MIACharacterStatus *)0x0) {
+          MIACharacterStatus__AddExplorerExp(pMVar10,iVar12,false);
+        }
+      }
+    }
+    if (0 < *(int *)(lVar7 + 0x88)) {
+      lVar13 = 0;
+      do {
+        iVar12 = *(int *)(lVar13 + *(longlong *)(lVar7 + 0x80));
+        if (0 < iVar12) {
+          iVar2 = *(int *)(lVar13 + 4 + *(longlong *)(lVar7 + 0x80));
+          if ((iVar2 != 0) && (pvVar8 = MIAGameInstance__GetGameInstance(), pvVar8 != (void *)0x0))
+          {
+            uVar11 = FUN_1424f4f50(pvVar8);
+            FUN_140ddf2e0(uVar11,iVar12,iVar2,self->field_0x38,0);
+          }
+          bVar4 = true;
+        }
+        iVar14 = iVar14 + 1;
+        lVar13 = lVar13 + 0x10;
+      } while (iVar14 < *(int *)(lVar7 + 0x88));
+    }
+    if (((bVar4) && (self->field_0x38 != '\0')) &&
+       (lVar7 = func_0x0001412147f0(&self->field_0x30), lVar7 != 0)) {
+      uVar11 = FUN_140e20700();
+      cVar5 = FUN_1410c1ee0(*(undefined8 *)(lVar7 + 0x10),uVar11);
+      if (cVar5 != '\0') {
+        FUN_140e21240(lVar7);
+      }
+      lVar13 = FUN_140e1fdf0();
+      if (((*(int *)(lVar13 + 0x38) <= *(int *)(*(longlong *)(lVar7 + 0x10) + 0x38)) &&
+          (*(longlong *)
+            (*(longlong *)(*(longlong *)(lVar7 + 0x10) + 0x30) +
+            (longlong)*(int *)(lVar13 + 0x38) * 8) == lVar13 + 0x30)) &&
+         (plVar3 = *(longlong **)(lVar7 + 0xa0), plVar3 != (longlong *)0x0)) {
+        lVar7 = FUN_140eb5be0();
+        if ((*(int *)(lVar7 + 0x38) <= *(int *)(plVar3[2] + 0x38)) &&
+           (*(longlong *)(*(longlong *)(plVar3[2] + 0x30) + (longlong)*(int *)(lVar7 + 0x38) * 8) ==
+            lVar7 + 0x30)) {
+          (**(code **)(*plVar3 + 0x9b0))(plVar3);
+        }
+      }
+    }
+    FUN_140d34b60(&self_00->field_0x3b0,ID);
+    self_01 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(self_00);
+    if (self_01 != (MIAFlagManagerSubsystem *)0x0) {
+      MIAFlagManagerSubsystem__ClearQuestFlagOn(self_01,ID);
+    }
+    if (-1 < ID) {
+      if ((int)((uint)ID >> 3) < *(int *)&self->field_0x58) {
+        pbVar1 = (byte *)(*(longlong *)&self->field_0x50 + (ulonglong)((uint)ID >> 3));
+        *pbVar1 = *pbVar1 & ((byte)(1 << (ID & 7U)) ^ 0xff);
+      }
+    }
+  }
+  return;
+}
+
+// MIAQuestControl:ListDecideFunc   [adapter]
+// void ListDecideFunc(const int32 ID, ECUHDecideKind& DecideKind)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 33
+// Body RVA 0xDF1530   Wrapper RVA 0xEC6F10
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+void MIAQuestControl__ListDecideFunc(MIAQuestControl *self,int ID,uchar *DecideKind)
+
+{
+  char cVar1;
+  bool bVar2;
+  void *in_0;
+  MIAFlagManagerSubsystem *self_00;
+  longlong lVar3;
+  
+  *DecideKind = '\0';
+  if (-1 < ID) {
+    if ((((int)((uint)ID >> 3) < *(int *)&self->field_0x48) &&
+        (((byte)(1 << ((byte)ID & 7)) &
+         *(byte *)((ulonglong)((uint)ID >> 3) + *(longlong *)&self->field_0x40)) != 0)) &&
+       (in_0 = MIAGameInstance__GetGameInstance(), in_0 != (void *)0x0)) {
+      cVar1 = func_0x000140d34e50((longlong)in_0 + 0x3b0,ID);
+      if (cVar1 == '\0') {
+        self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0);
+        if (((self_00 != (MIAFlagManagerSubsystem *)0x0) &&
+            (lVar3 = FUN_140d7d4c0((ulonglong)(uint)ID), lVar3 != 0)) &&
+           ((bVar2 = MIAFlagManagerSubsystem__IsClearedQuest(self_00,ID), !bVar2 ||
+            (*(char *)(lVar3 + 0x30) != '\0')))) {
+          *DecideKind = '\x01';
+        }
+      }
+      else {
+        cVar1 = FUN_140d553a0(in_0,ID,self->field_0x38);
+        if (cVar1 == '\0') {
+          bVar2 = LibUtilities__IsHiddenEd((void *)(ulonglong)(uint)ID);
+          if (bVar2) {
+            *DecideKind = '\x02';
+          }
+        }
+        else {
+          *DecideKind = '\x03';
+        }
+      }
+    }
+  }
+  return;
+}
+
+// MIAQuestControl:OrderQuest   [adapter]
+// bool OrderQuest(const int32 ID)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 26
+// Body RVA 0xDF1620   Wrapper RVA 0xEC6FE0
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+bool MIAQuestControl__OrderQuest(MIAQuestControl *self,int ID)
+
+{
+  byte bVar1;
+  char cVar2;
+  ulonglong uVar3;
+  bool bVar4;
+  int iVar5;
+  int iVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  MIAPlayerBase *self_00;
+  longlong lVar9;
+  void *pvVar10;
+  MIAGameInstance *self_01;
+  uint *puVar11;
+  undefined8 unaff_RDI;
+  undefined8 in_R9;
+  longlong lVar12;
+  
+  self_01 = MIAGameInstance__GetGameInstance();
+  if (self_01 == (MIAGameInstance *)0x0) {
+    return false;
+  }
+  MIAGameInstance__AddQuest(self_01,ID);
+  cVar2 = self->field_0x38;
+  iVar5 = func_0x000140d34c80(&self_01->field_0x3b0,ID,cVar2,in_R9,unaff_RDI);
+  if (iVar5 == -1) {
+    return false;
+  }
+  if ((iVar5 < 0) || (*(int *)&self_01->field_0x3b8 <= iVar5)) {
+    return false;
+  }
+  puVar11 = (uint *)((longlong)iVar5 * 0x20 + *(longlong *)&self_01->field_0x3b0);
+  lVar7 = FUN_140d7d4c0((ulonglong)*puVar11);
+  if (lVar7 == 0) {
+    return false;
+  }
+  bVar1 = *(byte *)(lVar7 + 0x2e);
+  if (bVar1 != 1) {
+    if (0x10 < bVar1) {
+      return false;
+    }
+    if ((0x1e9fcU >> (bVar1 & 0x1f) & 1) == 0) {
+      return false;
+    }
+    return (bool)(char)puVar11[2];
+  }
+  uVar8 = FUN_1424f4f50(self_01);
+  lVar7 = FUN_140d7d4c0((ulonglong)*puVar11);
+  if ((lVar7 == 0) || (*(char *)(lVar7 + 0x2e) != '\x01')) {
+    return false;
+  }
+  if (cVar2 == '\0') {
+    pvVar10 = MIAGameInstance__GetGameInstance();
+    if (pvVar10 != (void *)0x0) {
+      lVar9 = (longlong)pvVar10 + 0x300;
+      goto code_r0x000140de5622;
+    }
+  }
+  else {
+    self_00 = (MIAPlayerBase *)FUN_1424f3900(uVar8,0);
+    if (self_00 != (MIAPlayerBase *)0x0) {
+      lVar9 = FUN_140eb5be0();
+      if (((*(int *)(lVar9 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+          (*(longlong *)
+            (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+            (longlong)*(int *)(lVar9 + 0x38) * 8) == lVar9 + 0x30)) &&
+         (pvVar10 = MIAPlayerBase__GetBackPackComponent(self_00), pvVar10 != (void *)0x0)) {
+        lVar9 = (longlong)pvVar10 + 0xb8;
+        goto code_r0x000140de5622;
+      }
+    }
+  }
+  lVar9 = 0;
+code_r0x000140de5622:
+  pvVar10 = MIAGameInstance__GetGameInstance();
+  iVar5 = 0;
+  if (0 < *(int *)(lVar7 + 0x40)) {
+    lVar12 = 0;
+    do {
+      uVar3 = *(ulonglong *)(lVar12 + *(longlong *)(lVar7 + 0x38));
+      if ((int)uVar3 != 0) {
+        iVar6 = 0;
+        bVar4 = MIADatabaseFunctionLibrary__IsImportantItem((int)uVar3);
+        if (bVar4) {
+          if (pvVar10 != (void *)0x0) {
+            iVar6 = func_0x000140dd1830((longlong)pvVar10 + 0x358,uVar3 & 0xffffffff);
+          }
+        }
+        else if (lVar9 != 0) {
+          iVar6 = func_0x000140dcf480(lVar9,uVar3 & 0xffffffff);
+        }
+        if (iVar6 < (int)(uVar3 >> 0x20)) {
+          return false;
+        }
+      }
+      iVar5 = iVar5 + 1;
+      lVar12 = lVar12 + 8;
+    } while (iVar5 < *(int *)(lVar7 + 0x40));
+  }
+  return true;
+}
+
+// MIAQuestControl:UpdateQuestTabInfo   [adapter]
+// void UpdateQuestTabInfo(UPARAM(Ref) FSimpleTabInfo& Tab, const bool bUpdate, const EQuestTabKind Kind)
+// Source/MadeInAbyss/Private/MIAQuestControl.cpp line 15
+// Body RVA 0xDF1680   Wrapper RVA 0xEC7070
+// Editor quest simulation uses the current game instance, public quest rows and available flags. Story-only conditions, callbacks and uncommon reward cases remain approximate.
+void MIAQuestControl__UpdateQuestTabInfo(MIAQuestControl *self,void *Tab,bool bUpdate,uchar Kind)
+
+{
+  int iVar1;
+  int iVar2;
+  longlong *plVar3;
+  undefined8 *puVar4;
+  longlong lVar5;
+  int *piVar6;
+  int iVar7;
+  int iVar8;
+  undefined7 in_register_00000081;
+  bool bVar9;
+  longlong alStack_38 [2];
+  longlong alStack_28 [2];
+  
+  iVar7 = 0;
+  if (*(longlong *)((longlong)Tab + 0x10) != 0) {
+    iVar8 = *(int *)(*(longlong *)((longlong)Tab + 0x10) + 0x38);
+    if ((iVar8 < 0) || (*(int *)((longlong)Tab + 8) <= iVar8)) {
+      iVar8 = -1;
+    }
+    else {
+      iVar8 = *(int *)(*(longlong *)Tab + (longlong)iVar8 * 4);
+    }
+    bVar9 = self->field_0x39 == '\0';
+    if (bVar9) {
+      puVar4 = (undefined8 *)FUN_140df0550(self,alStack_38,Kind);
+    }
+    else {
+      puVar4 = (undefined8 *)FUN_140df0050(self,alStack_28,CONCAT71(in_register_00000081,1));
+    }
+    if (Tab != puVar4) {
+      if (*(longlong *)Tab != 0) {
+        FUN_140f3d0b0();
+      }
+      *(undefined8 *)Tab = *puVar4;
+      *puVar4 = 0;
+      *(undefined4 *)((longlong)Tab + 8) = *(undefined4 *)(puVar4 + 1);
+      *(undefined4 *)((longlong)Tab + 0xc) = *(undefined4 *)((longlong)puVar4 + 0xc);
+      puVar4[1] = 0;
+    }
+    if ((bVar9) && (alStack_38[0] != 0)) {
+      FUN_140f3d0b0();
+    }
+    if ((!bVar9) && (alStack_28[0] != 0)) {
+      FUN_140f3d0b0();
+    }
+    if (*(int *)((longlong)Tab + 8) != *(int *)&(*(ListCursor **)((longlong)Tab + 0x10))->field_0x30
+       ) {
+      ListCursor__ChangeListSize(*(ListCursor **)((longlong)Tab + 0x10),*(int *)((longlong)Tab + 8))
+      ;
+    }
+    if (bUpdate) {
+      plVar3 = *(longlong **)((longlong)Tab + 0x10);
+      iVar1 = (int)plVar3[7];
+      if (-1 < iVar1) {
+        iVar2 = *(int *)((longlong)Tab + 8);
+        if (iVar1 < iVar2) {
+          piVar6 = *(int **)Tab;
+          if (((piVar6[iVar1] != -1) && (piVar6[iVar1] != iVar8)) && (0 < iVar2)) {
+            lVar5 = 0;
+            while (*piVar6 != iVar8) {
+              iVar7 = iVar7 + 1;
+              lVar5 = lVar5 + 1;
+              piVar6 = piVar6 + 1;
+              if (iVar2 <= lVar5) {
+                return;
+              }
+            }
+            (**(code **)(*plVar3 + 0x2a0))(plVar3,iVar7);
+          }
+        }
+      }
+    }
+  }
+  return;
+}

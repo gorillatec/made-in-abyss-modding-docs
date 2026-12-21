@@ -1,0 +1,45 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAPulseGeneratorComponent:GetAmplitude   [reconstructed]
+// float GetAmplitude(const int32 Index)
+// Source/MadeInAbyss/Private/MIAPulseGeneratorComponent.cpp line 10
+// Body RVA 0xD44910   Wrapper RVA 0xEC51F0
+// Translated from static evidence. Execution in the retail game is unverified.
+float MIAPulseGeneratorComponent__GetAmplitude(MIAPulseGeneratorComponent *self,int Index)
+
+{
+  if (((*(int *)&self->field_0xb8 == 0) || (Index < 0)) || (*(int *)&self->field_0xb8 <= Index)) {
+    return 0.0;
+  }
+  return *(float *)(*(longlong *)&self->field_0xb0 + 0x20 + (longlong)Index * 0x30);
+}
+
+// MIAPulseGeneratorComponent:GetMixAmplitude   [reconstructed]
+// float GetMixAmplitude(const int32 Index1, const int32 Index2)
+// Source/MadeInAbyss/Private/MIAPulseGeneratorComponent.cpp line 6
+// Body RVA 0xD44940   Wrapper RVA 0xEC5280
+// Translated from static evidence. Execution in the retail game is unverified.
+float MIAPulseGeneratorComponent__GetMixAmplitude
+                (MIAPulseGeneratorComponent *self,int Index1,int Index2)
+
+{
+  int iVar1;
+  float fVar2;
+  float fVar3;
+  
+  iVar1 = *(int *)&self->field_0xb8;
+  fVar2 = 0.0;
+  if (((iVar1 == 0) || (Index1 < 0)) || (iVar1 <= Index1)) {
+    fVar3 = 0.0;
+    if (iVar1 == 0) goto LAB_140d4499d;
+  }
+  else {
+    fVar3 = *(float *)(*(longlong *)&self->field_0xb0 + 0x20 + (longlong)Index1 * 0x30);
+  }
+  if ((-1 < Index2) && (Index2 < iVar1)) {
+    fVar2 = *(float *)(*(longlong *)&self->field_0xb0 + 0x20 + (longlong)Index2 * 0x30);
+  }
+LAB_140d4499d:
+  return fVar2 + fVar3;
+}

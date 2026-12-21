@@ -1,0 +1,123 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGA_Player_RopeClimb_Jump:OnBlendOut   [adapter]
+// void OnBlendOut()
+// Source/MadeInAbyss/Private/MIAGA_Player_RopeClimb_Jump.cpp line 12
+// Body RVA 0xCD4920   Wrapper RVA 0xE775E0
+// Cleans up the rope jump tag and ends the active ability. Private blend delegates remain unavailable. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGA_Player_RopeClimb_Jump__OnBlendOut(MIAGA_Player_RopeClimb_Jump *self)
+
+{
+  int iVar1;
+  longlong *plVar2;
+  uint uVar3;
+  longlong lVar4;
+  undefined **ppuVar5;
+  uint uVar6;
+  undefined8 uVar7;
+  undefined1 auStack_e8 [32];
+  undefined1 uStack_c8;
+  undefined4 uStack_c0;
+  longlong *plStack_b8;
+  int iStack_b0;
+  undefined1 auStack_a8 [8];
+  undefined8 uStack_a0;
+  undefined *puStack_98;
+  undefined **ppuStack_88;
+  undefined *puStack_78;
+  longlong *plStack_70;
+  undefined4 uStack_68;
+  undefined4 uStack_64;
+  undefined4 uStack_60;
+  undefined4 uStack_5c;
+  undefined *puStack_58;
+  undefined **ppuStack_48;
+  undefined *puStack_38;
+  longlong *plStack_30;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  ulonglong uStack_18;
+  
+  plVar2 = self->RefPlayer;
+  uStack_18 = _DAT_14463b1c8 ^ (ulonglong)auStack_e8;
+  if (((*(byte *)((longlong)plVar2 + 0x5c) & 0x60) != 0x40) ||
+     ((*(byte *)((longlong)plVar2 + 0x5c) & 8) != 0)) goto DAT_140d0fd24;
+  iVar1 = *(int *)((longlong)plVar2 + 0xc);
+  if (iVar1 < _DAT_1447b8594) {
+    uVar6 = iVar1 >> 0x1f & 0xffff;
+    uVar3 = iVar1 + uVar6;
+    lVar4 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar3 >> 0x10) * 8) +
+            (longlong)(int)((uVar3 & 0xffff) - uVar6) * 0x18;
+  }
+  else {
+    lVar4 = 0;
+  }
+  if ((*(uint *)(lVar4 + 8) >> 0x1d & 1) != 0) goto DAT_140d0fd24;
+  (**(code **)(*plVar2 + 0x8c0))(plVar2,uRam000000014466c2e0);
+  lVar4 = (**(code **)(*plVar2 + 0x150))(plVar2);
+  if (*(longlong *)(lVar4 + 0x188) == 0) {
+    uVar7 = *(undefined8 *)(lVar4 + 0x300);
+  }
+  else {
+    uVar7 = *(undefined8 *)(*(longlong *)(lVar4 + 0x188) + 0xc0);
+  }
+  ppuStack_48 = (undefined **)0x0;
+  puStack_38 = &UNK_1433bb578;
+  puStack_58 = &UNK_140d08190;
+  plStack_b8 = (longlong *)0x0;
+  iStack_b0 = 0;
+  plStack_30 = plVar2;
+  FUN_141212650(auStack_a8,0);
+  puStack_78 = puStack_38;
+  plStack_70 = plStack_30;
+  puStack_98 = puStack_58;
+  uStack_c0 = _DAT_143343b90;
+  uStack_c8 = 0;
+  uStack_a0 = 0;
+  ppuStack_88 = ppuStack_48;
+  uStack_68 = uStack_28;
+  uStack_64 = uStack_24;
+  uStack_60 = uStack_20;
+  uStack_5c = uStack_1c;
+  puStack_58 = (undefined *)0x0;
+  FUN_14288fea0(uVar7,plVar2 + 0x220,&plStack_b8,_UNK_14338ff88);
+  if (puStack_98 != (undefined *)0x0) {
+    ppuVar5 = &puStack_78;
+    if (ppuStack_88 != (undefined **)0x0) {
+      ppuVar5 = ppuStack_88;
+    }
+    (**(code **)(*ppuVar5 + 0x10))();
+  }
+  if (iStack_b0 == 0) {
+code_r0x000140d0fcf7:
+    if (plStack_b8 != (longlong *)0x0) {
+      FUN_140f3d0b0();
+    }
+  }
+  else {
+    if (plStack_b8 != (longlong *)0x0) {
+      (**(code **)(*plStack_b8 + 0x38))(plStack_b8,0);
+      if (plStack_b8 != (longlong *)0x0) {
+        plStack_b8 = (longlong *)FUN_140f42590(plStack_b8,0,0);
+      }
+      iStack_b0 = 0;
+      goto code_r0x000140d0fcf7;
+    }
+    if (iStack_b0 == 0) goto code_r0x000140d0fcf7;
+  }
+  if (puStack_58 != (undefined *)0x0) {
+    ppuVar5 = &puStack_38;
+    if (ppuStack_48 != (undefined **)0x0) {
+      ppuVar5 = ppuStack_48;
+    }
+    (**(code **)(*ppuVar5 + 0x10))();
+  }
+DAT_140d0fd24:
+  FUN_14327c220(uStack_18 ^ (ulonglong)auStack_e8);
+  return;
+}

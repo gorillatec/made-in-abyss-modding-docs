@@ -1,0 +1,41 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAPhantomManager:AddSpawnedPhantom   [reconstructed]
+// void AddSpawnedPhantom(AMIAPhantomActor* Actor)
+// Source/MadeInAbyss/Private/MIAPhantomManager.cpp line 54
+// Body RVA 0xD88830   Wrapper RVA 0xEB31C0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAPhantomManager__AddSpawnedPhantom(MIAPhantomManager *self,void *Actor)
+
+{
+  int iVar1;
+  uint uVar2;
+  longlong lVar3;
+  uint uVar4;
+  
+  if (Actor != (void *)0x0) {
+    iVar1 = *(int *)((longlong)Actor + 0xc);
+    if (iVar1 < _DAT_1447b8594) {
+      uVar4 = iVar1 >> 0x1f & 0xffff;
+      uVar2 = iVar1 + uVar4;
+      lVar3 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar2 >> 0x10) * 8) +
+              (longlong)(int)((uVar2 & 0xffff) - uVar4) * 0x18;
+    }
+    else {
+      lVar3 = 0;
+    }
+    if ((*(uint *)(lVar3 + 8) >> 0x1d & 1) == 0) {
+      iVar1 = *(int *)&self->field_0x250;
+      *(int *)&self->field_0x250 = iVar1 + 1;
+      if (*(int *)&self->field_0x254 < iVar1 + 1) {
+        FUN_1405edaf0(&self->field_0x248,iVar1);
+      }
+      FUN_141212650(*(longlong *)&self->field_0x248 + (longlong)iVar1 * 8,Actor);
+      FUN_140d88e40(self,Actor);
+    }
+  }
+  return;
+}

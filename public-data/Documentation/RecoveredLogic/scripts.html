@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Script sources · Made in Abyss SDK</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f6f3;color:#15313b;margin:0;font:15px/1.5 "Segoe UI",Arial,sans-serif}
+:root{--line:#dae4e0;--muted:#546872;--teal:#006d62;--ink:#133a42;--pill:#def2e9}
+a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}a:hover{color:#af5710}button,input,select{font:inherit;border:1px solid #abc6bc;background:white;border-radius:6px;padding:8px 12px;min-width:0;color:inherit;max-width:100%}button{cursor:pointer;font-weight:600}button:hover{background:var(--pill)}:focus-visible{outline:3px solid #de8a19;outline-offset:2px}
+header{background:#103640;color:white}.bar,.flex{display:flex;flex-wrap:wrap;gap:15px;align-items:center;justify-content:space-between}.bar{max-width:1690px;margin:auto;padding:15px 26px}header nav{display:flex;gap:18px;flex-wrap:wrap}header a{color:#b5f9df}header a:hover{color:white}
+.kicker{font:600 12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.1em}header b{color:#a4e2d0}
+main{max-width:1690px;margin:0 auto;display:grid;grid-template-columns:330px minmax(0,1fr);gap:22px;padding:22px 26px 32px}
+input[type=search],select{width:100%;display:block;margin-top:4px;font-size:15px}label{font-size:13px;font-weight:600;color:#47656b;display:block;margin-bottom:10px}label *{font-weight:400;color:#163644}
+aside{align-self:start;position:sticky;top:10px;display:flex;min-width:0;flex-direction:column;max-height:calc(100vh - 28px)}h1{font:36px/1.2 Georgia,serif;letter-spacing:-.02em;margin:0 0 12px}h2{font:31px/1.2 Georgia,serif;letter-spacing:-.01em;margin:5px 0 6px}h3{font-size:16px;margin:17px 0 5px}
+.kinds{margin:2px 0 13px;display:flex;gap:5px;flex-wrap:wrap}.kinds button{font-size:13px;padding:6px 9px;border:1px solid var(--line)}.kinds button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.meta,small{font-size:13px;color:var(--muted)}.meta{overflow-wrap:anywhere}
+#results{overflow:auto;margin:8px 0 0;border-block:1px solid var(--line);min-height:92px}#results a{display:block;padding:9px 10px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);overflow-wrap:anywhere}#results a.active,#results a:hover{background:var(--pill)}#results a.active{box-shadow:inset 3px 0 var(--teal)}#results b{font-size:14px;display:block}#results small{display:block;white-space:normal}
+.panel{min-width:0;border-radius:9px;background:white;padding:20px 23px;border:1px solid var(--line);overflow-wrap:anywhere}
+#pager{padding-top:10px}button:disabled{opacity:.43;cursor:default}#heading .kicker{color:var(--teal)}#heading nav{display:flex;gap:13px;align-items:center;font-size:14px;flex-wrap:wrap}
+.toolbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:15px 0 1px}
+.filebox{background:#f6f9f7;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+#code{max-height:calc(100vh - 380px);min-height:240px;overflow:auto;scrollbar-width:thin;padding:9px 0}
+.line{display:grid;grid-template-columns:60px minmax(0,1fr) auto;align-items:start;font:14px/1.6 Consolas,"Courier New",monospace;min-height:23px;padding:0 12px 0 0}
+.line.focus{background:#fce5b9;box-shadow:inset 3px 0 #d58318}.line.highlight{background:#e2f2eb}.line:target{background:#fce5b9}.line code{white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4;color:#203e48;font:inherit;min-width:0}.line a.no{text-align:right;color:#597177;padding-right:13px;text-decoration:none;border-right:1px solid var(--line);margin-right:10px;user-select:none}.line .comment{color:#426e55}.line .string{color:#994412}.line .keyword{color:#754298;font-weight:600}.line .call{color:#00675e}.line .number{color:#0b53a0}.line .dialog{background:#e3efec;text-decoration:none;font:600 12px/1.6 "Segoe UI",sans-serif;min-width:80px;text-align:center;padding:0 6px;border-radius:4px}
+#crumbs{padding:9px 13px;background:#e4eeeb;color:#334e56;font:13px/1.45 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}.hits{display:flex;flex-wrap:wrap;gap:10px 15px;padding:8px 0;font-size:14px}.muted{color:var(--muted)}.tip{font-size:14px;margin-top:16px;padding:11px 14px;background:#edf3f0;border-left:3px solid #64aa95}
+.trans{display:grid;grid-template-columns:115px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}.trans b{color:var(--teal);font-weight:600;font-size:14px}.trans div{font:18px/1.55 Georgia,"Yu Gothic",serif;white-space:pre-line}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:10px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);background:#f1f5f2}tbody tr:nth-child(even){background:#fbfcfa}td code,pre{font:14px/1.48 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}.empty{color:var(--muted);padding:14px 4px}#filters{margin:8px 0 12px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}#filters label{margin:0}#filters select{width:auto;display:inline}.rule{font-size:14px;margin:9px 0 4px;color:var(--muted)}
+@media(max-width:1050px){main{grid-template-columns:278px minmax(0,1fr);padding:18px;gap:14px}.panel{padding:15px}.kinds{gap:4px}.bar{padding:14px 18px}.line{font-size:13px;grid-template-columns:54px minmax(0,1fr) auto}}
+@media(max-width:760px){.bar{padding:15px;gap:8px}header nav{gap:14px;font-size:13px}main{display:block;padding:14px}aside{position:static;max-height:none;margin-bottom:13px}#results{max-height:148px}h1{font-size:29px}h2{font-size:26px}.panel{padding:13px}.toolbar{display:block}.line{grid-template-columns:44px minmax(0,1fr);font-size:12px;padding-right:6px}.line a.no{padding-right:7px;margin-right:7px}.line .dialog{grid-column:2;justify-self:start;min-width:auto}#code{min-height:300px;max-height:70vh}.trans{grid-template-columns:1fr;gap:2px}.trans div{font-size:16px}thead{display:none}table,tbody,tr,td{display:block;width:100%}tr{border-bottom:1px solid var(--line);padding:7px 0}td{padding:4px 3px;border-bottom:0}td::before{content:attr(data-label);font-size:12px;color:var(--muted);margin-right:9px;text-transform:uppercase}.kinds button{font-size:13px}}
+</style></head>
+<body>
+<header><div class="bar"><b class="kicker">Made in Abyss · SDK / AngelScript</b><nav><a href="index.html">Blueprint logic</a><a href="../RecoveredBindings/index.html">Bindings</a><a href="../RecoveredBindings/classes.html">Classes</a><a href="README.html">Sources</a></nav></div></header>
+<main><aside><h1>Script sources</h1>
+<div class="kinds"><button data-page="source" aria-pressed="true">Source</button><button data-page="msg">Dialogue</button><button data-page="events">Events</button><button data-page="players">Players</button></div>
+<label id="searchlabel"><span>Search files, methods and code</span><input type="search" id="search" placeholder="Try OnLevelSetup or an ID"></label>
+<label id="scopeLabel">Folder<select id="scope"><option value="*">All folders</option><option>Core</option><option>Scenario</option><option>DebugMenu</option><option>Test</option><option>Examples</option></select></label>
+<div id="total" class="meta" aria-live="polite"></div><nav id="results" aria-label="Matches"></nav><div id="pager" class="flex"><button id="prev">Previous</button><span id="number" class="meta"></span><button id="next">Next</button></div>
+</aside>
+<div id="panel" class="panel"><div id="heading"></div><div id="body"></div></div></main>
+<script src="script-sources.js"></script><script src="dialogue.js"></script><script src="script-data.js"></script><script>
+'use strict';
+const $=x=>document.getElementById(x),el=(t,v,cls)=>{const a=document.createElement(t);if(v!=null)a.textContent=v;if(cls)a.className=cls;return a};
+const link=(name,url,cls)=>{const a=el('a',name,cls);a.href=url;return a};
+const fmt=v=>v.toLocaleString('en-US'),files=window.scriptSources,messages=window.scriptDialogue,byID=new Map(messages.map(z=>[z[0],z])),table=window.scriptTables,per=40;
+const pathOf=(k,i=1)=>'#source/'+encodeURIComponent(k)+'/'+i,short=p=>p.split('/').pop(),route=(v)=>'#'+v;
+const names=Object.values(files).map(q=>[q,(q.file+'\n'+q.text).toLowerCase()]);let mode='source',selected='',hits=[],page=0;
+const labels={source:'Search files, methods and code',msg:'Find a message, ID or speaker',events:'Find an event label, ID or map',players:'Search lookup sites'};
+const sourceLines=q=>q.text.split(/\r?\n/);
+function matches(reset=true){
+ let text=$('search').value.trim().toLowerCase(),words=text.split(/\s+/),scope=$('scope').value;
+ let ok=s=>words.every(t=>s.includes(t));hits=[];
+ if(mode==='source'){
+  for(const [q,s]of names){if(scope!=='*'&&scope!==q.scope||!ok(s))continue;
+   const n=text?sourceLines(q).findIndex(l=>l.toLowerCase().includes(text))+1:0;
+   hits.push([q.file,pathOf(q.file,n||1),short(q.file),q.file.slice(7,q.file.lastIndexOf('/'))+' · '+q.methods.length+' functions',short(q.file).toLowerCase().includes(text)?0:1])
+  }
+  hits.sort((a,b)=>a[4]-b[4]||a[0].localeCompare(b[0]))
+ }else if(mode==='msg'){
+  for(const row of messages){if(!ok(row.slice(0,9).join(' ').toLowerCase()))continue;const sample=row[6]||row[4]||'Empty entry';
+   hits.push([String(row[0]),'#msg/'+row[0],row[0]+' · '+(row[1]||'ID '+row[2]),sample.slice(0,115)])}
+ }else if(mode==='events'){
+  for(const [i,v]of table.events.entries())if(ok(v.args.join(' ').toLowerCase()))hits.push([String(i),'#events/'+i,(v.args[0]||'Section')+' · '+v.args[2],v.args[1]?'Map '+v.args[1]:'Event list heading'])
+ }else{
+  for(const q of Object.values(files))for(const [line,code]of q.lookups)if((scope==='*'||scope===q.scope)&&ok((q.file+' '+code).toLowerCase()))hits.push([q.file+'@'+line,pathOf(q.file,line),short(q.file)+' · '+line,code]);
+ }
+ if(reset)page=0;draw();
+}
+function draw(){
+ const dst=$('results');dst.replaceChildren();$('total').textContent=fmt(hits.length)+' '+(hits.length===1?{source:'file',msg:'message',events:'event list entry',players:'lookup site'}:{source:'files',msg:'messages',events:'event list entries',players:'lookup sites'})[mode];$('prev').disabled=page===0;$('next').disabled=(page+1)*per>=hits.length;$('number').textContent=hits.length?(page+1)+' / '+Math.ceil(hits.length/per):'';
+ if(!hits.length)dst.append(el('div','No matching records.','empty'));
+ for(const [id,url,title,info]of hits.slice(page*per,page*per+per)){
+  let a=link('',url,id===selected?'active':'');a.append(el('b',title),el('small',info));dst.append(a)
+ }
+ dst.scrollTop=0;
+}
+function head(kicker,title,subtitle){const h=$('heading');h.replaceChildren();h.append(el('div',kicker,'kicker'),el('h2',title),el('div',subtitle,'meta'));const nav=el('nav',null,'minor');nav.style.marginTop='8px';h.append(nav);$('body').replaceChildren();return nav}
+function jump(){if(innerWidth<=760)window.scrollTo(0,$('panel').offsetTop-8);else window.scrollTo(0,0)}
+function appendChoices(container,title,rows,fn){
+ const box=el('label',title),s=el('select');s.append(new Option('Choose a location',''));
+ for(const [value,label]of rows)s.append(new Option(label,value));
+ s.onchange=()=>{if(s.value)fn(s.value)};box.append(s);container.append(box);return s
+}
+function highlight(n,line){
+ const pat=/\/\/.*$|"(?:\\.|[^"\\])*"|\b(?:private|public|const|class|struct|enum|namespace|import|if|else|void|return|for|while|break|case|switch|bool|int|float|auto|false|true|override|protected|default|UFUNCTION|UPROPERTY)\b|\b\d+(?:\.\d+)?[fF]?\b|\b[A-Za-z_]\w*(?=\s*\()/g;
+ let j=0;
+ for(const m of line.matchAll(pat)){if(m.index>j)n.append(line.slice(j,m.index));const v=m[0];n.append(el('span',v,v.startsWith('//')?'comment':v[0]==='"'?'string':/^\d/.test(v)?'number':/^\s*\(/.test(line.slice(m.index+v.length))?'call':'keyword'));j=m.index+v.length}
+ n.append(line.slice(j))
+}
+function source(q,at){
+ const lines=sourceLines(q),name=q.file,body=$('body'),refs=new Map(q.dialogue);
+ at=Math.min(lines.length,Math.max(1,at||1));
+ const method=q.methods.find(v=>v[0]<=at&&v[1]>=at),owner=q.classes.find(x=>x[0]<=at&&x[1]>=at&&x[2]==='class')||q.classes[0];
+ const nav=head(q.scope+' / Script',short(name),name+'  ·  '+fmt(lines.length)+' lines  ·  '+q.methods.length+' declarations');
+ nav.append(link('Original file','../../'+name));if(owner&&owner[5])nav.append(link('Class reference','../RecoveredBindings/classes.html#'+encodeURIComponent(owner[5])));
+ if(q.lookups.length)nav.append(link('Player index sites','#players'));
+ const bar=el('div',null,'toolbar');body.append(bar);
+ const fields=q.methods.map(v=>[v[0],v[0]+' · '+(v[3]?v[3]+'.':'')+v[2]]);
+ const go=line=>{if(location.hash===pathOf(name,line))return;location.hash=pathOf(name,line)};
+ const methodSel=appendChoices(bar,'Jump to a function',fields,go);if(method)methodSel.value=String(method[0]);
+ const terms=$('search').value.trim().toLowerCase();
+ const locations=terms?lines.map((line,i)=>[i+1,line]).filter(v=>v[1].toLowerCase().includes(terms)).map(v=>[v[0],v[0]+' · '+v[1].trim().slice(0,120)]):q.dialogue.map(([n,k])=>[n,n+' · Msg('+k+')']);
+ const loc=appendChoices(bar,terms?'Matching lines ('+locations.length+')':'Dialogue calls ('+locations.length+')',locations,go);if(!locations.length)loc.disabled=true;
+ const box=el('div',null,'filebox'),row=el('div',method?method[4]+'    ·    '+method[6]:'Line '+at+' of '+lines.length);row.id='crumbs';
+ const pane=el('div');pane.id='code';pane.tabIndex=0;pane.setAttribute('aria-label','Source code');
+ box.append(row,pane);body.append(box);
+ let target;const fragment=document.createDocumentFragment();
+ lines.forEach((text,i)=>{const n=i+1,div=el('div',null,'line'+(at===n?' focus':terms&&text.toLowerCase().includes(terms)?' highlight':''));
+ const code=el('code');highlight(code,text);div.append(link(n,pathOf(name,n),'no'),code);
+ if(refs.has(n))div.append(link('Msg '+refs.get(n),'#msg/'+refs.get(n),'dialog'));if(n===at)target=div;fragment.append(div)});
+ pane.append(fragment);if(target)pane.scrollTop=Math.max(0,target.offsetTop-pane.offsetTop-pane.clientHeight*.29);
+ if(q.imports.length){body.append(el('h3','Imports'));const list=el('div',null,'hits');for(const x of q.imports)list.append(link(short(x[1]),pathOf(x[1])));body.append(list)}
+ if(method&&method[5])body.append(el('div',method[5],'meta'));
+ body.append(el('div','The original source is preserved in the SDK. Reflected declarations expose names and types for editing. Running these scripts requires the game’s AngelScript environment.','tip'))
+}
+function dialogue(row){
+ const nav=head('Event messages / '+row[0],row[1]||'Character ID '+row[2],'Character '+row[2]+'  ·  Voice '+row[3]+'  ·  DT_EventMessage');
+ nav.append(link('Script sources','#source'),link('Message uses','Logic.sqlite'));
+ const body=$('body');for(const [i,l]of ['Source','Japanese','English','Simplified Chinese','Traditional Chinese'].entries()){
+  const item=el('div',null,'trans');item.append(el('b',l),el('div',row[4+i]||'—'));body.append(item)}
+ body.append(el('h3','Script calls ('+row[9].length+')'));
+ const links=el('div',null,'hits');for(const [file,line,name]of row[9])links.append(link(short(file)+' · '+line+' · '+name,pathOf(file,line)));body.append(links);
+ if(!row[9].length)body.append(el('div','No direct Msg call with this literal ID was found.','meta'));
+ body.append(el('div','The character name is the matching table entry. A call may override the speaker or supply a custom message. Localization follows the game locale files.','tip'))
+}
+function event(i){
+ const row=table.events[i],f='Script/Core/ASWidget.as';const [number,map,label]=row.args;
+ const nav=head('Event picker · '+(number||'Section'),label,(map?'Map '+map:'Heading')+'  ·  List position '+(i+1));
+ nav.append(link('Original line '+row.line,pathOf(f,row.line)));
+ const body=$('body');body.append(el('h3',number?'Exact ID occurrences':'Section entries'));let n=0;
+ if(number){
+ const links=el('div',null,'hits');const re=new RegExp('(^|[^0-9])'+number+'([^0-9]|$)');
+ for(const q of Object.values(files)){if(q.file===f||!q.text.includes(String(number)))continue;const lines=sourceLines(q);for(let j=0;j<lines.length;j++)if(re.test(lines[j])){n++;links.append(link(short(q.file)+' · '+(j+1),pathOf(q.file,j+1)))}}
+ body.append(links);if(!n)body.append(el('p','No matching literal in another script file.','meta'));
+ body.append(el('div','These are exact numeric matches in source text. Comments and unrelated numbers can also match.','tip'))
+ }else{for(let j=i+1;j<table.events.length&&table.events[j].args[0];j++){let r=table.events[j];const d=el('p');d.append(link(r.args[0]+' · '+r.args[2],'#events/'+j));body.append(d)}}
+}
+function playerSites(){
+ head('Static source audit','Player lookup sites','24 calls pass literal zero across 10 files. Examples, debug and game scripts are labeled by folder.');
+ const note=el('p','These are syntactic call sites. Check the caller before assigning multiplayer meaning. Some are local presentation or example code.','rule');
+ const t=el('table'),tr=el('tr');const cols=['Scope','Source file','Call'];for(const title of cols)tr.append(el('th',title));const hd=el('thead');hd.append(tr);t.append(hd);const b=el('tbody');
+ for(const q of Object.values(files))for(const [n,code]of q.lookups){
+  const r=el('tr');[q.scope,link(short(q.file)+' · '+n,pathOf(q.file,n)),el('code',code)].forEach((v,i)=>{let td=el('td');td.dataset.label=cols[i];td.append(v);r.append(td)});b.append(r)
+ }
+ t.append(b);$('body').append(note,t,el('p','Blueprint calls are listed separately.','meta'),link('AngelScript lookup CSV','script_player_lookups.csv'))
+}
+function navigate(scroll){
+ const parts=location.hash.slice(1).split('/');let next=parts[0]||'source';if(!Object.hasOwn(labels,next))next='source';
+ const changed=next!==mode;mode=next;if(changed){$('search').value='';$('scope').value='*'}
+ document.querySelectorAll('[data-page]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.page===mode)));
+ $('searchlabel').firstElementChild.textContent=labels[mode];$('scopeLabel').style.display=['source','players'].includes(mode)?'block':'none';
+ let id;try{id=decodeURIComponent(parts[1]||'')}catch{id=''}
+ if(mode==='source'){if(!Object.hasOwn(files,id))id='Script/Core/ASEventLevelActor.as';selected=id;source(files[id],Number(parts[2]))}
+ if(mode==='msg'){const r=byID.get(Number(id))||messages[0];selected=String(r[0]);dialogue(r)}
+ if(mode==='events'){const i=Number(id)||0;selected=String(table.events[i]?i:0);event(Number(selected))}
+ if(mode==='players'){selected='';playerSites()}
+ matches();let ix=hits.findIndex(x=>x[0]===selected);
+ if(ix<0&&selected){$('scope').value='*';$('search').value='';matches();ix=hits.findIndex(x=>x[0]===selected)}
+ if(ix>=0){page=Math.floor(ix/per);draw();const a=$('results').querySelector('.active');if(a)$('results').scrollTop=Math.max(0,a.offsetTop-$('results').offsetTop-36)}
+ if(scroll)jump()
+}
+$('prev').onclick=()=>{page--;draw()};$('next').onclick=()=>{page++;draw()};$('scope').onchange=()=>matches();
+let timer;$('search').oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>matches(),90)};
+for(const b of document.querySelectorAll('[data-page]'))b.onclick=()=>{location.hash=b.dataset.page};
+window.onhashchange=()=>navigate(true);navigate(false);
+</script></body></html>

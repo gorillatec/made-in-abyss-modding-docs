@@ -1,0 +1,24 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASpawnRaidEnemy:IsGround   [adapter]
+// bool IsGround()
+// Source/MadeInAbyss/Private/MIASpawnRaidEnemy.cpp line 12
+// Body RVA 0xD941B0   Wrapper RVA 0xEDAEE0
+// Uses the UE movement mode instead of private airborne tag filters.
+bool MIASpawnRaidEnemy__IsGround(MIASpawnRaidEnemy *self)
+
+{
+  char cVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  
+  uVar2 = (**(code **)(*(longlong *)self + 0x150))();
+  lVar3 = FUN_140c87510(uVar2,1);
+  if (lVar3 == 0) {
+    return true;
+  }
+  cVar1 = (**(code **)(*(longlong *)(lVar3 + 0x4c0) + 0x28))
+                    ((longlong *)(lVar3 + 0x4c0),&self->field_0x328);
+  return cVar1 == '\0';
+}

@@ -1,0 +1,1001 @@
+﻿method,assessment,area,sdk_file,line,wrapper_rva,target_rva,original_assessment
+MIACharacterStatus:CanSelectActionMenu,constant,constant,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,907,0xe3aec0,0x656280,Confirmed constant mismatch
+MIACharacterStatus:GetShortcutIndex,constant,constant,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,618,0xe3bf80,0x6f4aa0,Confirmed constant mismatch
+MIAPictureBookControl:GetShowHabitat,constant,constant,Source/MadeInAbyss/Private/MIAPictureBookControl.cpp,110,0xeb5130,0x89ac90,Confirmed constant mismatch
+MIAPlayerBase:CanAddEvenOneItem,constant,constant,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,921,0xeb8f30,0x5dd5d0,Confirmed constant mismatch
+MIAAISupporterBase:StorePoseSnapshot,reconstructed,priority,Source/MadeInAbyss/Private/MIAAISupporterBase.cpp,38,0xe170d0,0xc86ca0,Inspect native code
+MIAAbnormalState:SetFractureSite,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbnormalState.cpp,34,0xe0cd70,0xdd3680,Inspect native code
+MIAAbnormalState:StateTick,reconstructed,priority,Source/MadeInAbyss/Private/MIAAbnormalState.cpp,9,0xe0ce70,0xdd3730,Inspect native code
+MIACharacterStatus:GetDefensePower,reconstructed,priority,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,738,0xe3b570,0xdd65f0,Inspect native code
+MIACharacterStatus:GetOffensivePower,reconstructed,priority,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,663,0xe3b9b0,0xdd6a20,Inspect native code
+MIACharacterStatus:GetStatusInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,568,0xe3c430,0xdd7490,Inspect native code
+MIACharacterStatus:SetDamage,reconstructed,priority,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,445,0xe3cc90,0xdd8dd0,Inspect native code
+MIAEnemyBase:IsSignOfPlayer,reconstructed,priority,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,161,0xe4e720,0xd86d70,Inspect native code
+MIAGameInstance:ApplyLoadData,adapter,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,720,0xe61110,0xd548f0,Inspect native code
+MIAGameModeBase:GetPartyMember,reconstructed,priority,Source/MadeInAbyss/Private/MIAGameModeBase.cpp,83,0xe64840,0xd5ab90,Inspect native code
+MIAGameModeBase:PlayReactionVoice,adapter,Native522,Source/MadeInAbyss/Private/MIAGameModeBase.cpp,34,0xe64990,0xd5aea0,Inspect native code
+MIASpawnManager:Wakeup,adapter,priority,Source/MadeInAbyss/Private/MIASpawnManager.cpp,20,0xedac00,0xd92f00,Inspect native code
+BoxCursor:AddCsr,No direct match,,Source/MadeInAbyss/Private/BoxCursor.cpp,158,,,No direct match
+BoxCursor:ChangeListSize,No direct match,,Source/MadeInAbyss/Private/BoxCursor.cpp,155,,,No direct match
+BoxCursor:Conv_BoxCursorToString,reconstructed,Native522,Source/MadeInAbyss/Private/BoxCursor.cpp,150,0xdf8ac0,0xd27580,Inspect native code
+BoxCursor:DecCsr,No direct match,,Source/MadeInAbyss/Private/BoxCursor.cpp,146,,,No direct match
+BoxCursor:Select,No direct match,,Source/MadeInAbyss/Private/BoxCursor.cpp,14,,,No direct match
+ButtonIconWidget:ConvertCommonButtonId,reconstructed,Native522,Source/MadeInAbyss/Private/ButtonIconWidget.cpp,48,0xdf9b50,0xd683e0,Inspect native code
+ButtonIconWidget:SetDecidedRR,reconstructed,Native522,Source/MadeInAbyss/Private/ButtonIconWidget.cpp,30,0xdf9cb0,0xd68560,Inspect native code
+ButtonIconWidget:SetPlatformPC,reconstructed,Native522,Source/MadeInAbyss/Private/ButtonIconWidget.cpp,24,0xdf9cd0,0xd68580,Inspect native code
+CHButton:IsPressedCH,No direct match,,Source/MadeInAbyss/Private/CHButton.cpp,24,,,No direct match
+CHButton:SetBackgroundColorCH,No direct match,,Source/MadeInAbyss/Private/CHButton.cpp,21,,,No direct match
+CHButton:SetClickMethodCH,No direct match,,Source/MadeInAbyss/Private/CHButton.cpp,18,,,No direct match
+CHButton:SetColorAndOpacityCH,No direct match,,Source/MadeInAbyss/Private/CHButton.cpp,15,,,No direct match
+CHButton:SetPressMethodCH,No direct match,,Source/MadeInAbyss/Private/CHButton.cpp,12,,,No direct match
+CHButton:SetStyleCH,No direct match,,Source/MadeInAbyss/Private/CHButton.cpp,9,,,No direct match
+CHButton:SetTouchMethodCH,No direct match,,Source/MadeInAbyss/Private/CHButton.cpp,6,,,No direct match
+CenterTextWidget:ClearText,reconstructed,Native522,Source/MadeInAbyss/Private/CenterTextWidget.cpp,24,0xdfa290,0xd68870,Inspect native code
+FaceCursor:Conv_FaceCursorToString,reconstructed,Native522,Source/MadeInAbyss/Private/FaceCursor.cpp,58,0xdfc0f0,0xd27f00,Inspect native code
+FootIKComponent:DisableUpdateIK,No direct match,,Source/MadeInAbyss/Private/FootIKComponent.cpp,40,,,No direct match
+FootIKComponent:GetPlacement,No direct match,,Source/MadeInAbyss/Private/FootIKComponent.cpp,32,,,No direct match
+FootIKComponent:GetPlacementNum,No direct match,,Source/MadeInAbyss/Private/FootIKComponent.cpp,28,,,No direct match
+FootIKComponent:ResetEnableUpdateIKCount,No direct match,,Source/MadeInAbyss/Private/FootIKComponent.cpp,25,,,No direct match
+FootIKComponent:ResetVariables,No direct match,,Source/MadeInAbyss/Private/FootIKComponent.cpp,22,,,No direct match
+FootIKComponent:UpdateCapsuleHalfHeight,No direct match,,Source/MadeInAbyss/Private/FootIKComponent.cpp,19,,,No direct match
+FootIKComponent:UpdateFootOffset,No direct match,,Source/MadeInAbyss/Private/FootIKComponent.cpp,16,,,No direct match
+FootIKComponent:UpdateFootRotation,No direct match,,Source/MadeInAbyss/Private/FootIKComponent.cpp,13,,,No direct match
+FootIKComponent:UpdateHipOffset,No direct match,,Source/MadeInAbyss/Private/FootIKComponent.cpp,10,,,No direct match
+LibCollision:GetSurfaceTypeFromLocation,reconstructed,Native522,Source/MadeInAbyss/Private/LibCollision.cpp,49,0xdfeb60,0xc8fe60,Inspect native code
+LibColor:LabColorToLinearColor,reconstructed,Native522,Source/MadeInAbyss/Private/LibColor.cpp,56,0xdff6f0,0xc90bf0,Inspect native code
+LibColor:LerpLabColorToLinearColor,reconstructed,Native522,Source/MadeInAbyss/Private/LibColor.cpp,31,0xdff8c0,0xc90f20,Inspect native code
+LibColor:LinearColorToLabColor,reconstructed,Native522,Source/MadeInAbyss/Private/LibColor.cpp,6,0xdffa00,0xc90fb0,Inspect native code
+LibDebug:AddAllItemsToBox,adapter,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,259,0xe005f0,0xc91280,Inspect native code
+LibDebug:GetPlayerExplorerLevel,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,241,0xe00b30,0xc91410,Inspect native code
+LibDebug:GetPlayerHp,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,236,0xe00bf0,0xc91490,Inspect native code
+LibDebug:GetPlayerSubGauge,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,231,0xe00c80,0xc914f0,Inspect native code
+LibDebug:GetStringMIAItem,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,227,0xe00d40,0xc91560,Inspect native code
+LibDebug:GetStringMIAMenuItem,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,223,0xe00e20,0xc915a0,Inspect native code
+LibDebug:GetViewportPlayerController,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,215,0xe00f10,0xc915e0,Inspect native code
+LibDebug:GetViewportPlayerPawn,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,207,0xe00fa0,0xc91630,Inspect native code
+LibDebug:IsReleasedPlayerSkill,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,195,0xe01030,0xc91680,Inspect native code
+LibDebug:SetDisplayLanguageForDebug,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,184,0xe01190,0xc91720,Inspect native code
+LibDebug:SetExplorationPreset,adapter,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,107,0xe01200,0xc91750,Inspect native code
+LibDebug:SetHelpGuideForDebug,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,103,0xe012f0,0xc91c60,Inspect native code
+LibDebug:SetPlayerExplorerLevel,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,94,0xe01360,0xc91c80,Inspect native code
+LibDebug:SetPlayerHp,adapter,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,76,0xe01450,0xc91d00,Inspect native code
+LibDebug:SetPlayerSkillFlag,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,48,0xe01500,0xc91df0,Inspect native code
+LibDebug:SetPlayerSubGauge,reconstructed,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,44,0xe01640,0xc91f50,Inspect native code
+LibDebug:SetVoiceLanguageForDebug,adapter,Native522,Source/MadeInAbyss/Private/LibDebug.cpp,40,0xe01740,0xc91fc0,Inspect native code
+LibLevel:LevelInitialize,reconstructed,Native522,Source/MadeInAbyss/Private/LibLevel.cpp,18,0xe029f0,0xc92540,Inspect native code
+LibMovement:GetLookAtTarget,reconstructed,Native522,Source/MadeInAbyss/Private/LibMovement.cpp,61,0xe035d0,0xc92ba0,Inspect native code
+LibUtilities:ActorHasTags,reconstructed,Native522,Source/MadeInAbyss/Private/LibUtilities.cpp,153,0xe05a70,0xc93aa0,Inspect native code
+LibUtilities:Atoi,reconstructed,Native522,Source/MadeInAbyss/Private/LibUtilities.cpp,143,0xe05c60,0xc93c10,Inspect native code
+LibUtilities:GetDamageType,reconstructed,Native522,Source/MadeInAbyss/Private/LibUtilities.cpp,92,0xe060e0,0xc940e0,Inspect native code
+LibUtilities:GetFixedMessage,reconstructed,Native522,Source/MadeInAbyss/Private/LibUtilities.cpp,88,0xe061a0,0xc94200,Inspect native code
+LibUtilities:IsGamepadAcceptKey,reconstructed,Native522,Source/MadeInAbyss/Private/LibUtilities.cpp,78,0xe063d0,0xc94290,Inspect native code
+LibUtilities:IsGamepadBackKey,reconstructed,Native522,Source/MadeInAbyss/Private/LibUtilities.cpp,74,0xe064b0,0xc94330,Inspect native code
+LibUtilities:RInterpToQuaternion,reconstructed,Native522,Source/MadeInAbyss/Private/LibUtilities.cpp,53,0xe066c0,0xc94470,Inspect native code
+LibUtilities:StringTableToIndex,reconstructed,Native522,Source/MadeInAbyss/Private/LibUtilities.cpp,37,0xe06a60,0xc945b0,Inspect native code
+LibUtilities:StringToGameplayTag,reconstructed,Native522,Source/MadeInAbyss/Private/LibUtilities.cpp,33,0xe06c10,0xc94670,Inspect native code
+ListCursor:Conv_ListCursorToString,reconstructed,Native522,Source/MadeInAbyss/Private/ListCursor.cpp,145,0xdfc0f0,0xd27f00,Inspect native code
+ListCursor:GetPageListIndicesWithBackMargin,reconstructed,Native522,Source/MadeInAbyss/Private/ListCursor.cpp,106,0xe080f0,0xd28490,Inspect native code
+MIAAIBlackboard:GetBlackboardValueAsBool,No direct match,,Source/MadeInAbyss/Private/MIAAIBlackboard.cpp,50,,,No direct match
+MIAAIBlackboard:GetBlackboardValueAsFloat,No direct match,,Source/MadeInAbyss/Private/MIAAIBlackboard.cpp,46,,,No direct match
+MIAAIBlackboard:GetBlackboardValueAsVector,No direct match,,Source/MadeInAbyss/Private/MIAAIBlackboard.cpp,38,,,No direct match
+MIAAICharacterBase:CheckNavMeshMove,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,395,0xe134d0,0xc7d310,Inspect native code
+MIAAICharacterBase:CopyAppearance,adapter,Native522,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,335,0xe13900,0xc7d450,Inspect native code
+MIAAICharacterBase:GetGroundingDirection,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,230,0xe140d0,0xc7e810,Inspect native code
+MIAAICharacterBase:OnAbnormalStateChangeState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,167,0xe14350,0xc7fbf0,Inspect native code
+MIAAICharacterBase:SetSpawnSequence,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,109,0xe144b0,0xc80410,Inspect native code
+MIAAIControllerBase:CheckAvoidWall,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAIControllerBase.cpp,153,0xe152b0,0xc81e40,Inspect native code
+MIAAIControllerBase:CheckIsOnNavMesh,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAIControllerBase.cpp,143,0xe153c0,0xc82180,Inspect native code
+MIAAIControllerBase:FindCircledLocation,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAIControllerBase.cpp,114,0xe15660,0xc82820,Inspect native code
+MIAAIControllerBase:FindConeLocation,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAIControllerBase.cpp,90,0xe15820,0xc829e0,Inspect native code
+MIAAIControllerBase:NavIsGoal,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAIControllerBase.cpp,47,0xe15cb0,0xc841d0,Inspect native code
+MIAAIControllerBase:SetTickInterval,No direct match,,Source/MadeInAbyss/Private/MIAAIControllerBase.cpp,20,,,No direct match
+MIAAbilitySystemComponent:GetCurrentAbilities,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbilitySystemComponent.cpp,20,0xe09310,0xc6d340,Inspect native code
+MIAAbilitySystemComponent:GetCurrentAbility,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbilitySystemComponent.cpp,15,0xe093f0,0xc6d3d0,Inspect native code
+MIAAbilitySystemComponent:MIA_TryActivateAbilityByClass,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbilitySystemComponent.cpp,9,0xe09480,0xc6d4e0,Inspect native code
+MIAAbilityTask_AIMoveTo:AIMoveTo,No direct match,,Source/MadeInAbyss/Private/MIAAbilityTask_AIMoveTo.cpp,15,,,No direct match
+MIAAbilityTask_AIMoveTo:OnAtGoal,No direct match,,Source/MadeInAbyss/Private/MIAAbilityTask_AIMoveTo.cpp,12,,,No direct match
+MIAAbilityTask_AIMoveTo:OnMoveCompleted,No direct match,,Source/MadeInAbyss/Private/MIAAbilityTask_AIMoveTo.cpp,9,,,No direct match
+MIAAbilityTask_AIMoveTo:OnNoPath,No direct match,,Source/MadeInAbyss/Private/MIAAbilityTask_AIMoveTo.cpp,6,,,No direct match
+MIAAbilityTask_InterpTo:InterpTo,No direct match,,Source/MadeInAbyss/Private/MIAAbilityTask_InterpTo.cpp,6,,,No direct match
+MIAAbilityTask_MoveTo:MoveTo_RotationOnly,adapter,Native522,Source/MadeInAbyss/Private/MIAAbilityTask_MoveTo.cpp,19,0xe0a6d0,0xc6a1c0,Inspect native code
+MIAAbilityTask_MoveTo:OnMoveToInterrupted,adapter,Native522,Source/MadeInAbyss/Private/MIAAbilityTask_MoveTo.cpp,9,0xe0a850,0xc6a640,Inspect native code
+MIAAbilityTask_PlayMontage:PlayMontageAndWaitForEvent,No direct match,,Source/MadeInAbyss/Private/MIAAbilityTask_PlayMontage.cpp,10,,,No direct match
+MIAAbilityTask_UCelFade:Fade,No direct match,,Source/MadeInAbyss/Private/MIAAbilityTask_UCelFade.cpp,10,,,No direct match
+MIAAbilityTask_UCelFade:SetAlpha,No direct match,,Source/MadeInAbyss/Private/MIAAbilityTask_UCelFade.cpp,7,,,No direct match
+MIAAbnormalInfomation:Import,No direct match,,Source/MadeInAbyss/Private/MIAAbnormalInfomation.cpp,6,,,No direct match
+MIAAbnormalState:GetLifeDecreaseValue,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbnormalState.cpp,151,0xe0c900,0xdd2c90,Inspect native code
+MIAAbnormalState:GetMovementSpeedReductionRate,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbnormalState.cpp,141,0xe0c990,0xdd2da0,Inspect native code
+MIAAbnormalState:GetSatietyMagnification,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbnormalState.cpp,128,0xe0c9c0,0xdd2e60,Inspect native code
+MIAAbnormalState:IsAbnormalStates,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbnormalState.cpp,114,0xe0caa0,0xdd3090,Inspect native code
+MIAAbnormalState:IsSiteInjury,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbnormalState.cpp,106,0xe0cb00,0xdd30d0,Inspect native code
+MIAAbnormalState:RecoveryAbnormalStates,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbnormalState.cpp,86,0xe0cbb0,0xdd32d0,Inspect native code
+MIAAbnormalState:SetAbnormalStates,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAbnormalState.cpp,39,0xe0ccf0,0xdd34a0,Inspect native code
+MIAAbnormalState:SetFractureSites,adapter,Native522,Source/MadeInAbyss/Private/MIAAbnormalState.cpp,26,0xe0cdf0,0xdd36a0,Inspect native code
+MIAActionVoiceComponent:GetSupportVoice,adapter,Native522,Source/MadeInAbyss/Private/MIAActionVoiceComponent.cpp,63,0xe10150,0xd35a10,Inspect native code
+MIAActionVoiceComponent:PlayVoice2D,adapter,Native522,Source/MadeInAbyss/Private/MIAActionVoiceComponent.cpp,24,0xe102c0,0xd363a0,Inspect native code
+MIAAngelScriptLevel:AsyncLoadSubLevel,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAngelScriptLevel.cpp,107,0xe18220,0xdc2080,Inspect native code
+MIAAngelScriptLevel:CanUseBulletinShip,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAngelScriptLevel.cpp,95,0xe182d0,0xdc24e0,Inspect native code
+MIAAngelScriptLevel:IsSubLevelLoaded,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAngelScriptLevel.cpp,69,0xe18340,0xdc2820,Inspect native code
+MIAAngelScriptLevel:LoadSubLevelCompleted,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAngelScriptLevel.cpp,64,0xe18370,0xdc2830,Inspect native code
+MIAAnimAIBase:WeaponEquip,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAnimAIBase.cpp,37,0xe191f0,0xc884d0,Inspect native code
+MIAAnimInstanceBase:SetCurrentLookAtAlphaForNeck,No direct match,,Source/MadeInAbyss/Private/MIAAnimInstanceBase.cpp,21,,,No direct match
+MIAAnimSeekerBase:OnAilmentChangeState,No direct match,,Source/MadeInAbyss/Private/MIAAnimSeekerBase.cpp,73,,,No direct match
+MIAAnimSeekerBase:OnAttachedHoldingItem,No direct match,,Source/MadeInAbyss/Private/MIAAnimSeekerBase.cpp,70,,,No direct match
+MIAAnimSeekerBase:OnChangeEquippingBackpack,No direct match,,Source/MadeInAbyss/Private/MIAAnimSeekerBase.cpp,67,,,No direct match
+MIAAnimSeekerBase:OnDetrimentalEffectChangeState,No direct match,,Source/MadeInAbyss/Private/MIAAnimSeekerBase.cpp,64,,,No direct match
+MIAAnimSeekerBase:OnPostBeginPlay,No direct match,,Source/MadeInAbyss/Private/MIAAnimSeekerBase.cpp,61,,,No direct match
+MIAAnimSeekerBase:OnSkillStateChanged,No direct match,,Source/MadeInAbyss/Private/MIAAnimSeekerBase.cpp,58,,,No direct match
+MIAAnimSeekerBase:OnStateEnd,No direct match,,Source/MadeInAbyss/Private/MIAAnimSeekerBase.cpp,55,,,No direct match
+MIAAnimSeekerBase:OnStateStart,No direct match,,Source/MadeInAbyss/Private/MIAAnimSeekerBase.cpp,52,,,No direct match
+MIAAnimSeekerBase:OnUpdatedMaxWalkSpeed,No direct match,,Source/MadeInAbyss/Private/MIAAnimSeekerBase.cpp,49,,,No direct match
+MIAAnimSeekerBase:SetOverrideLayeredBlendTargetWeight,No direct match,,Source/MadeInAbyss/Private/MIAAnimSeekerBase.cpp,46,,,No direct match
+MIAAssistListWidget:GetListItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAssistListWidget.cpp,22,0xe1f300,0xde1900,Inspect native code
+MIAAssistListWidget:GetSelectMainItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAssistListWidget.cpp,17,0xe1f3d0,0xde1980,Inspect native code
+MIAAssistListWidget:GetSelectSubItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAAssistListWidget.cpp,11,0xe1f410,0xde19e0,Inspect native code
+MIABattleCutInCameraParamSet:ExecAutoGenerate,No direct match,,Source/MadeInAbyss/Private/MIABattleCutInCameraParamSet.cpp,6,,,No direct match
+MIABattleFunctionLibrary:GetDamageTypeClassFromAttackResult,reconstructed,Native522,Source/MadeInAbyss/Private/MIABattleFunctionLibrary.cpp,97,0xe24800,0xc8ba10,Inspect native code
+MIABloodyExpressionComponent:OnModCharaCompleted,adapter,Native522,Source/MadeInAbyss/Private/MIABloodyExpressionComponent.cpp,26,0xe28730,0xce46b0,Inspect native code
+MIABlueprintLibrary:CalcProjectileLaunchVectorAndGravity,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,203,0xe29870,0xd4bb70,Inspect native code
+MIABlueprintLibrary:CalcProjectileLaunchVectorAndVelocity,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,188,0xe29d10,0xd4c130,Inspect native code
+MIABlueprintLibrary:CalcProjectileLaunchVectorAndVelocity2,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,172,0xe29ac0,0xd4bde0,Inspect native code
+MIABlueprintLibrary:CopySkeletalMesh,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,161,0xe29f30,0xd4c430,Inspect native code
+MIABlueprintLibrary:CopyStaticMeshByClass,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,145,0xe2a0b0,0xd4c5b0,Inspect native code
+MIABlueprintLibrary:DisableComponentsSimulatePhysics,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,120,0xe2a230,0xd4c7a0,Inspect native code
+MIABlueprintLibrary:GetAllAnimNotifies,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,102,0xe2a360,0xd4cfc0,Inspect native code
+MIABlueprintLibrary:GetDefaultComponentsByClass,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,85,0xe2a460,0xd4d260,Inspect native code
+MIABlueprintLibrary:GetDefaultObject,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,81,0xe2a580,0xd4d5a0,Inspect native code
+MIABlueprintLibrary:GetWorldContextObject,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,76,0xe2a600,0xd4d630,Inspect native code
+MIABlueprintLibrary:SetActorDisabled,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,46,0xe2a920,0xd4d6c0,Inspect native code
+MIABlueprintLibrary:SetCustomDepthProperty,reconstructed,Native522,Source/MadeInAbyss/Private/MIABlueprintLibrary.cpp,23,0xe2aaa0,0xd4d720,Inspect native code
+MIACableComponent:AttractCable,No direct match,,Source/MadeInAbyss/Private/MIACableComponent.cpp,11,,,No direct match
+MIACableComponent:InitPosition,No direct match,,Source/MadeInAbyss/Private/MIACableComponent.cpp,8,,,No direct match
+MIACaptureCharacter:OnAttachedHoldingItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIACaptureCharacter.cpp,117,0xe2eb20,0xde3ce0,Inspect native code
+MIACaptureCharacter:OnCompletedModularCharacter,reconstructed,Native522,Source/MadeInAbyss/Private/MIACaptureCharacter.cpp,110,0xe2ec50,0xde3db0,Inspect native code
+MIACaptureCharacter:OnDetachedHoldingItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIACaptureCharacter.cpp,102,0xe2ec70,0xde3e60,Inspect native code
+MIAChangeMapHelperComponent:CheckEnteredCollision,adapter,Native522,Source/MadeInAbyss/Private/MIAChangeMapHelperComponent.cpp,23,0xe2fe50,0xd96140,Inspect native code
+MIACharaCollisionComponent:OnComponentBeginOverlap,No direct match,,Source/MadeInAbyss/Private/MIACharaCollisionComponent.cpp,11,,,No direct match
+MIACharaCollisionComponent:OnComponentEndOverlap,No direct match,,Source/MadeInAbyss/Private/MIACharaCollisionComponent.cpp,8,,,No direct match
+MIACharaStatusSetting:Import,No direct match,,Source/MadeInAbyss/Private/MIACharaStatusSetting.cpp,17,,,No direct match
+MIACharaStatusSetting:SettingDump,No direct match,,Source/MadeInAbyss/Private/MIACharaStatusSetting.cpp,14,,,No direct match
+MIACharacterBase:Call_OnStateEnd,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,356,,,No direct match
+MIACharacterBase:Call_OnStateStart,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,353,,,No direct match
+MIACharacterBase:CanActivateAbilityByTag,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,342,0xe33720,0xcfac00,Inspect native code
+MIACharacterBase:DisableCollisionForWorldCollision,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,338,0xe337b0,0xcfaff0,Inspect native code
+MIACharacterBase:DumpGameplayTags,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,331,,,No direct match
+MIACharacterBase:EnableCollisionForWorldCollision,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,323,0xe33960,0xcfb3f0,Inspect native code
+MIACharacterBase:EndSpecificationMovementMode,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,310,0xe33a80,0xcfb460,Inspect native code
+MIACharacterBase:FindIdealNearestTarget,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,293,0xe33b00,0xcfb5f0,Inspect native code
+MIACharacterBase:GetBindTimeByTrap,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,289,,,No direct match
+MIACharacterBase:GetCDO,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,285,0xe33cc0,0xcfc350,Inspect native code
+MIACharacterBase:GetCharacterLevel,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,281,,,No direct match
+MIACharacterBase:GetChargeTargetClosestLocation,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,277,,,No direct match
+MIACharacterBase:GetChargeTargetLocations,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,274,,,No direct match
+MIACharacterBase:GetJackUpLocation,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,252,0xe33fb0,0xcfca10,Inspect native code
+MIACharacterBase:GetMoveSpeed,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,235,,,No direct match
+MIACharacterBase:GetMovementMode,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,243,0xe34120,0xcfcb90,Inspect native code
+MIACharacterBase:GetMovementSpeedScale,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,239,,,No direct match
+MIACharacterBase:GetRootMotionVelocity,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,222,0xe34250,0xcfcc60,Inspect native code
+MIACharacterBase:IsCheatFlying,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,194,0xe34530,0xcfcfd0,Inspect native code
+MIACharacterBase:JackUpLocations,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,186,0xe345f0,0xcfd0f0,Inspect native code
+MIACharacterBase:Knockback,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,183,,,No direct match
+MIACharacterBase:OnAbilityActivated,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,180,,,No direct match
+MIACharacterBase:OnAbilityEnded,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,177,,,No direct match
+MIACharacterBase:RemoveGameplayTags,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,154,,,No direct match
+MIACharacterBase:SetCharacterLevel,No direct match,,Source/MadeInAbyss/Private/MIACharacterBase.cpp,135,,,No direct match
+MIACharacterBase:SetMaxAccel,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,92,0xe35130,0xcfe3f0,Inspect native code
+MIACharacterBase:StartSpecificationMovementMode,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,59,0xe352d0,0xcfe570,Inspect native code
+MIACharacterBase:TryActivateAbilityByTagWithArgument,adapter,Native522,Source/MadeInAbyss/Private/MIACharacterBase.cpp,41,0xe35470,0xcfe970,Inspect native code
+MIACharacterStatus:AddExplorerExp,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,927,0xe3ad70,0xdd4e10,Inspect native code
+MIACharacterStatus:CanRecoveryItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,911,0xe3ae30,0xdd51d0,Inspect native code
+MIACharacterStatus:CanUseRingItemById,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,902,0xe3af50,0xdd5300,Inspect native code
+MIACharacterStatus:CanUseRingItemByKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,898,0xe3afe0,0xdd5380,Inspect native code
+MIACharacterStatus:ChangeSelectBullet,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,882,0xe3b100,0xdd5440,Inspect native code
+MIACharacterStatus:ChangeSelectItemByKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,857,0xe3b220,0xdd5650,Inspect native code
+MIACharacterStatus:ChangeSelectItemToFirstValidItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,847,0xe3b2b0,0xdd57a0,Inspect native code
+MIACharacterStatus:Conv_CharaStatusToString,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,843,0xe3b2e0,0xdd5d00,Inspect native code
+MIACharacterStatus:DecSelectWeaponDurable,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,803,0xe3b420,0xdd6010,Inspect native code
+MIACharacterStatus:DecSubGauge,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,778,0xe3b450,0xdd6210,Inspect native code
+MIACharacterStatus:GetAttackFactor,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,753,0xe3b540,0xdd65c0,Inspect native code
+MIACharacterStatus:GetEquipCostumeInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,733,0xe3b650,0xdd6650,Inspect native code
+MIACharacterStatus:GetLimitFuncBit,No direct match,,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,686,,,No direct match
+MIACharacterStatus:GetRecoveryInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,651,0xe3bae0,0xdd6ad0,Inspect native code
+MIACharacterStatus:GetShortcutInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,613,0xe3c010,0xdd7420,Inspect native code
+MIACharacterStatus:GetStaminaRecoveryRemainingTime,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,588,0xe3c3a0,0xdd7450,Inspect native code
+MIACharacterStatus:GetWeaponSkillEffectValue,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,553,0xe3c670,0xdd7610,Inspect native code
+MIACharacterStatus:OnChangeAbnormalState,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,523,0xe3c9f0,0xdd7dd0,Inspect native code
+MIACharacterStatus:RecoveryItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,495,0xe3ca10,0xdd7fa0,Inspect native code
+MIACharacterStatus:SetEmptyEquipSlot,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,437,0xe3cd10,0xdd8e70,Inspect native code
+MIACharacterStatus:SetLimitFunction,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,429,0xe3cda0,0xdd8fc0,Inspect native code
+MIACharacterStatus:SetRecoveryStamina,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,422,0xe3ce70,0xdd9000,Inspect native code
+MIACharacterStatus:SetRisingLoadDecreaseRate,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,418,0xe3cf00,0xdd9010,Inspect native code
+MIACharacterStatus:SetRisingLoadOccurTime,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,414,0xe3cf80,0xdd9020,Inspect native code
+MIACharacterStatus:SetStaminaPenalty,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,394,0xe3d180,0xdd92e0,Inspect native code
+MIACharacterStatus:SetSubtractionMotion,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,379,0xe3d210,0xdd9490,Inspect native code
+MIACharacterStatus:SetTimeLifeDecrease,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,363,0xe3d320,0xdd96c0,Inspect native code
+MIACharacterStatus:StatusTick,adapter,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,286,0xe3d3f0,0xdd9800,Inspect native code
+MIACharacterStatus:SwapRingIndex,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,276,0xe3d470,0xdd9d20,Inspect native code
+MIACharacterStatus:UpdateAccessoryParamater,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,255,0xe3d530,0xdd9e40,Inspect native code
+MIACharacterStatus:UpdateAcquiredSkill,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,243,0xe3d550,0xdd9eb0,Inspect native code
+MIACharacterStatus:UpdateEquipItemRemove,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,198,0xe3d650,0xdda250,Inspect native code
+MIACharacterStatus:UpdateRisingLoadLocation,adapter,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,140,0xe3d810,0xdda360,Inspect native code
+MIACharacterStatus:UpdateSelectItemInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,109,0xe3d8e0,0xdda5e0,Inspect native code
+MIACharacterStatus:UpdateSelectItemInfoWhenAdding,reconstructed,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,81,0xe3d9a0,0xdda7f0,Inspect native code
+MIACharacterStatus:UseItemById,adapter,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,70,0xe3da30,0xddadb0,Inspect native code
+MIACharacterStatus:UseItemByKind,adapter,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,56,0xe3daf0,0xddaee0,Inspect native code
+MIACharacterStatus:UseSelectBullet,adapter,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,42,0xe3db80,0xddb2b0,Inspect native code
+MIACharacterStatus:UseSelectItem,adapter,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,38,0xe3dbb0,0xddb390,Inspect native code
+MIACharacterStatus:UseSelectOthers,adapter,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,34,0xe3dbe0,0xddb4d0,Inspect native code
+MIACharacterStatus:UseSelectWeapon,adapter,Native522,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,30,0xe3dc10,0xddb5e0,Inspect native code
+MIACliffStaggerBackComponent:CheckFloor,No direct match,,Source/MadeInAbyss/Private/MIACliffStaggerBackComponent.cpp,17,,,No direct match
+MIAClimbWallComponent:BroadcastClimbingEnd,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,52,,,No direct match
+MIAClimbWallComponent:BroadcastClimbingStart,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,49,,,No direct match
+MIAClimbWallComponent:BroadcastOnPlayClimbMantleDownMontage,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,46,,,No direct match
+MIAClimbWallComponent:CheckMantleUp,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,42,,,No direct match
+MIAClimbWallComponent:CheckSlip,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,38,,,No direct match
+MIAClimbWallComponent:IsFrontFacingWall,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,34,,,No direct match
+MIAClimbWallComponent:IsLedge,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,30,,,No direct match
+MIAClimbWallComponent:OnClimbMove,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,27,,,No direct match
+MIAClimbWallComponent:OnClimbMoveStart,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,24,,,No direct match
+MIAClimbWallComponent:OnMantleMoveEnd,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,21,,,No direct match
+MIAClimbWallComponent:OnOwnerCapsuleBeginOverlap,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,18,,,No direct match
+MIAClimbWallComponent:OnOwnerCapsuleEndOverlap,No direct match,,Source/MadeInAbyss/Private/MIAClimbWallComponent.cpp,15,,,No direct match
+MIACookedFoodInfoSet:ExecAutoGenerate,No direct match,,Source/MadeInAbyss/Private/MIACookedFoodInfoSet.cpp,6,,,No direct match
+MIACookingControl:GetRecoverySubgaugeInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIACookingControl.cpp,25,0xe403a0,0xde4720,Inspect native code
+MIACrossHairWidget:SetSpreadDecreaseSpeed,reconstructed,Native522,Source/MadeInAbyss/Private/MIACrossHairWidget.cpp,11,0xe41a60,0xde4e50,Inspect native code
+MIADatabaseFunctionLibrary:ConvertItemKindFromWeaponKind,reconstructed,dependency,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,834,0xe47430,0xd797a0,Inspect native code
+MIADatabaseFunctionLibrary:EqualEqual_MIAItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,830,0xe474b0,0xd798a0,Inspect native code
+MIADatabaseFunctionLibrary:GetCharacterIndex,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,825,0xe475b0,0xd798b0,Inspect native code
+MIADatabaseFunctionLibrary:GetCharacterList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,817,0xe47630,0xd798e0,Inspect native code
+MIADatabaseFunctionLibrary:GetCookingRecipetList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,795,0xe47890,0xd79b50,Inspect native code
+MIADatabaseFunctionLibrary:GetDefeatRewardIdList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,787,0xe47910,0xd79d20,Inspect native code
+MIADatabaseFunctionLibrary:GetDefeatRewardList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,763,0xe47b00,0xd79f70,Inspect native code
+MIADatabaseFunctionLibrary:GetDetailIconItemKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,753,0xe47c00,0xd7a150,Inspect native code
+MIADatabaseFunctionLibrary:GetDisplayItemList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,745,0xe47c80,0xd7a200,Inspect native code
+MIADatabaseFunctionLibrary:GetEnemyBitingTime,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,732,0xe47e20,0xd7a480,Inspect native code
+MIADatabaseFunctionLibrary:GetEquipAccessoryMax,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,721,0xe47ea0,0xd7a8c0,Inspect native code
+MIADatabaseFunctionLibrary:GetInterDeviceDefeatRewardList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,673,0xe48180,0xd7b010,Inspect native code
+MIADatabaseFunctionLibrary:GetItemIdList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,659,0xe482c0,0xd7b510,Inspect native code
+MIADatabaseFunctionLibrary:GetItemRecoveryInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,636,0xe484a0,0xd7b770,Inspect native code
+MIADatabaseFunctionLibrary:GetMIAItemBPInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,534,0xe48ce0,0xd7c2a0,Inspect native code
+MIADatabaseFunctionLibrary:GetMIAPictureBookInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,495,0xe495c0,0xd7d130,Inspect native code
+MIADatabaseFunctionLibrary:GetMonsterList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,458,0xe4a010,0xd7ed40,Inspect native code
+MIADatabaseFunctionLibrary:GetPictureBookItemList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,438,0xe4a1f0,0xd7efc0,Inspect native code
+MIADatabaseFunctionLibrary:GetPictureBookList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,428,0xe4a2c0,0xd7f1a0,Inspect native code
+MIADatabaseFunctionLibrary:GetProtistName,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,416,0xe4a380,0xd7f460,Inspect native code
+MIADatabaseFunctionLibrary:GetQuestList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,408,0xe4a460,0xd7f500,Inspect native code
+MIADatabaseFunctionLibrary:GetRelicIdList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,395,0xe4a560,0xd7f780,Inspect native code
+MIADatabaseFunctionLibrary:GetSameFishList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,384,0xe4a5e0,0xd7f960,Inspect native code
+MIADatabaseFunctionLibrary:GetSameMonsterList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,379,0xe4a6a0,0xd7fc90,Inspect native code
+MIADatabaseFunctionLibrary:GetSupporterVoiceTable,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,338,0xe4a9a0,0xd801f0,Inspect native code
+MIADatabaseFunctionLibrary:GetSynthesizeItemIndex,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,333,0xe4aae0,0xd804b0,Inspect native code
+MIADatabaseFunctionLibrary:GetSyntheticIdList,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,325,0xe4ab60,0xd804e0,Inspect native code
+MIADatabaseFunctionLibrary:GetSyntheticIdListByCategory,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,316,0xe4abe0,0xd806b0,Inspect native code
+MIADatabaseFunctionLibrary:GetWeaponOffensive,reconstructed,dependency,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,257,0xe4b110,0xd811f0,Inspect native code
+MIADatabaseFunctionLibrary:InterpretIconMessage,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,234,0xe4b1d0,0xd81280,Inspect native code
+MIADatabaseFunctionLibrary:IsAcceEffectMultiply,reconstructed,dependency,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,230,0xe4b310,0xd81b50,Inspect native code
+MIADatabaseFunctionLibrary:IsExistCostumeData,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,211,0xe4b490,0xd81bc0,Inspect native code
+MIADatabaseFunctionLibrary:IsExplorationUnionWhistle,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,204,0xe4b510,0xd81bf0,Inspect native code
+MIADatabaseFunctionLibrary:IsItemThrownAway,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,185,0xe4b690,0xd81df0,Inspect native code
+MIADatabaseFunctionLibrary:IsSettingItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,170,0xe4b810,0xd820c0,Inspect native code
+MIADatabaseFunctionLibrary:IsShopDisplayWhistle,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,163,0xe4b890,0xd82120,Inspect native code
+MIADatabaseFunctionLibrary:IsShowBulletMark,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,158,0xe4b950,0xd822d0,Inspect native code
+MIADatabaseFunctionLibrary:IsSynthesizeItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,134,0xe4bad0,0xd82390,Inspect native code
+MIADatabaseFunctionLibrary:IsWeaponSlot,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,124,0xe4bbd0,0xd826b0,Inspect native code
+MIADatabaseFunctionLibrary:NotEqual_MIAItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,109,0xe4bd50,0xd82750,Inspect native code
+MIAEventPictureActor:GetRenderOffset,No direct match,,Source/MadeInAbyss/Private/MIAEventPictureActor.cpp,23,,,No direct match
+MIAEventPictureActor:SetRenderOffset,No direct match,,Source/MadeInAbyss/Private/MIAEventPictureActor.cpp,17,,,No direct match
+MIAEventWidget:GetKeyIcon,No direct match,,Source/MadeInAbyss/Private/MIAEventWidget.cpp,53,,,No direct match
+MIAEventWidget:IsBeltBusy,No direct match,,Source/MadeInAbyss/Private/MIAEventWidget.cpp,45,,,No direct match
+MIAEventWidget:IsHelpBusy,No direct match,,Source/MadeInAbyss/Private/MIAEventWidget.cpp,41,,,No direct match
+MIAEventWidget:IsShopBought,No direct match,,Source/MadeInAbyss/Private/MIAEventWidget.cpp,34,,,No direct match
+MIAEventWidget:SetBacklog,confirmed existing,Native522,Source/MadeInAbyss/Private/MIAEventWidget.cpp,25,0xe52490,0xd95be0,Inspect native code
+MIAFacialInstance:OnRepeatTimerEnd,No direct match,,Source/MadeInAbyss/Private/MIAFacialInstance.cpp,13,,,No direct match
+MIAFacialInstance:OnTimeline,No direct match,,Source/MadeInAbyss/Private/MIAFacialInstance.cpp,10,,,No direct match
+MIAFacialInstance:OnTimelineFinished,No direct match,,Source/MadeInAbyss/Private/MIAFacialInstance.cpp,7,,,No direct match
+MIAFishBase:SubclassToFishID,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFishBase.cpp,35,0xe546b0,0xc88fe0,Inspect native code
+MIAFishSpawn:FishOn,No direct match,,Source/MadeInAbyss/Private/MIAFishSpawn.cpp,6,,,No direct match
+MIAFishSpawn:FishhookCollect,No direct match,,Source/MadeInAbyss/Private/MIAFishSpawn.cpp,13,,,No direct match
+MIAFishSpawn:FishhookThrown,No direct match,,Source/MadeInAbyss/Private/MIAFishSpawn.cpp,10,,,No direct match
+MIAFishingArea:GenerateOtherSpline,No direct match,,Source/MadeInAbyss/Private/MIAFishingArea.cpp,41,,,No direct match
+MIAFishingArea:OnComponentBeginOverlap_Inner,No direct match,,Source/MadeInAbyss/Private/MIAFishingArea.cpp,38,,,No direct match
+MIAFishingArea:OnComponentEndOverlap_Inner,No direct match,,Source/MadeInAbyss/Private/MIAFishingArea.cpp,35,,,No direct match
+MIAFishingFloatBase:CastFloatHook,No direct match,,Source/MadeInAbyss/Private/MIAFishingFloatBase.cpp,26,,,No direct match
+MIAFishingFloatBase:Disabled,No direct match,,Source/MadeInAbyss/Private/MIAFishingFloatBase.cpp,23,,,No direct match
+MIAFishingFloatBase:Enabled,No direct match,,Source/MadeInAbyss/Private/MIAFishingFloatBase.cpp,20,,,No direct match
+MIAFishingFloatBase:StopFloatHook,No direct match,,Source/MadeInAbyss/Private/MIAFishingFloatBase.cpp,17,,,No direct match
+MIAFishingPointHelperComponent:CheckEnteredCollision,No direct match,,Source/MadeInAbyss/Private/MIAFishingPointHelperComponent.cpp,7,,,No direct match
+MIAFlagManagerSubsystem:CaughtFish,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,632,0xe5a470,0xd4e2c0,Inspect native code
+MIAFlagManagerSubsystem:ClearQuestFlagOn,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,628,0xe5a4f0,0xd4e2d0,Inspect native code
+MIAFlagManagerSubsystem:CollectMonsterInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,606,0xe5a570,0xd4e310,Inspect native code
+MIAFlagManagerSubsystem:ExplorerLatterRandomRelease,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,556,0xe5a600,0xd4e5f0,Inspect native code
+MIAFlagManagerSubsystem:GetMonsterCollectInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,533,0xe5a880,0xd4eda0,Inspect native code
+MIAFlagManagerSubsystem:GetReleasedCharacterInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,523,0xe5a9b0,0xd4ee30,Inspect native code
+MIAFlagManagerSubsystem:GetShopDisplayWhistle,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,519,0xe5aa40,0xd4ee70,Inspect native code
+MIAFlagManagerSubsystem:InitFlagManager,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,485,0xe5aad0,0xd4ee90,Inspect native code
+MIAFlagManagerSubsystem:InitOrthPlaceEventMark,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,481,0xe5aaf0,0xd4f5e0,Inspect native code
+MIAFlagManagerSubsystem:IsCompletedAllMonster,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,469,0xe5aba0,0xd4f690,Inspect native code
+MIAFlagManagerSubsystem:IsCrossedStage,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,465,0xe5abd0,0xd4f980,Inspect native code
+MIAFlagManagerSubsystem:IsEnteredFloor,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,456,0xe5acf0,0xd4fa10,Inspect native code
+MIAFlagManagerSubsystem:IsNewedPictureBook,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,386,0xe5b2b0,0xd50190,Inspect native code
+MIAFlagManagerSubsystem:IsNewedQuest,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,382,0xe5b370,0xd502b0,Inspect native code
+MIAFlagManagerSubsystem:IsNewedSynthesizedItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,373,0xe5b490,0xd50350,Inspect native code
+MIAFlagManagerSubsystem:IsReleasedAllFeatures,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,361,0xe5b5b0,0xd50410,Inspect native code
+MIAFlagManagerSubsystem:IsReleasedCharacter,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,357,0xe5b640,0xd50490,Inspect native code
+MIAFlagManagerSubsystem:IsReleasedCollectMonsterInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,350,0xe5b6d0,0xd504d0,Inspect native code
+MIAFlagManagerSubsystem:IsReleasedCollectMonsterKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,346,0xe5b760,0xd505b0,Inspect native code
+MIAFlagManagerSubsystem:IsReleasedFish,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,339,0xe5b820,0xd50610,Inspect native code
+MIAFlagManagerSubsystem:IsReleasedMonsterWeakness,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,335,0xe5b8b0,0xd50700,Inspect native code
+MIAFlagManagerSubsystem:IsReleasedPictureBook,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,325,0xe5ba00,0xd50770,Inspect native code
+MIAFlagManagerSubsystem:IsReleasedRecipe,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,312,0xe5bb50,0xd50830,Inspect native code
+MIAFlagManagerSubsystem:IsSynthesizedItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,308,0xe5bbe0,0xd50890,Inspect native code
+MIAFlagManagerSubsystem:IsTriggeredRisingLoad,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,304,0xe5bc70,0xd508f0,Inspect native code
+MIAFlagManagerSubsystem:NewPictureBookFlagOff,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,263,0xe5c080,0xd509f0,Inspect native code
+MIAFlagManagerSubsystem:NewSynthesizedItemFlagOff,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,249,0xe5c240,0xd50b90,Inspect native code
+MIAFlagManagerSubsystem:ReleaseCharacter,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,230,0xe5c340,0xd51000,Inspect native code
+MIAFlagManagerSubsystem:ReleaseCollectMonsterInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,212,0xe5c400,0xd510c0,Inspect native code
+MIAFlagManagerSubsystem:ReleaseFish,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,188,0xe5c550,0xd511b0,Inspect native code
+MIAFlagManagerSubsystem:ReleaseRecipe,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,168,0xe5c650,0xd512c0,Inspect native code
+MIAFlagManagerSubsystem:ReleasedAllPictureBook,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,194,0xe5c6d0,0xd51510,Inspect native code
+MIAFlagManagerSubsystem:ReturnOrth,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,163,0xe5c6f0,0xd516c0,Inspect native code
+MIAFlagManagerSubsystem:SetCaveUnionWhistle,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,159,0xe5c710,0xd51ae0,Inspect native code
+MIAFlagManagerSubsystem:SetOrthPlaceEventMark,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,129,0xe5c960,0xd51c00,Inspect native code
+MIAFlagManagerSubsystem:SetOrthPlaceRelease,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,123,0xe5ca20,0xd51c20,Inspect native code
+MIAFlagManagerSubsystem:SetReleaseMonsterWeakness,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,118,0xe5caf0,0xd51c50,Inspect native code
+MIAFlagManagerSubsystem:SetShopDisplayWhistle,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,111,0xe5cbb0,0xd51ca0,Inspect native code
+MIAFlagManagerSubsystem:StageFlagOn,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,98,0xe5ccc0,0xd51cd0,Inspect native code
+MIAFlagManagerSubsystem:SyntheticFlagOn,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,94,0xe5cd40,0xd51d70,Inspect native code
+MIAFlagManagerSubsystem:TriggerRisingLoad,reconstructed,Native522,Source/MadeInAbyss/Private/MIAFlagManagerSubsystem.cpp,87,0xe5cdc0,0xd51e90,Inspect native code
+MIAGAExecAbility:OnEnded,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGAExecAbility.cpp,19,0xe5d8a0,0xc9e9c0,Inspect native code
+MIAGAExecAbility:OnInterrupted,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGAExecAbility.cpp,14,0xe5d920,0xc9e9f0,Inspect native code
+MIAGAExecAbility:OnReceivedTagsNotify,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGAExecAbility.cpp,10,0xe5d940,0xc9ea20,Inspect native code
+MIAGA_CharacterBase:EndSpecificationMovementMode,No direct match,,Source/MadeInAbyss/Private/MIAGA_CharacterBase.cpp,14,,,No direct match
+MIAGA_CharacterBase:GetArrowLocationAndRotation,No direct match,,Source/MadeInAbyss/Private/MIAGA_CharacterBase.cpp,11,,,No direct match
+MIAGA_CharacterBase:StartSpecificationMovementMode,No direct match,,Source/MadeInAbyss/Private/MIAGA_CharacterBase.cpp,8,,,No direct match
+MIAGA_PlayerBase:CheckForwardChargeToTarget,adapter,Native522,Source/MadeInAbyss/Private/MIAGA_PlayerBase.cpp,80,0xe67ea0,0xc9fe80,Inspect native code
+MIAGA_PlayerBase:GetReloadMotionPlayRate,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGA_PlayerBase.cpp,72,0xe68030,0xca0e00,Inspect native code
+MIAGA_PlayerBase:Internal_OnClosedRingMenu,adapter,Native522,Source/MadeInAbyss/Private/MIAGA_PlayerBase.cpp,58,0xe68170,0xca0fa0,Inspect native code
+MIAGA_PlayerBase:Internal_OnOpenedRingMenu,adapter,Native522,Source/MadeInAbyss/Private/MIAGA_PlayerBase.cpp,54,0xe68190,0xca1010,Inspect native code
+MIAGA_PlayerBase:OnSkillStateChanged,adapter,Native522,Source/MadeInAbyss/Private/MIAGA_PlayerBase.cpp,50,0xe681b0,0xca1010,Inspect native code
+MIAGA_PlayerBase:OnTick_UpdateJumpVelocity,adapter,Native522,Source/MadeInAbyss/Private/MIAGA_PlayerBase.cpp,39,0xe68270,0xca1970,Inspect native code
+MIAGA_Player_AbyssCurseWarning:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AbyssCurseWarning.cpp,12,,,No direct match
+MIAGA_Player_AbyssCursing:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AbyssCursing.cpp,10,,,No direct match
+MIAGA_Player_AbyssCursing_Anesthesia:CharaFade_OnFinished,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AbyssCursing_Anesthesia.cpp,13,,,No direct match
+MIAGA_Player_AbyssCursing_Anesthesia:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AbyssCursing_Anesthesia.cpp,10,,,No direct match
+MIAGA_Player_AbyssCursing_Bleeding:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AbyssCursing_Bleeding.cpp,11,,,No direct match
+MIAGA_Player_AbyssCursing_LostBalance:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AbyssCursing_LostBalance.cpp,6,,,No direct match
+MIAGA_Player_AbyssCursing_NauseaAndVomitBase:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AbyssCursing_NauseaAndVomitBase.cpp,16,,,No direct match
+MIAGA_Player_AimBase:BP_OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimBase.cpp,52,,,No direct match
+MIAGA_Player_AimBase:Firing,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimBase.cpp,47,,,No direct match
+MIAGA_Player_AimBase:OnActionAimEnd_End,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimBase.cpp,44,,,No direct match
+MIAGA_Player_AimBase:OnActionAimStart_End,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimBase.cpp,41,,,No direct match
+MIAGA_Player_AimBase:OnNockedArrow,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimBase.cpp,38,,,No direct match
+MIAGA_Player_AimBase:OnStateEnded,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimBase.cpp,35,,,No direct match
+MIAGA_Player_AimBase:OnStateStarted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimBase.cpp,32,,,No direct match
+MIAGA_Player_AimBase:UpdateCrosshair,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimBase.cpp,29,,,No direct match
+MIAGA_Player_AimBase:UpdateTargetLocation,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimBase.cpp,26,,,No direct match
+MIAGA_Player_AimOffsetBase:OnAimEnd,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimOffsetBase.cpp,23,,,No direct match
+MIAGA_Player_AimOffsetBase:OnExpiredWaitTime,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimOffsetBase.cpp,20,,,No direct match
+MIAGA_Player_AimOffsetBase:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimOffsetBase.cpp,17,,,No direct match
+MIAGA_Player_AimOffsetBase:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimOffsetBase.cpp,14,,,No direct match
+MIAGA_Player_AimOffset_Bow:OnExpiredRedrawWaitTime,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimOffset_Bow.cpp,10,,,No direct match
+MIAGA_Player_AimReloadBase:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimReloadBase.cpp,14,,,No direct match
+MIAGA_Player_AimStartEnd:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AimStartEnd.cpp,10,,,No direct match
+MIAGA_Player_AttackBase:GetTarget,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AttackBase.cpp,9,,,No direct match
+MIAGA_Player_AttackBase:UpdateTarget,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_AttackBase.cpp,6,,,No direct match
+MIAGA_Player_BackpackPut:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_BackpackPut.cpp,12,,,No direct match
+MIAGA_Player_BackpackTake:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_BackpackTake.cpp,12,,,No direct match
+MIAGA_Player_BowAimBase:OnPlayFireMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_BowAimBase.cpp,14,,,No direct match
+MIAGA_Player_BowAimBase:OnPlayReloadMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_BowAimBase.cpp,11,,,No direct match
+MIAGA_Player_BowAimBase:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_BowAimBase.cpp,8,,,No direct match
+MIAGA_Player_ChargeAttack:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ChargeAttack.cpp,14,,,No direct match
+MIAGA_Player_CliffStaggerBack:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_CliffStaggerBack.cpp,13,,,No direct match
+MIAGA_Player_CliffStaggerBack:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_CliffStaggerBack.cpp,10,,,No direct match
+MIAGA_Player_ClimbAttackBase:OnWeaponBroken,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGA_Player_ClimbAttackBase.cpp,11,0xe6c230,0xcafdb0,Inspect native code
+MIAGA_Player_ClimbBase:ChangeMoveMotion,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbBase.cpp,17,,,No direct match
+MIAGA_Player_ClimbBase:ClimbMoveStart,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbBase.cpp,14,,,No direct match
+MIAGA_Player_ClimbBase:OnExpiredWaitTime,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbBase.cpp,11,,,No direct match
+MIAGA_Player_ClimbBase:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbBase.cpp,8,,,No direct match
+MIAGA_Player_ClimbBattleBase:OnAttachedHoldingItem,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbBattleBase.cpp,6,,,No direct match
+MIAGA_Player_ClimbUsingItemBase:OnAttachedHoldingItem,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbUsingItemBase.cpp,6,,,No direct match
+MIAGA_Player_ClimbWall:OnAttachedHoldingItem,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall.cpp,31,,,No direct match
+MIAGA_Player_ClimbWall:OnLeftBottom,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall.cpp,28,,,No direct match
+MIAGA_Player_ClimbWall:OnMoveToAlmostArrived,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall.cpp,25,,,No direct match
+MIAGA_Player_ClimbWall:OnMoveToFinished,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall.cpp,22,,,No direct match
+MIAGA_Player_ClimbWall:OnReachedBottom,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall.cpp,19,,,No direct match
+MIAGA_Player_ClimbWall:OnSlipped,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall.cpp,16,,,No direct match
+MIAGA_Player_ClimbWall:OnStartMantleDown,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall.cpp,13,,,No direct match
+MIAGA_Player_ClimbWall:OnStartMantleUp,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall.cpp,10,,,No direct match
+MIAGA_Player_ClimbWall_Dyno:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall_Dyno.cpp,22,,,No direct match
+MIAGA_Player_ClimbWall_Dyno:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall_Dyno.cpp,19,,,No direct match
+MIAGA_Player_ClimbWall_Mantle:InitBehavior,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall_Mantle.cpp,13,,,No direct match
+MIAGA_Player_ClimbWall_Mantle:RestoreBehavior,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall_Mantle.cpp,10,,,No direct match
+MIAGA_Player_ClimbWall_SuperDyno:OnTickSuperDyno,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall_SuperDyno.cpp,6,,,No direct match
+MIAGA_Player_Combo:OnPlayMontageBlendOut,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Combo.cpp,29,,,No direct match
+MIAGA_Player_Combo:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Combo.cpp,26,,,No direct match
+MIAGA_Player_Combo:OnPlayMontageFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Combo.cpp,23,,,No direct match
+MIAGA_Player_Combo:OnPlayMontageInterrupted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Combo.cpp,20,,,No direct match
+MIAGA_Player_Combo:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Combo.cpp,17,,,No direct match
+MIAGA_Player_Combo:OnWeaponBroken,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Combo.cpp,14,,,No direct match
+MIAGA_Player_Cooking:GetCurrentEffectType,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Cooking.cpp,42,,,No direct match
+MIAGA_Player_Cooking:GetCurrentFoodId,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Cooking.cpp,38,,,No direct match
+MIAGA_Player_Cooking:OnExpiredCookingTime,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Cooking.cpp,35,,,No direct match
+MIAGA_Player_Cooking:OnExpiredFadeInWait,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Cooking.cpp,32,,,No direct match
+MIAGA_Player_Cooking:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Cooking.cpp,29,,,No direct match
+MIAGA_Player_Cooking:OnPlayMontageFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Cooking.cpp,26,,,No direct match
+MIAGA_Player_Cooking:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Cooking.cpp,23,,,No direct match
+MIAGA_Player_DamageKnockdown:OnExpiredDelay,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_DamageKnockdown.cpp,20,,,No direct match
+MIAGA_Player_DamageKnockdown:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_DamageKnockdown.cpp,17,,,No direct match
+MIAGA_Player_DamageKnockdown:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_DamageKnockdown.cpp,14,,,No direct match
+MIAGA_Player_DamageReact:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_DamageReact.cpp,16,,,No direct match
+MIAGA_Player_DamageReact:OnPlayMontageFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_DamageReact.cpp,13,,,No direct match
+MIAGA_Player_DamageReact:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_DamageReact.cpp,10,,,No direct match
+MIAGA_Player_Dash:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Dash.cpp,7,,,No direct match
+MIAGA_Player_Death:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Death.cpp,9,,,No direct match
+MIAGA_Player_DebuffBase:OnExpiredDelayTime,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_DebuffBase.cpp,15,,,No direct match
+MIAGA_Player_DebuffBase:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_DebuffBase.cpp,12,,,No direct match
+MIAGA_Player_DetrimentalEffectBase:SpawnParticle,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_DetrimentalEffectBase.cpp,8,,,No direct match
+MIAGA_Player_DetrimentalEffect_Paralyze:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_DetrimentalEffect_Paralyze.cpp,8,,,No direct match
+MIAGA_Player_EnemyWatchingBase:OnExpiredDelayTime,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_EnemyWatchingBase.cpp,27,,,No direct match
+MIAGA_Player_EnemyWatchingBase:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_EnemyWatchingBase.cpp,24,,,No direct match
+MIAGA_Player_Evade:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Evade.cpp,12,,,No direct match
+MIAGA_Player_Evade:SelectMontage,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Evade.cpp,9,,,No direct match
+MIAGA_Player_FishingBase:OnEndPlayGotFish,adapter,Native522,Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp,42,0xe720f0,0xcc12c0,Inspect native code
+MIAGA_Player_FishingBase:OnEntryWaterSurface,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp,36,0xe72110,0xcc1340,Inspect native code
+MIAGA_Player_FishingBase:OnItemBroken,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp,32,0xe721f0,0xcc1380,Inspect native code
+MIAGA_Player_FishingBase:OnPulledHookFail,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp,28,0xe72210,0xcc1de0,Inspect native code
+MIAGA_Player_FishingBase:OnPulledHookSuccess,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp,24,0xe72230,0xcc1e00,Inspect native code
+MIAGA_Player_GunAimBase:OnPlayMontageCompleted,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGA_Player_GunAimBase.cpp,74,0xe72560,0xcc25c0,Inspect native code
+MIAGA_Player_GunAimBase:OnTick,adapter,Native522,Source/MadeInAbyss/Private/MIAGA_Player_GunAimBase.cpp,18,0xe6b9a0,0xcad8d0,Inspect native code
+MIAGA_Player_HakenSet:OnMoveToFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_HakenSet.cpp,24,,,No direct match
+MIAGA_Player_HakenSet:OnMoveToFinished,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_HakenSet.cpp,21,,,No direct match
+MIAGA_Player_HakenSet:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_HakenSet.cpp,18,,,No direct match
+MIAGA_Player_InteractingGimmick:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_InteractingGimmick.cpp,6,,,No direct match
+MIAGA_Player_JumpEnd:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_JumpEnd.cpp,8,,,No direct match
+MIAGA_Player_JumpLoop:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_JumpLoop.cpp,11,,,No direct match
+MIAGA_Player_JumpLoop:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_JumpLoop.cpp,8,,,No direct match
+MIAGA_Player_JumpStart:OnPlayMontageBlendOut,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_JumpStart.cpp,16,,,No direct match
+MIAGA_Player_JumpStart:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_JumpStart.cpp,13,,,No direct match
+MIAGA_Player_JumpStart:OnPlayMontageFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_JumpStart.cpp,10,,,No direct match
+MIAGA_Player_JumpStart:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_JumpStart.cpp,7,,,No direct match
+MIAGA_Player_KillZ:OnExpiredWaitTime,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_KillZ.cpp,8,,,No direct match
+MIAGA_Player_LeafJump:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_LeafJump.cpp,19,,,No direct match
+MIAGA_Player_LeafJump:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_LeafJump.cpp,16,,,No direct match
+MIAGA_Player_LeapOffBase:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_LeapOffBase.cpp,13,,,No direct match
+MIAGA_Player_LeapOffBase:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_LeapOffBase.cpp,10,,,No direct match
+MIAGA_Player_Light:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_Light.cpp,11,,,No direct match
+MIAGA_Player_LockOn:LeftTarget,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_LockOn.cpp,20,,,No direct match
+MIAGA_Player_LockOn:OnAttachedHoldingItem,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_LockOn.cpp,17,,,No direct match
+MIAGA_Player_LockOn:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_LockOn.cpp,14,,,No direct match
+MIAGA_Player_LockOn:RightTarget,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_LockOn.cpp,11,,,No direct match
+MIAGA_Player_LookingDownCliff:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_LookingDownCliff.cpp,8,,,No direct match
+MIAGA_Player_MantleMove:Internal_OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_MantleMove.cpp,14,,,No direct match
+MIAGA_Player_MiddleWaistBase:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_MiddleWaistBase.cpp,11,,,No direct match
+MIAGA_Player_MiddleWaistBase:OnPlayMontageFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_MiddleWaistBase.cpp,8,,,No direct match
+MIAGA_Player_OzenCaught:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_OzenCaught.cpp,8,,,No direct match
+MIAGA_Player_PutBase:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_PutBase.cpp,16,,,No direct match
+MIAGA_Player_PutBase:PutItem,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_PutBase.cpp,13,,,No direct match
+MIAGA_Player_RegRopeActionBase:CharaFadeIn_OnFinished,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RegRopeActionBase.cpp,38,,,No direct match
+MIAGA_Player_RegRopeActionBase:PhaseMoveTo_OnAlmostArrived,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RegRopeActionBase.cpp,35,,,No direct match
+MIAGA_Player_RegRopeActionBase:PhaseMoveTo_OnFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RegRopeActionBase.cpp,32,,,No direct match
+MIAGA_Player_RegRopeActionBase:PhaseMoveTo_OnFinished,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RegRopeActionBase.cpp,29,,,No direct match
+MIAGA_Player_RegRopeActionBase:PhasePlayMontage_OnAllCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RegRopeActionBase.cpp,26,,,No direct match
+MIAGA_Player_RegRopeActionBase:PhasePlayMontage_OnCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RegRopeActionBase.cpp,23,,,No direct match
+MIAGA_Player_RegRopeActionBase:PhasePlayMontage_OnFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RegRopeActionBase.cpp,20,,,No direct match
+MIAGA_Player_RopeClimbActionBase:OnMoveToAlmostArrived,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbActionBase.cpp,31,,,No direct match
+MIAGA_Player_RopeClimbActionBase:OnMoveToFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbActionBase.cpp,28,,,No direct match
+MIAGA_Player_RopeClimbActionBase:OnMoveToFinished,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbActionBase.cpp,25,,,No direct match
+MIAGA_Player_RopeClimbActionBase:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbActionBase.cpp,22,,,No direct match
+MIAGA_Player_RopeClimbActionBase:OnPlayMontageFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbActionBase.cpp,19,,,No direct match
+MIAGA_Player_RopeClimbBase:BP_CheckLineTrace,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbBase.cpp,35,,,No direct match
+MIAGA_Player_RopeClimbBase:OnAttachedHoldingItem,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbBase.cpp,31,,,No direct match
+MIAGA_Player_RopeClimbBase:OnStateEnded,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbBase.cpp,28,,,No direct match
+MIAGA_Player_RopeClimbBase:OnStateStarted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbBase.cpp,25,,,No direct match
+MIAGA_Player_RopeClimbBase:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbBase.cpp,22,,,No direct match
+MIAGA_Player_RopeClimbBase:PrepareJump,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimbBase.cpp,19,,,No direct match
+MIAGA_Player_RopeClimb_EndTop:OnEndMoveToFinished,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimb_EndTop.cpp,9,,,No direct match
+MIAGA_Player_RopeClimb_EndTop:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimb_EndTop.cpp,6,,,No direct match
+MIAGA_Player_RopeClimb_StartBottom:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimb_StartBottom.cpp,7,,,No direct match
+MIAGA_Player_RopeClimb_StartCatch:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimb_StartCatch.cpp,6,,,No direct match
+MIAGA_Player_RopeClimb_StartTop:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_RopeClimb_StartTop.cpp,8,,,No direct match
+MIAGA_Player_Sleep:OnExpiredFadeOutWait,adapter,Native522,Source/MadeInAbyss/Private/MIAGA_Player_Sleep.cpp,76,0xe78520,0xcd6e90,Inspect native code
+MIAGA_Player_Sleep:OnExpiredResetWeatherWait,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGA_Player_Sleep.cpp,70,0xe78540,0xcd71e0,Inspect native code
+MIAGA_Player_Sleep:OnPlayMontageCompleted,adapter,Native522,Source/MadeInAbyss/Private/MIAGA_Player_Sleep.cpp,55,0xe78560,0xcd7230,Inspect native code
+MIAGA_Player_Sleep:OnPlayMontageFailed,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGA_Player_Sleep.cpp,49,0xe78580,0xcd7390,Inspect native code
+MIAGA_Player_Sleep:OnTick,adapter,Native522,Source/MadeInAbyss/Private/MIAGA_Player_Sleep.cpp,28,0xe785a0,0xcd74f0,Inspect native code
+MIAGA_Player_StaminaObserve:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_StaminaObserve.cpp,6,,,No direct match
+MIAGA_Player_StaminaPenalty:OnExpiredWaitTime,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_StaminaPenalty.cpp,18,,,No direct match
+MIAGA_Player_StaminaPenalty:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_StaminaPenalty.cpp,15,,,No direct match
+MIAGA_Player_ThrowingItemBase:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ThrowingItemBase.cpp,19,,,No direct match
+MIAGA_Player_ThrowingItemBase:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_ThrowingItemBase.cpp,16,,,No direct match
+MIAGA_Player_UseItemBase:OnPlayMontageCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_UseItemBase.cpp,18,,,No direct match
+MIAGA_Player_UseItemBase:OnPlayMontageFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_UseItemBase.cpp,15,,,No direct match
+MIAGA_Player_UseItemBase:OnStateEnded,No direct match,,Source/MadeInAbyss/Private/MIAGA_Player_UseItemBase.cpp,12,,,No direct match
+MIAGA_RegRopeBase:OnExpiredTime,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRopeBase.cpp,19,,,No direct match
+MIAGA_RegRopeBase:OnStateEnded,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRopeBase.cpp,16,,,No direct match
+MIAGA_RegRopeBase:OnStateStarted,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRopeBase.cpp,13,,,No direct match
+MIAGA_RegRopeBase:OnTick,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRopeBase.cpp,10,,,No direct match
+MIAGA_RegRope_ActionBase:CharaFadeIn_OnFinished,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_ActionBase.cpp,41,,,No direct match
+MIAGA_RegRope_ActionBase:PhaseAIMoveTo_OnFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_ActionBase.cpp,38,,,No direct match
+MIAGA_RegRope_ActionBase:PhaseAIMoveTo_OnSuccessed,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_ActionBase.cpp,35,,,No direct match
+MIAGA_RegRope_ActionBase:PhaseMoveTo_OnAlmostArrived,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_ActionBase.cpp,32,,,No direct match
+MIAGA_RegRope_ActionBase:PhaseMoveTo_OnFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_ActionBase.cpp,29,,,No direct match
+MIAGA_RegRope_ActionBase:PhaseMoveTo_OnFinished,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_ActionBase.cpp,26,,,No direct match
+MIAGA_RegRope_ActionBase:PhasePlayMontage_OnAllCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_ActionBase.cpp,23,,,No direct match
+MIAGA_RegRope_ActionBase:PhasePlayMontage_OnCompleted,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_ActionBase.cpp,20,,,No direct match
+MIAGA_RegRope_ActionBase:PhasePlayMontage_OnFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_ActionBase.cpp,17,,,No direct match
+MIAGA_RegRope_MoveToNavMesh:PhaseMoveTo_OnAlmostArrived,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_MoveToNavMesh.cpp,12,,,No direct match
+MIAGA_RegRope_MoveToNavMesh:PhaseMoveTo_OnFailed,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_MoveToNavMesh.cpp,9,,,No direct match
+MIAGA_RegRope_MoveToNavMesh:PhaseMoveTo_OnFinished,No direct match,,Source/MadeInAbyss/Private/MIAGA_RegRope_MoveToNavMesh.cpp,6,,,No direct match
+MIAGA_SeekerBase:IsValidTarget,No direct match,,Source/MadeInAbyss/Private/MIAGA_SeekerBase.cpp,7,,,No direct match
+MIAGameInstance:AddAbyssTime,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,841,0xe60aa0,0xd54450,Inspect native code
+MIAGameInstance:AddBackLog,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,829,0xe60b60,0xd54540,Inspect native code
+MIAGameInstance:AddEventMarkingPoint,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,824,0xe60c20,0xd54630,Inspect native code
+MIAGameInstance:AddItem,adapter,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,791,0xe60e30,0xd54710,Inspect native code
+MIAGameInstance:ClearTempBackLog,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,694,0xe61210,0xd55400,Inspect native code
+MIAGameInstance:DeleteItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,659,0xe612f0,0xd555a0,Inspect native code
+MIAGameInstance:EventFlagOff,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,650,0xe613b0,0xd55650,Inspect native code
+MIAGameInstance:ExpandHasItemKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,623,0xe614b0,0xd558b0,Inspect native code
+MIAGameInstance:FTextReplaceEnemyName,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,611,0xe61660,0xd55940,Inspect native code
+MIAGameInstance:FTextReplaceItemName,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,606,0xe61800,0xd55ae0,Inspect native code
+MIAGameInstance:ForcedQuestClear,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,616,0xe61af0,0xd55e90,Inspect native code
+MIAGameInstance:GetBgmVolume,No direct match,,Source/MadeInAbyss/Private/MIAGameInstance.cpp,587,,,No direct match
+MIAGameInstance:GetCurrentSaveGameVersion,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,583,0xe61c90,0xd55f60,Inspect native code
+MIAGameInstance:GetScreenResolutions,adapter,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,525,0xe62170,0xd561c0,Inspect native code
+MIAGameInstance:GetSeVolume,No direct match,,Source/MadeInAbyss/Private/MIAGameInstance.cpp,521,,,No direct match
+MIAGameInstance:GetSupporterNum,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,504,0xe623b0,0xd563d0,Inspect native code
+MIAGameInstance:GetVoiceVolume,No direct match,,Source/MadeInAbyss/Private/MIAGameInstance.cpp,496,,,No direct match
+MIAGameInstance:HasClientQuest,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,471,0xe62500,0xd567c0,Inspect native code
+MIAGameInstance:HasItemKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,461,0xe62700,0xd56860,Inspect native code
+MIAGameInstance:IsEventFlag,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,402,0xe62ba0,0xd57880,Inspect native code
+MIAGameInstance:IsEventMarkingPoint,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,398,0xe62c30,0xd578c0,Inspect native code
+MIAGameInstance:IsGameLoaded,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,390,0xe62d20,0xd578f0,Inspect native code
+MIAGameInstance:IsLevelSaveData,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,386,0xe62d50,0xd57900,Inspect native code
+MIAGameInstance:IsNameDifferentLanguage,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,382,0xe62d80,0xd57920,Inspect native code
+MIAGameInstance:OrbitingTakeOver,No direct match,,Source/MadeInAbyss/Private/MIAGameInstance.cpp,249,,,No direct match
+MIAGameInstance:RemoveAllEventMarkingPoint,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,229,0xe63240,0xd58b90,Inspect native code
+MIAGameInstance:RemoveEventMarkingPoint,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,224,0xe63260,0xd58c20,Inspect native code
+MIAGameInstance:SetMapInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,161,0xe637d0,0xd59650,Inspect native code
+MIAGameInstance:ShowAutoSaveIcon,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,93,0xe63d40,0xd59890,Inspect native code
+MIAGameInstance:get_PlayTime,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameInstance.cpp,596,0xe63df0,0xd59b50,Inspect native code
+MIAGameModeBase:DeletePartyFromID,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameModeBase.cpp,108,0xe64630,0xd5a260,Inspect native code
+MIAGameModeBase:GetUnconditionalParty,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGameModeBase.cpp,75,0xe648d0,0xd5ad50,Inspect native code
+MIAGameModeBase:StopPartyVoice,adapter,Native522,Source/MadeInAbyss/Private/MIAGameModeBase.cpp,22,0xe64a50,0xd5b1b0,Inspect native code
+MIAGameplayAbility:ApplyEffectContainer,No direct match,,Source/MadeInAbyss/Private/MIAGameplayAbility.cpp,27,,,No direct match
+MIAGameplayAbility:ApplyEffectContainerSpec,No direct match,,Source/MadeInAbyss/Private/MIAGameplayAbility.cpp,23,,,No direct match
+MIAGameplayAbility:GetActivationOwnedTag,No direct match,,Source/MadeInAbyss/Private/MIAGameplayAbility.cpp,19,,,No direct match
+MIAGameplayAbility:GetActivationOwnedTags,No direct match,,Source/MadeInAbyss/Private/MIAGameplayAbility.cpp,15,,,No direct match
+MIAGameplayAbility:MakeEffectContainerSpec,No direct match,,Source/MadeInAbyss/Private/MIAGameplayAbility.cpp,11,,,No direct match
+MIAGameplayAbility:MakeEffectContainerSpecFromContainer,No direct match,,Source/MadeInAbyss/Private/MIAGameplayAbility.cpp,7,,,No direct match
+MIAGameplayAbilitySet:Sort,No direct match,,Source/MadeInAbyss/Private/MIAGameplayAbilitySet.cpp,6,,,No direct match
+MIAGimmickBase:AddGameplayTags,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,149,,,No direct match
+MIAGimmickBase:CancelHold,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,145,,,No direct match
+MIAGimmickBase:CheckAutoDestroy,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,141,,,No direct match
+MIAGimmickBase:GetGimmickParameter,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,133,,,No direct match
+MIAGimmickBase:GetMappingPointType,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,129,,,No direct match
+MIAGimmickBase:GetOwnedGameplayTags,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,126,,,No direct match
+MIAGimmickBase:Interact,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,107,,,No direct match
+MIAGimmickBase:IsInteractableNow,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,88,,,No direct match
+MIAGimmickBase:OnChangeSignificance,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,74,,,No direct match
+MIAGimmickBase:OnMoveActor,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,70,,,No direct match
+MIAGimmickBase:OnTurnActor,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,67,,,No direct match
+MIAGimmickBase:RemoveGameplayTag,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,64,,,No direct match
+MIAGimmickBase:RemoveGameplayTags,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,61,,,No direct match
+MIAGimmickBase:SetDisable,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,52,0xe7df90,0xd99260,Inspect native code
+MIAGimmickBase:SetHide,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,44,0xe7e020,0xd992a0,Inspect native code
+MIAGimmickBase:UpdateButtonHelp,No direct match,,Source/MadeInAbyss/Private/MIAGimmickBase.cpp,24,,,No direct match
+MIAGimmickFunctionLibrary:GetGimmicksForDetailMap,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickFunctionLibrary.cpp,67,0xe7eab0,0xd9a6f0,Inspect native code
+MIAGimmickFunctionLibrary:GetGimmicksForHeightMap,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickFunctionLibrary.cpp,57,0xe7eb90,0xd9a720,Inspect native code
+MIAGimmickFunctionLibrary:GetGimmicksToMark,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickFunctionLibrary.cpp,44,0xe7ec70,0xd9a7d0,Inspect native code
+MIAGimmickHelperComponent:OnClosedOptionMenu,adapter,Native522,Source/MadeInAbyss/Private/MIAGimmickHelperComponent.cpp,27,0xe7fdc0,0xd9c2b0,Inspect native code
+MIAGimmickHelperComponent:OnStateEnd,adapter,Native522,Source/MadeInAbyss/Private/MIAGimmickHelperComponent.cpp,23,0xe7fde0,0xd9c4c0,Inspect native code
+MIAGimmickHelperComponent:OnStateStart,adapter,Native522,Source/MadeInAbyss/Private/MIAGimmickHelperComponent.cpp,19,0xe7ff40,0xd9c690,Inspect native code
+MIAGimmickInteractionComponent:CancelHold,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickInteractionComponent.cpp,95,0xe80e70,0xd9d090,Inspect native code
+MIAGimmickInteractionComponent:GetCurrentGimmick,No direct match,,Source/MadeInAbyss/Private/MIAGimmickInteractionComponent.cpp,91,,,No direct match
+MIAGimmickInteractionComponent:Interact,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickInteractionComponent.cpp,29,0xe80f80,0xd9d170,Inspect native code
+MIAGimmickInteractionComponent:IsBusy,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickInteractionComponent.cpp,25,0xe81050,0xd9d700,Inspect native code
+MIAGimmickInteractionComponent:StopInteraction,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickInteractionComponent.cpp,10,0xe81100,0xd9d9b0,Inspect native code
+MIAGimmickManagerComponent:GetNorthVector,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickManagerComponent.cpp,130,0xe81fb0,0xd9e7c0,Inspect native code
+MIAGimmickManagerComponent:InitializeCollectingPoints,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickManagerComponent.cpp,95,0xe820c0,0xd9ea70,Inspect native code
+MIAGimmickManagerComponent:InitializeMiningPoints,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickManagerComponent.cpp,48,0xe820e0,0xd9eec0,Inspect native code
+MIAGimmickManagerComponent:OnLevelSetup,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickManagerComponent.cpp,35,0xe82100,0xd9f420,Inspect native code
+MIAGimmickManagerComponent:UnregisterGimmick,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickManagerComponent.cpp,25,0xe82200,0xd9f5f0,Inspect native code
+MIAGimmickState:ClearAbyssStates,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,508,0xe854e0,0xda1ec0,Inspect native code
+MIAGimmickState:ClearAppleTreeState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,504,0xe85500,0xda20a0,Inspect native code
+MIAGimmickState:ClearBackpackOfExplorerState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,499,0xe85520,0xda2110,Inspect native code
+MIAGimmickState:ClearBurnMarkForFecalState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,495,0xe85540,0xda2160,Inspect native code
+MIAGimmickState:ClearCollectingState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,491,0xe85560,0xda2180,Inspect native code
+MIAGimmickState:ClearInformShipState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,486,0xe85580,0xda21a0,Inspect native code
+MIAGimmickState:ClearMapStates,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,475,0xe855a0,0xda21f0,Inspect native code
+MIAGimmickState:ClearMiningPointState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,471,0xe855c0,0xda22b0,Inspect native code
+MIAGimmickState:ClearPlacedItemState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,467,0xe855e0,0xda22d0,Inspect native code
+MIAGimmickState:GetBackpackOfExplorerState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,438,0xe85850,0xda2410,Inspect native code
+MIAGimmickState:GetBackpackOfExplorerStateCurrentMap,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,432,0xe85960,0xda2470,Inspect native code
+MIAGimmickState:GetInformShipState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,361,0xe86170,0xda2830,Inspect native code
+MIAGimmickState:GetInformShipStateCurrentMap,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,355,0xe86280,0xda2890,Inspect native code
+MIAGimmickState:InitAbyssStates,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,280,0xe86c90,0xda2bb0,Inspect native code
+MIAGimmickState:InitBackpackOfExplorerExists,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,270,0xe86cb0,0xda2bc0,Inspect native code
+MIAGimmickState:InitInformShipExists,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,243,0xe86cd0,0xda2cc0,Inspect native code
+MIAGimmickState:IsBackpackOfExplorerExists,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,238,0xe86cf0,0xda2ff0,Inspect native code
+MIAGimmickState:IsInformShipExists,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,233,0xe86d80,0xda3020,Inspect native code
+MIAGimmickState:SetBackpackOfExplorerState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,184,0xe87070,0xda35a0,Inspect native code
+MIAGimmickState:SetBackpackOfExplorerStateCurrentMap,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,178,0xe87170,0xda3650,Inspect native code
+MIAGimmickState:SetInformShipState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,99,0xe87770,0xda3aa0,Inspect native code
+MIAGimmickState:SetInformShipStateCurrentMap,reconstructed,Native522,Source/MadeInAbyss/Private/MIAGimmickState.cpp,93,0xe87870,0xda3b50,Inspect native code
+MIAHakenHelperComponent:CheckEnteredFoundation,No direct match,,Source/MadeInAbyss/Private/MIAHakenHelperComponent.cpp,6,,,No direct match
+MIAHeadLightItemInfoSet:Sort,No direct match,,Source/MadeInAbyss/Private/MIAHeadLightItemInfoSet.cpp,6,,,No direct match
+MIAHoldingItemBase:CanReload,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp,79,,,No direct match
+MIAHoldingItemBase:ConsumeBullet,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp,76,,,No direct match
+MIAHoldingItemBase:GetCapacity,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp,72,,,No direct match
+MIAHoldingItemBase:GetMaxCapacity,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp,56,,,No direct match
+MIAHoldingItemBase:IsEmpty,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp,42,,,No direct match
+MIAHoldingItemBase:IsLoadedBullet,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp,38,,,No direct match
+MIAHoldingItemBase:PlaySe,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp,34,,,No direct match
+MIAHoldingItemBase:Reload,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp,30,,,No direct match
+MIAHoldingItemBase:SetCapacity,reconstructed,Native522,Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp,26,0xe89470,0xda8200,Inspect native code
+MIAHoldingItemFoodInfoSet:ExecImport,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemFoodInfoSet.cpp,6,,,No direct match
+MIAHoldingItemManagerComponent:Copy,adapter,Native522,Source/MadeInAbyss/Private/MIAHoldingItemManagerComponent.cpp,75,0xe8afd0,0xda8ac0,Inspect native code
+MIAHoldingItemManagerComponent:DisableItem,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemManagerComponent.cpp,72,,,No direct match
+MIAHoldingItemManagerComponent:GetEquipMontage,adapter,Native522,Source/MadeInAbyss/Private/MIAHoldingItemManagerComponent.cpp,31,0xe8b1a0,0xda91f0,Inspect native code
+MIAHoldingItemManagerComponent:SetHide,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemManagerComponent.cpp,28,,,No direct match
+MIAHoldingItemManagerComponent:SetOverrideAttachSocket,reconstructed,Native522,Source/MadeInAbyss/Private/MIAHoldingItemManagerComponent.cpp,22,0xe8b330,0xdaa8b0,Inspect native code
+MIAHoldingItemManagerComponent:SetTargetSkeletalMeshComponent,reconstructed,Native522,Source/MadeInAbyss/Private/MIAHoldingItemManagerComponent.cpp,18,0xe8b450,0xc17ae0,Inspect native code
+MIAHoldingItemWhistleInfoSet:ExecImport,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItemWhistleInfoSet.cpp,6,,,No direct match
+MIAHoldingItem_BowBase:CreateFitArrow,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_BowBase.cpp,15,,,No direct match
+MIAHoldingItem_BowBase:OnClosedRingMenu,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_BowBase.cpp,12,,,No direct match
+MIAHoldingItem_FishingRodBase:Disabled,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_FishingRodBase.cpp,29,,,No direct match
+MIAHoldingItem_FishingRodBase:Enabled,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_FishingRodBase.cpp,26,,,No direct match
+MIAHoldingItem_FishingRodBase:OnClosedRingMenu,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_FishingRodBase.cpp,23,,,No direct match
+MIAHoldingItem_FishingRodBase:OnEntryWaterSurface,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_FishingRodBase.cpp,20,,,No direct match
+MIAHoldingItem_GasBallBase:OnChangedVisibilityParts,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_GasBallBase.cpp,15,,,No direct match
+MIAHoldingItem_GasBallBase:OnParticleFinished,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_GasBallBase.cpp,12,,,No direct match
+MIAHoldingItem_GasBallBase:ReattachParticle,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_GasBallBase.cpp,9,,,No direct match
+MIAHoldingItem_HeadLightBase:OnStateClimbing_End,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_HeadLightBase.cpp,15,,,No direct match
+MIAHoldingItem_HeadLightBase:OnStateClimbing_Start,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_HeadLightBase.cpp,12,,,No direct match
+MIAHoldingItem_MeleeWeaponBase:OnComboEnd,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_MeleeWeaponBase.cpp,24,,,No direct match
+MIAHoldingItem_MeleeWeaponBase:OnComboMotionPlayEnd,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_MeleeWeaponBase.cpp,21,,,No direct match
+MIAHoldingItem_MeleeWeaponBase:OnComboMotionPlayStart,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_MeleeWeaponBase.cpp,18,,,No direct match
+MIAHoldingItem_MeleeWeaponBase:OnComboStart,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_MeleeWeaponBase.cpp,15,,,No direct match
+MIAHoldingItem_SmokeCandleBase:OnBeginOverlap,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_SmokeCandleBase.cpp,10,,,No direct match
+MIAHoldingItem_SmokeCandleBase:OnEndOverlap,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_SmokeCandleBase.cpp,7,,,No direct match
+MIAHoldingItem_SmokeCandleTorchBase:OnExpired,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_SmokeCandleTorchBase.cpp,16,,,No direct match
+MIAHoldingItem_SmokeCandleTorchBase:OnPreSelectRingPoint,No direct match,,Source/MadeInAbyss/Private/MIAHoldingItem_SmokeCandleTorchBase.cpp,13,,,No direct match
+MIAKaginematsuHelperComponent:CheckEnteredBottom,adapter,Native522,Source/MadeInAbyss/Private/MIAKaginematsuHelperComponent.cpp,61,0xe953f0,0xda5dd0,Inspect native code
+MIAKaginematsuHelperComponent:CheckEnteredCollisionForCatch,adapter,Native522,Source/MadeInAbyss/Private/MIAKaginematsuHelperComponent.cpp,42,0xe954b0,0xda6090,Inspect native code
+MIAKaginematsuHelperComponent:CheckEnteredTop,adapter,Native522,Source/MadeInAbyss/Private/MIAKaginematsuHelperComponent.cpp,38,0xe95570,0xda6150,Inspect native code
+MIAKaginematsuHelperComponent:OnSetOnEnd,adapter,Native522,Source/MadeInAbyss/Private/MIAKaginematsuHelperComponent.cpp,28,0xe95630,0xda6800,Inspect native code
+MIAKaginematsuHelperComponent:OnStateEndOfPlayer,confirmed existing,Native522,Source/MadeInAbyss/Private/MIAKaginematsuHelperComponent.cpp,25,0xe95710,0xcd28b0,Inspect native code
+MIAMappingFunctionLibrary:AddEventMarkingPoint,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp,130,0xe98410,0xd30a70,Inspect native code
+MIAMappingFunctionLibrary:IsEventMarkingPoint,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp,61,0xe98d30,0xd31350,Inspect native code
+MIAMappingFunctionLibrary:MarkAllGimmicksForDebug,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp,27,0xe99100,0xd317e0,Inspect native code
+MIAMappingFunctionLibrary:RemoveEventMarkingPoint,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp,19,0xe99170,0xd31a60,Inspect native code
+MIAMathLibrary:IntersectCapsuleCapsule,No direct match,,Source/MadeInAbyss/Private/MIAMathLibrary.cpp,10,,,No direct match
+MIAMathLibrary:IntersectCircleCircle,No direct match,,Source/MadeInAbyss/Private/MIAMathLibrary.cpp,6,,,No direct match
+MIAMenuFunctionLibrary:CanClearQuest,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMenuFunctionLibrary.cpp,195,0xe9ae10,0xde5580,Inspect native code
+MIAMenuFunctionLibrary:GetProtistHabitatText,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMenuFunctionLibrary.cpp,121,0xe9b5b0,0xde5f80,Inspect native code
+MIAMenuFunctionLibrary:GetSupporterParameter,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMenuFunctionLibrary.cpp,45,0xe9bd20,0xde67f0,Inspect native code
+MIAMenuFunctionLibrary:InitEvacuateInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMenuFunctionLibrary.cpp,32,0xe9c090,0xde6990,Inspect native code
+MIAMenuFunctionLibrary:InitSynthesizeInfo,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMenuFunctionLibrary.cpp,28,0xe9c170,0xde6a40,Inspect native code
+MIAMenuItemListInfomation:AddItem,adapter,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,809,0xea06e0,0xde6e20,Inspect native code
+MIAMenuItemListInfomation:AllDeleteItem,adapter,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,798,0xea0910,0xde6f60,Inspect native code
+MIAMenuItemListInfomation:ForcedAddItem,adapter,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,649,0xea19c0,0xde8520,Inspect native code
+MIAMenuItemListInfomation:GetCarryMoveMax,adapter,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,619,0xea1cd0,0xde8960,Inspect native code
+MIAMenuItemListInfomation:GetEquipCostumeId,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,580,0xea1f10,0xde8ca0,Inspect native code
+MIAMenuItemListInfomation:GetItems,adapter,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,442,0xea2660,0xde9530,Inspect native code
+MIAMenuItemListInfomation:GetMIAItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,421,0xea2880,0xde9810,Inspect native code
+MIAMenuItemListInfomation:GetOriginEquipCostume,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,392,0xea2c60,0xde99e0,Inspect native code
+MIAMenuItemListInfomation:IsMoveItem,adapter,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,242,0xea3d40,0xdea8a0,Inspect native code
+MIAMenuItemListInfomation:IsThrowAwayItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,194,0xea4170,0xdeafd0,Inspect native code
+MIAMenuItemListInfomation:MoveCarryItem,adapter,Native522,Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp,143,0xea4320,0xdeb2f0,Inspect native code
+MIAModularCharacterComponent:ChangePartsMesh,adapter,Native522,Source/MadeInAbyss/Private/MIAModularCharacterComponent.cpp,134,0xea67d0,0xceab50,Inspect native code
+MIAModularCharacterComponent:Copy,adapter,Native522,Source/MadeInAbyss/Private/MIAModularCharacterComponent.cpp,117,0xea69a0,0xceaf00,Inspect native code
+MIAModularCharacterComponent:CostumePartToPartsMeshType,reconstructed,Native522,Source/MadeInAbyss/Private/MIAModularCharacterComponent.cpp,111,0xea6a90,0xceb110,Inspect native code
+MIAModularCharacterComponent:GetPartsId,reconstructed,Native522,Source/MadeInAbyss/Private/MIAModularCharacterComponent.cpp,89,0xea6ca0,0xcebab0,Inspect native code
+MIAModularCharacterComponent:SetTargetSkeletalMeshComponent,reconstructed,Native522,Source/MadeInAbyss/Private/MIAModularCharacterComponent.cpp,85,0xea6d30,0xced520,Inspect native code
+MIAModularCharacterComponent:SwitchConditionedPartsMesh,reconstructed,Native522,Source/MadeInAbyss/Private/MIAModularCharacterComponent.cpp,28,0xea6e80,0xced690,Inspect native code
+MIAOptionControl:CanChangeKeyConfig,reconstructed,Native522,Source/MadeInAbyss/Private/MIAOptionControl.cpp,286,0xeaccd0,0xdec140,Inspect native code
+MIAOptionControl:GetOptionItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAOptionControl.cpp,192,0xead640,0xded660,Inspect native code
+MIAOptionControl:UpdateDisplayLanguage,reconstructed,Native522,Source/MadeInAbyss/Private/MIAOptionControl.cpp,17,0xeadef0,0xdee590,Inspect native code
+MIAParticleSystemActor:FadeIn,adapter,Native522,Source/MadeInAbyss/Private/MIAParticleSystemActor.cpp,48,0xeb22a0,0xd33d50,Inspect native code
+MIAParticleSystemActor:IsFaded,adapter,Native522,Source/MadeInAbyss/Private/MIAParticleSystemActor.cpp,28,0xeb2480,0xd33e10,Inspect native code
+MIAParticleSystemActor:SetParticleAlpha,reconstructed,Native522,Source/MadeInAbyss/Private/MIAParticleSystemActor.cpp,22,0xeb24b0,0xd33e50,Inspect native code
+MIAPartsColorSourceDataSet:FillDefaultColor,No direct match,,Source/MadeInAbyss/Private/MIAPartsColorSourceDataSet.cpp,6,,,No direct match
+MIAPartsMaterialSourceDataSet:AutoGenerate_GenericCharacter,No direct match,,Source/MadeInAbyss/Private/MIAPartsMaterialSourceDataSet.cpp,7,,,No direct match
+MIAPartsMeshSourceDataSet:AutoGenerate_GenericCharacter,No direct match,,Source/MadeInAbyss/Private/MIAPartsMeshSourceDataSet.cpp,9,,,No direct match
+MIAPartsMeshSourceDataSet:AutoGenerate_NamedCharacter,No direct match,,Source/MadeInAbyss/Private/MIAPartsMeshSourceDataSet.cpp,6,,,No direct match
+MIAPhantomManager:DestroyPhantom,adapter,Native522,Source/MadeInAbyss/Private/MIAPhantomManager.cpp,47,0xeb3240,0xd88920,Inspect native code
+MIAPhantomManager:GetSpawnLocationAndRotation,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPhantomManager.cpp,26,0xeb3260,0xd88a30,Inspect native code
+MIAPhantomManager:SpawnPhantom,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPhantomManager.cpp,15,0xeb3360,0xd88ef0,Inspect native code
+MIAPictureBookControl:GetCategoryItemId,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPictureBookControl.cpp,168,0xeb4ae0,0xdee8e0,Inspect native code
+MIAPictureBookControl:GetProtistHabitat,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPictureBookControl.cpp,118,0xeb4f90,0xdeed30,Inspect native code
+MIAPictureBookControl:IsReleasedCategoryItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPictureBookControl.cpp,69,0xeb5290,0xdef2c0,Inspect native code
+MIAPlayerAbyssCursingMontageInfoSet:AutoFillMontageLength,No direct match,,Source/MadeInAbyss/Private/MIAPlayerAbyssCursingMontageInfoSet.cpp,6,,,No direct match
+MIAPlayerBase:ASSequenceEnd,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,959,0xeb8bb0,0xd05560,Inspect native code
+MIAPlayerBase:ASSequenceStart,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,955,0xeb8bd0,0xd05570,Inspect native code
+MIAPlayerBase:AddGenericPurposeInteger,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,998,0xeb8bf0,0xd058a0,Inspect native code
+MIAPlayerBase:BP_OnPressedShortcutKey,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,930,0xeb8e20,0xd18c20,Inspect native code
+MIAPlayerBase:CanAddItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,916,0xeb8ff0,0xd085b0,Inspect native code
+MIAPlayerBase:CanEvade,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,874,0xeb91a0,0xd175e0,Inspect native code
+MIAPlayerBase:CanStatusActionMenuShortcut,No direct match,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,866,,,No direct match
+MIAPlayerBase:CanUseRangedWeapon,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,852,0xeb9220,0xd08a10,Inspect native code
+MIAPlayerBase:CatchRope,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,836,0xeb9250,0xd17760,Inspect native code
+MIAPlayerBase:CheckFishing,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,817,0xeb9300,0xd17820,Inspect native code
+MIAPlayerBase:CheckHakenSet,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,807,0xeb9330,0xd178c0,Inspect native code
+MIAPlayerBase:CheckRopeClimb,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,785,0xeb9360,0xd17970,Inspect native code
+MIAPlayerBase:CheckRopeRemove,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,774,0xeb9390,0xd17bc0,Inspect native code
+MIAPlayerBase:CheckRopeSetForRopeClimb,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,764,0xeb93c0,0xd17dd0,Inspect native code
+MIAPlayerBase:CheckStartGimmickInteractAbility,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,757,0xeb93f0,0xd17f00,Inspect native code
+MIAPlayerBase:ExpandHasItemKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,728,0xeb9650,0xd0bb90,Inspect native code
+MIAPlayerBase:GetCliffStaggerBackMontage,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,717,0xeb97e0,0xd0c3c0,Inspect native code
+MIAPlayerBase:GetClimbMoveBlendSpace,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,704,0xeb9810,0xd0c420,Inspect native code
+MIAPlayerBase:GetClimbUsingItemIdleAnim,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,691,0xeb9900,0xd0c440,Inspect native code
+MIAPlayerBase:GetCurrentHoldingItemButtonActionInfo,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,686,0xeb99f0,0xd18670,Inspect native code
+MIAPlayerBase:GetCurrentHoldingItemPutInfo,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,681,0xeb9a50,0xd186f0,Inspect native code
+MIAPlayerBase:GetCurrentStumbleMontage,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,673,0xeb9aa0,0xd0cbd0,Inspect native code
+MIAPlayerBase:GetItemListOfKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,646,0xeb9bf0,0xd0d070,Inspect native code
+MIAPlayerBase:GetMiscMontage,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,638,0xeb9cf0,0xd0d330,Inspect native code
+MIAPlayerBase:GetRopeActor,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,634,0xeb9d90,0xd17fa0,Inspect native code
+MIAPlayerBase:GetRopeInteractingGimmick,No direct match,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,630,,,No direct match
+MIAPlayerBase:GetRopeMontage,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,611,0xeb9e00,0xd0d6f0,Inspect native code
+MIAPlayerBase:GetSupporterReg,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,607,0xeb9ea0,0xd17fb0,Inspect native code
+MIAPlayerBase:HasAllItems,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,600,0xeb9ed0,0xd0dd90,Inspect native code
+MIAPlayerBase:HasItem,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,584,0xeba030,0xd0df60,Inspect native code
+MIAPlayerBase:HasItemKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,573,0xeba2c0,0xd0e160,Inspect native code
+MIAPlayerBase:HasRope,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,569,0xeba3d0,0xd18000,Inspect native code
+MIAPlayerBase:HydrationByCurrentHoldingItem,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,565,0xeba400,0xd0e240,Inspect native code
+MIAPlayerBase:InterpCapsuleRadius,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,556,0xeba420,0xd0e900,Inspect native code
+MIAPlayerBase:IsRopeInteractingGimmick,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,548,0xeba510,0xd182c0,Inspect native code
+MIAPlayerBase:IsRopeInteractingGimmickRopeVine,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,543,0xeba5a0,0xd182e0,Inspect native code
+MIAPlayerBase:IsSetupRope,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,530,0xeba5d0,0xd18320,Inspect native code
+MIAPlayerBase:IsWearingRoomwear,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,526,0xeba660,0xd0f170,Inspect native code
+MIAPlayerBase:MontageCancel_MontageStop,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,520,0xeba690,0xd101f0,Inspect native code
+MIAPlayerBase:OnAddParty,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,513,0xeba720,0xd10310,Inspect native code
+MIAPlayerBase:OnAilmentChangeState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,503,0xeba7a0,0xd10370,Inspect native code
+MIAPlayerBase:OnAttachedHoldingItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,494,0xeba820,0xd10400,Inspect native code
+MIAPlayerBase:OnClosedDebugMenu,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,487,0xeba950,0xd108d0,Inspect native code
+MIAPlayerBase:OnCompletedGeneratePartsMesh,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,452,0xeba970,0xd10c90,Inspect native code
+MIAPlayerBase:OnDeepWaterSurfaceIn,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,441,0xeba990,0xd10d00,Inspect native code
+MIAPlayerBase:OnDeepWaterSurfaceOut,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,433,0xebaa20,0xd10e50,Inspect native code
+MIAPlayerBase:OnDeleteParty,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,426,0xebaa40,0xd10ef0,Inspect native code
+MIAPlayerBase:OnDetachedHoldingItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,417,0xebaac0,0xd10f60,Inspect native code
+MIAPlayerBase:OnDetrimentalEffectChangeState,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,392,0xebab70,0xd11030,Inspect native code
+MIAPlayerBase:OnEndTutorial,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,379,0xebab90,0xd112c0,Inspect native code
+MIAPlayerBase:OnEnterCliffEdge,No direct match,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,376,,,No direct match
+MIAPlayerBase:OnLevelLoaded,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,360,0xebac40,0xd117d0,Inspect native code
+MIAPlayerBase:OnReleasedSkill,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,351,0xebac60,0xd11ed0,Inspect native code
+MIAPlayerBase:OnSetSettingIndex,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,328,0xebace0,0xd11fd0,Inspect native code
+MIAPlayerBase:OnSignOfRisingLoad,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,316,0xebade0,0xd120f0,Inspect native code
+MIAPlayerBase:OnStartTutorial,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,310,0xebae60,0xd121c0,Inspect native code
+MIAPlayerBase:OnStarving,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,304,0xebaee0,0xd121e0,Inspect native code
+MIAPlayerBase:OnTriggeredRisingLoad,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,289,0xebaf00,0xd12670,Inspect native code
+MIAPlayerBase:OnUpdateLifeGauge,No direct match,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,286,,,No direct match
+MIAPlayerBase:OnWetPants,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,280,0xebb010,0xd128e0,Inspect native code
+MIAPlayerBase:RecoveryByCurrentHoldingItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,273,0xebb0a0,0xd13220,Inspect native code
+MIAPlayerBase:RecoveryByItemId,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,260,0xebb0c0,0xd132d0,Inspect native code
+MIAPlayerBase:RemoveRope,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,219,0xebb1d0,0xd18420,Inspect native code
+MIAPlayerBase:ResetTPSCamrera,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,198,0xebb260,0xd13bd0,Inspect native code
+MIAPlayerBase:SetGenericPurposeInteger,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,194,0xebb280,0xd14950,Inspect native code
+MIAPlayerBase:SetRopeInteractingGimmick,No direct match,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,191,,,No direct match
+MIAPlayerBase:SetupRope,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,169,0xebb3d0,0xd18530,Inspect native code
+MIAPlayerBase:StartPlay,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,159,0xebb450,0xd14db0,Inspect native code
+MIAPlayerBase:UpdateAbyssCurseDuration,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,137,0xebb490,0xd154c0,Inspect native code
+MIAPlayerController:GetButtonEnabledBit,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerController.cpp,141,0xebc450,0xd5fb90,Inspect native code
+MIAPlayerController:GetKeyStateDownTime,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerController.cpp,133,0xebc480,0xd5fbb0,Inspect native code
+MIAPlayerController:GetLeftInputAxis,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerController.cpp,129,0xebc510,0xd5fe30,Inspect native code
+MIAPlayerController:GetRegdButtonEnabledBit,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerController.cpp,125,0xebc550,0xd5ff10,Inspect native code
+MIAPlayerController:GetRightInputAxis,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerController.cpp,121,0xebc580,0xd5ff30,Inspect native code
+MIAPlayerController:IsRegdButtonEnabled,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerController.cpp,64,0xebc8c0,0xd603b0,Inspect native code
+MIAPlayerController:IsRegdButtonPressed,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerController.cpp,60,0xebc950,0xd603d0,Inspect native code
+MIAPlayerController:IsRegdButtonReleased,adapter,Native522,Source/MadeInAbyss/Private/MIAPlayerController.cpp,56,0xebc9e0,0xd603f0,Inspect native code
+MIAPlayerController:SetDisableSkipConfirm,reconstructed,Native522,Source/MadeInAbyss/Private/MIAPlayerController.cpp,41,0xebcaf0,0xd60530,Inspect native code
+MIAPlayerController:SetHUDControl,No direct match,,Source/MadeInAbyss/Private/MIAPlayerController.cpp,35,,,No direct match
+MIAPlayerVibrationInfoSet:Sort,No direct match,,Source/MadeInAbyss/Private/MIAPlayerVibrationInfoSet.cpp,6,,,No direct match
+MIAProjectileAoEBase:Disabled,No direct match,,Source/MadeInAbyss/Private/MIAProjectileAoEBase.cpp,26,,,No direct match
+MIAProjectileAoEBase:Enabled,No direct match,,Source/MadeInAbyss/Private/MIAProjectileAoEBase.cpp,23,,,No direct match
+MIAProjectileAoEBase:OnComponentBeginOverlap,No direct match,,Source/MadeInAbyss/Private/MIAProjectileAoEBase.cpp,20,,,No direct match
+MIAProjectileAoEBase:PlaySe,No direct match,,Source/MadeInAbyss/Private/MIAProjectileAoEBase.cpp,16,,,No direct match
+MIAProjectileTrajectoryComponent:SetPoints,No direct match,,Source/MadeInAbyss/Private/MIAProjectileTrajectoryComponent.cpp,10,,,No direct match
+MIAPullRope:Disabled,No direct match,,Source/MadeInAbyss/Private/MIAPullRope.cpp,41,,,No direct match
+MIAPullRope:Enabled,No direct match,,Source/MadeInAbyss/Private/MIAPullRope.cpp,38,,,No direct match
+MIAPullRope:Initialize,No direct match,,Source/MadeInAbyss/Private/MIAPullRope.cpp,35,,,No direct match
+MIAPullRope:IsBusy,No direct match,,Source/MadeInAbyss/Private/MIAPullRope.cpp,31,,,No direct match
+MIAPullRope:Start,No direct match,,Source/MadeInAbyss/Private/MIAPullRope.cpp,28,,,No direct match
+MIAPullRope:Stop,No direct match,,Source/MadeInAbyss/Private/MIAPullRope.cpp,25,,,No direct match
+MIAPullRope:StoreRope,No direct match,,Source/MadeInAbyss/Private/MIAPullRope.cpp,22,,,No direct match
+MIAPullRope:UpdateSplineMeshes,No direct match,,Source/MadeInAbyss/Private/MIAPullRope.cpp,18,,,No direct match
+MIAQuestControl:IsNewDisplay,reconstructed,Native522,Source/MadeInAbyss/Private/MIAQuestControl.cpp,80,0xec6ca0,0xdf1120,Inspect native code
+MIARegRopeHelperComponent:EndRegRope,No direct match,,Source/MadeInAbyss/Private/MIARegRopeHelperComponent.cpp,17,,,No direct match
+MIARegRopeHelperComponent:StartRegRope,No direct match,,Source/MadeInAbyss/Private/MIARegRopeHelperComponent.cpp,14,,,No direct match
+MIARopeBase:AttachTo,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,58,,,No direct match
+MIARopeBase:DetachFrom,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,55,,,No direct match
+MIARopeBase:Disabled,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,52,,,No direct match
+MIARopeBase:Enabled,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,49,,,No direct match
+MIARopeBase:GetFirstRopeLength,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,45,,,No direct match
+MIARopeBase:GetStartEndLocation,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,42,,,No direct match
+MIARopeBase:OnCatchRope,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,39,,,No direct match
+MIARopeBase:OnReleaseRope,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,36,,,No direct match
+MIARopeBase:Remove,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,33,,,No direct match
+MIARopeBase:SetProperLength,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,30,,,No direct match
+MIARopeBase:SetUnusedRope,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,27,,,No direct match
+MIARopeBase:Setup,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,24,,,No direct match
+MIARopeBase:UpdateCableLocationAndLength,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,21,,,No direct match
+MIARopeBase:UpdateTileMaterial,No direct match,,Source/MadeInAbyss/Private/MIARopeBase.cpp,18,,,No direct match
+MIARopeComponent:GetAnchorLocation,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,59,,,No direct match
+MIARopeComponent:GetAttachComponentLocation,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,55,,,No direct match
+MIARopeComponent:GetAttachedActor,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,51,,,No direct match
+MIARopeComponent:GetAttachedAnchorActor,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,47,,,No direct match
+MIARopeComponent:GetAttachedComponent,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,43,,,No direct match
+MIARopeComponent:GetStartLocation,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,39,,,No direct match
+MIARopeComponent:GetTetherIndex,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,35,,,No direct match
+MIARopeComponent:GetTetherLocation,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,31,,,No direct match
+MIARopeComponent:SetAnchorPosition,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,28,,,No direct match
+MIARopeComponent:SetAttachActor,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,25,,,No direct match
+MIARopeComponent:SetAttachAnchorActor,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,22,,,No direct match
+MIARopeComponent:SetAttachAnchorCharacter,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,19,,,No direct match
+MIARopeComponent:SetAttachComponent,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,16,,,No direct match
+MIARopeComponent:SetTetherPosition,No direct match,,Source/MadeInAbyss/Private/MIARopeComponent.cpp,13,,,No direct match
+MIARopeSwingHelper:AddCapsuleWorldOffset,No direct match,,Source/MadeInAbyss/Private/MIARopeSwingHelper.cpp,19,,,No direct match
+MIARopeSwingHelper:SetCapsuleWorldLocation,No direct match,,Source/MadeInAbyss/Private/MIARopeSwingHelper.cpp,16,,,No direct match
+MIASeekerBase:AddGameplayTagWithNotifyToAnimBP,adapter,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,417,0xecd830,0xd1fdc0,Inspect native code
+MIASeekerBase:DisableLayer,No direct match,,Source/MadeInAbyss/Private/MIASeekerBase.cpp,403,,,No direct match
+MIASeekerBase:EnableLayer,reconstructed,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,393,0xecd9c0,0xd21020,Inspect native code
+MIASeekerBase:GetCurrentChargeAttackMontage,reconstructed,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,386,0xecda90,0xd21240,Inspect native code
+MIASeekerBase:GetCurrentComboMontage,reconstructed,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,369,0xecdb80,0xd21300,Inspect native code
+MIASeekerBase:GetCurrentHoldingItemProjectileInfo,adapter,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,331,0xecdcc0,0xd21780,Inspect native code
+MIASeekerBase:GetCurrentJumpMontage,reconstructed,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,308,0xecdd40,0xd21860,Inspect native code
+MIASeekerBase:GetCurrentLockOnMoveStatus,No direct match,,Source/MadeInAbyss/Private/MIASeekerBase.cpp,300,,,No direct match
+MIASeekerBase:GetEvadeMontage,reconstructed,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,254,0xecdfc0,0xd21e50,Inspect native code
+MIASeekerBase:GetNextMeleeAttackParam,adapter,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,222,0xece160,0xd222b0,Inspect native code
+MIASeekerBase:IsNearDeath,reconstructed,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,206,0xece240,0xd22680,Inspect native code
+MIASeekerBase:IsOnFloor,reconstructed,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,198,0xece270,0xd226c0,Inspect native code
+MIASeekerBase:OnChangedWeight,No direct match,,Source/MadeInAbyss/Private/MIASeekerBase.cpp,191,,,No direct match
+MIASeekerBase:OnJumpEnd,No direct match,,Source/MadeInAbyss/Private/MIASeekerBase.cpp,149,,,No direct match
+MIASeekerBase:OnJumpStart,No direct match,,Source/MadeInAbyss/Private/MIASeekerBase.cpp,146,,,No direct match
+MIASeekerBase:OnStateAiming_End,adapter,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,137,0xece480,0xd23280,Inspect native code
+MIASeekerBase:OnStateAiming_Start,adapter,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,127,0xece4a0,0xd23290,Inspect native code
+MIASeekerBase:RemoveGameplayTagWithNotifyToAnimBP,adapter,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,118,0xece4c0,0xd234c0,Inspect native code
+MIASeekerBase:SetFallDamageType,No direct match,,Source/MadeInAbyss/Private/MIASeekerBase.cpp,111,,,No direct match
+MIASeekerBase:StopLayeredBlendMontage,reconstructed,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,105,0xece650,0xd23c00,Inspect native code
+MIASeekerBase:UpdateFallDamageType,No direct match,,Source/MadeInAbyss/Private/MIASeekerBase.cpp,102,,,No direct match
+MIASeekerBase:UpdateJumpStatus,adapter,Native522,Source/MadeInAbyss/Private/MIASeekerBase.cpp,80,0xece6f0,0xd24be0,Inspect native code
+MIASeekerDamageReactInfoSet:Sort,No direct match,,Source/MadeInAbyss/Private/MIASeekerDamageReactInfoSet.cpp,6,,,No direct match
+MIASeekerMeleeAttackInfoSet:ExecImport,No direct match,,Source/MadeInAbyss/Private/MIASeekerMeleeAttackInfoSet.cpp,8,,,No direct match
+MIASingletonObject:PlayCharacterFootStep,reconstructed,Native522,Source/MadeInAbyss/Private/MIASingletonObject.cpp,70,0xed4d10,0xd66c20,Inspect native code
+MIASkillFunctionLibrary:ConvertWeaponKind2SkillSubCate,reconstructed,Native522,Source/MadeInAbyss/Private/MIASkillFunctionLibrary.cpp,49,0xed5ed0,0xddd610,Inspect native code
+MIASpawnBase:CheckIsOnNavMesh,adapter,Native522,Source/MadeInAbyss/Private/MIASpawnBase.cpp,67,0xed8790,0xd8aa90,Inspect native code
+MIASpawnKassho:CalcDamage,reconstructed,Native522,Source/MadeInAbyss/Private/MIASpawnKassho.cpp,89,0xed9970,0xd8e280,Inspect native code
+MIASpawnKassho:OnAttacked,reconstructed,Native522,Source/MadeInAbyss/Private/MIASpawnKassho.cpp,81,0xed9a30,0xd8e2d0,Inspect native code
+MIASpawnKassho:OnBeginPlayerOverlap,reconstructed,Native522,Source/MadeInAbyss/Private/MIASpawnKassho.cpp,75,0xed9a50,0xd8e320,Inspect native code
+MIASpawnKassho:OnBulletHit,reconstructed,Native522,Source/MadeInAbyss/Private/MIASpawnKassho.cpp,68,0xed9c60,0xd8e380,Inspect native code
+MIASpawnKassho:OnEndPlayerOverlap,reconstructed,Native522,Source/MadeInAbyss/Private/MIASpawnKassho.cpp,60,0xed9e30,0xd8e420,Inspect native code
+MIASpawnKassho:OnStateEnd,confirmed existing,Native522,Source/MadeInAbyss/Private/MIASpawnKassho.cpp,57,0xe95710,0xcd28b0,Inspect native code
+MIASpawnKassho:OnStateStart,reconstructed,Native522,Source/MadeInAbyss/Private/MIASpawnKassho.cpp,49,0xed9f70,0xd8e480,Inspect native code
+MIASpawnManager:Initialize,reconstructed,dependency,Source/MadeInAbyss/Private/MIASpawnManager.cpp,122,0xedaad0,0xd91b70,Inspect native code
+MIASpawnManager:SetRaidEnable,adapter,Native522,Source/MadeInAbyss/Private/MIASpawnManager.cpp,89,0xedab70,0xd92b20,Inspect native code
+MIASpawnSimple:ConvertReinforceToSimple,No direct match,,Source/MadeInAbyss/Private/MIASpawnSimple.cpp,56,,,No direct match
+MIASpringArmComponent:SetupSplinePath,No direct match,,Source/MadeInAbyss/Private/MIASpringArmComponent.cpp,10,,,No direct match
+MIAStatusFunctionLibrary:CalcHealthRate,reconstructed,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,275,0xedcdb0,0xdde3f0,Inspect native code
+MIAStatusFunctionLibrary:EqualEqual_CharacterAppearance,reconstructed,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,256,0xedd050,0xdde4a0,Inspect native code
+MIAStatusFunctionLibrary:EqualEqual_EquipCostume,reconstructed,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,252,0xedd150,0xdde4b0,Inspect native code
+MIAStatusFunctionLibrary:ExpandPlayerHasItemKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,243,0xedd290,0xdde4c0,Inspect native code
+MIAStatusFunctionLibrary:GetFuncOffBit,reconstructed,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,207,0xedd7e0,0xddeb70,Inspect native code
+MIAStatusFunctionLibrary:GetPlayerStatusValue,reconstructed,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,138,0xede040,0xddef70,Inspect native code
+MIAStatusFunctionLibrary:PlayerAddItem,adapter,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,77,0xede5d0,0xddf2c0,Inspect native code
+MIAStatusFunctionLibrary:PlayerDecItem,adapter,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,58,0xede700,0xddf570,Inspect native code
+MIAStatusFunctionLibrary:PlayerHasItem,reconstructed,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,50,0xede830,0xddf680,Inspect native code
+MIAStatusFunctionLibrary:PlayerHasItemKind,reconstructed,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,46,0xede9d0,0xddf770,Inspect native code
+MIAStatusFunctionLibrary:PlayerHasItemNum,reconstructed,Native522,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,30,0xedeb70,0xddf890,Inspect native code
+MIATPSCameraBase:OnClimbingStart,No direct match,,Source/MadeInAbyss/Private/MIATPSCameraBase.cpp,47,,,No direct match
+MIATPSCameraBase:OnPlayClimbMantleDownMontage,No direct match,,Source/MadeInAbyss/Private/MIATPSCameraBase.cpp,44,,,No direct match
+MIATPSCameraBase:OnPossessed,No direct match,,Source/MadeInAbyss/Private/MIATPSCameraBase.cpp,41,,,No direct match
+MIATPSCameraBase:OnStateAimingOrThrowing_End,No direct match,,Source/MadeInAbyss/Private/MIATPSCameraBase.cpp,38,,,No direct match
+MIATPSCameraBase:OnStateAimingOrThrowing_Start,No direct match,,Source/MadeInAbyss/Private/MIATPSCameraBase.cpp,35,,,No direct match
+MIATPSCameraBase:OnStateEnd,No direct match,,Source/MadeInAbyss/Private/MIATPSCameraBase.cpp,32,,,No direct match
+MIATPSCameraBase:OnStateLockOn_End,No direct match,,Source/MadeInAbyss/Private/MIATPSCameraBase.cpp,29,,,No direct match
+MIATPSCameraBase:OnStateLockOn_Start,No direct match,,Source/MadeInAbyss/Private/MIATPSCameraBase.cpp,26,,,No direct match
+MIATPSCameraBase:OnStateStart,No direct match,,Source/MadeInAbyss/Private/MIATPSCameraBase.cpp,23,,,No direct match
+MIATPSCameraBase:OnUnPossessed,No direct match,,Source/MadeInAbyss/Private/MIATPSCameraBase.cpp,20,,,No direct match
+MIATargetCameraActor:GetCineCameraComponent,No direct match,,Source/MadeInAbyss/Private/MIATargetCameraActor.cpp,19,,,No direct match
+MIATargetType:GetTargets,No direct match,,Source/MadeInAbyss/Private/MIATargetType.cpp,6,,,No direct match
+MIATimedDeviceComponent:CanUse,No direct match,,Source/MadeInAbyss/Private/MIATimedDeviceComponent.cpp,62,,,No direct match
+MIATimedDeviceComponent:Reset,reconstructed,Native522,Source/MadeInAbyss/Private/MIATimedDeviceComponent.cpp,37,0xee3aa0,0xdc1520,Inspect native code
+MIAUIFunctionLibrary:CalcDepthMeter,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,336,0xee7eb0,0xc94940,Inspect native code
+MIAUIFunctionLibrary:DeleteRubyString,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,297,0xee8110,0xc952f0,Inspect native code
+MIAUIFunctionLibrary:EqualEqual_Option,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,293,0xee8230,0xc955a0,Inspect native code
+MIAUIFunctionLibrary:GetItemTextureSoftPath,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,259,0xee8570,0xc959e0,Inspect native code
+MIAUIFunctionLibrary:GetKeyConfigIconId,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,148,0xee8630,0xc95a60,Inspect native code
+MIAUIFunctionLibrary:GetKeyStateDownTime,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,140,0xee8740,0xc95c00,Inspect native code
+MIAUIFunctionLibrary:GetKeyboardIconId,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,190,0xee8870,0xc95c80,Inspect native code
+MIAUIFunctionLibrary:GetPadIconId,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,116,0xee8980,0xc95d10,Inspect native code
+MIAUIFunctionLibrary:GetSystemText,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,92,0xee8d10,0xc961a0,Inspect native code
+MIAUIFunctionLibrary:IsKeyStateEnabled,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,71,0xee9010,0xc96670,Inspect native code
+MIAUIFunctionLibrary:IsKeyStateRepeated,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,66,0xee9110,0xc96690,Inspect native code
+MIAUIFunctionLibrary:SetHUDOffsetDepth,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,26,0xee9310,0xc966c0,Inspect native code
+MIAUIFunctionLibrary:ShowAllWidgets,reconstructed,Native522,Source/MadeInAbyss/Private/MIAUIFunctionLibrary.cpp,17,0xee93c0,0xc96710,Inspect native code
+MIAWallCrawlerComponent:OnOverlapBegin,reconstructed,Native522,Source/MadeInAbyss/Private/MIAWallCrawlerComponent.cpp,64,0xee9dd0,0xd4aac0,Inspect native code
+MIAWallCrawlerComponent:OnOverlapEnd,reconstructed,Native522,Source/MadeInAbyss/Private/MIAWallCrawlerComponent.cpp,60,0xee9fe0,0xd4ab10,Inspect native code
+MIAWallCrawlerComponent:PushToWall,reconstructed,Native522,Source/MadeInAbyss/Private/MIAWallCrawlerComponent.cpp,26,0xeea120,0xd4b010,Inspect native code
+MIAWallTerritory:OnActorOverlapBegin,reconstructed,Native522,Source/MadeInAbyss/Private/MIAWallTerritory.cpp,12,0xeea730,0xd956f0,Inspect native code
+MIAWallTerritory:OnActorOverlapEnd,reconstructed,Native522,Source/MadeInAbyss/Private/MIAWallTerritory.cpp,8,0xeea7f0,0xd95740,Inspect native code
+MIAWaterSurfaceEffectComponent:OnOwnerJumped,No direct match,,Source/MadeInAbyss/Private/MIAWaterSurfaceEffectComponent.cpp,10,,,No direct match
+MIAWaterSurfaceEffectComponent:OnOwnerLanded,No direct match,,Source/MadeInAbyss/Private/MIAWaterSurfaceEffectComponent.cpp,7,,,No direct match
+MIAWeatherManagerComponent:GetNumberOfWeatherVolumes,No direct match,,Source/MadeInAbyss/Private/MIAWeatherManagerComponent.cpp,83,,,No direct match
+MIAWeatherState:Clear,No direct match,,Source/MadeInAbyss/Private/MIAWeatherState.cpp,14,,,No direct match
+MIAWeatherState:OverrideWeather,No direct match,,Source/MadeInAbyss/Private/MIAWeatherState.cpp,11,,,No direct match
+MIAWeatherVolume:BeginOverlap,reconstructed,Native522,Source/MadeInAbyss/Private/MIAWeatherVolume.cpp,39,0xeec370,0xdf66e0,Inspect native code
+MIAWeatherVolume:EndOverlap,reconstructed,Native522,Source/MadeInAbyss/Private/MIAWeatherVolume.cpp,35,0xeec430,0xdf6730,Inspect native code
+MIAWeatherVolume:IsActive,reconstructed,Native522,Source/MadeInAbyss/Private/MIAWeatherVolume.cpp,31,0xeec4f0,0xdf6780,Inspect native code
+MenuCursor:IsSelect,reconstructed,Native522,Source/MadeInAbyss/Private/MenuCursor.cpp,6,0xe08ba0,0xde1500,Inspect native code
+ModularCharaSettingFunctionLibrary:ExportCSVFromLines,No direct match,,Source/MadeInAbyss/Private/ModularCharaSettingFunctionLibrary.cpp,18,,,No direct match
+ModularCharaSettingFunctionLibrary:GetAppearanceStructString,No direct match,,Source/MadeInAbyss/Private/ModularCharaSettingFunctionLibrary.cpp,14,,,No direct match
+ModularCharaSettingFunctionLibrary:GetEquipCostumeStructString,No direct match,,Source/MadeInAbyss/Private/ModularCharaSettingFunctionLibrary.cpp,10,,,No direct match
+ModularCharaSettingFunctionLibrary:GetOptionPartsArrayString,No direct match,,Source/MadeInAbyss/Private/ModularCharaSettingFunctionLibrary.cpp,6,,,No direct match
+PauseUserWidget:GetButtonRepeateCount,adapter,Native522,Source/MadeInAbyss/Private/PauseUserWidget.cpp,229,0xeedfa0,0xd6bc20,Inspect native code
+PauseUserWidget:GetKeyStates,adapter,Native522,Source/MadeInAbyss/Private/PauseUserWidget.cpp,201,0xeee1e0,0xd6bdc0,Inspect native code
+PauseUserWidget:GetWidgetKeyStateEnabled,reconstructed,Native522,Source/MadeInAbyss/Private/PauseUserWidget.cpp,193,0xeee290,0xd6be40,Inspect native code
+PauseUserWidget:IsButtonRepeated,adapter,Native522,Source/MadeInAbyss/Private/PauseUserWidget.cpp,154,0xeee3c0,0xd6c030,Inspect native code
+PauseUserWidget:IsLongPressingButton,reconstructed,Native522,Source/MadeInAbyss/Private/PauseUserWidget.cpp,136,0xeee630,0xd6c640,Inspect native code
+PauseUserWidget:IsRegisterKeyButtonEnabled,reconstructed,Native522,Source/MadeInAbyss/Private/PauseUserWidget.cpp,121,0xeee7b0,0xd6c720,Inspect native code
+PauseUserWidget:IsRegisterKeyButtonRepeated,reconstructed,Native522,Source/MadeInAbyss/Private/PauseUserWidget.cpp,113,0xeee840,0xd6c770,Inspect native code
+PauseUserWidget:RegisterLongPresseButton,reconstructed,Native522,Source/MadeInAbyss/Private/PauseUserWidget.cpp,98,0xeee8d0,0xd6da10,Inspect native code
+PauseUserWidget:SetWidgetRegisterKeyState,reconstructed,Native522,Source/MadeInAbyss/Private/PauseUserWidget.cpp,70,0xeeec00,0xd6dc20,Inspect native code
+StateQueueComponentBase:GetDebugString,No direct match,,Source/MadeInAbyss/Private/StateQueueComponentBase.cpp,26,,,No direct match
+StateQueueComponentBase:IsIdle,No direct match,,Source/MadeInAbyss/Private/StateQueueComponentBase.cpp,22,,,No direct match
+StateQueueComponentBase:PopState,No direct match,,Source/MadeInAbyss/Private/StateQueueComponentBase.cpp,18,,,No direct match
+StateQueueComponentBase:PushState,No direct match,,Source/MadeInAbyss/Private/StateQueueComponentBase.cpp,15,,,No direct match
+StateQueueComponentBase:StartQueue,No direct match,,Source/MadeInAbyss/Private/StateQueueComponentBase.cpp,12,,,No direct match
+StateQueueComponentBase:SwitchState,No direct match,,Source/MadeInAbyss/Private/StateQueueComponentBase.cpp,9,,,No direct match
+StateQueueManagerComponentBase:GetDebugString,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,54,,,No direct match
+StateQueueManagerComponentBase:GetResult,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,50,,,No direct match
+StateQueueManagerComponentBase:GetResultAll,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,46,,,No direct match
+StateQueueManagerComponentBase:GetResultSlots,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,42,,,No direct match
+StateQueueManagerComponentBase:GetStateQueue,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,38,,,No direct match
+StateQueueManagerComponentBase:IsIdle,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,34,,,No direct match
+StateQueueManagerComponentBase:IsIdleAll,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,30,,,No direct match
+StateQueueManagerComponentBase:IsIdleSlots,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,26,,,No direct match
+StateQueueManagerComponentBase:PushState,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,23,,,No direct match
+StateQueueManagerComponentBase:RegisterStateQueue,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,19,,,No direct match
+StateQueueManagerComponentBase:Run,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,16,,,No direct match
+StateQueueManagerComponentBase:RunAll,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,13,,,No direct match
+StateQueueManagerComponentBase:RunSlots,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,10,,,No direct match
+StateQueueManagerComponentBase:SendEvent,No direct match,,Source/MadeInAbyss/Private/StateQueueManagerComponentBase.cpp,6,,,No direct match
+UCelCharaComponent:FadeReset,No direct match,,Source/MadeInAbyss/Private/UCelCharaComponent.cpp,23,,,No direct match
+UCelSceneActor:ExecTick,No direct match,,Source/MadeInAbyss/Private/UCelSceneActor.cpp,25,,,No direct match
+UCelSceneActor:ResetFade,No direct match,,Source/MadeInAbyss/Private/UCelSceneActor.cpp,22,,,No direct match
+UIUtilities:IsFocusCausedByClear,reconstructed,Native522,Source/MadeInAbyss/Private/UIUtilities.cpp,106,0xef4ee0,0xd71ae0,Inspect native code
+UIUtilities:IsFocusCausedByDirect,reconstructed,Native522,Source/MadeInAbyss/Private/UIUtilities.cpp,102,0xef4f70,0xd71af0,Inspect native code
+UIUtilities:IsFocusCausedByNavigation,reconstructed,Native522,Source/MadeInAbyss/Private/UIUtilities.cpp,94,0xef5090,0xd71b10,Inspect native code
+UIUtilities:IsFocusCausedByOtherWidgetLostFocus,reconstructed,Native522,Source/MadeInAbyss/Private/UIUtilities.cpp,90,0xef5120,0xd71b20,Inspect native code
+UIUtilities:IsFocusCausedByWindowActivate,reconstructed,Native522,Source/MadeInAbyss/Private/UIUtilities.cpp,86,0xef51b0,0xd71b30,Inspect native code
+UIUtilities:IsPressedKey,reconstructed,Native522,Source/MadeInAbyss/Private/UIUtilities.cpp,82,0xef5240,0xd71e20,Inspect native code
+UIUtilities:MeasureString,reconstructed,Native522,Source/MadeInAbyss/Private/UIUtilities.cpp,76,0xef5410,0xd72440,Inspect native code
+UIUtilities:PressedButtonAssign,reconstructed,Native522,Source/MadeInAbyss/Private/UIUtilities.cpp,68,0xef5540,0xd724e0,Inspect native code
+UIUtilities:SelectButtonAssign,reconstructed,Native522,Source/MadeInAbyss/Private/UIUtilities.cpp,64,0xef5760,0xd72590,Inspect native code
+UIUtilities:SelectDAnalogAssign,reconstructed,Native522,Source/MadeInAbyss/Private/UIUtilities.cpp,53,0xef5a90,0xd72b50,Inspect native code
+LibDebug:DebugAreaCylinder,Same immediate return,,Source/MadeInAbyss/Private/LibDebug.cpp,256,0xe00610,0x5dd580,Same immediate return
+LibDebug:DebugDrawNavigationPath,Same immediate return,,Source/MadeInAbyss/Private/LibDebug.cpp,253,0xe007a0,0x5dd580,Same immediate return
+LibDebug:DrawDebugFan,Same immediate return,,Source/MadeInAbyss/Private/LibDebug.cpp,250,0xe008a0,0x5dd580,Same immediate return
+LibUtilities:ResetCurveTableInterpMode,Same immediate return,,Source/MadeInAbyss/Private/LibUtilities.cpp,57,0xe06850,0x5dd580,Same immediate return
+MIACharacterStatus:ActivateShortcut,Same immediate return,,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,946,0xe3acf0,0x5dd580,Same immediate return
+MIACharacterStatus:CanUseShortcut,Same zero return,,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,894,0xe3b070,0x5dd6d0,Same zero return
+MIACharacterStatus:GetShortcutId,Same zero return,,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,622,0xe3bef0,0x5dd590,Same zero return
+MIACharacterStatus:GetSkillRank,Same zero return,,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,593,0xe3c2d0,0x5dd590,Same zero return
+MIACharacterStatus:SetShortcut,Same immediate return,,Source/MadeInAbyss/Private/MIACharacterStatus.cpp,401,0xe3d0c0,0x5dd580,Same immediate return
+MIADatabaseFunctionLibrary:CanCancelQuest,Same zero return,,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,846,0xe47330,0x5dd6d0,Same zero return
+MIADatabaseFunctionLibrary:IsInSubpack,Same zero return,,Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp,195,0xe47330,0x5dd6d0,Same zero return
+MIAEventWidget:ClearBacklog,Same immediate return,,Source/MadeInAbyss/Private/MIAEventWidget.cpp,76,0x991f70,0x5dd580,Same immediate return
+MIAEventWidget:GetBacklogNum,Same zero return,,Source/MadeInAbyss/Private/MIAEventWidget.cpp,57,0xe523e0,0x5dd590,Same zero return
+MIAFacialManagerComponent:DebugPrint,Same immediate return,,Source/MadeInAbyss/Private/MIAFacialManagerComponent.cpp,35,0x991f70,0x5dd580,Same immediate return
+MIAGA_Player_FishingBase:OnEndPlayCastHookFailed,Same immediate return,,Source/MadeInAbyss/Private/MIAGA_Player_FishingBase.cpp,84,0x991f70,0x5dd580,Same immediate return
+MIAGimmickState:OnLevelSetup,Same immediate return,,Source/MadeInAbyss/Private/MIAGimmickState.cpp,230,0x991f70,0x5dd580,Same immediate return
+MIAPlayerBase:BP_OnChangedSkillLevel,Same immediate return,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,948,0xe3acf0,0x5dd580,Same immediate return
+MIAPlayerBase:CanAutoRetrieveRope,Same zero return,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,900,0xeb9170,0x5dd6d0,Same zero return
+MIAPlayerBase:DebugChangeHoldingItem,Same immediate return,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,748,0xeb9510,0x5dd580,Same immediate return
+MIAPlayerBase:DebugIncontinence,Same immediate return,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,745,0x991f70,0x5dd580,Same immediate return
+MIAPlayerBase:DebugSufferAbyssCurse,Same immediate return,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,742,0x991f70,0x5dd580,Same immediate return
+MIAPlayerBase:OnRemovedSkill,Same immediate return,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,348,0xeb9510,0x5dd580,Same immediate return
+MIAPlayerBase:OnRopeClimbEnd,Same immediate return,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,345,0x991f70,0x5dd580,Same immediate return
+MIAPlayerBase:OnRopeClimbStart,Same immediate return,,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,342,0x991f70,0x5dd580,Same immediate return
+MIASkillFunctionLibrary:ConvertWeaponKind2SkillKind,Same zero return,,Source/MadeInAbyss/Private/MIASkillFunctionLibrary.cpp,59,0xed5e50,0x5dd6d0,Same zero return
+MIASpawnBase:DrawOutlineTransform,Same immediate return,,Source/MadeInAbyss/Private/MIASpawnBase.cpp,61,0xed8880,0x5dd580,Same immediate return
+MIAStatusFunctionLibrary:GetPlayerSkillRank,Same zero return,,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,169,0xeddd60,0x5dd590,Same zero return
+MIAStatusFunctionLibrary:SetPlayerSkillRank,Same immediate return,,Source/MadeInAbyss/Private/MIAStatusFunctionLibrary.cpp,13,0xedee20,0x5dd580,Same immediate return

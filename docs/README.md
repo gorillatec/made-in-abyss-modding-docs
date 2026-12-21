@@ -30,6 +30,12 @@ Reference material and practical workflows for **Made in Abyss: Binary Star Fall
 
 </div>
 
+## Search the recovered SDK
+
+Use <a href="Documentation/RecoveredBindings/classes.html">the interactive class reference</a> to follow inheritance, browse inherited members and open recovered native evidence. The <a href="Documentation/Native522/index.html">native method browser</a> includes recovered C++, decompiler output and implementation notes. Use the search box at the top of this site for the guides and existing reference pages.
+
+The recovery browsers identify editor adapters and methods that remain unverified. Browse the <a href="Documentation/GameplayNative/index.html">gameplay recovery notes</a> for test coverage and limits.
+
 ## Choose a starting point
 
 | Goal | Start here |

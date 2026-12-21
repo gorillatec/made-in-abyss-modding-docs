@@ -1,0 +1,175 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASpawnKassho:GetLifeRate   [reconstructed]
+// int32 GetLifeRate()
+// Source/MadeInAbyss/Private/MIASpawnKassho.cpp line 85
+// Body RVA 0xED92D0   Wrapper RVA 0xED99F0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int MIASpawnKassho__GetLifeRate(MIASpawnKassho *self)
+
+{
+  return (int)((self->Life / self->MaxLife) * _DAT_143347540);
+}
+
+// MIASpawnKassho:RemovePlayerDelegates   [reconstructed]
+// void RemovePlayerDelegates()
+// Source/MadeInAbyss/Private/MIASpawnKassho.cpp line 40
+// Body RVA 0xD8E6B0   Wrapper RVA 0xEDA0D0
+// The three callback strings and delegate offsets match the character and seeker declarations.
+void MIASpawnKassho__RemovePlayerDelegates(MIASpawnKassho *self)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  MIASpawnKassho *pMVar6;
+  longlong lVar7;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  longlong lStackX_8;
+  
+  uVar3 = (**(code **)(*(longlong *)self + 0x150))();
+  lVar4 = FUN_140c87510(uVar3,1);
+  if (lVar4 != 0) {
+    lVar5 = func_0x000143281ae1(&UNK_14351c270,&UNK_143363698);
+    lVar2 = 0;
+    while (lVar7 = lVar5, lVar7 != 0) {
+      lVar5 = func_0x000143281ae1(lVar7 + 2,&UNK_143363698);
+      lVar2 = lVar7;
+    }
+    FUN_141037de0(&lStackX_8,lVar2 + 4,1);
+    lVar7 = lStackX_8;
+    plVar1 = (longlong *)(lVar4 + 0x5e0);
+    lVar2 = *plVar1;
+    iVar10 = *(int *)(lVar4 + 0x5e8);
+    for (lVar5 = lVar2; lVar5 != (longlong)iVar10 * 0x10 + lVar2; lVar5 = lVar5 + 0x10) {
+      if ((*(longlong *)(lVar5 + 8) == lVar7) &&
+         (pMVar6 = (MIASpawnKassho *)FUN_141214bc0(lVar5), self == pMVar6)) {
+        iVar10 = (int)(lVar5 - lVar2 >> 4);
+        if (iVar10 != -1) {
+          iVar9 = *(int *)(lVar4 + 0x5e8);
+          iVar8 = (iVar9 - iVar10) + -1;
+          if (0 < iVar8) {
+            iVar8 = 1;
+          }
+          if (iVar8 != 0) {
+            func_0x000143281ac9((longlong)iVar10 * 0x10 + *plVar1,
+                                (longlong)(iVar9 - iVar8) * 0x10 + *plVar1,(longlong)iVar8 << 4);
+            iVar9 = *(int *)(lVar4 + 0x5e8);
+          }
+          *(int *)(lVar4 + 0x5e8) = iVar9 + -1;
+        }
+        break;
+      }
+    }
+    FUN_1406488d0(plVar1);
+    lVar5 = func_0x000143281ae1(&UNK_14351c2b0,&UNK_143363698);
+    lVar2 = 0;
+    while (lVar5 != 0) {
+      lVar7 = func_0x000143281ae1(lVar5 + 2,&UNK_143363698);
+      lVar2 = lVar5;
+      lVar5 = lVar7;
+    }
+    FUN_141037de0(&lStackX_8,lVar2 + 4,1);
+    lVar7 = lStackX_8;
+    plVar1 = (longlong *)(lVar4 + 0x5f0);
+    lVar2 = *plVar1;
+    iVar10 = *(int *)(lVar4 + 0x5f8);
+    for (lVar5 = lVar2; lVar5 != (longlong)iVar10 * 0x10 + lVar2; lVar5 = lVar5 + 0x10) {
+      if ((*(longlong *)(lVar5 + 8) == lVar7) &&
+         (pMVar6 = (MIASpawnKassho *)FUN_141214bc0(lVar5), self == pMVar6)) {
+        iVar10 = (int)(lVar5 - lVar2 >> 4);
+        if (iVar10 != -1) {
+          iVar9 = *(int *)(lVar4 + 0x5f8);
+          iVar8 = (iVar9 - iVar10) + -1;
+          if (0 < iVar8) {
+            iVar8 = 1;
+          }
+          if (iVar8 != 0) {
+            func_0x000143281ac9((longlong)iVar10 * 0x10 + *plVar1,
+                                (longlong)(iVar9 - iVar8) * 0x10 + *plVar1,(longlong)iVar8 << 4);
+            iVar9 = *(int *)(lVar4 + 0x5f8);
+          }
+          *(int *)(lVar4 + 0x5f8) = iVar9 + -1;
+        }
+        break;
+      }
+    }
+    FUN_1406488d0(plVar1);
+    lVar5 = func_0x000143281ae1(&UNK_14351c2f0,&UNK_143363698);
+    lVar2 = 0;
+    while (lVar7 = lVar5, lVar7 != 0) {
+      lVar5 = func_0x000143281ae1(lVar7 + 2,&UNK_143363698);
+      lVar2 = lVar7;
+    }
+    FUN_141037de0(&lStackX_8,lVar2 + 4,1);
+    plVar1 = (longlong *)(lVar4 + 0x768);
+    lVar2 = *plVar1;
+    iVar10 = *(int *)(lVar4 + 0x770);
+    for (lVar5 = lVar2; lVar5 != (longlong)iVar10 * 0x10 + lVar2; lVar5 = lVar5 + 0x10) {
+      if ((*(longlong *)(lVar5 + 8) == lStackX_8) &&
+         (pMVar6 = (MIASpawnKassho *)FUN_141214bc0(lVar5), self == pMVar6)) {
+        iVar10 = (int)(lVar5 - lVar2 >> 4);
+        if (iVar10 != -1) {
+          iVar9 = *(int *)(lVar4 + 0x770);
+          iVar8 = (iVar9 - iVar10) + -1;
+          if (0 < iVar8) {
+            iVar8 = 1;
+          }
+          if (iVar8 != 0) {
+            func_0x000143281ac9((longlong)iVar10 * 0x10 + *plVar1,
+                                (longlong)(iVar9 - iVar8) * 0x10 + *plVar1,(longlong)iVar8 << 4);
+            iVar9 = *(int *)(lVar4 + 0x770);
+          }
+          *(int *)(lVar4 + 0x770) = iVar9 + -1;
+        }
+        break;
+      }
+    }
+    FUN_1406488d0(plVar1);
+  }
+  return;
+}
+
+// MIASpawnKassho:SpawnKassho   [adapter]
+// void SpawnKassho()
+// Source/MadeInAbyss/Private/MIASpawnKassho.cpp line 27
+// Body RVA 0xD8EB60   Wrapper RVA 0xEDA0F0
+// Spawns configured classes using UE target points and removes bound player delegates. Native delayed spawn queue and spawn gating are approximate.
+void MIASpawnKassho__SpawnKassho(MIASpawnKassho *self)
+
+{
+  int iVar1;
+  longlong lVar2;
+  int iVar3;
+  uint uStack_18;
+  undefined4 uStack_10;
+  
+  iVar3 = 0;
+  if (*(int *)&self->field_0x250 < 1) {
+    self->bIsSpawned = true;
+    return;
+  }
+  do {
+    iVar1 = *(int *)&self->field_0x2b8;
+    uStack_18 = uStack_18 & 0xffffff00;
+    uStack_10 = CONCAT31(uStack_10._1_3_,1);
+    *(int *)&self->field_0x2b8 = iVar1 + 1;
+    if (*(int *)&self->field_0x2bc < iVar1 + 1) {
+      FUN_140707020(&self->field_0x2b0,iVar1);
+    }
+    lVar2 = *(longlong *)&self->field_0x2b0;
+    *(ulonglong *)(lVar2 + (longlong)iVar1 * 0xc) = (ulonglong)uStack_18;
+    *(undefined4 *)(lVar2 + 8 + (longlong)iVar1 * 0xc) = uStack_10;
+    FUN_140d8c3c0(self,0);
+    iVar3 = iVar3 + 1;
+  } while (iVar3 < *(int *)&self->field_0x250);
+  self->bIsSpawned = true;
+  return;
+}

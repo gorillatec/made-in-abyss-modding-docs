@@ -1,0 +1,69 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIADamageCauser:GetCauserWeaponKind   [reconstructed]
+// EWeaponKind GetCauserWeaponKind() const
+// Source/MadeInAbyss/Private/MIADamageCauser.cpp line 17
+// Body RVA 0xC8E9A0   Wrapper RVA 0xE41DD0
+// Translated from static evidence. Execution in the retail game is unverified.
+uchar MIADamageCauser__GetCauserWeaponKind(MIADamageCauser *self)
+
+{
+  void *pvVar1;
+  char cVar2;
+  longlong lVar3;
+  uint uVar4;
+  
+  pvVar1 = self->Causer;
+  uVar4 = 0;
+  if (pvVar1 != (void *)0x0) {
+    lVar3 = FUN_140ec3fb0();
+    if (((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+        (*(longlong *)
+          (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+          (longlong)*(int *)(lVar3 + 0x38) * 8) == lVar3 + 0x30)) &&
+       (0 < (int)*(uint *)((longlong)pvVar1 + 0x224))) {
+      uVar4 = *(uint *)((longlong)pvVar1 + 0x224);
+      goto LAB_140c8ea2b;
+    }
+  }
+  pvVar1 = self->Causer;
+  if (pvVar1 != (void *)0x0) {
+    lVar3 = FUN_140e88490();
+    if ((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar3 + 0x38) * 8) == lVar3 + 0x30)) {
+      uVar4 = 0;
+      if (0 < (int)*(uint *)((longlong)pvVar1 + 0x268)) {
+        uVar4 = *(uint *)((longlong)pvVar1 + 0x268);
+      }
+    }
+  }
+LAB_140c8ea2b:
+  lVar3 = FUN_140d7c590((ulonglong)uVar4);
+  if (lVar3 == 0) {
+    return '\0';
+  }
+  uVar4 = 1;
+  while( true ) {
+    cVar2 = func_0x000140d797a0(uVar4 & 0xff);
+    if ((*(char *)(lVar3 + 0x38) == cVar2) || (*(char *)(lVar3 + 0x39) == cVar2)) break;
+    uVar4 = uVar4 + 1;
+    if (7 < (int)uVar4) {
+      return '\0';
+    }
+  }
+  return (uchar)uVar4;
+}
+
+// MIADamageCauser:GetDamageValue   [reconstructed]
+// float GetDamageValue() const
+// Source/MadeInAbyss/Private/MIADamageCauser.cpp line 13
+// Body RVA 0xE41C50   Wrapper RVA 0xE41E00
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+float MIADamageCauser__GetDamageValue(MIADamageCauser *self)
+
+{
+  return *(float *)&self->field_0x22c;
+}

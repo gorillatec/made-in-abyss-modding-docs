@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<title>Retail properties · Made in Abyss SDK</title>
+<style>
+:root{--paper:#f4f6f3;--ink:#132f3a;--line:#d7e1dd;--muted:#536973;--accent:#006a5c;--selected:#e0f2eb;--orange:#ad5108}
+*{box-sizing:border-box}body{font:15px/1.48 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper);margin:0}a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}a:hover{color:var(--orange)}a,button,input,select,summary{touch-action:manipulation}button,input,select{font:inherit;border:1px solid #b7cbc4;background:#fff;color:inherit;padding:8px 11px;border-radius:6px;max-width:100%;min-width:0}
+button{font-size:14px;font-weight:600;cursor:pointer}button:hover{background:var(--selected)}button:disabled{opacity:.43;cursor:default}
+input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #d6892e;outline-offset:2px}
+.mono,code{font:14px/1.5 Consolas,"Courier New",monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+header{background:#103640;color:white}.bar,main{width:100%;max-width:1710px;margin:auto;padding:19px 28px}
+.bar,header nav,.row,.inline,#tabs,.attributes{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}header nav{gap:19px}header a{color:#b7f0df}header a:hover{color:#fff}.eyebrow,th{font:600 12px/1.45 Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+header .eyebrow{color:#a8e4d2}main{display:grid;grid-template-columns:314px minmax(0,1fr);gap:24px;padding-top:24px}
+aside{position:sticky;top:16px;align-self:start;min-width:0;display:flex;flex-direction:column;max-height:calc(100vh - 32px)}
+h1{font:36px/1.16 Georgia,serif;margin:0 0 8px;letter-spacing:-.02em}h2{font:normal clamp(27px,2.9vw,42px)/1.2 Georgia,serif;letter-spacing:-.02em;margin:8px 0 6px}h3{font-size:20px;margin:5px 0 12px;line-height:1.2}h4{font-size:16px;margin:13px 0 6px}
+.meta,small,label{font-size:13px;color:var(--muted)}.meta{overflow-wrap:anywhere}label{display:block;font-weight:600}label select,label input:not([type=checkbox]){width:100%;font-size:15px;font-weight:400;color:var(--ink);margin:5px 0 10px}.check{display:flex;gap:7px;align-items:center;margin-bottom:13px}.check input{accent-color:var(--accent);width:16px;height:16px;margin:0}
+#packages{margin:8px 0 10px;border-block:1px solid var(--line);min-height:95px;overflow:auto;scrollbar-width:thin}
+#packages a,.item{display:block;text-decoration:none;overflow-wrap:anywhere;border-bottom:1px solid var(--line);padding:11px 10px;color:var(--ink)}#packages a:hover,.item:hover,#packages a.active,.item.active{background:var(--selected)}#packages a.active,.item.active{box-shadow:inset 3px 0 var(--accent)}#packages b{display:block;font-size:14px}#packages small{line-height:1.35;display:block}.empty{padding:19px 5px;color:var(--muted)}
+aside .meta{margin:0 0 15px}.panel{min-width:0;overflow-wrap:anywhere;background:white;border-radius:10px;border:1px solid var(--line);padding:23px}
+#stats{margin:17px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;background:#f1f5f3;padding:16px 18px;border-radius:6px}
+#stats b{display:block;font-weight:600;font-size:23px;line-height:1.1;font-variant-numeric:tabular-nums}#stats small{margin-top:5px;display:block}
+#tabs,.inline,.attributes{justify-content:flex-start;gap:7px}#tabs{border-bottom:1px solid var(--line);margin-bottom:15px}
+#tabs button{border:none;border-radius:0;background:transparent;padding:10px 12px;border-bottom:3px solid transparent;color:var(--muted)}
+#tabs button[aria-selected=true]{border-color:var(--accent);color:var(--accent)}#tabs button:hover{background:var(--selected)}#tabs button[hidden],.off,[hidden]{display:none!important}
+#sheet[aria-busy=true]{opacity:.5}
+#objects{display:grid;grid-template-columns:minmax(208px,24%) minmax(0,1fr);gap:18px}
+#navigator{min-width:0}.shelf{position:sticky;top:10px}
+#items{overflow:auto;max-height:calc(100vh - 213px);min-height:77px;scrollbar-width:thin;margin-top:6px;border-block:1px solid var(--line)}
+.item{display:grid;grid-template-columns:36px minmax(0,1fr);gap:3px;font-size:13px;padding:9px 6px}.item b{display:block;font-size:14px}.item small{display:block}.index{font:13px/1.7 Consolas,monospace;color:var(--muted)}
+#viewer{min-width:0}#reflect{color:#526a72}.fields{border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.kv{display:grid;grid-template-columns:minmax(125px,32%) minmax(0,1fr);font:14px/1.5 Consolas,monospace;gap:12px;padding:8px 11px;border-top:1px solid #e5ebe8}.kv:first-child{border-top:none}.kv:nth-child(even){background:#f8faf8}
+.key{color:#405e6b;overflow-wrap:anywhere;min-width:0}.val{font:14px/1.5 Consolas,monospace;white-space:pre-wrap;color:#1d414b;min-width:0;overflow-wrap:anywhere}
+.num{color:#124f98}.str{color:#944610}.bool{color:#79498f}.nil{color:#788787}
+details{min-width:0}summary{cursor:pointer;color:var(--accent);font-weight:600;overflow-wrap:anywhere}.val details>.kv,.val details>div{padding:8px 0 3px 6px}.val details .kv{display:block;border-left:2px solid #ccdfd9;border-top:0;margin:2px 0 3px;padding:3px 4px 3px 9px}.val details .kv .key{font-size:13px}.val details .kv .val{padding-left:4px}details.box{margin-top:15px;border:1px solid var(--line);border-radius:6px;padding:11px 14px}details.box[open]>summary{margin-bottom:10px}
+#body button.see{padding:4px 9px;font-weight:500;margin-top:5px;color:var(--accent)}.badge{background:#e5f0eb;color:var(--accent);padding:4px 8px;border-radius:4px;font-size:12px;font-weight:600;max-width:100%;overflow-wrap:anywhere}
+.banner{background:#f8eed8;color:#79430e;border-radius:6px;padding:12px 14px;margin:12px 0;font-size:14px}
+#plot{display:block;background:#f2f6f4;border:1px solid var(--line);width:100%;height:340px;border-radius:7px;margin:12px 0}#plot circle{fill:#137c74;stroke:#fff;stroke-width:1.4;cursor:pointer;opacity:.85}#plot circle:hover,#plot circle:focus-visible{fill:#d87813;opacity:1;stroke:#52300d}
+.tablebox{margin:12px 0;max-height:620px;overflow:auto}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}th,td{text-align:left;padding:9px 10px;vertical-align:top;border-bottom:1px solid var(--line);word-wrap:anywhere}th{background:#edf3f0;position:sticky;top:0;z-index:1;color:#465f66}td code{font-size:13px}tr:hover td{background:#f5f9f7}.note{font-size:14px;padding-top:15px;color:var(--muted)}.btn{padding:4px 9px;font-size:13px}
+#res{margin-top:10px;color:#774704}.linkrow{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:12px 0;font-size:14px}#examples{margin:0 0 14px;gap:5px}#examples a{font-size:12px;padding:4px 7px;border-radius:5px;text-decoration:none;font-weight:600;color:var(--accent);background:var(--selected)}
+@media(max-width:1170px){.bar,main{padding:16px}main{grid-template-columns:265px minmax(0,1fr);gap:15px}.panel{padding:16px}h1{font-size:30px}#objects{grid-template-columns:190px minmax(0,1fr);gap:12px}.kv{grid-template-columns:minmax(105px,32%) minmax(0,1fr);font-size:13px}.val{font-size:13px}}
+@media(max-width:960px){#objects{display:block}#items{max-height:160px}.shelf{position:static}#viewer{margin-top:14px}#stats{grid-template-columns:1fr 1fr;gap:10px}}
+@media(max-width:730px){main{display:block;padding:14px}aside{position:static;max-height:none;margin-bottom:16px}#packages{max-height:172px}.bar{gap:10px}header nav{gap:13px;font-size:13px}h2{font-size:25px}.panel{padding:14px}.kv{display:block}.kv .key{font-size:12px;font-weight:600}.kv .val{margin-top:3px}#tabs{gap:0}#tabs button{padding:9px 7px;font-size:13px}#stats b{font-size:21px}#stats{padding:13px}th,td{padding:7px 5px}#plot{height:250px}thead{display:none}table,tbody,tr,td{display:block;width:100%}td{padding:3px 0;border:none}td:before{content:attr(data-label);font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-right:9px}tr{border-bottom:1px solid var(--line);padding:7px 0}}
+</style></head><body>
+<header><div class="bar"><b class="eyebrow">Made in Abyss · SDK / Steam 10136809</b><nav><a href="../RecoveredLogic/index.html">Blueprint logic</a><a href="../RecoveredLogic/scripts.html">Scripts</a><a href="../RecoveredBindings/classes.html">Classes</a><a href="README.html">Guide</a></nav></div></header>
+<main><aside>
+<h1>Retail properties</h1><p class="meta">42,779 packages · 657,750 exports</p>
+<label>Package or path<input id="query" type="search" placeholder="Try BP_Player or Map02" autocomplete="off"></label>
+<label>Asset type<select id="kind"><option value="*">All asset types</option></select></label>
+<label class="check"><input type="checkbox" id="deep">Include object and property names</label>
+<div id="examples" class="inline"></div>
+<div id="status" class="meta" aria-live="polite"></div>
+<nav id="packages" aria-label="Matched packages"></nav><div class="row"><button id="prev">Previous</button><small id="page"></small><button id="next">Next</button></div>
+</aside>
+<section id="sheet" class="panel">
+<div class="row"><b id="type" class="eyebrow"></b><span class="meta" id="proof">Shipped property data</span></div>
+<h2 id="name">Loading packages…</h2><div id="path" class="mono"></div>
+<div class="linkrow" id="tools"></div><div id="stats"></div>
+<div id="tabs" role="tablist"><button data-tab="object">Exports</button><button data-tab="input">Referenced by</button><button data-tab="map">Placements</button><button data-tab="origin">Evidence</button></div>
+<div id="res" role="status"></div><div id="body"></div>
+<p class="note">Values come from the installed game archives. The associated editor package can contain a partial reconstruction. Use the exact class and export index when following a reference.</p>
+</section></main>
+<script src="packages.js"></script><script src="viewer.js"></script>
+</body></html>

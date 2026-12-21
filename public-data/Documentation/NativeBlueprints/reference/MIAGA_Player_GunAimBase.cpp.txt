@@ -1,0 +1,32 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGA_Player_GunAimBase:GetAimSpeed   [adapter]
+// float GetAimSpeed() const
+// Source/MadeInAbyss/Private/MIAGA_Player_GunAimBase.cpp line 80
+// Body RVA 0xCC25B0   Wrapper RVA 0xE72530
+// Uses Before and After values from the ranged attack set. Skill subcategory is a fallback. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Removing unreachable block (ram,0x000140c8e54b) */
+/* WARNING: Removing unreachable block (ram,0x000140c8e550) */
+/* WARNING: Removing unreachable block (ram,0x000140c8e556) */
+/* WARNING: Removing unreachable block (ram,0x000140c8e536) */
+/* WARNING: Removing unreachable block (ram,0x000140c8e55c) */
+/* WARNING: Removing unreachable block (ram,0x000140c8e561) */
+/* WARNING: Removing unreachable block (ram,0x000140c8e567) */
+
+float MIAGA_Player_GunAimBase__GetAimSpeed(MIAGA_Player_GunAimBase *self)
+
+{
+  void *pvVar1;
+  float fVar2;
+  
+  pvVar1 = self->RefPlayer;
+  if (*(longlong *)((longlong)pvVar1 + 0x7e0) == 0) {
+    return 0.0;
+  }
+  fVar2 = (float)(**(code **)(*(longlong *)((longlong)pvVar1 + 0xbf8) + 0x68))();
+  if (fVar2 == 0.0) {
+    return *(float *)(*(longlong *)((longlong)pvVar1 + 0x7e0) + 0x40);
+  }
+  return *(float *)(*(longlong *)((longlong)pvVar1 + 0x7e0) + 0x44);
+}

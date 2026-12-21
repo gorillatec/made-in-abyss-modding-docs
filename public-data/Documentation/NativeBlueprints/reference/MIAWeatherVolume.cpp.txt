@@ -1,0 +1,100 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAWeatherVolume:SetupWeather   [reconstructed]
+// void SetupWeather(const FMIAWeatherSettings& Settings)
+// Source/MadeInAbyss/Private/MIAWeatherVolume.cpp line 13
+// Body RVA 0xDF6860   Wrapper RVA 0xEEC520
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAWeatherVolume__SetupWeather(MIAWeatherVolume *self,void *Settings)
+
+{
+  undefined8 *puVar1;
+  int iVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  longlong lVar6;
+  int iVar7;
+  ulonglong uVar8;
+  uint uStack_3c;
+  uint uStack_34;
+  
+  if ((*(int *)((longlong)Settings + 0xc) == self->WeatherVolumeNo) &&
+     (0 < *(int *)((longlong)Settings + 0x10))) {
+    iVar7 = *(int *)&self->field_0x268;
+    if (iVar7 < *(int *)((longlong)Settings + 0x10)) {
+      do {
+        uVar5 = _UNK_143540c98;
+        uVar4 = _DAT_143540c90;
+        iVar2 = *(int *)&self->field_0x268;
+        uStack_3c = uStack_3c & 0xffffff00;
+        uStack_34 = uStack_34 & 0xffffff00;
+        *(int *)&self->field_0x268 = iVar2 + 1;
+        if (*(int *)&self->field_0x26c < iVar2 + 1) {
+          FUN_140da3100(&self->field_0x260,iVar2);
+        }
+        lVar3 = *(longlong *)&self->field_0x260;
+        iVar7 = iVar7 + 1;
+        lVar6 = (longlong)iVar2 * 0x2c;
+        *(undefined8 *)(lVar6 + lVar3) = uVar4;
+        ((undefined8 *)(lVar6 + lVar3))[1] = uVar5;
+        puVar1 = (undefined8 *)(lVar6 + 0x10 + lVar3);
+        *puVar1 = 0;
+        puVar1[1] = 0;
+        *(ulonglong *)(lVar6 + 0x20 + lVar3) = CONCAT44(0xffffffff,uStack_3c);
+        *(uint *)(lVar6 + 0x28 + lVar3) = uStack_34;
+      } while (iVar7 < *(int *)((longlong)Settings + 0x10));
+    }
+    iVar7 = *(int *)((longlong)Settings + 0x3c);
+    if (iVar7 < 0) {
+      iVar7 = *(int *)((longlong)Settings + 0x14);
+    }
+    lVar3 = *(longlong *)&self->field_0x260;
+    self->Priority = iVar7;
+    lVar6 = (longlong)*(int *)((longlong)Settings + 0x10) * 0x2c;
+    *(float *)(lVar6 + -0x2c + lVar3) = (float)*(int *)((longlong)Settings + 0x18);
+    *(float *)(lVar6 + -0x28 + lVar3) = (float)*(int *)((longlong)Settings + 0x1c);
+    *(float *)(lVar6 + -0x24 + lVar3) = (float)*(int *)((longlong)Settings + 0x24);
+    *(float *)(lVar6 + -0x20 + lVar3) = (float)*(int *)((longlong)Settings + 0x28);
+    *(float *)(lVar6 + -0x1c + lVar3) = (float)*(int *)((longlong)Settings + 0x2c);
+    if (*(char *)((longlong)Settings + 0x30) == '\b') {
+      iVar7 = *(int *)((longlong)Settings + 0x34);
+      *(float *)(lVar6 + -0x18 + lVar3) = (float)*(int *)((longlong)Settings + 0x38);
+      *(float *)(lVar6 + -0x14 + lVar3) = (float)iVar7;
+      *(undefined4 *)(lVar6 + -0x10 + lVar3) = 0;
+    }
+    else {
+      uVar8 = 0;
+      switch(*(char *)((longlong)Settings + 0x30)) {
+      case '\0':
+        uVar8 = (ulonglong)_DAT_143343b88;
+        break;
+      case '\x01':
+        uVar8 = (ulonglong)_UNK_14354160c;
+        break;
+      case '\x02':
+        uVar8 = (ulonglong)_UNK_1434ce190;
+        break;
+      case '\x03':
+        uVar8 = (ulonglong)_UNK_143541608;
+        break;
+      case '\x05':
+        uVar8 = (ulonglong)_DAT_1434c2550;
+        break;
+      case '\x06':
+        uVar8 = (ulonglong)_DAT_143343b84;
+        break;
+      case '\a':
+        uVar8 = (ulonglong)_UNK_143541604;
+      }
+      *(ulonglong *)(lVar6 + -0x18 + lVar3) = uVar8 << 0x20;
+      *(undefined4 *)(lVar6 + -0x10 + lVar3) = 0;
+    }
+    *(undefined1 *)(lVar6 + -0xc + lVar3) = *(undefined1 *)((longlong)Settings + 0x20);
+    *(undefined1 *)(lVar6 + -4 + lVar3) = *(undefined1 *)((longlong)Settings + 0x40);
+  }
+  return;
+}

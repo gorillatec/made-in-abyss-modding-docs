@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reference notes</title><style>body{max-width:1040px;margin:40px auto;padding:0 24px;background:#f4f6f3;color:#15313b;font:16px/1.6 system-ui}a{color:#00695d}pre{overflow:auto;padding:18px;background:#e8f1ed}code{font-family:Consolas,monospace}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #abc4bd;padding:8px}</style><nav><a href="index.html">Return to reference</a> · <a href="../../index.html">Search all docs</a></nav><main><h1 id="menu-and-component-handoff">Menu and component handoff</h1>
+<p>Steam 10136809, static native analysis with SDK source reconstruction. RVAs identify evidence in this executable.</p>
+<h2 id="inventory">Inventory</h2>
+<ul>
+<li>Scalar AddItem takes tab 0 or 2, constructs new entries through MakeMIAItem and returns an inverted new-stack indicator at 0xdd0c30. ForcedAddItem copies existing work and reservation values and reports creation of a new stack (0xdcee90 and 0xdd0d70). A merge can change the bag even when ForcedAddItem returns false. Check counts as well as return values.</li>
+<li>Native 0xdd11b0 compares IDs only (0x608ea0), fills partial stacks from largest to smallest, and splits excess by the row's MaxHave. 0xdd2630 counts available units from that plan. The item box constructor 0xdd2140 starts with 24 slots. The preview uses BoxSlotLimit when explicitly supplied. The current SDK's general FMIABagBase::Put uses a different predicate and total limit, so menu methods use their own stack helper.</li>
+<li>0xde9530 preserves source indices. It applies SubRefine before OR matching the bitset, and excludes reserved/equipped garments only for item kinds 8 through 12. IsMoveItem and IsThrowAwayItem check the native reservation at +0x10, distinct from the visual icon at +0x14. In the SDK populate EquipWork when constructing a menu item outside GetItems. The previously existing GetItem helper does not fill the native-only reservation.</li>
+<li>The native rucksack update at 0xdebd90 sends the bag interface weight notification, then calls an extra player virtual. The preview issues the interface notification only. A subsequent pass can trace the owner callback at 0xd10880.</li>
+</ul>
+<h2 id="rope">Rope</h2>
+<ul>
+<li>0xda5dd0 and 0xda6150 use the overlap actor and the helper owner. Slot 4 means climb-up, slot 1 means climb-down or setup. The catch path 0xda6090 calls 0xda65f0 for slot 7. Movement state uses IsFalling, with the specific Flying branch comparing CurrentFloor.FloorDist against five at 0xd0eee0. Fatal falls cannot catch the rope.</li>
+<li>Reg availability at 0xd181f0 checks Hello mode when the game instance exists, the player-specific weak supporter, death state and optionally State.RegRope. 0xda6480 separately queries player zero when gating tutorial 221. The tutorial for setup is 121 with event number at least 100332.</li>
+<li>OnStateEndOfPlayer (0xcd28b0) has only C++ parameter destruction. The empty C++ body already produces that behavior.</li>
+</ul>
+<h2 id="held-items-and-modular-equipment">Held items and modular equipment</h2>
+<ul>
+<li>Copy at 0xda8ac0 uses source holding item, source ID, and the source manager hidden flag. bCopyHeadLight is unused. The virtual SetHide entry at offset 0x400 resolves to 0xdaa430. It stores the manager flag at +0x1a8, checks initial item visibility and headlight eligibility, then handles whistle, passive and keep-equipped items. This virtual falls outside the direct-match batch. The editor copy uses source actor visibility as an approximation. Existing item attachment still uses row defaults and does not consume the newly stored override.</li>
+<li>0xc8d720 and 0xc8d3a0 resolve both alias and montage information through the direct-parent tag chain. The four stance entries have separate equip and unequip pointers. 0xced690 uses a latching backpack pass followed by a hat pass. The SDK approximates render lifetime management for explicitly supplied parts meshes.</li>
+</ul></main></html>

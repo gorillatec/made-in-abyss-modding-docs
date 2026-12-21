@@ -1,0 +1,13 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAEventWidget:CanSetPushIcon   [reconstructed]
+// bool CanSetPushIcon() const
+// Source/MadeInAbyss/Private/MIAEventWidget.cpp line 80
+// Body RVA 0xD95BD0   Wrapper RVA 0xE523B0
+// 
+bool MIAEventWidget__CanSetPushIcon(MIAEventWidget *self)
+
+{
+  return 1 < (byte)(self->field_0x28e - 2);
+}

@@ -1,0 +1,447 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGimmickFunctionLibrary:AddGimmick   [existing]
+// static void AddGimmick(const UObject* WorldContextObject, AMIAGimmickBase* Gimmick, bool bImmediate)
+// Source/MadeInAbyss/Private/MIAGimmickFunctionLibrary.cpp line 74
+// Body RVA 0xD9A2B0   Wrapper RVA 0xE7E9B0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIAGimmickFunctionLibrary__AddGimmick(void *WorldContextObject,void *Gimmick,bool bImmediate)
+
+{
+  uint *puVar1;
+  longlong *plVar2;
+  uint uVar3;
+  uint uVar4;
+  bool bVar5;
+  longlong lVar6;
+  int iVar7;
+  uint uVar8;
+  longlong lVar9;
+  uint *puVar10;
+  uint uVar11;
+  int iStack_a8;
+  uint uStack_a4;
+  uint uStack_94;
+  int iStack_90;
+  undefined4 uStack_8c;
+  int iStack_80;
+  uint uStack_7c;
+  uint *puStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  longlong *plStack_60;
+  undefined8 uStack_58;
+  uint *puStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  
+  lVar6 = FUN_1424f3900(WorldContextObject,0);
+  if (lVar6 != 0) {
+    plVar2 = (longlong *)(lVar6 + 0x1a0);
+    iStack_a8 = 0;
+    uVar3 = *(uint *)(lVar6 + 0x1c8);
+    puVar1 = (uint *)(lVar6 + 0x1b0);
+    uStack_a4 = 1;
+    uStack_94 = 0;
+    iStack_90 = 0;
+    if (uVar3 != 0) {
+      puVar10 = puVar1;
+      if (*(uint **)(lVar6 + 0x1c0) != (uint *)0x0) {
+        puVar10 = *(uint **)(lVar6 + 0x1c0);
+      }
+      uVar4 = *puVar10;
+      iStack_a8 = 0;
+      iStack_90 = 0;
+      while (uVar4 == 0) {
+        lVar9 = (longlong)iStack_a8;
+        iStack_90 = iStack_90 + 0x20;
+        iVar7 = iStack_a8 + 1;
+        bVar5 = (int)((uVar3 - 1) + ((int)(uVar3 - 1) >> 0x1f & 0x1fU)) >> 5 <= iStack_a8;
+        iStack_a8 = iVar7;
+        if (bVar5) goto LAB_140d9a39e;
+        uVar4 = puVar10[lVar9 + 1];
+      }
+      uStack_a4 = uVar4 - 1 & uVar4 ^ uVar4;
+      iVar7 = 0x1f;
+      if (uStack_a4 != 0) {
+        for (; uStack_a4 >> iVar7 == 0; iVar7 = iVar7 + -1) {
+        }
+      }
+      if (uStack_a4 == 0) {
+        iVar7 = 0x20;
+      }
+      else {
+        iVar7 = 0x1f - iVar7;
+      }
+      uStack_94 = (iStack_90 - iVar7) + 0x1f;
+      if ((int)uVar3 < (int)uStack_94) {
+LAB_140d9a39e:
+        uStack_94 = uVar3;
+      }
+    }
+    uVar4 = *(uint *)(lVar6 + 0x1c8);
+    uStack_70 = CONCAT44(uStack_94,0xffffffff);
+    uStack_68 = CONCAT44(uStack_8c,iStack_90);
+    uStack_58 = CONCAT44(uStack_a4,iStack_a8);
+    uVar11 = uVar4 & 0xffffffe0;
+    iStack_80 = iStack_a8;
+    uStack_7c = uStack_a4;
+    puStack_78 = puVar1;
+    plStack_60 = plVar2;
+    puStack_50 = puVar1;
+    uStack_48 = uStack_70;
+    uStack_40 = uStack_68;
+    uStack_94 = uVar4;
+    if (uVar4 != uVar3) {
+      puVar10 = puVar1;
+      if (*(uint **)(lVar6 + 0x1c0) != (uint *)0x0) {
+        puVar10 = *(uint **)(lVar6 + 0x1c0);
+      }
+      uVar8 = puVar10[(int)uVar4 >> 5] & -1 << ((byte)uVar4 & 0x1f);
+      iVar7 = (int)uVar4 >> 5;
+      while (uVar8 == 0) {
+        uVar11 = uVar11 + 0x20;
+        if ((int)((uVar3 - 1) + ((int)(uVar3 - 1) >> 0x1f & 0x1fU)) >> 5 <= iVar7)
+        goto LAB_140d9a465;
+        uVar8 = puVar10[(longlong)iVar7 + 1];
+        iVar7 = iVar7 + 1;
+      }
+      uVar8 = uVar8 - 1 & uVar8 ^ uVar8;
+      iVar7 = 0x1f;
+      if (uVar8 != 0) {
+        for (; uVar8 >> iVar7 == 0; iVar7 = iVar7 + -1) {
+        }
+      }
+      if (uVar8 == 0) {
+        iVar7 = 0x20;
+      }
+      else {
+        iVar7 = 0x1f - iVar7;
+      }
+      uStack_94 = (uVar11 - iVar7) + 0x1f;
+      if ((int)uVar3 < (int)uStack_94) {
+LAB_140d9a465:
+        uStack_94 = uVar3;
+      }
+    }
+    do {
+      if ((uStack_70._4_4_ == uStack_94) && (puStack_78 == puVar1)) break;
+      lVar6 = *(longlong *)(*plVar2 + (longlong)(int)uStack_70._4_4_ * 0x10);
+      if (lVar6 != 0) {
+        lVar9 = FUN_140e80880();
+        if ((*(int *)(lVar9 + 0x38) <= *(int *)(*(longlong *)(lVar6 + 0x10) + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)(lVar6 + 0x10) + 0x30) +
+             (longlong)*(int *)(lVar9 + 0x38) * 8) == lVar9 + 0x30)) goto LAB_140d9a4cd;
+      }
+      uStack_70 = CONCAT44(uStack_70._4_4_,(uint)uStack_70 & ~uStack_7c);
+      FUN_1405e4b50(&iStack_80);
+    } while( true );
+  }
+LAB_140d9a4e7:
+  lVar6 = FUN_1424f2900(WorldContextObject);
+  if (lVar6 == 0) {
+    return;
+  }
+  plVar2 = (longlong *)(lVar6 + 0x1a0);
+  iStack_a8 = 0;
+  uVar3 = *(uint *)(lVar6 + 0x1c8);
+  puVar1 = (uint *)(lVar6 + 0x1b0);
+  uStack_a4 = 1;
+  uStack_94 = 0;
+  iStack_90 = 0;
+  if (uVar3 != 0) {
+    puVar10 = puVar1;
+    if (*(uint **)(lVar6 + 0x1c0) != (uint *)0x0) {
+      puVar10 = *(uint **)(lVar6 + 0x1c0);
+    }
+    uVar4 = *puVar10;
+    iStack_90 = 0;
+    iStack_a8 = 0;
+    while (uVar4 == 0) {
+      lVar9 = (longlong)iStack_a8;
+      iStack_90 = iStack_90 + 0x20;
+      iVar7 = iStack_a8 + 1;
+      bVar5 = (int)((uVar3 - 1) + ((int)(uVar3 - 1) >> 0x1f & 0x1fU)) >> 5 <= iStack_a8;
+      iStack_a8 = iVar7;
+      if (bVar5) goto LAB_140d9a59b;
+      uVar4 = puVar10[lVar9 + 1];
+    }
+    uStack_a4 = uVar4 - 1 & uVar4 ^ uVar4;
+    iVar7 = 0x1f;
+    if (uStack_a4 != 0) {
+      for (; uStack_a4 >> iVar7 == 0; iVar7 = iVar7 + -1) {
+      }
+    }
+    if (uStack_a4 == 0) {
+      iVar7 = 0x20;
+    }
+    else {
+      iVar7 = 0x1f - iVar7;
+    }
+    uStack_94 = (iStack_90 - iVar7) + 0x1f;
+    if ((int)uVar3 < (int)uStack_94) {
+LAB_140d9a59b:
+      uStack_94 = uVar3;
+    }
+  }
+  uVar4 = *(uint *)(lVar6 + 0x1c8);
+  uStack_70._0_4_ = 0xffffffff;
+  uStack_70._4_4_ = uStack_94;
+  uStack_68 = CONCAT44(uStack_8c,iStack_90);
+  uStack_58 = CONCAT44(uStack_a4,iStack_a8);
+  uVar11 = uVar4 & 0xffffffe0;
+  iStack_80 = iStack_a8;
+  uStack_7c = uStack_a4;
+  puStack_78 = puVar1;
+  plStack_60 = plVar2;
+  puStack_50 = puVar1;
+  uStack_40 = uStack_68;
+  uStack_48._0_4_ = (uint)uStack_70;
+  uStack_48._4_4_ = uStack_70._4_4_;
+  uStack_94 = uVar4;
+  if (uVar4 != uVar3) {
+    puVar10 = puVar1;
+    if (*(uint **)(lVar6 + 0x1c0) != (uint *)0x0) {
+      puVar10 = *(uint **)(lVar6 + 0x1c0);
+    }
+    uVar8 = puVar10[(int)uVar4 >> 5] & -1 << ((byte)uVar4 & 0x1f);
+    iVar7 = (int)uVar4 >> 5;
+    while (uVar8 == 0) {
+      uVar11 = uVar11 + 0x20;
+      if ((int)((uVar3 - 1) + ((int)(uVar3 - 1) >> 0x1f & 0x1fU)) >> 5 <= iVar7) goto LAB_140d9a664;
+      uVar8 = puVar10[(longlong)iVar7 + 1];
+      iVar7 = iVar7 + 1;
+    }
+    uVar8 = uVar8 - 1 & uVar8 ^ uVar8;
+    iVar7 = 0x1f;
+    if (uVar8 != 0) {
+      for (; uVar8 >> iVar7 == 0; iVar7 = iVar7 + -1) {
+      }
+    }
+    if (uVar8 == 0) {
+      iVar7 = 0x20;
+    }
+    else {
+      iVar7 = 0x1f - iVar7;
+    }
+    uStack_94 = (uVar11 - iVar7) + 0x1f;
+    if ((int)uVar3 < (int)uStack_94) {
+LAB_140d9a664:
+      uStack_94 = uVar3;
+    }
+  }
+  do {
+    if ((uStack_70._4_4_ == uStack_94) && (puStack_78 == puVar1)) {
+      return;
+    }
+    lVar6 = *(longlong *)(*plVar2 + (longlong)(int)uStack_70._4_4_ * 0x10);
+    if (lVar6 != 0) {
+      lVar9 = FUN_140e81b10();
+      if ((*(int *)(lVar9 + 0x38) <= *(int *)(*(longlong *)(lVar6 + 0x10) + 0x38)) &&
+         (*(longlong *)
+           (*(longlong *)(*(longlong *)(lVar6 + 0x10) + 0x30) + (longlong)*(int *)(lVar9 + 0x38) * 8
+           ) == lVar9 + 0x30)) {
+        FUN_140d9f570(lVar6,Gimmick);
+        return;
+      }
+    }
+    uStack_70._0_4_ = (uint)uStack_70 & ~uStack_7c;
+    FUN_1405e4b50(&iStack_80);
+  } while( true );
+LAB_140d9a4cd:
+  FUN_140d9cff0(lVar6,Gimmick,bImmediate);
+  goto LAB_140d9a4e7;
+}
+
+// MIAGimmickFunctionLibrary:GetNorthVector   [adapter]
+// static FVector GetNorthVector(const UObject* WorldContextObject, FVector TargetLocation, FVector DefaultNorthVector)
+// Source/MadeInAbyss/Private/MIAGimmickFunctionLibrary.cpp line 37
+// Body RVA 0xD9A920   Wrapper RVA 0xE7ED50
+// Uses current map angle. Local directional volume overrides are absent.
+void * MIAGimmickFunctionLibrary__GetNorthVector
+                 (void *resultBuffer,void *WorldContextObject,void *TargetLocation,
+                 void *DefaultNorthVector)
+
+{
+  uint *puVar1;
+  longlong *plVar2;
+  uint uVar3;
+  uint uVar4;
+  undefined4 uVar5;
+  MIAGimmickManagerComponent *self;
+  bool bVar6;
+  longlong lVar7;
+  uint uVar8;
+  longlong lVar9;
+  uint *puVar10;
+  uint uVar11;
+  int iVar12;
+  int iStack_98;
+  uint uStack_94;
+  uint uStack_84;
+  int iStack_80;
+  undefined4 uStack_7c;
+  int iStack_70;
+  uint uStack_6c;
+  uint *puStack_68;
+  uint uStack_60;
+  uint uStack_5c;
+  undefined8 uStack_58;
+  longlong *plStack_50;
+  undefined8 uStack_48;
+  uint *puStack_40;
+  uint uStack_38;
+  uint uStack_34;
+  undefined8 uStack_30;
+  
+  lVar7 = FUN_1424f2900(WorldContextObject);
+  if (lVar7 != 0) {
+    plVar2 = (longlong *)(lVar7 + 0x1a0);
+    iStack_98 = 0;
+    uVar3 = *(uint *)(lVar7 + 0x1c8);
+    puVar1 = (uint *)(lVar7 + 0x1b0);
+    uStack_94 = 1;
+    uStack_84 = 0;
+    iStack_80 = 0;
+    if (uVar3 != 0) {
+      puVar10 = puVar1;
+      if (*(uint **)(lVar7 + 0x1c0) != (uint *)0x0) {
+        puVar10 = *(uint **)(lVar7 + 0x1c0);
+      }
+      uVar4 = *puVar10;
+      iStack_80 = 0;
+      iStack_98 = 0;
+      while (uVar4 == 0) {
+        lVar9 = (longlong)iStack_98;
+        iStack_80 = iStack_80 + 0x20;
+        iVar12 = iStack_98 + 1;
+        bVar6 = (int)((uVar3 - 1) + ((int)(uVar3 - 1) >> 0x1f & 0x1fU)) >> 5 <= iStack_98;
+        iStack_98 = iVar12;
+        if (bVar6) goto LAB_140d9aa0b;
+        uVar4 = puVar10[lVar9 + 1];
+      }
+      uStack_94 = uVar4 - 1 & uVar4 ^ uVar4;
+      iVar12 = 0x1f;
+      if (uStack_94 != 0) {
+        for (; uStack_94 >> iVar12 == 0; iVar12 = iVar12 + -1) {
+        }
+      }
+      if (uStack_94 == 0) {
+        iVar12 = 0x20;
+      }
+      else {
+        iVar12 = 0x1f - iVar12;
+      }
+      uStack_84 = (iStack_80 - iVar12) + 0x1f;
+      if ((int)uVar3 < (int)uStack_84) {
+LAB_140d9aa0b:
+        uStack_84 = uVar3;
+      }
+    }
+    uVar4 = *(uint *)(lVar7 + 0x1c8);
+    uStack_60 = 0xffffffff;
+    uStack_5c = uStack_84;
+    uStack_58 = CONCAT44(uStack_7c,iStack_80);
+    uStack_48 = CONCAT44(uStack_94,iStack_98);
+    uVar11 = uVar4 & 0xffffffe0;
+    iStack_70 = iStack_98;
+    uStack_6c = uStack_94;
+    puStack_68 = puVar1;
+    plStack_50 = plVar2;
+    puStack_40 = puVar1;
+    uStack_30 = uStack_58;
+    uStack_38 = uStack_60;
+    uStack_34 = uStack_5c;
+    uStack_84 = uVar4;
+    if (uVar4 != uVar3) {
+      puVar10 = puVar1;
+      if (*(uint **)(lVar7 + 0x1c0) != (uint *)0x0) {
+        puVar10 = *(uint **)(lVar7 + 0x1c0);
+      }
+      uVar8 = puVar10[(int)uVar4 >> 5] & -1 << ((byte)uVar4 & 0x1f);
+      iVar12 = (int)uVar4 >> 5;
+      while (uVar8 == 0) {
+        uVar11 = uVar11 + 0x20;
+        if ((int)((uVar3 - 1) + ((int)(uVar3 - 1) >> 0x1f & 0x1fU)) >> 5 <= iVar12)
+        goto LAB_140d9aad2;
+        uVar8 = puVar10[(longlong)iVar12 + 1];
+        iVar12 = iVar12 + 1;
+      }
+      uVar8 = uVar8 - 1 & uVar8 ^ uVar8;
+      iVar12 = 0x1f;
+      if (uVar8 != 0) {
+        for (; uVar8 >> iVar12 == 0; iVar12 = iVar12 + -1) {
+        }
+      }
+      if (uVar8 == 0) {
+        iVar12 = 0x20;
+      }
+      else {
+        iVar12 = 0x1f - iVar12;
+      }
+      uStack_84 = (uVar11 - iVar12) + 0x1f;
+      if ((int)uVar3 < (int)uStack_84) {
+LAB_140d9aad2:
+        uStack_84 = uVar3;
+      }
+    }
+    while ((uStack_5c != uStack_84 || (puStack_68 != puVar1))) {
+      self = *(MIAGimmickManagerComponent **)(*plVar2 + (longlong)(int)uStack_5c * 0x10);
+      if (self != (MIAGimmickManagerComponent *)0x0) {
+        lVar7 = FUN_140e81b10();
+        if ((*(int *)(lVar7 + 0x38) <= *(int *)(*(longlong *)&self->field_0x10 + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)&self->field_0x10 + 0x30) +
+             (longlong)*(int *)(lVar7 + 0x38) * 8) == lVar7 + 0x30)) {
+          MIAGimmickManagerComponent__GetNorthVector
+                    (self,resultBuffer,TargetLocation,DefaultNorthVector);
+          return resultBuffer;
+        }
+      }
+      uStack_60 = uStack_60 & ~uStack_6c;
+      FUN_1405e4b50(&iStack_70);
+    }
+  }
+  uVar5 = *(undefined4 *)((longlong)DefaultNorthVector + 8);
+  *(undefined8 *)resultBuffer = *(undefined8 *)DefaultNorthVector;
+  *(undefined4 *)((longlong)resultBuffer + 8) = uVar5;
+  return resultBuffer;
+}
+
+// MIAGimmickFunctionLibrary:SetGimmickLockPosition   [reconstructed]
+// static void SetGimmickLockPosition(UPrimitiveComponent* Component, bool bX, bool bY, bool bZ)
+// Source/MadeInAbyss/Private/MIAGimmickFunctionLibrary.cpp line 27
+// Body RVA 0xD9ABA0   Wrapper RVA 0xE7EE90
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAGimmickFunctionLibrary__SetGimmickLockPosition(void *Component,bool bX,bool bY,bool bZ)
+
+{
+  longlong lVar1;
+  
+  if ((Component != (void *)0x0) &&
+     (lVar1 = (**(code **)(*(longlong *)Component + 0x6a8))(Component,0,1), lVar1 != 0)) {
+    *(byte *)(lVar1 + 0xd) = *(byte *)(lVar1 + 0xd) & 0x1f;
+    *(byte *)(lVar1 + 0xd) = (bX | bZ << 2) << 5 | bY << 6 | *(byte *)(lVar1 + 0xd) & 0x7f;
+  }
+  return;
+}
+
+// MIAGimmickFunctionLibrary:SetGimmickLockRotation   [reconstructed]
+// static void SetGimmickLockRotation(UPrimitiveComponent* Component, bool bX, bool bY, bool bZ)
+// Source/MadeInAbyss/Private/MIAGimmickFunctionLibrary.cpp line 17
+// Body RVA 0xD9AC10   Wrapper RVA 0xE7EFD0
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAGimmickFunctionLibrary__SetGimmickLockRotation(void *Component,bool bX,bool bY,bool bZ)
+
+{
+  longlong lVar1;
+  
+  if ((Component != (void *)0x0) &&
+     (lVar1 = (**(code **)(*(longlong *)Component + 0x6a8))(Component,0,1), lVar1 != 0)) {
+    *(byte *)(lVar1 + 0xe) = *(byte *)(lVar1 + 0xe) & 0xfe;
+    *(byte *)(lVar1 + 0xe) = (bY | bZ * '\x02') * '\x02' | bX | *(byte *)(lVar1 + 0xe) & 0xf9;
+  }
+  return;
+}

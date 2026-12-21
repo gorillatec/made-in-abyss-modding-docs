@@ -1,0 +1,217 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASetupItemManager:AddGimmickItem   [adapter]
+// void AddGimmickItem(AMIAGimmickBase* Gimmick)
+// Source/MadeInAbyss/Private/MIASetupItemManager.cpp line 25
+// Body RVA 0xDBEA90   Wrapper RVA 0xED3100
+// Tracks current editor references. The game serializes private placement and box identity data.
+void MIASetupItemManager__AddGimmickItem(MIASetupItemManager *self,void *Gimmick)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  int aiStackX_8 [2];
+  void *pvStackX_10;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  void **ppvStack_18;
+  undefined4 *puStack_10;
+  
+  pvStackX_10 = Gimmick;
+  FUN_140651140(&self->field_0x48,aiStackX_8,Gimmick);
+  if (aiStackX_8[0] != -1) {
+    lVar1 = (longlong)aiStackX_8[0] * 0x20 + *(longlong *)&self->field_0x48;
+    lVar2 = lVar1 + 8;
+    if (lVar1 == 0) {
+      lVar2 = 0;
+    }
+    if (lVar2 != 0) {
+      return;
+    }
+  }
+  ppvStack_18 = &pvStackX_10;
+  uStack_28 = 0;
+  puStack_10 = &uStack_28;
+  uStack_20 = 0;
+  uStack_1c = 0;
+  uStack_24 = 0xffffffff;
+  FUN_140dbd310(&self->field_0x48,aiStackX_8,&ppvStack_18,0);
+  FUN_140dbfb50(self,pvStackX_10,*(undefined4 *)((longlong)pvStackX_10 + 0x234),
+                *(longlong *)&self->field_0x48 + (longlong)aiStackX_8[0] * 0x20 + 8);
+  return;
+}
+
+// MIASetupItemManager:GetSetupItemManager   [adapter]
+// static UMIASetupItemManager* GetSetupItemManager()
+// Source/MadeInAbyss/Private/MIASetupItemManager.cpp line 20
+// Body RVA 0xDBF8D0   Wrapper RVA 0xED3180
+// Tracks current editor references. The game serializes private placement and box identity data.
+void * MIASetupItemManager__GetSetupItemManager(void)
+
+{
+  void *pvVar1;
+  
+  pvVar1 = MIAGameInstance__GetGameInstance();
+  if (pvVar1 == (void *)0x0) {
+    return (void *)0x0;
+  }
+  return *(void **)((longlong)pvVar1 + 0x4f8);
+}
+
+// MIASetupItemManager:IsUsedImpressionBox   [adapter]
+// bool IsUsedImpressionBox(AActor* Actor) const
+// Source/MadeInAbyss/Private/MIASetupItemManager.cpp line 16
+// Body RVA 0xDBFC30   Wrapper RVA 0xED31B0
+// Tracks current editor references. The game serializes private placement and box identity data.
+bool MIASetupItemManager__IsUsedImpressionBox(MIASetupItemManager *self,void *Actor)
+
+{
+  int *piVar1;
+  int iVar2;
+  void *pvVar3;
+  undefined8 *puVar4;
+  int *piVar5;
+  undefined1 auStackX_18 [16];
+  
+  pvVar3 = MIAGameInstance__GetGameInstance();
+  if (pvVar3 == (void *)0x0) {
+    return false;
+  }
+  piVar5 = *(int **)&self->field_0xf0;
+  piVar1 = piVar5 + (longlong)*(int *)&self->field_0xf8 * 2;
+  for (; piVar5 != piVar1; piVar5 = piVar5 + 2) {
+    if (piVar5[1] == *(int *)((longlong)pvVar3 + 0x3e0)) {
+      puVar4 = (undefined8 *)FUN_141037de0(auStackX_18,&UNK_143532e68,1);
+      iVar2 = FUN_140dbf490(self,Actor,*puVar4);
+      if (*piVar5 == iVar2) goto LAB_140dbfcbf;
+    }
+  }
+  piVar5 = (int *)0x0;
+LAB_140dbfcbf:
+  return piVar5 != (int *)0x0;
+}
+
+// MIASetupItemManager:RegisterUsedImpressionBox   [adapter]
+// void RegisterUsedImpressionBox(AActor* Actor)
+// Source/MadeInAbyss/Private/MIASetupItemManager.cpp line 12
+// Body RVA 0xDBFCE0   Wrapper RVA 0xED3240
+// Tracks current editor references. The game serializes private placement and box identity data.
+void MIASetupItemManager__RegisterUsedImpressionBox(MIASetupItemManager *self,void *Actor)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined8 *puVar3;
+  void *pvVar4;
+  undefined4 uStackX_c;
+  undefined1 auStackX_18 [16];
+  
+  uStackX_c = 0xffffffff;
+  puVar3 = (undefined8 *)FUN_141037de0(auStackX_18,&UNK_143532e68,1);
+  uVar2 = FUN_140dbf490(self,Actor,*puVar3);
+  pvVar4 = MIAGameInstance__GetGameInstance();
+  if (pvVar4 != (void *)0x0) {
+    uStackX_c = *(undefined4 *)((longlong)pvVar4 + 0x3e0);
+  }
+  iVar1 = *(int *)&self->field_0xf8;
+  *(int *)&self->field_0xf8 = iVar1 + 1;
+  if (*(int *)&self->field_0xfc < iVar1 + 1) {
+    FUN_1405edaf0(&self->field_0xf0,iVar1);
+  }
+  *(ulonglong *)(*(longlong *)&self->field_0xf0 + (longlong)iVar1 * 8) = CONCAT44(uStackX_c,uVar2);
+  return;
+}
+
+// MIASetupItemManager:RemoveGimmickItem   [adapter]
+// void RemoveGimmickItem(AMIAGimmickBase* Gimmick)
+// Source/MadeInAbyss/Private/MIASetupItemManager.cpp line 8
+// Body RVA 0xDC0430   Wrapper RVA 0xED32C0
+// Tracks current editor references. The game serializes private placement and box identity data.
+void MIASetupItemManager__RemoveGimmickItem(MIASetupItemManager *self,void *Gimmick)
+
+{
+  int iVar1;
+  longlong lVar2;
+  byte bVar3;
+  undefined4 uVar4;
+  longlong lVar5;
+  uint uVar6;
+  int *piVar7;
+  ulonglong uVar8;
+  undefined1 *puVar9;
+  uint uVar10;
+  int iVar11;
+  uint uVar12;
+  undefined1 *puVar13;
+  
+  puVar13 = &self->field_0x48;
+  if (*(int *)&self->field_0x50 == *(int *)&self->field_0x7c) {
+    return;
+  }
+  iVar11 = (int)((ulonglong)Gimmick >> 4);
+  uVar8 = (longlong)*(int *)&self->field_0x90 - 1;
+  uVar10 = 0x9e3779b9U - iVar11 ^ iVar11 << 8;
+  uVar6 = -(uVar10 + iVar11) ^ uVar10 >> 0xd;
+  uVar12 = (iVar11 - uVar10) - uVar6 ^ uVar6 >> 0xc;
+  uVar10 = (uVar10 - uVar12) - uVar6 ^ uVar12 << 0x10;
+  uVar6 = (uVar6 - uVar10) - uVar12 ^ uVar10 >> 5;
+  uVar12 = (uVar12 - uVar10) - uVar6 ^ uVar6 >> 3;
+  uVar10 = (uVar10 - uVar12) - uVar6 ^ uVar12 << 10;
+  puVar9 = &self->field_0x80;
+  if (*(undefined1 **)&self->field_0x88 != (undefined1 *)0x0) {
+    puVar9 = *(undefined1 **)&self->field_0x88;
+  }
+  iVar11 = *(int *)(puVar9 + (((longlong)(int)((uVar6 - uVar10) - uVar12) ^
+                              (ulonglong)(uVar10 >> 0xf)) & uVar8) * 4);
+  if (iVar11 == -1) {
+    return;
+  }
+  lVar2 = *(longlong *)puVar13;
+  while( true ) {
+    lVar5 = (longlong)iVar11 * 0x20;
+    if (*(void **)(lVar5 + lVar2) == Gimmick) break;
+    iVar11 = *(int *)(lVar5 + 0x18 + lVar2);
+    if (iVar11 == -1) {
+      return;
+    }
+  }
+  lVar5 = (longlong)iVar11 * 0x20;
+  uVar8 = (longlong)*(int *)(lVar5 + 0x1c + lVar2) & uVar8;
+  piVar7 = (int *)(puVar9 + uVar8 * 4);
+  iVar1 = *(int *)(puVar9 + uVar8 * 4);
+  do {
+    if (iVar1 == -1) {
+code_r0x000140bc7da0:
+      bVar3 = (byte)iVar11 & 0x1f;
+      if (*(int *)&self->field_0x7c != 0) {
+        *(int *)((longlong)*(int *)&self->field_0x78 * 0x20 + *(longlong *)puVar13) = iVar11;
+      }
+      lVar2 = *(longlong *)puVar13;
+      uVar4 = 0xffffffff;
+      *(undefined4 *)(lVar2 + lVar5) = 0xffffffff;
+      if (0 < *(int *)&self->field_0x7c) {
+        uVar4 = *(undefined4 *)&self->field_0x78;
+      }
+      *(undefined4 *)(lVar2 + 4 + lVar5) = uVar4;
+      *(int *)&self->field_0x7c = *(int *)&self->field_0x7c + 1;
+      *(int *)&self->field_0x78 = iVar11;
+      puVar13 = &self->field_0x58;
+      if (*(undefined1 **)&self->field_0x68 != (undefined1 *)0x0) {
+        puVar13 = *(undefined1 **)&self->field_0x68;
+      }
+      *(uint *)(puVar13 + (longlong)((int)(iVar11 + (iVar11 >> 0x1f & 0x1fU)) >> 5) * 4) =
+           *(uint *)(puVar13 + (longlong)((int)(iVar11 + (iVar11 >> 0x1f & 0x1fU)) >> 5) * 4) &
+           ~(1 << bVar3 | 1U >> 0x20 - bVar3);
+      return;
+    }
+    if (iVar1 == iVar11) {
+      *piVar7 = *(int *)(lVar5 + lVar2 + 0x18);
+      goto code_r0x000140bc7da0;
+    }
+    piVar7 = (int *)(lVar2 + 0x18 + (longlong)iVar1 * 0x20);
+    iVar1 = *piVar7;
+  } while( true );
+}

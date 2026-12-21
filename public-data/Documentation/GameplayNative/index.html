@@ -1,0 +1,1323 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gameplay recovery · Made in Abyss SDK</title><style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1080px;padding:36px 5%;font:16px/1.55 system-ui;background:#101b23;color:#e8eff3}
+h1{line-height:1.1;font-size:clamp(1.8rem,4vw,3.1rem);margin:.35em 0}a{color:#93decd;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+small,span{color:#fac987;text-transform:uppercase;font-size:.75rem;letter-spacing:.08em}span{display:inline-block;min-width:9em}
+input,select{background:#1b303e;color:#fff;border:1px solid #557787;border-radius:5px;padding:.8em;font:inherit;max-width:100%}
+input{flex:1;min-width:12em}section{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:25px 0}
+details.method{padding:14px 6px;border-top:1px solid #35505d}summary{cursor:pointer;font-weight:600;overflow-wrap:anywhere}
+.meta,output{color:#b4c9d5;font-size:.9rem}pre{padding:16px;overflow:auto;max-height:55vh;background:#08141a;border-radius:6px;color:#d1ebf4;font:14px/1.55 Consolas,monospace}
+</style><body><small>Made in Abyss SDK · Build 10136809</small><h1>Gameplay recovery</h1>
+<p>8 priority methods · 4 supporting methods · 4 constant fixes</p>
+<nav><a href="../Native522/index.html">Native 522</a><a href="README.html">Scope and tests</a><a href="TargetLoss.html">Target loss</a><a href="Spawners.html">Spawner retirement</a><a href="Supporters.html">Supporters</a><a href="review.csv">Review queue</a><a href="../MultiplayerNative/index.html">Multiplayer</a><a href="../NativeBlueprints/index.html">Blueprints</a></nav>
+<section><input type="search" id="q" aria-label="Find a method" placeholder="Search classes, methods or code"><select aria-label="Area" id="area"><option value="">All areas</option><option value="priority">Priorities</option><option value="dependency">Dependencies</option><option value="constant">Constants</option></select><output id="count" aria-live="polite">16 methods</output></section>
+<details class="method" data-area="priority"><summary><span>priority</span> MIAAISupporterBase:StorePoseSnapshot</summary>
+<p>Calls the animation instance virtual with the literal PoseSnapshot if an instance exists.</p><p class="meta">Unreal behavior tests · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIAAISupporterBase.cpp">MIAAISupporterBase.cpp line 38</a> · wrapper 0xe170d0 · body 0xc86ca0</p>
+<pre>void AMIAAISupporterBase::StorePoseSnapshot() {
+    if (RefAnimAI) RefAnimAI-&gt;SavePoseSnapshot(TEXT(&quot;PoseSnapshot&quot;));
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+void MIAAISupporterBase__StorePoseSnapshot(MIAAISupporterBase *self)
+
+{
+  longlong lVar1;
+  undefined8 *puVar2;
+  undefined1 auStackX_8 [8];
+  
+  if (self-&gt;RefAnimAI != (longlong *)0x0) {
+    lVar1 = *(longlong *)self-&gt;RefAnimAI;
+    puVar2 = (undefined8 *)FUN_141037cf0(auStackX_8,&amp;UNK_1434c46b0,1);
+    (**(code **)(lVar1 + 0x268))(self-&gt;RefAnimAI,*puVar2);
+  }
+  return;
+}
+
+</pre></details></details>
+<details class="method" data-area="priority"><summary><span>priority</span> MIAAbnormalState:StateTick</summary>
+<p>The six state timers use -1 for indefinite duration. All expirations in a tick share one callback. The SDK bounds iteration to the six known states.</p><p class="meta">Win64 comparison cases · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIAAbnormalState.cpp">MIAAbnormalState.cpp line 9</a> · wrapper 0xe0ce70 · body 0xdd3730</p>
+<pre>void UMIAAbnormalState::StateTick(const float deltaTime) {
+    if ((ActiveStateMask &amp; 0x3f) == 0) return;
+    bool bExpired = false;
+    const int32 Count = FMath::Min(Timer.Num(), static_cast&lt;int32&gt;(EAbnormalState::Num));
+    for (int32 Index = 0; Index &lt; Count; ++Index) {
+        const int32 Bit = 1 &lt;&lt; Index;
+        if (!(ActiveStateMask &amp; Bit) || Timer[Index] == -1.f) continue;
+        Timer[Index] -= deltaTime;
+        if (Timer[Index] &lt;= 0.f) {
+            ActiveStateMask &amp;= ~Bit;
+            Timer[Index] = 0.f;
+            bExpired = true;
+        }
+    }
+    if (bExpired) OnChangeStateDelegate.Broadcast();
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MIAAbnormalState__StateTick(MIAAbnormalState *self,float deltaTime)
+
+{
+  undefined1 *puVar1;
+  float fVar2;
+  int iVar3;
+  bool bVar4;
+  float fVar5;
+  char cVar6;
+  byte bVar7;
+  int iVar8;
+  longlong lVar9;
+  longlong *plVar10;
+  undefined8 uVar11;
+  longlong lVar12;
+  int iVar13;
+  uint uVar14;
+  undefined1 *puVar15;
+  int iVar16;
+  ulonglong uVar17;
+  undefined1 auStack_a8 [32];
+  undefined1 auStack_88 [64];
+  undefined1 *puStack_48;
+  int iStack_40;
+  undefined4 uStack_3c;
+  ulonglong uStack_38;
+  
+  fVar5 = _DAT_143343b90;
+  uVar14 = 0;
+  while ((*(uint *)&amp;self-&gt;field_0x40 &gt;&gt; (uVar14 &amp; 0x1f) &amp; 1) == 0) {
+    uVar14 = uVar14 + 1;
+    if (5 &lt; (int)uVar14) {
+      return;
+    }
+  }
+  bVar4 = false;
+  uVar17 = 0;
+  if (0 &lt; *(int *)&amp;self-&gt;field_0x50) {
+    do {
+      uVar14 = (uint)(uVar17 &amp; 0xff);
+      if ((*(uint *)&amp;self-&gt;field_0x40 &gt;&gt; (uVar14 &amp; 0x1f) &amp; 1) != 0) {
+        lVar12 = (longlong)(int)uVar17;
+        fVar2 = *(float *)(*(longlong *)&amp;self-&gt;field_0x48 + lVar12 * 4);
+        if (fVar2 != fVar5) {
+          *(float *)(*(longlong *)&amp;self-&gt;field_0x48 + lVar12 * 4) = fVar2 - deltaTime;
+          if (*(float *)(*(longlong *)&amp;self-&gt;field_0x48 + lVar12 * 4) &lt;= 0.0) {
+            *(uint *)&amp;self-&gt;field_0x40 = *(uint *)&amp;self-&gt;field_0x40 &amp; ~(1 &lt;&lt; (uVar14 &amp; 0x1f));
+            if ((int)uVar14 &lt; *(int *)&amp;self-&gt;field_0x50) {
+              *(undefined4 *)(*(longlong *)&amp;self-&gt;field_0x48 + (uVar17 &amp; 0xff) * 4) = 0;
+            }
+            bVar4 = true;
+          }
+        }
+      }
+      uVar14 = (int)uVar17 + 1;
+      uVar17 = (ulonglong)uVar14;
+    } while ((int)uVar14 &lt; *(int *)&amp;self-&gt;field_0x50);
+    if (bVar4) {
+      puVar1 = &amp;self-&gt;field_0x28;
+      uStack_38 = _DAT_14463b1c8 ^ (ulonglong)auStack_a8;
+      iVar8 = *(int *)&amp;self-&gt;field_0x30;
+      if (0 &lt; iVar8) {
+        iVar16 = 0;
+        uVar11 = *(undefined8 *)puVar1;
+        puStack_48 = (undefined1 *)0x0;
+        iStack_40 = iVar8;
+        if (iVar8 == 0) {
+          uStack_3c = 4;
+        }
+        else {
+          FUN_140660490(auStack_88,iVar8,0);
+          puVar15 = auStack_88;
+          if (puStack_48 != (undefined1 *)0x0) {
+            puVar15 = puStack_48;
+          }
+          func_0x000143281ac9(puVar15,uVar11,(longlong)iVar8 &lt;&lt; 4);
+        }
+        while ((-1 &lt; iVar16 &amp;&amp; (iVar16 &lt; iStack_40))) {
+          lVar12 = (longlong)iVar16 * 0x10;
+          puVar15 = auStack_88;
+          if (puStack_48 != (undefined1 *)0x0) {
+            puVar15 = puStack_48;
+          }
+          puVar15 = puVar15 + lVar12;
+          cVar6 = func_0x00014103b690(*(undefined4 *)(puVar15 + 8),0);
+          if (((*(int *)(puVar15 + 0xc) == 0 &amp;&amp; cVar6 != &#x27;\0&#x27;) ||
+              (lVar9 = func_0x0001412147f0(puVar15), lVar9 == 0)) ||
+             (lVar9 = func_0x0001411f7cc0(lVar9,*(undefined8 *)(puVar15 + 8)), lVar9 == 0)) {
+            puVar15 = auStack_88;
+            if (puStack_48 != (undefined1 *)0x0) {
+              puVar15 = puStack_48;
+            }
+            puVar15 = puVar15 + lVar12;
+            iVar8 = *(int *)(puVar15 + 0xc);
+            bVar7 = func_0x00014103b690(*(undefined4 *)(puVar15 + 8),0);
+            if (((iVar8 == 0 &amp; bVar7) != 0) || (lVar12 = func_0x000141214850(puVar15), lVar12 == 0))
+            {
+              iVar8 = FUN_140650d70(puVar1);
+              if (iVar8 != -1) {
+                iVar3 = *(int *)&amp;self-&gt;field_0x30;
+                iVar13 = (iVar3 - iVar8) + -1;
+                if (0 &lt; iVar13) {
+                  iVar13 = 1;
+                }
+                if (iVar13 != 0) {
+                  func_0x000143281ac9((longlong)iVar8 * 0x10 + *(longlong *)puVar1,
+                                      (longlong)(iVar3 - iVar13) * 0x10 + *(longlong *)puVar1,
+                                      (longlong)iVar13 &lt;&lt; 4);
+                  iVar3 = *(int *)&amp;self-&gt;field_0x30;
+                }
+                *(int *)&amp;self-&gt;field_0x30 = iVar3 + -1;
+                FUN_1405edd90(puVar1);
+              }
+            }
+            iVar16 = iVar16 + 1;
+          }
+          else {
+            puVar15 = auStack_88;
+            if (puStack_48 != (undefined1 *)0x0) {
+              puVar15 = puStack_48;
+            }
+            plVar10 = (longlong *)func_0x0001412147f0(puVar15 + lVar12);
+            uVar11 = FUN_1411f7cd0(plVar10,*(undefined8 *)(puVar15 + lVar12 + 8));
+            (**(code **)(*plVar10 + 0x210))(plVar10,uVar11,0);
+            iVar16 = iVar16 + 1;
+          }
+        }
+        if (puStack_48 != (undefined1 *)0x0) {
+          FUN_140f3d0b0(puStack_48);
+        }
+      }
+      FUN_14327c220(uStack_38 ^ (ulonglong)auStack_a8);
+      return;
+    }
+  }
+  return;
+}
+
+</pre></details></details>
+<details class="method" data-area="priority"><summary><span>priority</span> MIACharacterStatus:GetDefensePower</summary>
+<p>The attribute jump table has no defense accessory effect. Sum costume slots 0 through 4, excluding the backpack, then truncate once.</p><p class="meta">Win64 comparison cases · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIACharacterStatus.cpp">MIACharacterStatus.cpp line 738</a> · wrapper 0xe3b570 · body 0xdd65f0</p>
+<pre>void UMIACharacterStatus::GetDefensePower(int32&amp; Value, int32&amp; Correction) {
+    Value = 0;
+    Correction = 0;
+    Value = FMath::TruncToInt(Parameter.Defensive);
+    const auto&amp; Parts = Attribute.EquipCostume.EquipmentParts;
+    float Armor = 0.f;
+    for (int32 Index = 0; Index &lt; 5 &amp;&amp; Index &lt; Parts.Num(); ++Index) {
+        if (Parts[Index] != 0) {
+            Armor += UMIADatabaseFunctionLibrary::GetMIAItemInfomation(Parts[Index]).Defensive;
+        }
+    }
+    // The defense branch of the attribute switch returns zero for accessories.
+    Correction = FMath::TruncToInt(Armor);
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+void MIACharacterStatus__GetDefensePower(MIACharacterStatus *self,int *Value,int *Correction)
+
+{
+  float fVar1;
+  float fVar2;
+  
+  *Value = 0;
+  *Correction = 0;
+  *Value = (int)*(float *)&amp;self-&gt;field_0x218;
+  fVar1 = (float)func_0x000140dd42c0(&amp;self-&gt;field_0x138,1);
+  fVar2 = (float)FUN_140ddcdd0(&amp;self-&gt;field_0x190);
+  *Correction = (int)(fVar1 + fVar2);
+  return;
+}
+
+</pre></details></details>
+<details class="method" data-area="priority"><summary><span>priority</span> MIACharacterStatus:GetOffensivePower</summary>
+<p>Add both accessory effect slots and the optional weapon before truncation. Uses the existing SDK inventory context for weapon selection.</p><p class="meta">Win64 comparison cases · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIACharacterStatus.cpp">MIACharacterStatus.cpp line 663</a> · wrapper 0xe3b9b0 · body 0xdd6a20</p>
+<pre>void UMIACharacterStatus::GetOffensivePower(const bool bWeapon, int32&amp; Value, int32&amp; Correction) {
+    Value = 0;
+    Correction = 0;
+    float WeaponPower = 0.f;
+    if (bWeapon &amp;&amp; SelectedWeapon &gt;= 0 &amp;&amp; SelectedWeapon &lt; 8) {
+        FMIAItem Weapon, Setting;
+        GetSelectWeapon(Weapon, Setting);
+        if (Weapon.ID != 0) {
+            WeaponPower = UMIADatabaseFunctionLibrary::GetWeaponOffensive(Weapon.ID, Setting.ID);
+        }
+    }
+    Value = FMath::TruncToInt(Parameter.Offensive);
+    Correction = FMath::TruncToInt(OffensiveAccessoryBonus() + WeaponPower);
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MIACharacterStatus__GetOffensivePower
+               (MIACharacterStatus *self,bool bWeapon,int *Value,int *Correction)
+
+{
+  float fVar1;
+  float fVar2;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  int aiStack_28 [8];
+  
+  *Value = 0;
+  *Correction = 0;
+  fVar2 = 0.0;
+  if ((bWeapon) &amp;&amp; (*(uint *)&amp;self-&gt;field_0x34c &lt; 8)) {
+    aiStack_28[0] = 0;
+    uStack_38 = _DAT_1434c6820;
+    uStack_30 = _UNK_1434c6828;
+    FUN_140dd6ff0(_DAT_1434c6820,&amp;uStack_38,aiStack_28);
+    if ((int)uStack_38 != 0) {
+      fVar2 = MIADatabaseFunctionLibrary__GetWeaponOffensive((int)uStack_38,aiStack_28[0]);
+    }
+  }
+  *Value = (int)*(float *)&amp;self-&gt;field_0x214;
+  fVar1 = (float)func_0x000140dd42c0(&amp;self-&gt;field_0x138,0);
+  *Correction = (int)(fVar1 + fVar2);
+  return;
+}
+
+</pre></details></details>
+<details class="method" data-area="priority"><summary><span>priority</span> MIACharacterStatus:SetDamage</summary>
+<p>Only the lower bound is clamped. A positive hit on a survivor at or below half max life can request tutorial 461. There is no direct gauge broadcast.</p><p class="meta">Win64 comparison cases · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIACharacterStatus.cpp">MIACharacterStatus.cpp line 445</a> · wrapper 0xe3cc90 · body 0xdd8dd0</p>
+<pre>void UMIACharacterStatus::SetDamage(const float Damage) {
+    const float Remaining = Life - Damage;
+    Life = Remaining &gt; 0.f ? Remaining : 0.f;
+    if (!(Damage &gt; 0.f)) return;
+
+    constexpr int32 LowHealthTutorial = 461;
+    auto* Game = UMIAGameInstance::GetGameInstance();
+    if (Game &amp;&amp; !Game-&gt;IsTutorialViewed(LowHealthTutorial) &amp;&amp; Life &gt; 0.f &amp;&amp; Life / GetMaxLife() &lt;= 0.5f) {
+        OnTutorialDelegate.Broadcast(LowHealthTutorial);
+    }
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MIACharacterStatus__SetDamage(MIACharacterStatus *self,float Damage)
+
+{
+  char cVar1;
+  longlong lVar2;
+  float fVar3;
+  undefined4 auStackX_10 [6];
+  
+  fVar3 = self-&gt;Life - Damage;
+  if (fVar3 &lt;= 0.0) {
+    fVar3 = 0.0;
+  }
+  self-&gt;Life = fVar3;
+  if (0.0 &lt; Damage) {
+    lVar2 = FUN_140d56000();
+    if (lVar2 != 0) {
+      cVar1 = FUN_140d579f0(lVar2,0x1cd);
+      if (((cVar1 == &#x27;\0&#x27;) &amp;&amp; (0.0 &lt; fVar3)) &amp;&amp;
+         (fVar3 / (*(float *)&amp;self-&gt;field_0x260 + *(float *)&amp;self-&gt;field_0x210) &lt;= _DAT_143343b70))
+      {
+        auStackX_10[0] = 0x1cd;
+        FUN_140601d80(&amp;self-&gt;field_0x108,auStackX_10);
+      }
+    }
+  }
+  return;
+}
+
+</pre></details></details>
+<details class="method" data-area="priority"><summary><span>priority</span> MIAEnemyBase:IsSignOfPlayer</summary>
+<p>The shipping spawner byte at +0x281 is separate from both inside and sleeping. In the SDK call UpdatePlayerSign in the active territory phase. The entire spawner tick is outside this pass.</p><p class="meta">Win64 comparison cases · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIAEnemyBase.cpp">MIAEnemyBase.cpp line 161</a> · wrapper 0xe4e720 · body 0xd86d70</p>
+<pre>bool AMIAEnemyBase::IsSignOfPlayer() const {
+    return OwnerSpawner &amp;&amp; OwnerSpawner-&gt;HasPlayerSign();
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+bool MIAEnemyBase__IsSignOfPlayer(MIAEnemyBase *self)
+
+{
+  if (self-&gt;OwnerSpawner == (void *)0x0) {
+    return false;
+  }
+  return (bool)*(undefined1 *)((longlong)self-&gt;OwnerSpawner + 0x281);
+}
+
+</pre></details></details>
+<details class="method" data-area="priority"><summary><span>priority</span> MIAGameModeBase:GetPartyMember</summary>
+<p>First valid supporter in party order by CharaID. Ignores the supporter ID and health. The SDK skips the temporary copy because the loop has no callbacks.</p><p class="meta">Unreal behavior tests · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIAGameModeBase.cpp">MIAGameModeBase.cpp line 83</a> · wrapper 0xe64840 · body 0xd5ab90</p>
+<pre>AMIACharacterBase* AMIAGameModeBase::GetPartyMember(int32 CharaID) const {
+    for (auto* Member : Party) {
+        if (!IsValid(Member)) continue;
+        auto* Supporter = Cast&lt;AMIAAISupporterBase&gt;(Member);
+        if (Supporter &amp;&amp; Supporter-&gt;CharaID == CharaID) return Supporter;
+    }
+    return nullptr;
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void * MIAGameModeBase__GetPartyMember(MIAGameModeBase *self,int CharaID)
+
+{
+  int iVar1;
+  longlong lVar2;
+  uint uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  uint uVar6;
+  longlong *plVar7;
+  int iVar8;
+  void *pvVar9;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+  longlong lVar13;
+  longlong *in_0;
+  longlong *plStack_28;
+  int iStack_20;
+  int iStack_1c;
+  
+  in_0 = (longlong *)0x0;
+  iVar12 = 0;
+  iVar10 = 0;
+  iVar8 = 0;
+  plStack_28 = (longlong *)0x0;
+  iStack_1c = 0;
+  if (0 &lt; *(int *)&amp;self-&gt;field_0x2e0) {
+    lVar13 = 0;
+    lVar5 = _DAT_1447b8580;
+    iVar11 = _DAT_1447b8594;
+    do {
+      lVar2 = *(longlong *)(lVar13 + *(longlong *)&amp;self-&gt;field_0x2d8);
+      if (lVar2 != 0) {
+        iVar1 = *(int *)(lVar2 + 0xc);
+        if (iVar1 &lt; iVar11) {
+          uVar6 = iVar1 &gt;&gt; 0x1f &amp; 0xffff;
+          uVar3 = iVar1 + uVar6;
+          lVar4 = *(longlong *)(lVar5 + (longlong)((int)uVar3 &gt;&gt; 0x10) * 8) +
+                  (longlong)(int)((uVar3 &amp; 0xffff) - uVar6) * 0x18;
+        }
+        else {
+          lVar4 = 0;
+        }
+        if ((*(uint *)(lVar4 + 8) &gt;&gt; 0x1d &amp; 1) == 0) {
+          iVar1 = *(int *)(lVar2 + 0xc);
+          if (iVar1 &lt; iVar11) {
+            uVar6 = iVar1 &gt;&gt; 0x1f &amp; 0xffff;
+            uVar3 = iVar1 + uVar6;
+            lVar4 = *(longlong *)(lVar5 + (longlong)((int)uVar3 &gt;&gt; 0x10) * 8) +
+                    (longlong)(int)((uVar3 &amp; 0xffff) - uVar6) * 0x18;
+          }
+          else {
+            lVar4 = 0;
+          }
+          if ((*(uint *)(lVar4 + 8) &gt;&gt; 0x1d &amp; 1) == 0) {
+            iStack_20 = iVar10 + 1;
+            if (iVar12 &lt; iStack_20) {
+              FUN_1405edaf0(&amp;plStack_28,iVar10);
+              in_0 = plStack_28;
+              iVar12 = iStack_1c;
+            }
+            in_0[iVar10] = lVar2;
+            lVar5 = _DAT_1447b8580;
+            iVar11 = _DAT_1447b8594;
+            iVar10 = iStack_20;
+          }
+        }
+      }
+      iVar8 = iVar8 + 1;
+      lVar13 = lVar13 + 8;
+    } while (iVar8 &lt; *(int *)&amp;self-&gt;field_0x2e0);
+  }
+  for (plVar7 = in_0; plVar7 != in_0 + iVar10; plVar7 = plVar7 + 1) {
+    pvVar9 = (void *)*plVar7;
+    if (pvVar9 != (void *)0x0) {
+      lVar5 = FUN_140e166d0();
+      if (((*(int *)(lVar5 + 0x38) &lt;= *(int *)(*(longlong *)((longlong)pvVar9 + 0x10) + 0x38)) &amp;&amp;
+          (*(longlong *)
+            (*(longlong *)(*(longlong *)((longlong)pvVar9 + 0x10) + 0x30) +
+            (longlong)*(int *)(lVar5 + 0x38) * 8) == lVar5 + 0x30)) &amp;&amp;
+         (*(int *)((longlong)pvVar9 + 0x8b0) == CharaID)) goto LAB_140d5ad1f;
+    }
+  }
+  pvVar9 = (void *)0x0;
+LAB_140d5ad1f:
+  if (in_0 != (longlong *)0x0) {
+    FUN_140f3d0b0(in_0);
+  }
+  return pvVar9;
+}
+
+</pre></details></details>
+<details class="method" data-area="priority"><summary><span>priority</span> MIASpawnManager:Wakeup</summary>
+<p>Reconstructs the map lottery, exclusions, OnRejected and weak spawner dispatch. RegisterSpawner supplies the native pending groups. SetFirstSpawnEnemyId supplies the unreflected special-case ID. The preview virtual does not implement all subclass spawn or restore routines.</p><p class="meta">Unreal behavior tests · adapter · <a href="../../Source/MadeInAbyss/Private/MIASpawnManager.cpp">MIASpawnManager.cpp line 20</a> · wrapper 0xedac00 · body 0xd92f00</p>
+<pre>void UMIASpawnManager::Wakeup(const bool bIsLoad) {
+    auto* Game = UMIAGameInstance::GetGameInstance();
+    if (Game &amp;&amp; Game-&gt;PlayMapNo &gt;= 1 &amp;&amp; Game-&gt;PlayMapNo &lt;= 50 &amp;&amp;
+        Game-&gt;EnemyLotteryList.IsValidIndex(Game-&gt;PlayMapNo - 1)) {
+        const int32 MapIndex = Game-&gt;PlayMapNo - 1;
+        const auto* Singleton = UMIASingletonObject::GetInstance();
+        const auto* Level = Singleton ? Singleton-&gt;AngelScriptLevel : nullptr;
+        const bool bStop = Level &amp;&amp; Level-&gt;bStopRandomSpawn;
+        TMap&lt;int32, TArray&lt;TWeakObjectPtr&lt;AMIASpawnSimple&gt;&gt;&gt; Groups;
+        for (const auto&amp; Pair : RandomSpawners) {
+            for (const auto&amp; Weak : Pair.Value) {
+                auto* Simple = Weak.Get();
+                if (!Simple) continue;
+                if (bStop &amp;&amp; Simple-&gt;bCheckStopRandomSpawn) {
+                    Simple-&gt;Destroy();
+                } else {
+                    Groups.FindOrAdd(Pair.Key).Add(Simple);
+                }
+            }
+        }
+
+        // Bits 0..27 hold seven choices. Bit 3 in each nibble marks a depleted group.
+        uint32 Lottery = Game-&gt;EnemyLotteryList[MapIndex];
+        if (!Lottery) {
+            for (int32 Group = 0; Group &lt; 7; ++Group) {
+                const auto* Choices = Groups.Find(Group);
+                if (!Choices || !Choices-&gt;Num()) continue;
+                const auto* First = (*Choices)[0].Get();
+                int32 Highest = First &amp;&amp; First-&gt;FirstSpawnEnemyIs(0x50a) ? 0 : 1;
+                for (const auto&amp; Weak : *Choices) {
+                    if (auto* Simple = Weak.Get()) Highest = FMath::Max(Highest, Simple-&gt;RandomIndex);
+                }
+                Highest = FMath::Min(Highest, 7);
+                const float Roll = static_cast&lt;float&gt;(FMath::Rand()) * (1.f / RAND_MAX);
+                const int32 Choice = FMath::Min(Highest, FMath::TruncToInt(Roll * (Highest + 1)));
+                Lottery |= static_cast&lt;uint32&gt;(Choice) &lt;&lt; (Group * 4);
+            }
+            Game-&gt;EnemyLotteryList[MapIndex] = Lottery | 0x80000000u;
+        }
+
+        for (const auto&amp; Pair : Groups) {
+            const uint32 Shift = (static_cast&lt;uint32&gt;(Pair.Key) * 4u) &amp; 31u;
+            const uint32 Bits = Game-&gt;EnemyLotteryList[MapIndex] &gt;&gt; Shift;
+            const int32 Selected = (Bits &amp; 8u) ? INDEX_NONE : static_cast&lt;int32&gt;(Bits &amp; 7u);
+            for (const auto&amp; Weak : Pair.Value) {
+                auto* Simple = Weak.Get();
+                if (!Simple) continue;
+                if (Simple-&gt;RandomIndex == Selected) {
+                    for (auto* Exclusive : Simple-&gt;ExclusiveSpawners) {
+                        if (IsValid(Exclusive)) Exclusive-&gt;Destroy();
+                    }
+                } else {
+                    if (Selected != INDEX_NONE) Simple-&gt;OnRejected();
+                    if (IsValid(Simple)) Simple-&gt;Destroy();
+                }
+            }
+        }
+        RandomSpawners.Empty();
+    }
+
+    // Dispatch even when the current map does not participate in the lottery.
+    TArray&lt;TWeakObjectPtr&lt;AMIASpawnBase&gt;&gt; Spawners;
+    SpawnerList.GenerateValueArray(Spawners);
+    for (const auto&amp; Weak : Spawners) {
+        if (auto* Spawner = Weak.Get()) Spawner-&gt;WakeupSpawner(bIsLoad);
+    }
+    bSpawnersAwake = true;
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MIASpawnManager__Wakeup(MIASpawnManager *self,bool bIsLoad)
+
+{
+  undefined8 uVar1;
+  float fVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  longlong lVar6;
+  longlong lVar7;
+  longlong *plVar8;
+  undefined1 *puVar9;
+  undefined8 *puVar10;
+  undefined8 *puVar11;
+  longlong *plVar12;
+  undefined1 *puVar13;
+  undefined1 *puVar14;
+  longlong lVar15;
+  longlong lVar16;
+  ulonglong uVar17;
+  int iVar18;
+  uint *puVar19;
+  uint uVar20;
+  uint uVar21;
+  ulonglong uVar22;
+  uint uVar23;
+  int iVar24;
+  int *piVar25;
+  ulonglong uVar26;
+  undefined1 auStack_168 [32];
+  undefined1 uStack_148;
+  int iStack_140;
+  uint uStack_13c;
+  undefined8 *puStack_138;
+  undefined4 uStack_130;
+  uint uStack_12c;
+  int iStack_128;
+  undefined4 uStack_124;
+  longlong *plStack_120;
+  undefined8 uStack_118;
+  undefined8 uStack_110;
+  undefined8 uStack_108;
+  undefined8 uStack_100;
+  undefined1 auStack_f8 [16];
+  undefined8 *puStack_e8;
+  undefined8 uStack_e0;
+  undefined8 uStack_d8;
+  longlong *plStack_d0;
+  longlong lStack_c8;
+  MIASpawnManager *pMStack_c0;
+  ulonglong uStack_b8;
+  longlong lStack_b0;
+  longlong lStack_a8;
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  undefined8 uStack_90;
+  uint *puStack_88;
+  uint uStack_80;
+  undefined4 uStack_7c;
+  undefined4 uStack_78;
+  int iStack_74;
+  undefined1 auStack_70 [8];
+  undefined1 *puStack_68;
+  int iStack_60;
+  ulonglong uStack_58;
+  
+  uStack_58 = _DAT_14463b1c8 ^ (ulonglong)auStack_168;
+  uStack_148 = bIsLoad;
+  pMStack_c0 = self;
+  lVar6 = FUN_140d56000();
+  lStack_c8 = lVar6;
+  if (0x31 &lt; *(int *)(lVar6 + 0x3e0) - 1U) goto LAB_140d93701;
+  lStack_a8 = 0;
+  uStack_a0 = 0;
+  uStack_98 = 0;
+  uStack_90 = 0;
+  uStack_78 = 0xffffffff;
+  puStack_88 = (uint *)0x0;
+  uStack_80 = 0;
+  uStack_7c = 0x80;
+  iStack_74 = 0;
+  puStack_68 = (undefined1 *)0x0;
+  iStack_60 = 0;
+  lVar7 = FUN_140d62800();
+  if ((*(longlong *)(lVar7 + 0x48) == 0) || (*(char *)(*(longlong *)(lVar7 + 0x48) + 0x229) == &#x27;\0&#x27;)
+     ) {
+    puVar13 = &amp;self-&gt;field_0x78;
+    plStack_d0 = (longlong *)puVar13;
+    if (&amp;lStack_a8 != (longlong *)puVar13) {
+      iVar3 = *(int *)&amp;self-&gt;field_0xc0;
+      FUN_1405ed820(auStack_70,0,iVar3,4);
+      puVar9 = &amp;self-&gt;field_0xb0;
+      if (*(undefined1 **)&amp;self-&gt;field_0xb8 != (undefined1 *)0x0) {
+        puVar9 = *(undefined1 **)&amp;self-&gt;field_0xb8;
+      }
+      puVar14 = auStack_70;
+      if (puStack_68 != (undefined1 *)0x0) {
+        puVar14 = puStack_68;
+      }
+      func_0x000143281ac9(puVar14,puVar9,(longlong)iVar3 &lt;&lt; 2);
+      iStack_60 = iVar3;
+      FUN_140d8f4a0(&amp;lStack_a8,puVar13);
+      goto LAB_140d932d9;
+    }
+  }
+  else {
+    plVar8 = (longlong *)&amp;self-&gt;field_0x78;
+    iStack_140 = 0;
+    uVar5 = *(uint *)&amp;self-&gt;field_0xa0;
+    puStack_138 = (undefined8 *)&amp;self-&gt;field_0x88;
+    uStack_13c = 1;
+    uStack_12c = 0;
+    iStack_128 = 0;
+    if (uVar5 != 0) {
+      puVar19 = (uint *)puStack_138;
+      if (*(uint **)&amp;self-&gt;field_0x98 != (uint *)0x0) {
+        puVar19 = *(uint **)&amp;self-&gt;field_0x98;
+      }
+      uVar23 = *puVar19;
+      iStack_140 = 0;
+      iStack_128 = 0;
+      while (uVar23 == 0) {
+        iStack_140 = iStack_140 + 1;
+        iStack_128 = iStack_128 + 0x20;
+        if ((int)(((int)(uVar5 - 1) &gt;&gt; 0x1f &amp; 0x1fU) + (uVar5 - 1)) &gt;&gt; 5 &lt; iStack_140)
+        goto LAB_140d93062;
+        uVar23 = puVar19[iStack_140];
+      }
+      uStack_13c = -uVar23 &amp; uVar23;
+      iVar3 = 0x1f;
+      if (uStack_13c != 0) {
+        for (; uStack_13c &gt;&gt; iVar3 == 0; iVar3 = iVar3 + -1) {
+        }
+      }
+      if (uStack_13c == 0) {
+        iVar3 = 0x20;
+      }
+      else {
+        iVar3 = 0x1f - iVar3;
+      }
+      uStack_12c = (iStack_128 - iVar3) + 0x1f;
+      if ((int)uVar5 &lt; (int)uStack_12c) {
+LAB_140d93062:
+        uStack_12c = uVar5;
+      }
+    }
+    uStack_130 = 0xffffffff;
+    uVar23 = *(uint *)&amp;self-&gt;field_0xa0;
+    uStack_118 = CONCAT44(uStack_13c,iStack_140);
+    uStack_108 = CONCAT44(uStack_12c,0xffffffff);
+    uStack_100 = CONCAT44(uStack_124,iStack_128);
+    uVar20 = -1 &lt;&lt; ((byte)uVar23 &amp; 0x1f);
+    auStack_f8._8_8_ = uStack_118;
+    auStack_f8._0_8_ = plVar8;
+    iVar3 = (int)uVar23 &gt;&gt; 5;
+    uVar21 = uVar23 &amp; 0xffffffe0;
+    uStack_110 = CONCAT44(uVar23,uVar20);
+    plStack_120 = plVar8;
+    puStack_e8 = puStack_138;
+    uStack_e0 = uStack_108;
+    uStack_d8 = uStack_100;
+    plStack_d0 = plVar8;
+    uVar1 = uStack_110;
+    if (uVar23 != uVar5) {
+      puVar13 = (undefined1 *)puStack_138;
+      if (*(undefined1 **)&amp;self-&gt;field_0x98 != (undefined1 *)0x0) {
+        puVar13 = *(undefined1 **)&amp;self-&gt;field_0x98;
+      }
+      uVar20 = *(uint *)(puVar13 + (longlong)iVar3 * 4) &amp; uVar20;
+      while (uVar20 == 0) {
+        iVar3 = iVar3 + 1;
+        uVar21 = uVar21 + 0x20;
+        if ((int)(((int)(uVar5 - 1) &gt;&gt; 0x1f &amp; 0x1fU) + (uVar5 - 1)) &gt;&gt; 5 &lt; iVar3)
+        goto LAB_140d93138;
+        uStack_110 = 0xffffffff;
+        uVar20 = *(uint *)(puVar13 + (longlong)iVar3 * 4);
+      }
+      uVar20 = -uVar20 &amp; uVar20;
+      iVar3 = 0x1f;
+      if (uVar20 != 0) {
+        for (; uVar20 &gt;&gt; iVar3 == 0; iVar3 = iVar3 + -1) {
+        }
+      }
+      if (uVar20 == 0) {
+        iVar3 = 0x20;
+      }
+      else {
+        iVar3 = 0x1f - iVar3;
+      }
+      iVar3 = (uVar21 - iVar3) + 0x1f;
+      uStack_110 = CONCAT44(iVar3,(uint)uStack_110);
+      uVar1 = uStack_110;
+      if ((int)uVar5 &lt; iVar3) {
+LAB_140d93138:
+        uStack_110 = CONCAT44(uVar5,(uint)uStack_110);
+        uVar1 = uStack_110;
+      }
+    }
+    while( true ) {
+      if (((uStack_e0._4_4_ == (int)((ulonglong)uVar1 &gt;&gt; 0x20)) &amp;&amp; (puStack_e8 == puStack_138)) &amp;&amp;
+         ((longlong *)auStack_f8._0_8_ == plVar8)) break;
+      puVar19 = (uint *)((longlong)(int)uStack_e0._4_4_ * 0x20 + *(longlong *)auStack_f8._0_8_);
+      iVar3 = 0;
+      if (0 &lt; (int)puVar19[4]) {
+        lVar6 = 0;
+        do {
+          if (*(char *)((longlong)*(longlong **)(lVar6 + *(longlong *)(puVar19 + 2)) + 0x31c) ==
+              &#x27;\0&#x27;) {
+            uVar5 = *puVar19;
+            if ((int)uStack_a0 != iStack_74) {
+              puVar13 = auStack_70;
+              if (puStack_68 != (undefined1 *)0x0) {
+                puVar13 = puStack_68;
+              }
+              iVar24 = *(int *)(puVar13 + (longlong)(int)(iStack_60 - 1U &amp; uVar5) * 4);
+              while (iVar24 != -1) {
+                lVar7 = (longlong)iVar24 * 0x20;
+                if (*(uint *)(lVar7 + lStack_a8) == uVar5) {
+                  if (lVar7 + lStack_a8 != 0) {
+                    plVar8 = (longlong *)(lVar7 + lStack_a8 + 8);
+                    goto LAB_140d93208;
+                  }
+                  break;
+                }
+                iVar24 = *(int *)(lVar7 + 0x18 + lStack_a8);
+              }
+            }
+            plVar8 = (longlong *)FUN_140d8f0c0(&amp;lStack_a8,uVar5,puVar19);
+LAB_140d93208:
+            iVar24 = (int)plVar8[1];
+            lVar7 = *(longlong *)(puVar19 + 2);
+            *(int *)(plVar8 + 1) = iVar24 + 1;
+            if (*(int *)((longlong)plVar8 + 0xc) &lt; iVar24 + 1) {
+              FUN_1405edaf0(plVar8,iVar24);
+            }
+            *(undefined8 *)(*plVar8 + (longlong)iVar24 * 8) = *(undefined8 *)(lVar6 + lVar7);
+          }
+          else {
+            (**(code **)(**(longlong **)(lVar6 + *(longlong *)(puVar19 + 2)) + 0x300))();
+          }
+          iVar3 = iVar3 + 1;
+          lVar6 = lVar6 + 8;
+        } while (iVar3 &lt; (int)puVar19[4]);
+        plVar8 = plStack_d0;
+      }
+      uStack_e0 = CONCAT44(uStack_e0._4_4_,(uint)uStack_e0 &amp; ~auStack_f8._12_4_);
+      FUN_1405e4b50(auStack_f8 + 8);
+    }
+    lVar6 = lStack_c8;
+LAB_140d932d9:
+  }
+  fVar2 = _DAT_1433474fc;
+  lVar7 = (longlong)*(int *)(lVar6 + 0x3e0);
+  lVar6 = *(longlong *)(lVar6 + 0x3c8);
+  lStack_c8 = lVar6;
+  lStack_b0 = lVar7;
+  if (*(int *)(lVar6 + -4 + lVar7 * 4) == 0) {
+    iVar3 = 0;
+    iVar24 = 0;
+    uVar26 = 0;
+    lVar16 = lStack_a8;
+    puVar13 = puStack_68;
+    do {
+      puVar10 = (undefined8 *)0x0;
+      if ((int)uStack_a0 != iStack_74) {
+        puVar9 = auStack_70;
+        if (puVar13 != (undefined1 *)0x0) {
+          puVar9 = puVar13;
+        }
+        iVar4 = *(int *)(puVar9 + ((longlong)(iStack_60 + -1) &amp; uVar26) * 4);
+        if (iVar4 != -1) {
+LAB_140d93350:
+          lVar15 = (longlong)iVar4 * 0x20;
+          if (*(int *)(lVar15 + lVar16) != iVar3) goto code_r0x000140d9335c;
+          puVar11 = (undefined8 *)(lVar15 + lVar16 + 8);
+          if (lVar15 + lVar16 == 0) {
+            puVar11 = puVar10;
+          }
+          if (puVar11 != (undefined8 *)0x0) {
+            uVar5 = *(uint *)(puVar11 + 1);
+            uVar22 = (ulonglong)uVar5;
+            if ((((int)uVar5 &lt; 1) || (*(int *)(*(longlong *)*puVar11 + 0x270) &lt; 1)) ||
+               (**(int **)(*(longlong *)*puVar11 + 0x268) != 0x50a)) {
+              puVar10 = (undefined8 *)0x1;
+              iVar4 = 1;
+              if ((int)uVar5 &lt; 1) goto LAB_140d933da;
+            }
+            plVar8 = (longlong *)*puVar11;
+            do {
+              lVar16 = *plVar8;
+              plVar8 = plVar8 + 1;
+              puVar11 = (undefined8 *)(ulonglong)*(uint *)(lVar16 + 0x318);
+              if ((int)*(uint *)(lVar16 + 0x318) &lt;= (int)puVar10) {
+                puVar11 = puVar10;
+              }
+              iVar4 = (int)puVar11;
+              uVar22 = uVar22 - 1;
+              puVar10 = puVar11;
+            } while (uVar22 != 0);
+LAB_140d933da:
+            iVar18 = 7;
+            if (iVar4 &lt; 8) {
+              iVar18 = iVar4;
+            }
+            if (iVar18 + 1 &lt; 1) {
+              iVar18 = 0;
+            }
+            else {
+              iVar4 = rand();
+              iVar4 = (int)((float)iVar4 * fVar2 * (float)(iVar18 + 1));
+              if (iVar4 &lt;= iVar18) {
+                iVar18 = iVar4;
+              }
+            }
+            puVar19 = (uint *)(lVar6 + -4 + lVar7 * 4);
+            *puVar19 = *puVar19 | iVar18 &lt;&lt; ((byte)iVar24 &amp; 0x1f);
+            lVar16 = lStack_a8;
+            puVar13 = puStack_68;
+          }
+        }
+      }
+LAB_140d93428:
+      iVar3 = iVar3 + 1;
+      uVar26 = uVar26 + 1;
+      iVar24 = iVar24 + 4;
+    } while (iVar24 &lt; 0x1c);
+    *(uint *)(lVar6 + -4 + lVar7 * 4) = *(uint *)(lVar6 + -4 + lVar7 * 4) | 0x80000000;
+  }
+  puStack_138 = &amp;uStack_98;
+  iStack_140 = 0;
+  uStack_13c = 1;
+  uStack_12c = 0;
+  iStack_128 = 0;
+  if (uStack_80 != 0) {
+    puVar19 = (uint *)&amp;uStack_98;
+    if (puStack_88 != (uint *)0x0) {
+      puVar19 = puStack_88;
+    }
+    uVar5 = *puVar19;
+    while (uVar5 == 0) {
+      iStack_140 = iStack_140 + 1;
+      iStack_128 = iStack_128 + 0x20;
+      if ((int)(((int)(uStack_80 - 1) &gt;&gt; 0x1f &amp; 0x1fU) + (uStack_80 - 1)) &gt;&gt; 5 &lt; iStack_140) {
+        uStack_12c = uStack_80;
+        goto LAB_140d9350d;
+      }
+      uVar5 = puVar19[iStack_140];
+    }
+    uStack_13c = -uVar5 &amp; uVar5;
+    iVar3 = 0x1f;
+    if (uStack_13c != 0) {
+      for (; uStack_13c &gt;&gt; iVar3 == 0; iVar3 = iVar3 + -1) {
+      }
+    }
+    if (uStack_13c == 0) {
+      iVar3 = 0x20;
+    }
+    else {
+      iVar3 = 0x1f - iVar3;
+    }
+    uStack_12c = (iStack_128 - iVar3) + 0x1f;
+    if ((int)uStack_80 &lt; (int)uStack_12c) {
+      uStack_12c = uStack_80;
+    }
+  }
+LAB_140d9350d:
+  uStack_130 = 0xffffffff;
+  uStack_118 = CONCAT44(uStack_13c,iStack_140);
+  uStack_e0._0_4_ = 0xffffffff;
+  uStack_e0._4_4_ = uStack_12c;
+  uStack_100 = CONCAT44(uStack_124,iStack_128);
+  plStack_120 = &amp;lStack_a8;
+  uStack_110 = CONCAT44(uStack_80,-1 &lt;&lt; ((byte)uStack_80 &amp; 0x1f));
+  uStack_b8 = (ulonglong)uStack_80;
+  auStack_f8._8_8_ = uStack_118;
+  auStack_f8._0_8_ = plStack_120;
+  puStack_e8 = puStack_138;
+  uStack_d8 = uStack_100;
+  uStack_108._0_4_ = (uint)uStack_e0;
+  uStack_108._4_4_ = uStack_e0._4_4_;
+  while( true ) {
+    plVar8 = plStack_d0;
+    uVar26 = 0;
+    if (((uStack_e0._4_4_ == (uint)uStack_b8) &amp;&amp; (puStack_e8 == &amp;uStack_98)) &amp;&amp;
+       ((longlong *)auStack_f8._0_8_ == &amp;lStack_a8)) break;
+    piVar25 = (int *)((longlong)(int)uStack_e0._4_4_ * 0x20 + *(longlong *)auStack_f8._0_8_);
+    uVar5 = *(uint *)(lVar6 + -4 + lVar7 * 4) &gt;&gt; ((byte)(*piVar25 &lt;&lt; 2) &amp; 0x1f);
+    uVar23 = uVar5 &amp; 7;
+    if ((uVar5 &amp; 8) != 0) {
+      uVar23 = 0xffffffff;
+    }
+    if (0 &lt; piVar25[4]) {
+      uVar22 = uVar26;
+      do {
+        lVar6 = *(longlong *)(piVar25 + 2);
+        lVar7 = *(longlong *)(lVar6 + uVar26);
+        if (*(uint *)(lVar7 + 0x318) == uVar23) {
+          puVar11 = *(undefined8 **)(lVar7 + 800);
+          puVar10 = puVar11 + *(int *)(lVar7 + 0x328);
+          for (; puVar11 != puVar10; puVar11 = puVar11 + 1) {
+            (**(code **)(*(longlong *)*puVar11 + 0x300))();
+          }
+        }
+        else {
+          if (uVar23 != 0xffffffff) {
+            FUN_140edb210(lVar7);
+            lVar6 = *(longlong *)(piVar25 + 2);
+          }
+          (**(code **)(**(longlong **)(lVar6 + uVar26) + 0x300))();
+        }
+        uVar5 = (int)uVar22 + 1;
+        uVar22 = (ulonglong)uVar5;
+        uVar26 = uVar26 + 8;
+      } while ((int)uVar5 &lt; piVar25[4]);
+      lVar6 = lStack_c8;
+    }
+    uStack_e0._0_4_ = (uint)uStack_e0 &amp; ~auStack_f8._12_4_;
+    FUN_1405e4b50(auStack_f8 + 8);
+    lVar7 = lStack_b0;
+  }
+  FUN_140d904b0(plStack_d0,0);
+  if (0 &lt; (int)*(uint *)(plVar8 + 9)) {
+    uVar22 = (ulonglong)*(uint *)(plVar8 + 9);
+    do {
+      uVar17 = (longlong)(int)plVar8[9] - 1U &amp; uVar26;
+      plVar12 = plVar8 + 7;
+      if ((longlong *)plVar8[8] != (longlong *)0x0) {
+        plVar12 = (longlong *)plVar8[8];
+      }
+      uVar26 = uVar26 + 1;
+      *(undefined4 *)((longlong)plVar12 + uVar17 * 4) = 0xffffffff;
+      uVar22 = uVar22 - 1;
+    } while (uVar22 != 0);
+  }
+  iStack_60 = 0;
+  if (puStack_68 != (undefined1 *)0x0) {
+    FUN_140f3d0b0(puStack_68);
+  }
+  FUN_140d904b0(&amp;lStack_a8,0);
+  if (puStack_88 != (uint *)0x0) {
+    FUN_140f3d0b0(puStack_88);
+  }
+  if (lStack_a8 != 0) {
+    FUN_140f3d0b0(lStack_a8);
+  }
+  self = pMStack_c0;
+  bIsLoad = (bool)uStack_148;
+LAB_140d93701:
+  puVar13 = &amp;self-&gt;field_0x28;
+  iStack_140 = 0;
+  uVar5 = *(uint *)&amp;self-&gt;field_0x50;
+  puVar9 = &amp;self-&gt;field_0x38;
+  uStack_13c = 1;
+  uStack_12c = 0;
+  iStack_128 = 0;
+  if (uVar5 != 0) {
+    puVar19 = (uint *)puVar9;
+    if (*(uint **)&amp;self-&gt;field_0x48 != (uint *)0x0) {
+      puVar19 = *(uint **)&amp;self-&gt;field_0x48;
+    }
+    uVar23 = *puVar19;
+    iStack_140 = 0;
+    iStack_128 = 0;
+    while (uVar23 == 0) {
+      iStack_140 = iStack_140 + 1;
+      iStack_128 = iStack_128 + 0x20;
+      if ((int)(((int)(uVar5 - 1) &gt;&gt; 0x1f &amp; 0x1fU) + (uVar5 - 1)) &gt;&gt; 5 &lt; iStack_140)
+      goto LAB_140d937b1;
+      uVar23 = puVar19[iStack_140];
+    }
+    uStack_13c = -uVar23 &amp; uVar23;
+    iVar3 = 0x1f;
+    if (uStack_13c != 0) {
+      for (; uStack_13c &gt;&gt; iVar3 == 0; iVar3 = iVar3 + -1) {
+      }
+    }
+    if (uStack_13c == 0) {
+      iVar3 = 0x20;
+    }
+    else {
+      iVar3 = 0x1f - iVar3;
+    }
+    uStack_12c = (iStack_128 - iVar3) + 0x1f;
+    if ((int)uVar5 &lt; (int)uStack_12c) {
+LAB_140d937b1:
+      uStack_12c = uVar5;
+    }
+  }
+  uStack_130 = 0xffffffff;
+  uStack_110._4_4_ = *(uint *)&amp;self-&gt;field_0x50;
+  uStack_118 = CONCAT44(uStack_13c,iStack_140);
+  uVar5 = *(uint *)&amp;self-&gt;field_0x50;
+  uStack_e0._0_4_ = 0xffffffff;
+  uStack_e0._4_4_ = uStack_12c;
+  uStack_100 = CONCAT44(uStack_124,iStack_128);
+  uStack_110._0_4_ = -1 &lt;&lt; ((byte)uStack_110._4_4_ &amp; 0x1f);
+  iVar3 = (int)uStack_110._4_4_ &gt;&gt; 5;
+  uVar23 = uStack_110._4_4_ &amp; 0xffffffe0;
+  auStack_f8._8_8_ = uStack_118;
+  auStack_f8._0_8_ = puVar13;
+  puStack_138 = (undefined8 *)puVar9;
+  plStack_120 = (longlong *)puVar13;
+  puStack_e8 = (undefined8 *)puVar9;
+  uStack_d8 = uStack_100;
+  uStack_108._0_4_ = (uint)uStack_e0;
+  uStack_108._4_4_ = uStack_e0._4_4_;
+  uVar20 = uStack_110._4_4_;
+  if (uStack_110._4_4_ != uVar5) {
+    puVar14 = puVar9;
+    if (*(undefined1 **)&amp;self-&gt;field_0x48 != (undefined1 *)0x0) {
+      puVar14 = *(undefined1 **)&amp;self-&gt;field_0x48;
+    }
+    uVar20 = *(uint *)(puVar14 + (longlong)iVar3 * 4) &amp; (uint)uStack_110;
+    while (uVar20 == 0) {
+      iVar3 = iVar3 + 1;
+      uVar23 = uVar23 + 0x20;
+      if ((int)(((int)(uVar5 - 1) &gt;&gt; 0x1f &amp; 0x1fU) + (uVar5 - 1)) &gt;&gt; 5 &lt; iVar3) goto LAB_140d93887;
+      uStack_110._0_4_ = 0xffffffff;
+      uVar20 = *(uint *)(puVar14 + (longlong)iVar3 * 4);
+    }
+    uVar20 = -uVar20 &amp; uVar20;
+    iVar3 = 0x1f;
+    if (uVar20 != 0) {
+      for (; uVar20 &gt;&gt; iVar3 == 0; iVar3 = iVar3 + -1) {
+      }
+    }
+    if (uVar20 == 0) {
+      iVar3 = 0x20;
+    }
+    else {
+      iVar3 = 0x1f - iVar3;
+    }
+    uStack_110._4_4_ = (uVar23 - iVar3) + 0x1f;
+    uVar20 = uStack_110._4_4_;
+    if ((int)uVar5 &lt; (int)uStack_110._4_4_) {
+LAB_140d93887:
+      uStack_110._4_4_ = uVar5;
+      uVar20 = uVar5;
+    }
+  }
+  while( true ) {
+    if (((uStack_e0._4_4_ == uVar20) &amp;&amp; (puStack_e8 == (undefined8 *)puVar9)) &amp;&amp;
+       ((undefined1 *)auStack_f8._0_8_ == puVar13)) break;
+    plVar8 = (longlong *)
+             func_0x0001412147f0(*(longlong *)auStack_f8._0_8_ +
+                                 ((longlong)(int)uStack_e0._4_4_ * 5 + 1) * 4);
+    if (plVar8 != (longlong *)0x0) {
+      (**(code **)(*plVar8 + 0x628))(plVar8,bIsLoad);
+    }
+    uStack_e0._0_4_ = (uint)uStack_e0 &amp; ~auStack_f8._12_4_;
+    FUN_1405e4b50(auStack_f8 + 8);
+  }
+  self-&gt;field_0xc8 = 1;
+  FUN_14327c220(uStack_58 ^ (ulonglong)auStack_168);
+  return;
+code_r0x000140d9335c:
+  iVar4 = *(int *)(lVar15 + 0x18 + lVar16);
+  if (iVar4 == -1) goto LAB_140d93428;
+  goto LAB_140d93350;
+}
+
+</pre></details></details>
+<details class="method" data-area="dependency"><summary><span>dependency</span> MIADatabaseFunctionLibrary:ConvertItemKindFromWeaponKind</summary>
+<p>The jump table maps weapon kinds 1 through 7 to item kinds 13 through 19.</p><p class="meta">Win64 comparison cases · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp">MIADatabaseFunctionLibrary.cpp line 834</a> · wrapper 0xe47430 · body 0xd797a0</p>
+<pre>EItemKind UMIADatabaseFunctionLibrary::ConvertItemKindFromWeaponKind(const EWeaponKind WpKind) {
+    const int32 Index = static_cast&lt;int32&gt;(WpKind) - static_cast&lt;int32&gt;(EWeaponKind::WK_Pickel);
+    return Index &gt;= 0 &amp;&amp; Index &lt; 7
+        ? static_cast&lt;EItemKind&gt;(static_cast&lt;int32&gt;(EItemKind::IK_Pickel) + Index)
+        : EItemKind::IK_Not;
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+uchar MIADatabaseFunctionLibrary__ConvertItemKindFromWeaponKind(uchar WpKind)
+
+{
+  switch(WpKind) {
+  case &#x27;\x01&#x27;:
+    return &#x27;\r&#x27;;
+  case &#x27;\x02&#x27;:
+    return &#x27;\x0e&#x27;;
+  case &#x27;\x03&#x27;:
+    return &#x27;\x0f&#x27;;
+  case &#x27;\x04&#x27;:
+    return &#x27;\x10&#x27;;
+  case &#x27;\x05&#x27;:
+    return &#x27;\x11&#x27;;
+  case &#x27;\x06&#x27;:
+    return &#x27;\x12&#x27;;
+  case &#x27;\a&#x27;:
+    return &#x27;\x13&#x27;;
+  default:
+    return &#x27;\0&#x27;;
+  }
+}
+
+</pre></details></details>
+<details class="method" data-area="dependency"><summary><span>dependency</span> MIADatabaseFunctionLibrary:GetWeaponOffensive</summary>
+<p>Search both item kinds in weapon enum order. Only bow and gun add ammunition. With a missing positive ammunition row the SDK keeps base power. Shipping assumes that row exists.</p><p class="meta">Win64 comparison cases · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp">MIADatabaseFunctionLibrary.cpp line 257</a> · wrapper 0xe4b110 · body 0xd811f0</p>
+<pre>float UMIADatabaseFunctionLibrary::GetWeaponOffensive(const int32 ID, const int32 BulletID) {
+    const auto* Weapon = MIARows::MIAItemInfomation(ID);
+    if (!Weapon) return 0.f;
+    for (int32 Index = 1; Index &lt; static_cast&lt;int32&gt;(EWeaponKind::WK_Num); ++Index) {
+        const EWeaponKind Kind = static_cast&lt;EWeaponKind&gt;(Index);
+        const EItemKind ItemKind = ConvertItemKindFromWeaponKind(Kind);
+        if (Weapon-&gt;Kind != ItemKind &amp;&amp; Weapon-&gt;Kind2 != ItemKind) continue;
+        switch (Kind) {
+        case EWeaponKind::WK_Pickel:
+        case EWeaponKind::WK_Machete:
+            return Weapon-&gt;Offensive;
+        case EWeaponKind::WK_Bow:
+        case EWeaponKind::WK_Gun: {
+            const auto* Ammo = BulletID &gt; 0 ? MIARows::MIAItemInfomation(BulletID) : nullptr;
+            return Weapon-&gt;Offensive + (Ammo ? Ammo-&gt;Offensive : 0.f);
+        }
+        default:
+            return 0.f;
+        }
+    }
+    return 0.f;
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+float MIADatabaseFunctionLibrary__GetWeaponOffensive(int ID,int BulletID)
+
+{
+  char cVar1;
+  longlong lVar2;
+  undefined4 in_register_0000000c;
+  float fVar3;
+  
+  lVar2 = FUN_140d7c590(CONCAT44(in_register_0000000c,ID));
+  if (lVar2 == 0) {
+    return 0.0;
+  }
+  cVar1 = FUN_140d82850(lVar2);
+  if (cVar1 != &#x27;\x01&#x27;) {
+    if ((cVar1 == &#x27;\x02&#x27;) || (cVar1 == &#x27;\x03&#x27;)) {
+      fVar3 = *(float *)(lVar2 + 0x40);
+      if (0 &lt; BulletID) {
+        lVar2 = FUN_140d7c590(BulletID);
+        fVar3 = fVar3 + *(float *)(lVar2 + 0x40);
+      }
+      return fVar3;
+    }
+    if (cVar1 != &#x27;\x06&#x27;) {
+      return 0.0;
+    }
+  }
+  return *(float *)(lVar2 + 0x40);
+}
+
+</pre></details></details>
+<details class="method" data-area="dependency"><summary><span>dependency</span> MIADatabaseFunctionLibrary:IsAcceEffectMultiply</summary>
+<p>Only effect IDs 7 and 8 multiply.</p><p class="meta">Win64 comparison cases · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIADatabaseFunctionLibrary.cpp">MIADatabaseFunctionLibrary.cpp line 230</a> · wrapper 0xe4b310 · body 0xd81b50</p>
+<pre>bool UMIADatabaseFunctionLibrary::IsAcceEffectMultiply(const EAccEffectKind Effect) {
+    return Effect == EAccEffectKind::AEK_S_Stamina || Effect == EAccEffectKind::AEK_S_Satiety;
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+bool MIADatabaseFunctionLibrary__IsAcceEffectMultiply(uchar Effect)
+
+{
+  return (byte)(Effect - 7) &lt; 2;
+}
+
+</pre></details></details>
+<details class="method" data-area="dependency"><summary><span>dependency</span> MIASpawnManager:Initialize</summary>
+<p>Resets map-local spawner state, timers, raid enable, lures and hidden enemies. Does not erase the game instance lottery.</p><p class="meta">Unreal behavior tests · reconstructed · <a href="../../Source/MadeInAbyss/Private/MIASpawnManager.cpp">MIASpawnManager.cpp line 122</a> · wrapper 0xedaad0 · body 0xd91b70</p>
+<pre>void UMIASpawnManager::Initialize() {
+    SpawnerList.Empty();
+    RandomSpawners.Empty();
+    bSpawnersAwake = false;
+    RaidSpawnerList.Empty();
+    MapStayTime = 0.f;
+    bRaidEnabled = true;
+    FoundPlayerTime = 0.f;
+    LureInfos.Empty();
+    SmokeCandles.Empty();
+    bEnemiesHidden = false;
+    HidedEnemies.Empty();
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+void MIASpawnManager__Initialize(MIASpawnManager *self)
+
+{
+  undefined1 *puVar1;
+  ulonglong uVar2;
+  ulonglong uVar3;
+  ulonglong uVar4;
+  
+  *(undefined4 *)&amp;self-&gt;field_0x30 = 0;
+  if (*(int *)&amp;self-&gt;field_0x34 != 0) {
+    FUN_140660f40(&amp;self-&gt;field_0x28,0);
+  }
+  *(undefined4 *)&amp;self-&gt;field_0x58 = 0xffffffff;
+  *(undefined4 *)&amp;self-&gt;field_0x5c = 0;
+  FUN_1405e3660(&amp;self-&gt;field_0x38,0);
+  if (0 &lt; (int)*(uint *)&amp;self-&gt;field_0x70) {
+    uVar3 = 0;
+    uVar4 = (ulonglong)*(uint *)&amp;self-&gt;field_0x70;
+    do {
+      uVar2 = (longlong)*(int *)&amp;self-&gt;field_0x70 - 1U &amp; uVar3;
+      puVar1 = &amp;self-&gt;field_0x60;
+      if (*(undefined1 **)&amp;self-&gt;field_0x68 != (undefined1 *)0x0) {
+        puVar1 = *(undefined1 **)&amp;self-&gt;field_0x68;
+      }
+      uVar3 = uVar3 + 1;
+      *(undefined4 *)(puVar1 + uVar2 * 4) = 0xffffffff;
+      uVar4 = uVar4 - 1;
+    } while (uVar4 != 0);
+  }
+  FUN_140d904b0(&amp;self-&gt;field_0x78,0);
+  if (0 &lt; (int)*(uint *)&amp;self-&gt;field_0xc0) {
+    uVar3 = 0;
+    uVar4 = (ulonglong)*(uint *)&amp;self-&gt;field_0xc0;
+    do {
+      uVar2 = (longlong)*(int *)&amp;self-&gt;field_0xc0 - 1U &amp; uVar3;
+      puVar1 = &amp;self-&gt;field_0xb0;
+      if (*(undefined1 **)&amp;self-&gt;field_0xb8 != (undefined1 *)0x0) {
+        puVar1 = *(undefined1 **)&amp;self-&gt;field_0xb8;
+      }
+      uVar3 = uVar3 + 1;
+      *(undefined4 *)(puVar1 + uVar2 * 4) = 0xffffffff;
+      uVar4 = uVar4 - 1;
+    } while (uVar4 != 0);
+  }
+  self-&gt;field_0xc8 = 0;
+  *(undefined4 *)&amp;self-&gt;field_0xd8 = 0;
+  if (*(int *)&amp;self-&gt;field_0xdc != 0) {
+    FUN_140660ed0(&amp;self-&gt;field_0xd0,0);
+  }
+  self-&gt;MapStayTime = 0.0;
+  self-&gt;field_0xe4 = 1;
+  *(undefined4 *)&amp;self-&gt;field_0xe8 = 0;
+  FUN_140d90620(&amp;self-&gt;field_0xf0,0);
+  if (0 &lt; (int)*(uint *)&amp;self-&gt;field_0x138) {
+    uVar3 = 0;
+    uVar4 = (ulonglong)*(uint *)&amp;self-&gt;field_0x138;
+    do {
+      uVar2 = (longlong)*(int *)&amp;self-&gt;field_0x138 - 1U &amp; uVar3;
+      puVar1 = &amp;self-&gt;field_0x128;
+      if (*(undefined1 **)&amp;self-&gt;field_0x130 != (undefined1 *)0x0) {
+        puVar1 = *(undefined1 **)&amp;self-&gt;field_0x130;
+      }
+      uVar3 = uVar3 + 1;
+      *(undefined4 *)(puVar1 + uVar2 * 4) = 0xffffffff;
+      uVar4 = uVar4 - 1;
+    } while (uVar4 != 0);
+  }
+  *(undefined4 *)&amp;self-&gt;field_0x148 = 0;
+  if (*(int *)&amp;self-&gt;field_0x14c != 0) {
+    FUN_140660ed0(&amp;self-&gt;field_0x140,0);
+  }
+  self-&gt;field_0x150 = 0;
+  *(undefined4 *)&amp;self-&gt;field_0x160 = 0;
+  if (*(int *)&amp;self-&gt;field_0x164 != 0) {
+    FUN_140660ed0(&amp;self-&gt;field_0x158,0);
+  }
+  return;
+}
+
+</pre></details></details>
+<details class="method" data-area="constant"><summary><span>constant</span> MIACharacterStatus:CanSelectActionMenu</summary>
+<p>The registered wrapper calls a constant leaf. The result is independent of its inputs.</p><p class="meta">Win64 comparison cases · constant · <a href="../../Source/MadeInAbyss/Private/MIACharacterStatus.cpp">MIACharacterStatus.cpp line 907</a> · wrapper 0xe3aec0 · body 0x656280</p>
+<pre>int32 UMIACharacterStatus::CanSelectActionMenu(const EStatusActionItem Item) const {
+    return 1;
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+int MIACharacterStatus__CanSelectActionMenu(MIACharacterStatus *self,uchar Item)
+
+{
+  return 1;
+}
+
+</pre></details></details>
+<details class="method" data-area="constant"><summary><span>constant</span> MIACharacterStatus:GetShortcutIndex</summary>
+<p>The registered wrapper calls a constant leaf. The result is independent of its inputs.</p><p class="meta">Win64 comparison cases · constant · <a href="../../Source/MadeInAbyss/Private/MIACharacterStatus.cpp">MIACharacterStatus.cpp line 618</a> · wrapper 0xe3bf80 · body 0x6f4aa0</p>
+<pre>int32 UMIACharacterStatus::GetShortcutIndex(const int32 Index) {
+    return INDEX_NONE;
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+int MIACharacterStatus__GetShortcutIndex(MIACharacterStatus *self,int Index)
+
+{
+  return -1;
+}
+
+</pre></details></details>
+<details class="method" data-area="constant"><summary><span>constant</span> MIAPictureBookControl:GetShowHabitat</summary>
+<p>The registered wrapper calls a constant leaf. The result is independent of its inputs.</p><p class="meta">Win64 comparison cases · constant · <a href="../../Source/MadeInAbyss/Private/MIAPictureBookControl.cpp">MIAPictureBookControl.cpp line 110</a> · wrapper 0xeb5130 · body 0x89ac90</p>
+<pre>int32 UMIAPictureBookControl::GetShowHabitat() const {
+    return 5;
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+int MIAPictureBookControl__GetShowHabitat(MIAPictureBookControl *self)
+
+{
+  return 5;
+}
+
+</pre></details></details>
+<details class="method" data-area="constant"><summary><span>constant</span> MIAPlayerBase:CanAddEvenOneItem</summary>
+<p>The registered wrapper calls a constant leaf. The result is independent of its inputs.</p><p class="meta">Win64 comparison cases · constant · <a href="../../Source/MadeInAbyss/Private/MIAPlayerBase.cpp">MIAPlayerBase.cpp line 921</a> · wrapper 0xeb8f30 · body 0x5dd5d0</p>
+<pre>bool AMIAPlayerBase::CanAddEvenOneItem(const TArray&lt;FMIAItem&gt;&amp; List) {
+    return true;
+}</pre><details><summary>Ghidra pseudocode</summary><pre>
+bool MIAPlayerBase__CanAddEvenOneItem(MIAPlayerBase *self,void *List)
+
+{
+  return true;
+}
+
+</pre></details></details>
+<script>
+const field=document.querySelector('#q'), group=document.querySelector('#area');
+function filterList(){
+ let count=0;
+ for(const item of document.querySelectorAll('.method')){
+   item.hidden=!!((group.value && item.dataset.area!==group.value)||!item.textContent.toLowerCase().includes(field.value.toLowerCase().trim()));
+   if(!item.hidden)count++;
+ }
+ document.querySelector('#count').textContent=count+(count===1?' method':' methods');
+}
+field.addEventListener('input',filterList); group.addEventListener('change',filterList);
+</script></body></html>

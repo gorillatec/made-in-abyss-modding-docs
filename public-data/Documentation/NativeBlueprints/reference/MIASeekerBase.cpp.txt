@@ -1,0 +1,264 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASeekerBase:Dispatch_OnAttacked   [reconstructed]
+// void Dispatch_OnAttacked()
+// Source/MadeInAbyss/Private/MIASeekerBase.cpp line 399
+// Body RVA 0xD21010   Wrapper RVA 0xECD9A0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIASeekerBase__Dispatch_OnAttacked(MIASeekerBase *self)
+
+{
+  int iVar1;
+  char cVar2;
+  byte bVar3;
+  int iVar4;
+  longlong lVar5;
+  longlong *plVar6;
+  undefined8 uVar7;
+  int iVar8;
+  undefined1 *puVar9;
+  undefined1 *puVar10;
+  longlong lVar11;
+  int iVar12;
+  undefined1 auStack_a8 [32];
+  undefined1 auStack_88 [64];
+  undefined1 *puStack_48;
+  int iStack_40;
+  undefined4 uStack_3c;
+  ulonglong uStack_38;
+  
+  puVar9 = &self->field_0x768;
+  uStack_38 = _DAT_14463b1c8 ^ (ulonglong)auStack_a8;
+  iVar4 = *(int *)&self->field_0x770;
+  if (0 < iVar4) {
+    iVar12 = 0;
+    uVar7 = *(undefined8 *)puVar9;
+    puStack_48 = (undefined1 *)0x0;
+    iStack_40 = iVar4;
+    if (iVar4 == 0) {
+      uStack_3c = 4;
+    }
+    else {
+      FUN_140660490(auStack_88,iVar4,0);
+      puVar10 = auStack_88;
+      if (puStack_48 != (undefined1 *)0x0) {
+        puVar10 = puStack_48;
+      }
+      func_0x000143281ac9(puVar10,uVar7,(longlong)iVar4 << 4);
+    }
+    while ((-1 < iVar12 && (iVar12 < iStack_40))) {
+      lVar11 = (longlong)iVar12 * 0x10;
+      puVar10 = auStack_88;
+      if (puStack_48 != (undefined1 *)0x0) {
+        puVar10 = puStack_48;
+      }
+      puVar10 = puVar10 + lVar11;
+      cVar2 = func_0x00014103b690(*(undefined4 *)(puVar10 + 8),0);
+      if (((*(int *)(puVar10 + 0xc) == 0 && cVar2 != '\0') ||
+          (lVar5 = FUN_1412147f0(puVar10), lVar5 == 0)) ||
+         (lVar5 = func_0x0001411f7cc0(lVar5,*(undefined8 *)(puVar10 + 8)), lVar5 == 0)) {
+        puVar10 = auStack_88;
+        if (puStack_48 != (undefined1 *)0x0) {
+          puVar10 = puStack_48;
+        }
+        puVar10 = puVar10 + lVar11;
+        iVar4 = *(int *)(puVar10 + 0xc);
+        bVar3 = func_0x00014103b690(*(undefined4 *)(puVar10 + 8),0);
+        if (((iVar4 == 0 & bVar3) != 0) || (lVar11 = func_0x000141214850(puVar10), lVar11 == 0)) {
+          iVar4 = FUN_140650d70(puVar9);
+          if (iVar4 != -1) {
+            iVar1 = *(int *)&self->field_0x770;
+            iVar8 = (iVar1 - iVar4) + -1;
+            if (0 < iVar8) {
+              iVar8 = 1;
+            }
+            if (iVar8 != 0) {
+              func_0x000143281ac9((longlong)iVar4 * 0x10 + *(longlong *)puVar9,
+                                  (longlong)(iVar1 - iVar8) * 0x10 + *(longlong *)puVar9,
+                                  (longlong)iVar8 << 4);
+              iVar1 = *(int *)&self->field_0x770;
+            }
+            *(int *)&self->field_0x770 = iVar1 + -1;
+            FUN_1405edd90(puVar9);
+          }
+        }
+        iVar12 = iVar12 + 1;
+      }
+      else {
+        puVar10 = auStack_88;
+        if (puStack_48 != (undefined1 *)0x0) {
+          puVar10 = puStack_48;
+        }
+        plVar6 = (longlong *)FUN_1412147f0(puVar10 + lVar11);
+        uVar7 = FUN_1411f7cd0(plVar6,*(undefined8 *)(puVar10 + lVar11 + 8));
+        (**(code **)(*plVar6 + 0x210))(plVar6,uVar7,0);
+        iVar12 = iVar12 + 1;
+      }
+    }
+    if (puStack_48 != (undefined1 *)0x0) {
+      FUN_140f3d0b0();
+    }
+  }
+  FUN_14327c220(uStack_38 ^ (ulonglong)auStack_a8);
+  return;
+}
+
+// MIASeekerBase:GetCurrentDamageReactMontage   [adapter]
+// UAnimMontage* GetCurrentDamageReactMontage() const
+// Source/MadeInAbyss/Private/MIASeekerBase.cpp line 347
+// Body RVA 0xD21400   Wrapper RVA 0xECDC40
+// Looks up the normal montage by the holding tag. Similar-item redirection and special poses are not resolved. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIASeekerBase__GetCurrentDamageReactMontage(MIASeekerBase *self)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  void *pvVar3;
+  undefined8 uStackX_8;
+  undefined1 auStack_f8 [32];
+  longlong lStack_d8;
+  undefined8 uStack_c8;
+  
+  if (self->DamageReactInfoSet == (void *)0x0) {
+    return (void *)0x0;
+  }
+  (**(code **)(*(longlong *)&self->field_0x638 + 0x18))(&self->field_0x638,auStack_f8);
+  uStackX_8 = uStack_c8;
+  if (lStack_d8 != 0) {
+    FUN_140f3d0b0();
+  }
+  puVar1 = &self->field_0x4c0;
+  cVar2 = (**(code **)(*(longlong *)puVar1 + 0x18))(puVar1,_DAT_14466be88);
+  if (cVar2 == '\0') {
+    cVar2 = (**(code **)(*(longlong *)puVar1 + 0x18))(puVar1,_DAT_14466bf50);
+    if (cVar2 == '\0') {
+      cVar2 = (**(code **)(*(longlong *)puVar1 + 0x18))(puVar1,_DAT_14466bf80);
+      if (cVar2 != '\0') {
+        uStackX_8 = _DAT_14466bf80;
+      }
+    }
+    else {
+      cVar2 = (**(code **)(*(longlong *)puVar1 + 0x18))(puVar1,_DAT_14466bf60);
+      if (cVar2 == '\0') {
+        cVar2 = FUN_14218b6a0(&uStackX_8,0x14466c060);
+        if (cVar2 == '\0') {
+          cVar2 = FUN_14218b6a0(&uStackX_8,0x14466c058);
+          uStackX_8 = _DAT_14466c238;
+          if (cVar2 != '\0') {
+            uStackX_8 = _DAT_14466c240;
+          }
+        }
+        else {
+          uStackX_8 = _DAT_14466c248;
+        }
+      }
+      else {
+        cVar2 = FUN_14218b6a0(&uStackX_8,0x14466c060);
+        if (cVar2 == '\0') {
+          cVar2 = FUN_14218b6a0(&uStackX_8,0x14466c058);
+          uStackX_8 = _DAT_14466c258;
+          if (cVar2 != '\0') {
+            uStackX_8 = _DAT_14466c260;
+          }
+        }
+        else {
+          uStackX_8 = _DAT_14466c268;
+        }
+      }
+    }
+  }
+  else {
+    cVar2 = (**(code **)(*(longlong *)self + 0x928))(self);
+    if ((cVar2 == '\0') &&
+       (cVar2 = (**(code **)(*(longlong *)puVar1 + 0x18))(puVar1,_DAT_14466c300), cVar2 == '\0')) {
+      cVar2 = FUN_14218b6a0(&uStackX_8,0x14466c060);
+      if (cVar2 == '\0') {
+        cVar2 = FUN_14218b6a0(&uStackX_8,0x14466c058);
+        uStackX_8 = _DAT_14466c1c0;
+        if (cVar2 != '\0') {
+          uStackX_8 = _DAT_14466c1c8;
+        }
+      }
+      else {
+        uStackX_8 = _DAT_14466c1d0;
+      }
+    }
+    else {
+      cVar2 = FUN_14218b6a0(&uStackX_8,0x14466c060);
+      if (cVar2 == '\0') {
+        cVar2 = FUN_14218b6a0(&uStackX_8,0x14466c058);
+        uStackX_8 = _DAT_14466c1d8;
+        if (cVar2 != '\0') {
+          uStackX_8 = _DAT_14466c1e0;
+        }
+      }
+      else {
+        uStackX_8 = _DAT_14466c1e8;
+      }
+    }
+  }
+  pvVar3 = (void *)FUN_140c8e0a0(self->DamageReactInfoSet,&uStackX_8,self->field_0xa99);
+  return pvVar3;
+}
+
+// MIASeekerBase:GetCurrentDamageReactType   [reconstructed]
+// EMIADamageReactType GetCurrentDamageReactType() const
+// Source/MadeInAbyss/Private/MIASeekerBase.cpp line 343
+// Body RVA 0xECCAC0   Wrapper RVA 0xECDC70
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+uchar MIASeekerBase__GetCurrentDamageReactType(MIASeekerBase *self)
+
+{
+  return self->field_0xa99;
+}
+
+// MIASeekerBase:GetCurrentHoldingItemTag   [reconstructed]
+// FGameplayTag GetCurrentHoldingItemTag() const
+// Source/MadeInAbyss/Private/MIASeekerBase.cpp line 326
+// Body RVA 0xD217D0   Wrapper RVA 0xECDD00
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIASeekerBase__GetCurrentHoldingItemTag(MIASeekerBase *self,void *resultBuffer)
+
+{
+  undefined1 auStack_f8 [32];
+  longlong lStack_d8;
+  undefined8 uStack_c8;
+  
+  (**(code **)(*(longlong *)&self->field_0x638 + 0x18))(&self->field_0x638,auStack_f8);
+  *(undefined8 *)resultBuffer = uStack_c8;
+  if (lStack_d8 != 0) {
+    FUN_140f3d0b0();
+  }
+  return resultBuffer;
+}
+
+// MIASeekerBase:GetDyingAndDeathMontage   [adapter]
+// UAnimMontage* GetDyingAndDeathMontage(EMIASeekerDyingAndDeathType Type) const
+// Source/MadeInAbyss/Private/MIASeekerBase.cpp line 277
+// Body RVA 0xD21DC0   Wrapper RVA 0xECDF30
+// Looks up the normal montage by the holding tag. Similar-item redirection and special poses are not resolved.
+void * MIASeekerBase__GetDyingAndDeathMontage(MIASeekerBase *self,uchar Type)
+
+{
+  void *pvVar1;
+  undefined8 uStackX_8;
+  undefined1 auStack_f8 [32];
+  longlong lStack_d8;
+  undefined8 uStack_c8;
+  
+  if (self->DyingAndDeathInfoSet == (void *)0x0) {
+    return (void *)0x0;
+  }
+  (**(code **)(*(longlong *)&self->field_0x638 + 0x18))(&self->field_0x638,auStack_f8);
+  uStackX_8 = uStack_c8;
+  if (lStack_d8 != 0) {
+    FUN_140f3d0b0();
+  }
+  pvVar1 = (void *)FUN_140c8e200(self->DyingAndDeathInfoSet,&uStackX_8,Type);
+  return pvVar1;
+}

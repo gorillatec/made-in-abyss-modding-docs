@@ -1,0 +1,499 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// ListCursor:AddCsr   [reconstructed]
+// bool AddCsr(const int32 Value, const bool IsLoop)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 155
+// Body RVA 0xD281F0   Wrapper RVA 0xE07DE0
+// 
+bool ListCursor__AddCsr(ListCursor *self,int Value,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 *puVar3;
+  
+  iVar1 = *(int *)&self->field_0x30;
+  puVar3 = &self->field_0x28;
+  if (iVar1 < 2) {
+    return false;
+  }
+  if (Value < 0) {
+    if (!IsLoop) {
+      if (*(int *)&self->field_0x38 < 1) {
+        return false;
+      }
+      *(int *)&self->field_0x38 = *(int *)&self->field_0x38 + Value;
+      (**(code **)(*(longlong *)puVar3 + 8))();
+      return true;
+    }
+    iVar2 = *(int *)&self->field_0x38;
+    if (iVar2 == 0) {
+      *(int *)&self->field_0x38 = iVar1 + -1;
+      (**(code **)(*(longlong *)puVar3 + 8))();
+      return true;
+    }
+  }
+  else {
+    iVar2 = *(int *)&self->field_0x38;
+    if (IsLoop) {
+      if (iVar2 == iVar1 + -1) {
+        *(undefined4 *)&self->field_0x38 = 0;
+        (**(code **)(*(longlong *)puVar3 + 8))();
+        return true;
+      }
+    }
+    else if (iVar1 + -1 <= iVar2) {
+      return false;
+    }
+  }
+  *(int *)&self->field_0x38 = iVar2 + Value;
+  (**(code **)(*(longlong *)puVar3 + 8))();
+  return true;
+}
+
+// ListCursor:GetIndexOfIndicesWithMargin   [reconstructed]
+// int32 GetIndexOfIndicesWithMargin(const int32 Index, const int32 Margin)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 141
+// Body RVA 0xD282A0   Wrapper RVA 0xE07F30
+// 
+int ListCursor__GetIndexOfIndicesWithMargin(ListCursor *self,int Index,int Margin)
+
+{
+  int iVar1;
+  int *piVar2;
+  int *piVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  int *piStack_38;
+  int iStack_30;
+  int iStack_2c;
+  
+  iVar4 = 0;
+  iVar7 = 0;
+  iVar8 = 0;
+  piStack_38 = (int *)0x0;
+  piVar3 = (int *)0x0;
+  iStack_2c = 0;
+  iVar5 = 0;
+  iVar1 = *(int *)&self->field_0x34 + Margin * 2;
+  if (0 < iVar1) {
+    do {
+      iVar6 = (*(int *)&self->field_0x40 - Margin) + iVar5;
+      if (iVar6 < *(int *)&self->field_0x30) {
+        iStack_30 = iVar7 + 1;
+        if (iVar8 < iStack_30) {
+          FUN_1405eda70(&piStack_38,iVar7);
+          piVar3 = piStack_38;
+          iVar8 = iStack_2c;
+        }
+        piVar3[iVar7] = iVar6;
+        iVar7 = iStack_30;
+      }
+      iVar5 = iVar5 + 1;
+    } while (iVar5 < iVar1);
+  }
+  if (0 < iVar7) {
+    piVar2 = piVar3;
+    do {
+      if (*piVar2 == Index) goto LAB_140d28375;
+      iVar4 = iVar4 + 1;
+      piVar2 = piVar2 + 1;
+    } while (iVar4 < iVar7);
+  }
+  iVar4 = -1;
+LAB_140d28375:
+  if (piVar3 != (int *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return iVar4;
+}
+
+// ListCursor:GetListIndex   [reconstructed]
+// int32 GetListIndex() const
+// Source/MadeInAbyss/Private/ListCursor.cpp line 137
+// Body RVA 0x9CCD70   Wrapper RVA 0xB3F700
+// Shared implementation typed as FaceCursor:GetListIndex. Review this method’s own wrapper. This address serves 3 catalog entries. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int FaceCursor__GetListIndex(FaceCursor *self)
+
+{
+  return *(int *)&self->field_0x38;
+}
+
+// ListCursor:GetListIndices   [reconstructed]
+// TArray<int32> GetListIndices()
+// Source/MadeInAbyss/Private/ListCursor.cpp line 131
+// Body RVA 0xD28390   Wrapper RVA 0xE07FF0
+// 
+void * ListCursor__GetListIndices(ListCursor *self,void *resultBuffer)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = 0;
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  if (0 < *(int *)&self->field_0x30) {
+    do {
+      iVar1 = *(int *)((longlong)resultBuffer + 8);
+      *(int *)((longlong)resultBuffer + 8) = iVar1 + 1;
+      if (*(int *)((longlong)resultBuffer + 0xc) < iVar1 + 1) {
+        FUN_1405eda70(resultBuffer,iVar1);
+      }
+      *(int *)(*(longlong *)resultBuffer + (longlong)iVar1 * 4) = iVar2;
+      iVar2 = iVar2 + 1;
+    } while (iVar2 < *(int *)&self->field_0x30);
+  }
+  return resultBuffer;
+}
+
+// ListCursor:GetListSize   [reconstructed]
+// int32 GetListSize() const
+// Source/MadeInAbyss/Private/ListCursor.cpp line 127
+// Body RVA 0x6BD890   Wrapper RVA 0xDFC170
+// Shared implementation typed as BoxCursor:GetListSize. Review this method’s own wrapper. This address serves 2 catalog entries. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int BoxCursor__GetListSize(BoxCursor *self)
+
+{
+  return *(int *)&self->field_0x30;
+}
+
+// ListCursor:GetPageIndex   [reconstructed]
+// int32 GetPageIndex() const
+// Source/MadeInAbyss/Private/ListCursor.cpp line 123
+// Body RVA 0x9CC820   Wrapper RVA 0xDFC190
+// Shared implementation typed as BoxCursor:GetListIndex. Review this method’s own wrapper. This address serves 3 catalog entries. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int BoxCursor__GetListIndex(BoxCursor *self)
+
+{
+  return *(int *)&self->field_0x3c;
+}
+
+// ListCursor:GetPageListIndices   [reconstructed]
+// TArray<int32> GetPageListIndices()
+// Source/MadeInAbyss/Private/ListCursor.cpp line 115
+// Body RVA 0xD28400   Wrapper RVA 0xE08070
+// 
+void * ListCursor__GetPageListIndices(ListCursor *self,void *resultBuffer)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = 0;
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  if (0 < *(int *)&self->field_0x34) {
+    do {
+      iVar3 = *(int *)&self->field_0x40 + iVar2;
+      if (iVar3 < *(int *)&self->field_0x30) {
+        iVar1 = *(int *)((longlong)resultBuffer + 8);
+        *(int *)((longlong)resultBuffer + 8) = iVar1 + 1;
+        if (*(int *)((longlong)resultBuffer + 0xc) < iVar1 + 1) {
+          FUN_1405eda70(resultBuffer,iVar1);
+        }
+        *(int *)(*(longlong *)resultBuffer + (longlong)iVar1 * 4) = iVar3;
+      }
+      iVar2 = iVar2 + 1;
+    } while (iVar2 < *(int *)&self->field_0x34);
+  }
+  return resultBuffer;
+}
+
+// ListCursor:GetPageListIndicesWithMargin   [reconstructed]
+// TArray<int32> GetPageListIndicesWithMargin(const int32 Margin)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 97
+// Body RVA 0xD28520   Wrapper RVA 0xE081C0
+// 
+void * ListCursor__GetPageListIndicesWithMargin(ListCursor *self,void *resultBuffer,int Margin)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  iVar4 = 0;
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  iVar1 = *(int *)&self->field_0x34 + Margin * 2;
+  if (0 < iVar1) {
+    do {
+      iVar3 = (*(int *)&self->field_0x40 - Margin) + iVar4;
+      if (iVar3 < *(int *)&self->field_0x30) {
+        iVar2 = *(int *)((longlong)resultBuffer + 8);
+        *(int *)((longlong)resultBuffer + 8) = iVar2 + 1;
+        if (*(int *)((longlong)resultBuffer + 0xc) < iVar2 + 1) {
+          FUN_1405eda70(resultBuffer,iVar2);
+        }
+        *(int *)(*(longlong *)resultBuffer + (longlong)iVar2 * 4) = iVar3;
+      }
+      iVar4 = iVar4 + 1;
+    } while (iVar4 < iVar1);
+  }
+  return resultBuffer;
+}
+
+// ListCursor:GetPagePosition   [reconstructed]
+// int32 GetPagePosition() const
+// Source/MadeInAbyss/Private/ListCursor.cpp line 93
+// Body RVA 0xDD2C80   Wrapper RVA 0xDF8C90
+// Shared implementation typed as BoxCursor:GetPageIndex. Review this method’s own wrapper. This address serves 3 catalog entries. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int BoxCursor__GetPageIndex(BoxCursor *self)
+
+{
+  return *(int *)&self->field_0x40;
+}
+
+// ListCursor:GetPageSize   [reconstructed]
+// int32 GetPageSize() const
+// Source/MadeInAbyss/Private/ListCursor.cpp line 89
+// Body RVA 0x6BDE30   Wrapper RVA 0xDF8C10
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int ListCursor__GetPageSize(ListCursor *self)
+
+{
+  return *(int *)&self->field_0x34;
+}
+
+// ListCursor:Initialize   [reconstructed]
+// void Initialize(const int32 ListSize, const int32 PageSize, const int32 ListIndex)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 81
+// Body RVA 0xD285E0   Wrapper RVA 0xE08290
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void ListCursor__Initialize(ListCursor *self,int ListSize,int PageSize,int ListIndex)
+
+{
+  *(int *)&self->field_0x30 = ListSize;
+  *(undefined8 *)&self->field_0x3c = 0;
+  *(int *)&self->field_0x34 = PageSize;
+  *(int *)&self->field_0x38 = ListIndex;
+                    /* WARNING: Could not recover jumptable at 0x000140d285f8. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+  return;
+}
+
+// ListCursor:NextCsr   [reconstructed]
+// bool NextCsr(const bool IsLoop)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 74
+// Body RVA 0xD28640   Wrapper RVA 0xE08390
+// 
+bool ListCursor__NextCsr(ListCursor *self,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = *(int *)&self->field_0x30;
+  if ((1 < iVar1) && ((IsLoop || (*(int *)&self->field_0x38 < iVar1 + -1)))) {
+    *(int *)&self->field_0x38 = *(int *)&self->field_0x38 + 1;
+    iVar2 = *(int *)&self->field_0x38;
+    if (iVar1 <= iVar2) {
+      iVar2 = 0;
+    }
+    *(int *)&self->field_0x38 = iVar2;
+    (**(code **)(*(longlong *)&self->field_0x28 + 8))(&self->field_0x28);
+    return true;
+  }
+  return false;
+}
+
+// ListCursor:NextPage   [reconstructed]
+// bool NextPage(const bool IsLoop)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 61
+// Body RVA 0xD28690   Wrapper RVA 0xDF9140
+// 
+bool ListCursor__NextPage(ListCursor *self,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  if (*(int *)&self->field_0x30 < 2) {
+    return false;
+  }
+  iVar2 = *(int *)&self->field_0x30 + -1;
+  iVar1 = *(int *)&self->field_0x38;
+  if (IsLoop) {
+    if (iVar1 == iVar2) {
+      *(undefined4 *)&self->field_0x40 = 0;
+      *(undefined4 *)&self->field_0x38 = 0;
+      (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+      return true;
+    }
+  }
+  else if (iVar2 <= iVar1) {
+    return false;
+  }
+  *(int *)&self->field_0x40 = *(int *)&self->field_0x40 + *(int *)&self->field_0x34;
+  *(int *)&self->field_0x38 = *(int *)&self->field_0x34 + iVar1;
+  (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+  return true;
+}
+
+// ListCursor:NextPagePosition   [reconstructed]
+// bool NextPagePosition(const bool IsLoop)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 55
+// Body RVA 0xD286F0   Wrapper RVA 0xDF9000
+// 
+bool ListCursor__NextPagePosition(ListCursor *self,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  if ((*(int *)&self->field_0x30 <= *(int *)&self->field_0x34) ||
+     ((iVar3 = *(int *)&self->field_0x30 - *(int *)&self->field_0x34, !IsLoop &&
+      (iVar3 <= *(int *)&self->field_0x40)))) {
+    return false;
+  }
+  iVar1 = *(int *)&self->field_0x40 + 1;
+  iVar2 = 0;
+  if (iVar1 <= iVar3) {
+    iVar2 = iVar1;
+  }
+  iVar3 = *(int *)&self->field_0x34;
+  if (iVar3 < *(int *)&self->field_0x30) {
+    if (iVar2 < 0) {
+      iVar2 = 0;
+    }
+    else {
+      iVar1 = *(int *)&self->field_0x30 - iVar3;
+      if (iVar1 < iVar2) {
+        iVar2 = iVar1;
+      }
+    }
+    if (*(int *)&self->field_0x40 != iVar2) {
+      *(int *)&self->field_0x40 = iVar2;
+      if (*(int *)&self->field_0x38 < iVar2) {
+        *(int *)&self->field_0x38 = iVar2;
+        (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+        return true;
+      }
+      iVar2 = iVar3 + -1 + iVar2;
+      if (iVar2 < *(int *)&self->field_0x38) {
+        *(int *)&self->field_0x38 = iVar2;
+      }
+      (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+      return true;
+    }
+  }
+  return false;
+}
+
+// ListCursor:PrevCsr   [reconstructed]
+// bool PrevCsr(const bool IsLoop)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 48
+// Body RVA 0xD28770   Wrapper RVA 0xDF8F60
+// 
+bool ListCursor__PrevCsr(ListCursor *self,bool IsLoop)
+
+{
+  undefined1 *puVar1;
+  
+  if ((1 < *(int *)&self->field_0x30) && ((IsLoop || (0 < *(int *)&self->field_0x38)))) {
+    puVar1 = &self->field_0x38;
+    *(int *)puVar1 = *(int *)puVar1 + -1;
+    if (*(int *)puVar1 < 0) {
+      *(int *)&self->field_0x38 = *(int *)&self->field_0x30 + -1;
+    }
+    (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+    return true;
+  }
+  return false;
+}
+
+// ListCursor:PrevPage   [reconstructed]
+// bool PrevPage(const bool IsLoop)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 35
+// Body RVA 0xD287B0   Wrapper RVA 0xDF8990
+// 
+bool ListCursor__PrevPage(ListCursor *self,bool IsLoop)
+
+{
+  if ((1 < *(int *)&self->field_0x30) && ((IsLoop || (0 < *(int *)&self->field_0x38)))) {
+    if (*(int *)&self->field_0x38 == 0) {
+      *(int *)&self->field_0x38 = *(int *)&self->field_0x30 + -1;
+      (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+      return true;
+    }
+    *(int *)&self->field_0x40 = *(int *)&self->field_0x40 - *(int *)&self->field_0x34;
+    *(int *)&self->field_0x38 = *(int *)&self->field_0x38 - *(int *)&self->field_0x34;
+    (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+    return true;
+  }
+  return false;
+}
+
+// ListCursor:PrevPagePosition   [reconstructed]
+// bool PrevPagePosition(const bool IsLoop)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 30
+// Body RVA 0xD28810   Wrapper RVA 0xDF91E0
+// 
+bool ListCursor__PrevPagePosition(ListCursor *self,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  if ((*(int *)&self->field_0x30 <= *(int *)&self->field_0x34) ||
+     ((!IsLoop && (*(int *)&self->field_0x40 < 1)))) {
+    return false;
+  }
+  iVar1 = *(int *)&self->field_0x40 + -1;
+  iVar3 = *(int *)&self->field_0x30 - *(int *)&self->field_0x34;
+  if (-1 < iVar1) {
+    iVar3 = iVar1;
+  }
+  iVar1 = *(int *)&self->field_0x34;
+  if (iVar1 < *(int *)&self->field_0x30) {
+    if (iVar3 < 0) {
+      iVar3 = 0;
+    }
+    else {
+      iVar2 = *(int *)&self->field_0x30 - iVar1;
+      if (iVar2 < iVar3) {
+        iVar3 = iVar2;
+      }
+    }
+    if (*(int *)&self->field_0x40 != iVar3) {
+      *(int *)&self->field_0x40 = iVar3;
+      if (*(int *)&self->field_0x38 < iVar3) {
+        *(int *)&self->field_0x38 = iVar3;
+        (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+        return true;
+      }
+      iVar3 = iVar1 + -1 + iVar3;
+      if (iVar3 < *(int *)&self->field_0x38) {
+        *(int *)&self->field_0x38 = iVar3;
+      }
+      (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+      return true;
+    }
+  }
+  return false;
+}
+
+// ListCursor:SetListIndex   [reconstructed]
+// bool SetListIndex(const int32 Index)
+// Source/MadeInAbyss/Private/ListCursor.cpp line 16
+// Body RVA 0xD288B0   Wrapper RVA 0xE084D0
+// 
+bool ListCursor__SetListIndex(ListCursor *self,int Index)
+
+{
+  if ((Index < *(int *)&self->field_0x30) && (Index != *(int *)&self->field_0x38)) {
+    *(int *)&self->field_0x38 = Index;
+    (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+    return true;
+  }
+  return false;
+}

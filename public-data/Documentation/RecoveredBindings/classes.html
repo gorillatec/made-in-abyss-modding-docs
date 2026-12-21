@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><title>Class reference · Made in Abyss SDK</title>
+<style>
+:root{--ink:#15313b;--dim:#506975;--line:#d6e0de;--sea:#056960;--wash:#e0f1eb;--amber:#8a4f0c;--pale:#f8edda}
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}a{color:var(--sea);text-underline-offset:3px}button,select,input{font:inherit;border:1px solid #b4c8c3;background:white;color:inherit;border-radius:6px;padding:8px 12px;max-width:100%;min-width:0}button{cursor:pointer;font-weight:600}button:hover{background:var(--wash)}button:disabled{opacity:.45;cursor:auto}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e3a444;outline-offset:2px}input[type=search]{width:100%}
+header{background:#103640;color:white}.bar{max-width:1660px;margin:auto;padding:17px 30px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header b,.caps{font:600 12px/1.45 Consolas,monospace;letter-spacing:.1em;text-transform:uppercase}header b,header a{color:#a9e7d6}header nav{display:flex;flex-wrap:wrap;gap:20px}
+main{display:grid;grid-template-columns:320px minmax(0,1fr);gap:24px;margin:auto;padding:24px 30px 36px;max-width:1660px}main>*{min-width:0}
+h1{font:normal 36px/1.2 Georgia,serif;margin:0 0 16px}h2{font:normal clamp(28px,3vw,42px)/1.18 Georgia,serif;letter-spacing:-.02em;margin:9px 0;overflow-wrap:anywhere}h3{margin:0;font-size:18px}
+label{display:block;font-size:13px;color:var(--dim);font-weight:600;margin-bottom:11px}label select,label input{display:block;margin-top:4px;width:100%;font-weight:400;font-size:15px;color:var(--ink)}.meta{color:var(--dim);font-size:13px}
+#toc{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 26px);display:flex;flex-direction:column}#list{border-block:1px solid var(--line);overflow:auto;min-height:100px;margin-top:12px;scrollbar-width:thin}#list a{display:block;text-decoration:none;padding:10px 9px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;color:var(--ink)}#list a:hover,#list a[aria-current]{background:var(--wash)}#list a[aria-current]{box-shadow:inset 3px 0 #00816d}#list b{font-weight:600;display:block;font-size:14px}
+#list small{color:var(--dim);display:block}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.line{justify-content:space-between}#pager{padding-top:10px}.sheet{background:white;border:1px solid var(--line);border-radius:8px;padding:24px 26px;overflow-wrap:anywhere}.caps{color:var(--sea)}
+.hierarchy-tree{margin:6px 0 0;padding:0;list-style:none;font:14px/1.6 Consolas,monospace}.hierarchy-tree li{overflow-wrap:anywhere}.hierarchy-tree .branch{white-space:pre;color:#819994}.hierarchy-tree .current{font-weight:700;color:var(--ink)}
+.inherited-member{color:#66757b;background:#f6f8f7}.inherited-member a{color:#246d66}.inherited-member td.hot{background:#f5f1e8}.inherited-member pre{background:#edf1f0;border-left-color:#a1b7b2;color:#52646c}.declared-from{font-size:12px;color:#687d83;font-weight:400}.member-heading a{font-weight:600}.hierarchy-note{margin-top:4px;color:#6b410e;font-size:13px}
+.recovery-evidence{margin:10px 0;padding:10px 12px;border:1px solid #d6e0de;border-radius:5px}.recovery-entry{padding:8px 0;border-top:1px solid #e4ecea;font-size:13px}.recovery-entry p{margin:6px 0}.recovery-entry a{font-weight:600}
+#path,code,pre,.mono{font:14px/1.5 Consolas,"Courier New",monospace;overflow-wrap:anywhere;white-space:pre-wrap}#path{color:var(--dim)}.hierarchy{padding:13px 0 0}.sep{color:#819994;margin:0 6px}#kids{margin-top:10px}summary{cursor:pointer;color:var(--sea);font-weight:600}
+#note{padding:12px 15px;background:#eaf2ed;border-radius:5px;margin:16px 0 14px;font-size:14px}#note.warn{background:var(--pale);color:#6b410e}#note strong{font-weight:600}#info{display:flex;gap:4px;flex-direction:column}
+#tabs{border-bottom:1px solid var(--line);margin:19px 0 14px}#tabs button{border:none;border-bottom:3px solid transparent;border-radius:0;color:var(--dim);padding:10px 12px 9px;font-size:15px}#tabs button[aria-pressed=true]{border-color:var(--sea);color:var(--sea)}
+#tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:0 0 10px}#filter{max-width:400px;flex:1 1 230px}#tools label{display:flex;gap:7px;align-items:center;margin:0}#tools input[type=checkbox]{margin:0;width:16px;height:16px}#tools [hidden]{display:none}#count{margin-bottom:10px}
+table{border-collapse:collapse;width:100%;font-size:14px;table-layout:fixed}td,th{text-align:left;border-bottom:1px solid var(--line);padding:12px 8px;vertical-align:top;overflow-wrap:anywhere}
+th{text-transform:uppercase;font-size:11px;letter-spacing:.06em;color:var(--dim);background:#f2f6f4}td:first-child{font-weight:600}td code{font-size:13px}td .meta{margin-top:3px;font-weight:400}td a{font-weight:400}td.hot{color:var(--amber);background:#fff8ed}.sub{padding:5px 0;font-size:13px}td small{color:var(--dim)}.method{padding:14px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.method b{font-size:16px}.method pre{margin:8px 0;background:#f3f6f5;border-left:3px solid #69b8a7;padding:10px 14px}.method summary{font-size:14px}.method-row{display:grid;grid-template-columns:minmax(100px,1fr) 1.4fr minmax(65px,1fr);gap:10px;border-bottom:1px solid #edf2f2;padding:6px}
+.empty{padding:18px 4px;color:var(--dim)}.minor{padding:8px 0 0}.foot{margin:23px 0 0;font-size:13px;color:var(--dim)}#detail[aria-busy=true]{opacity:.6}#problem{background:#ffefe2;padding:15px;color:#784500}
+@media(max-width:1000px){main{padding:17px;gap:16px;grid-template-columns:265px minmax(0,1fr)}.sheet{padding:16px}h1{font-size:31px}.bar{padding:15px 18px}th,td{padding:10px 6px}}
+@media(max-width:770px){main{display:block;padding:14px}#toc{position:static;max-height:none}#list{max-height:165px}h1{font-size:29px;margin-bottom:12px}.sheet{margin-top:16px;padding:14px}header nav{font-size:13px;gap:13px}#tabs{gap:0}#tabs button{padding:9px 8px;font-size:14px}.wide{display:none}thead{display:none}table,tbody,tr,td{display:block;width:100%}tr{padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:4px 3px}td:before{content:attr(data-field);display:block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim);font-weight:600}.method-row{grid-template-columns:1fr 1fr}.method-row small{grid-column:span 2}.bar{gap:7px}.row{gap:6px}}
+</style></head>
+<body>
+<header><div class="bar"><b>Made in Abyss · SDK / Native types</b><nav><a href="index.html">Script bindings</a><a href="../RecoveredLogic/index.html">Blueprint logic</a><a href="README.html">Sources</a></nav></div></header>
+<main>
+<aside id="toc"><h1>Class reference</h1>
+<label>Find a type or member<input id="query" type="search" autocomplete="off" placeholder="Class, field, function, enum"></label>
+<label>Module<select id="mod"><option value="*">All modules</option><option value="MadeInAbyss" selected>MadeInAbyss</option></select></label>
+<label>Evidence<select id="source"><option value="*">All types</option><option value="both">Editor and runtime</option><option value="runtime">Runtime snapshot only</option><option value="editor">Editor only</option><option value="cache">Cache or path only</option><option value="diff">Different field offsets</option></select></label>
+<div id="status" class="meta" aria-live="polite"></div><nav id="list" aria-label="Types"></nav>
+<div class="row line" id="pager"><button id="prev">Previous</button><span id="pages" class="meta"></span><button id="next">Next</button></div></aside>
+<section id="detail" class="sheet"><div id="problem" role="alert" hidden></div><div id="classinfo">
+<div class="row line"><span id="module" class="caps"></span><span id="evidence" class="meta"></span></div>
+<h2 id="title"></h2><div id="path"></div><div id="chain" class="hierarchy"></div><details id="kids"><summary></summary><div class="minor" id="childlist"></div></details>
+<p id="note"></p><div id="info" class="meta"></div>
+<div id="tabs" class="row" aria-label="Class members"></div>
+<div id="tools"><input type="search" aria-label="Filter members" id="filter" placeholder="Filter this type"><label><input type="checkbox" id="inherit" checked>Show inherited members</label><label id="diflabel"><input type="checkbox" id="dif">Different offsets</label></div>
+<div id="count" class="meta" aria-live="polite"></div><div id="records"></div>
+<div id="recovery-status" class="meta" role="status"></div>
+<div class="foot">Inherited members are shaded and link to their declaring class. Reflection data includes members with different access flags. A listed member is not necessarily callable from Lua. Runtime and editor parent chains can differ. The snapshot is from an older local game session. The editor is UE 4.25.4 with the authoring SDK. A matching offset alone does not validate the live game layout.</div>
+</div></section>
+</main>
+<script src="classes.js"></script>
+<script src="recovery.js"></script>
+<script src="recovery-renderer.js"></script>
+
+<script>
+'use strict';
+const $=id=>document.getElementById(id),el=(tag,text,cls)=>{const v=document.createElement(tag);if(text!=null)v.textContent=text;if(cls)v.className=cls;return v};
+const link=(text,url)=>{const n=el('a',text);n.href=url;return n};
+const label={runtime:'Older runtime snapshot',editor:'SDK editor',both:'Runtime snapshot and editor',cache:'Cache or header path only'};
+const listing=window.sdkClasses.map(a=>({path:a[0],name:a[0].split('.')[1],module:a[0].slice(8).split('.')[0],kind:a[1],source:a[2],key:a[3],fields:a[4],methods:a[5],entries:a[6],different:a[7],terms:[a[0],a[8],a[9],a[10]].join(' ').toLowerCase()}));
+const known=new Map(listing.map(r=>[r.path.toLowerCase(),r]));
+for(const [path,methods] of Object.entries(window.sdkRecovery||{})){
+ let row=known.get(path.toLowerCase());
+ if(!row){const full=path.slice(8).split('.');if(full.length!==2)continue;
+  row={path,name:full[1],module:full[0],kind:'Recovery catalog',source:'cache',key:null,fields:0,methods:0,entries:0,different:0,terms:path.toLowerCase(),synthetic:true};
+  listing.push(row);known.set(path.toLowerCase(),row)}
+ row.terms+=' '+Object.keys(methods).join(' ').toLowerCase();
+}
+const by=known,loaded=new Map(),pending=new Map();
+const fmt=n=>n.toLocaleString('en-US'),hint=x=>x==null?'—':String(x),short=p=>p.split('.').pop(),offset=v=>v==null?'—':v+'  /  0x'+v.toString(16).toUpperCase(),ref=p=>'#'+encodeURIComponent(p);
+let rows=[],page=0,cur=null,record=null,ancestors=[],ancestryNotes=[],tab='fields',epoch=0;const per=50;
+$('recovery-status').textContent='Recovery references are updated with this website.';
+for(const s of [...new Set(listing.map(r=>r.module))].sort())if(s!=='MadeInAbyss')$('mod').append(new Option(s,s));
+function table(labels,widths){const box=el('table'),heads=el('thead'),body=el('tbody'),top=el('tr');labels.forEach((l,i)=>{const h=el('th',l);h.scope='col';h.style.width=widths[i]+'%';top.append(h)});heads.append(top);box.append(heads,body);$('records').append(box);return cells=>{const tr=el('tr');cells.forEach((val,i)=>{const cell=el('td');cell.dataset.field=labels[i];for(const v of Array.isArray(val)?val:[val])if(v!=null)cell.append(v);tr.append(cell)});body.append(tr);return tr}}
+const typeLink=p=>by.has(p.toLowerCase())?link(short(p),ref(by.get(p.toLowerCase()).path)):el('span',short(p));
+function family(out,list){out.replaceChildren();list.forEach((k,i)=>{if(i)out.append(el('span','·','sep'));out.append(typeLink(k))})}
+function query(auto=false){
+ const v=$('query').value.trim().toLowerCase(),terms=v.split(/\s+/),m=$('mod').value,s=$('source').value;
+ rows=listing.filter(x=>(m==='*'||m===x.module)&&(s==='*'||(s==='diff'?x.different>0:x.source===s))&&terms.every(t=>x.terms.includes(t)));
+ const score=x=>x.name.toLowerCase()===v?0:x.name.toLowerCase().startsWith(v)?1:x.path.toLowerCase().includes(v)?2:3;
+ rows.sort((a,b)=>(v?score(a)-score(b):0)||a.name.localeCompare(b.name)||a.module.localeCompare(b.module));
+ page=0;drawList();if(auto&&rows.length)openType(rows[0],false);
+}
+function drawList(){
+ $('status').textContent=fmt(rows.length)+' types';$('prev').disabled=page===0;$('next').disabled=(page+1)*per>=rows.length;$('pages').textContent=rows.length?(page+1)+' / '+Math.ceil(rows.length/per):'';
+ const dst=$('list');dst.replaceChildren();if(!rows.length)dst.append(el('p','No matches in this module. Try all modules.','empty'));
+ for(const r of rows.slice(page*per,page*per+per)){const a=link('',ref(r.path));a.dataset.id=r.path;if(cur===r)a.setAttribute('aria-current','true');a.append(el('b',r.name),el('small',r.module+' · '+r.kind));dst.append(a)}
+ dst.scrollTop=0
+}
+window.receiveTypes=(key,data)=>{loaded.set(key,data);pending.get(key)?.resolve(data);pending.delete(key)};
+function load(key){if(loaded.has(key))return Promise.resolve(loaded.get(key));if(pending.has(key))return pending.get(key).promise;
+ let resolve,reject;const promise=new Promise((a,b)=>{resolve=a;reject=b});pending.set(key,{promise,resolve});const s=el('script');s.src='classes/'+key+'.js';s.onerror=()=>{pending.delete(key);reject(Error('Cannot load the local class data. Keep this HTML file with its classes folder.'))};document.head.append(s);return promise}
+function memberRef(path,kind,name){return ref(path)+'?tab='+encodeURIComponent(kind)+'&member='+encodeURIComponent(name)}
+function sourceMember(path,kind,name){const a=link(name,memberRef(path,kind,name));a.title='Open '+name+' on its declaring class '+short(path);return a}
+async function loadParents(r,id){
+ const chain=[],notes=[],seen=new Set([r.path.toLowerCase()]);let current=r;
+ while(current.rtParent||current.edParent){
+  if(current.rtParent&&current.edParent&&current.rtParent.toLowerCase()!==current.edParent.toLowerCase()) notes.push(short(current.path)+' has different runtime and editor parents. This tree follows the runtime parent. Editor parent: '+short(current.edParent)+'.');
+  const path=current.rtParent||current.edParent,key=path.toLowerCase();
+  if(seen.has(key)){notes.push('A parent cycle was found at '+path+'.');break}
+  seen.add(key);const row=by.get(key);
+  if(!row){notes.push('Parent data is unavailable for '+path+'.');break}
+  try{const data=await load(row.key);if(id!==epoch)return null;const parent=data[row.path];
+   if(!parent){notes.push('Parent record is unavailable for '+path+'.');break}
+   chain.push(parent);current=parent;
+  }catch(error){notes.push('Could not load '+path+': '+error.message);break}
+ }
+ return {chain,notes};
+}
+function drawHierarchy(r){
+ const p=$('chain');p.replaceChildren();const all=[...ancestors].reverse().concat([r]);
+ if(all.length>1){p.append(el('div','Inheritance','meta'));const tree=el('ol',null,'hierarchy-tree');
+  all.forEach((item,i)=>{const li=el('li');if(i)li.append(el('span','    '.repeat(i-1)+'└── ','branch'));
+   const text=item.alias||short(item.path);li.append(item===r?el('span',text,'current'):link(text,ref(item.path)));tree.append(li)});p.append(tree)}
+ for(const note of ancestryNotes)p.append(el('div',note,'hierarchy-note'));
+ p.hidden=!p.childNodes.length;
+}
+function directMembers(owner,kind,inherited){
+ const rows=owner[kind].map(value=>({value,owner,inherited,recoveryOnly:false}));
+ if(kind==='methods'){
+  const seen=new Set(owner.methods.map(v=>v[0].toLowerCase()));
+  for(const [name,entries] of Object.entries((window.sdkRecovery||{})[owner.path]||{})){
+   if(seen.has(name.toLowerCase()))continue;
+   const declaration=entries.find(e=>e.declaration)?.declaration||'';
+   rows.push({value:[name,null,null,[],[],null,null,declaration],owner,inherited,recoveryOnly:true});
+  }
+ }
+ return rows;
+}
+function memberRows(kind){
+ const rows=directMembers(record,kind,false);
+ if(kind!=='entries'&&$('inherit').checked){for(const owner of ancestors)rows.push(...directMembers(owner,kind,true))}
+ return rows;
+}
+function listEntry(x,tabName){const n=el('button',tabName+'  '+fmt(x));n.setAttribute('aria-pressed',tab===tabName.toLowerCase()?'true':'false');n.onclick=()=>{tab=tabName.toLowerCase();$('filter').value='';$('dif').checked=false;drawMembers()};$('tabs').append(n)}
+function drawMembers(){
+ if(!record)return;
+ $('tabs').replaceChildren();listEntry(memberRows('fields').length,'Fields');listEntry(memberRows('methods').length,'Methods');if(record.entries.length)listEntry(record.entries.length,'Entries');
+ $('diflabel').hidden=tab!=='fields';const q=$('filter').value.trim().toLowerCase();
+ const all=memberRows(tab);const matches=all.filter(({value:r,owner})=>(!q||JSON.stringify(r).toLowerCase().includes(q)||owner.path.toLowerCase().includes(q))&&(tab!=='fields'||!$('dif').checked||(r[3]!=null&&r[4]!=null&&r[3]!==r[4])));
+ $('count').textContent=fmt(matches.length)+' of '+fmt(all.length)+' '+tab+($('inherit').checked&&tab!=='entries'?' · '+fmt(directMembers(record,tab,false).length)+' listed here':'');
+ const target=$('records');target.replaceChildren();if(!matches.length){target.append(el('div','No matching members on this type.','empty'));return}
+ if(tab==='fields'){
+  const add=table(['Field','Type','Snapshot offset','Editor offset'],[32,26,21,21]);
+  for(const {value:[name,cpp,kind,ro,eo,mask,line,size,flags,binding,at,declaration],owner,inherited}of matches){
+   const title=el('div',null,'member-heading');title.append(inherited?sourceMember(owner.path,'fields',name):el('span',name));if(inherited)title.append(el('div','Inherited from '+(owner.alias||short(owner.path)),'declared-from'));const tiny=el('div',flags.filter(f=>['BlueprintVisible','BlueprintReadOnly','Net','RepNotify','Transient','Config'].includes(f)).join(' · '),'meta');
+   if(binding){if(tiny.textContent)tiny.append(document.createElement('br'));tiny.append(link('Binding','index.html#'+encodeURIComponent(binding)))}
+   const type=el('div');type.append(el('code',cpp||kind));if(cpp!==kind)type.append(el('div',kind,'meta'));
+   if(declaration){const h=el('details');h.append(el('summary','SDK line '+at),el('pre',declaration));type.append(h)}
+   const tr=add([[title,tiny],type,[el('code',offset(ro)),el('div',line?'Line '+fmt(line)+(mask!=null?' · mask 0x'+mask.toString(16):''):'','meta')],[el('code',offset(eo)),el('div',size!=null?size+' B per element':'','meta')]]);
+   if(inherited)tr.classList.add('inherited-member');if(ro!=null&&eo!=null&&ro!==eo){tr.cells[2].className='hot';tr.cells[3].className='hot'}
+  }
+ }else if(tab==='methods'){
+  for(const {value:[name,line,sz,flags,parameters,binding,at,decl],owner,inherited,recoveryOnly}of matches){
+   const box=el('article',null,inherited?'method inherited-member':'method'),bar=el('div',null,'row line member-heading');bar.append(inherited?sourceMember(owner.path,'methods',name):el('b',name));if(inherited)bar.append(el('span','Inherited from '+(owner.alias||short(owner.path)),'declared-from'));if(binding)bar.append(link('Script signature','index.html#'+encodeURIComponent(binding)));box.append(bar);
+   const bits=[recoveryOnly?'From recovery catalog · absent from reflection survey':'',line?'Snapshot line '+fmt(line):'',sz!=null?'Editor parameter block '+sz+' B':'',...flags].filter(Boolean);box.append(el('div',bits.join(' · '),'meta'));
+   if(decl)box.append(el('pre',decl));
+   if(parameters.length){const ds=el('details');ds.append(el('summary','Parameters and return value ('+parameters.length+')'));for(const p of parameters){const row=el('div',null,'method-row');row.append(el('code',p[0]),el('code',p[1]),el('small',p[2]+(p[3]!=null?' · default '+p[3]:'')));ds.append(row)}box.append(ds)}if(window.renderRecoveryEvidence)window.renderRecoveryEvidence(box,owner.path,name);target.append(box)
+  }
+ }else{const add=table(['Entry','Snapshot','Editor','Source line'],[53,15,15,17]);for(const {value:[n,v,e,l]}of matches)add([el('code',n),hint(v),hint(e),hint(l)])}
+}
+async function openType(row,scroll){
+ if(!row)return;const id=++epoch;cur=row;const ordinal=rows.indexOf(row);
+ if(ordinal!==-1&&Math.floor(ordinal/per)!==page){page=Math.floor(ordinal/per);drawList()}
+ for(const a of $('list').children){if(a.dataset.id===row.path)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')}
+ $('detail').setAttribute('aria-busy','true');$('problem').hidden=true;
+ try{
+  const data=row.synthetic?{[row.path]:{path:row.path,kind:row.kind,source:'cache',alias:row.name,rtParent:null,edParent:null,fields:[],methods:[],entries:[],children:[],size:null,script:null,sdk:null,header:null,at:null}}:await load(row.key);if(id!==epoch)return;const r=data[row.path];if(!r)throw Error('Class record is unavailable: '+row.path);const parents=await loadParents(r,id);if(id!==epoch||!parents)return;record=r;ancestors=parents.chain;ancestryNotes=parents.notes;
+  $('module').textContent=row.module+' / '+r.kind;$('title').textContent=r.alias||short(r.path);$('path').textContent=r.path;$('evidence').textContent=label[r.source];
+  drawHierarchy(r);$('kids').hidden=!r.children.length;$('kids').open=false;$('kids').firstElementChild.textContent=r.children.length+' derived types';family($('childlist'),r.children);
+  const note=$('note');note.classList.toggle('warn',row.different>0);note.textContent=row.different?'Field offsets differ in '+row.different+' of '+row.fields+' declared rows. Use the field name and confirm the layout in the target build.':row.synthetic?'This class was found in a recovery catalog. Its reflection data and parent types are not yet available in the class survey.':r.source==='cache'?'No reflected declaration was available in either survey. See script bindings for the original cache records.':'Offsets are in bytes relative to the declaring object. The two surveys describe different builds.';
+  const sub=$('info');sub.replaceChildren();
+  if(r.script){const b=el('div');b.append(link('Original script  ·  '+r.script[0]+'  ·  line '+r.script[1],'../RecoveredLogic/scripts.html#source/'+encodeURIComponent(r.script[0])+'/'+r.script[1]));sub.append(b)}
+  if(r.sdk){const b=el('div');b.append(link(r.sdk,'../../'+r.sdk));sub.append(b)}
+  if(r.header)sub.append(el('div','Original header  ·  '+r.header));
+  if(r.at||r.size!=null)sub.append(el('div',[r.at?'Snapshot line '+fmt(r.at):'',r.size!=null?'Editor size '+r.size+' B  ·  alignment '+r.align+' B':''].filter(Boolean).join('   /   ')));
+  const q=$('query').value.trim().toLowerCase();tab=r.entries.length?'entries':r.fields.length?'fields':'methods';
+  if(q&&!row.name.toLowerCase().includes(q)){const found=['fields','methods','entries'].find(key=>directMembers(r,key,false).some(x=>x.value[0].toLowerCase().includes(q)));if(found)tab=found}
+  $('dif').checked=false;const params=new URLSearchParams(location.hash.split('?').slice(1).join('?'));const focus=params.get('member');const focusedTab=params.get('tab');if(focus&&['fields','methods','entries'].includes(focusedTab)){tab=focusedTab;$('filter').value=focus}else $('filter').value='';drawMembers();
+  if(scroll)window.scrollTo(0,window.innerWidth<771?$('detail').offsetTop-8:0);
+ }catch(error){$('problem').hidden=false;$('problem').textContent=error.message}
+ finally{if(id===epoch)$('detail').setAttribute('aria-busy','false')}
+}
+function navigate(first){
+ let path='';try{path=decodeURIComponent(location.hash.slice(1).split('?')[0])}catch{}
+ const row=by.get(path.toLowerCase())||by.get('/script/madeinabyss.miaaicontrollerbase');
+ if(!rows.includes(row)){$('mod').value=row.module;$('query').value='';$('source').value='*';query()}
+ openType(row,!first)
+}
+$('list').onclick=e=>{const a=e.target.closest('a');if(a&&location.hash===a.getAttribute('href')){e.preventDefault();navigate(false)}};
+$('prev').onclick=()=>{page--;drawList()};$('next').onclick=()=>{page++;drawList()};
+$('query').oninput=()=>query(true);$('mod').onchange=()=>query(true);$('source').onchange=()=>query(true);
+$('filter').oninput=drawMembers;$('dif').onchange=drawMembers;$('inherit').onchange=drawMembers;window.addEventListener('hashchange',()=>navigate(false));query();navigate(true);
+</script></body></html>

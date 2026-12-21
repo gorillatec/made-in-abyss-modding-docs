@@ -1,0 +1,146 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// FaceCursor:GetListIndex   [reconstructed]
+// int32 GetListIndex() const
+// Source/MadeInAbyss/Private/FaceCursor.cpp line 54
+// Body RVA 0x9CCD70   Wrapper RVA 0xB3F700
+// This address serves 3 catalog entries. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int FaceCursor__GetListIndex(FaceCursor *self)
+
+{
+  return *(int *)&self->field_0x38;
+}
+
+// FaceCursor:GetPageIndex   [reconstructed]
+// int32 GetPageIndex() const
+// Source/MadeInAbyss/Private/FaceCursor.cpp line 46
+// Body RVA 0x9CC820   Wrapper RVA 0xDFC190
+// Shared implementation typed as BoxCursor:GetListIndex. Review this method’s own wrapper. This address serves 3 catalog entries. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int BoxCursor__GetListIndex(BoxCursor *self)
+
+{
+  return *(int *)&self->field_0x3c;
+}
+
+// FaceCursor:GetPagePosition   [reconstructed]
+// int32 GetPagePosition() const
+// Source/MadeInAbyss/Private/FaceCursor.cpp line 42
+// Body RVA 0xDD2C80   Wrapper RVA 0xDF8C90
+// Shared implementation typed as BoxCursor:GetPageIndex. Review this method’s own wrapper. This address serves 3 catalog entries. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int BoxCursor__GetPageIndex(BoxCursor *self)
+
+{
+  return *(int *)&self->field_0x40;
+}
+
+// FaceCursor:GetShowList   [reconstructed]
+// TArray<int32> GetShowList(const int32 Margin)
+// Source/MadeInAbyss/Private/FaceCursor.cpp line 28
+// Body RVA 0xD27F40   Wrapper RVA 0xDFC1B0
+// 
+void * FaceCursor__GetShowList(FaceCursor *self,void *resultBuffer,int Margin)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  ulonglong uVar5;
+  
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  iVar4 = *(int *)&self->field_0x40 - Margin;
+  uVar1 = *(int *)&self->field_0x34 + Margin * 2;
+  if (iVar4 < 0) {
+    iVar4 = iVar4 + *(int *)&self->field_0x30;
+  }
+  if (0 < (int)uVar1) {
+    uVar5 = (ulonglong)uVar1;
+    do {
+      iVar2 = *(int *)&self->field_0x30;
+      iVar3 = iVar4;
+      if (iVar2 < 1) {
+        iVar3 = 0;
+      }
+      else {
+        for (; iVar2 <= iVar3; iVar3 = iVar3 - iVar2) {
+        }
+      }
+      iVar2 = *(int *)((longlong)resultBuffer + 8);
+      *(int *)((longlong)resultBuffer + 8) = iVar2 + 1;
+      if (*(int *)((longlong)resultBuffer + 0xc) < iVar2 + 1) {
+        FUN_1405eda70(resultBuffer,iVar2);
+      }
+      iVar4 = iVar4 + 1;
+      *(int *)(*(longlong *)resultBuffer + (longlong)iVar2 * 4) = iVar3;
+      uVar5 = uVar5 - 1;
+    } while (uVar5 != 0);
+  }
+  return resultBuffer;
+}
+
+// FaceCursor:Initialize   [reconstructed]
+// void Initialize(const int32 ListSize, const int32 PageSize, const int32 ListIndex)
+// Source/MadeInAbyss/Private/FaceCursor.cpp line 20
+// Body RVA 0xD27FE0   Wrapper RVA 0xDFC280
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void FaceCursor__Initialize(FaceCursor *self,int ListSize,int PageSize,int ListIndex)
+
+{
+  *(int *)&self->field_0x30 = ListSize;
+  *(undefined8 *)&self->field_0x3c = 0;
+  *(int *)&self->field_0x34 = PageSize;
+  *(int *)&self->field_0x38 = ListIndex;
+                    /* WARNING: Could not recover jumptable at 0x000140d27ffd. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*(longlong *)&self->field_0x28 + 8))(&self->field_0x28,0xffffffff);
+  return;
+}
+
+// FaceCursor:NextCsr   [reconstructed]
+// bool NextCsr(const bool IsLoop)
+// Source/MadeInAbyss/Private/FaceCursor.cpp line 13
+// Body RVA 0xD28010   Wrapper RVA 0xDFC380
+// 
+bool FaceCursor__NextCsr(FaceCursor *self,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = *(int *)&self->field_0x30;
+  if ((1 < iVar1) && ((IsLoop || (*(int *)&self->field_0x38 < iVar1 + -1)))) {
+    *(int *)&self->field_0x38 = *(int *)&self->field_0x38 + 1;
+    iVar2 = *(int *)&self->field_0x38;
+    if (iVar1 <= iVar2) {
+      iVar2 = 0;
+    }
+    *(int *)&self->field_0x38 = iVar2;
+    (**(code **)(*(longlong *)&self->field_0x28 + 8))(&self->field_0x28,1);
+    return true;
+  }
+  return false;
+}
+
+// FaceCursor:PrevCsr   [reconstructed]
+// bool PrevCsr(const bool IsLoop)
+// Source/MadeInAbyss/Private/FaceCursor.cpp line 6
+// Body RVA 0xD28060   Wrapper RVA 0xDFC410
+// 
+bool FaceCursor__PrevCsr(FaceCursor *self,bool IsLoop)
+
+{
+  undefined1 *puVar1;
+  
+  if ((1 < *(int *)&self->field_0x30) && ((IsLoop || (0 < *(int *)&self->field_0x38)))) {
+    puVar1 = &self->field_0x38;
+    *(int *)puVar1 = *(int *)puVar1 + -1;
+    if (*(int *)puVar1 < 0) {
+      *(int *)&self->field_0x38 = *(int *)&self->field_0x30 + -1;
+    }
+    (**(code **)(*(longlong *)&self->field_0x28 + 8))(&self->field_0x28,0);
+    return true;
+  }
+  return false;
+}

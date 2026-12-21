@@ -1,0 +1,292 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIACookingControl:GetRecipetList   [adapter]
+// TArray<int32> GetRecipetList() const
+// Source/MadeInAbyss/Private/MIACookingControl.cpp line 48
+// Body RVA 0xDE44C0   Wrapper RVA 0xE400C0
+// Reads initialized recipe flags and supplied character status. No save or skill service is invoked.
+void * MIACookingControl__GetRecipetList(MIACookingControl *self,void *resultBuffer)
+
+{
+  int ID;
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  longlong lVar5;
+  int iVar6;
+  longlong lVar7;
+  int iVar8;
+  longlong lStack_48;
+  int iStack_40;
+  int iStack_3c;
+  longlong lStack_38;
+  int iStack_30;
+  
+  lVar5 = 0;
+  *(undefined8 *)resultBuffer = 0;
+  iVar2 = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  iVar6 = 0;
+  lStack_48 = 0;
+  iStack_3c = 0;
+  MIADatabaseFunctionLibrary__GetCookingRecipetList(&lStack_38);
+  iVar8 = 0;
+  if (0 < iStack_30) {
+    lVar7 = 0;
+    do {
+      ID = *(int *)(lVar7 + lStack_38);
+      iVar1 = MIADatabaseFunctionLibrary__GetCookingRecipeIndex(ID);
+      if (iVar1 < 0) {
+LAB_140de4586:
+        iStack_40 = iVar6 + 1;
+        if (iVar2 < iStack_40) {
+          FUN_1405eda70(&lStack_48,iVar6);
+          lVar5 = lStack_48;
+          iVar2 = iStack_3c;
+        }
+        *(int *)(lVar5 + (longlong)iVar6 * 4) = ID;
+        iVar6 = iStack_40;
+      }
+      else {
+        uVar4 = iVar1 >> 0x1f & 7;
+        iVar1 = iVar1 + uVar4;
+        iVar3 = iVar1 >> 3;
+        if ((*(int *)&self->field_0x40 <= iVar3) ||
+           (((byte)(1 << (((byte)iVar1 & 7) - (char)uVar4 & 0x1f)) &
+            *(byte *)((longlong)iVar3 + *(longlong *)&self->field_0x38)) == 0)) goto LAB_140de4586;
+        iVar1 = *(int *)((longlong)resultBuffer + 8);
+        *(int *)((longlong)resultBuffer + 8) = iVar1 + 1;
+        if (*(int *)((longlong)resultBuffer + 0xc) < iVar1 + 1) {
+          FUN_1405eda70(resultBuffer,iVar1);
+        }
+        *(int *)(*(longlong *)resultBuffer + (longlong)iVar1 * 4) = ID;
+      }
+      iVar8 = iVar8 + 1;
+      lVar7 = lVar7 + 4;
+    } while (iVar8 < iStack_30);
+    if (iVar6 != 0) {
+      iVar2 = *(int *)((longlong)resultBuffer + 8);
+      if (*(int *)((longlong)resultBuffer + 0xc) < iVar2 + iVar6) {
+        FUN_1406c6700(resultBuffer);
+        iVar2 = *(int *)((longlong)resultBuffer + 8);
+      }
+      func_0x000143281ac9(*(longlong *)resultBuffer + (longlong)iVar2 * 4,lVar5,(longlong)iVar6 << 2
+                         );
+      *(int *)((longlong)resultBuffer + 8) = *(int *)((longlong)resultBuffer + 8) + iVar6;
+    }
+  }
+  if (lStack_38 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (lVar5 != 0) {
+    FUN_140f3d0b0(lVar5);
+  }
+  return resultBuffer;
+}
+
+// MIACookingControl:GetRecoveryLifeInfo   [adapter]
+// void GetRecoveryLifeInfo(const FMIACookingRecipeInfo Info, float& Value, float& MaxValue, float& Rate, float& Predict)
+// Source/MadeInAbyss/Private/MIACookingControl.cpp line 36
+// Body RVA 0xDE4650   Wrapper RVA 0xE40140
+// Reads initialized recipe flags and supplied character status. No save or skill service is invoked.
+void MIACookingControl__GetRecoveryLifeInfo
+               (MIACookingControl *self,void *Info,float *Value,float *MaxValue,float *Rate,
+               float *Predict)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  int iVar3;
+  longlong *plVar4;
+  longlong lVar5;
+  MIACharacterStatus *self_00;
+  undefined1 bCalc;
+  float fVar6;
+  
+  *Value = 0.0;
+  *MaxValue = 1.0;
+  *Rate = 0.0;
+  *Predict = 1.0;
+  self_00 = (MIACharacterStatus *)func_0x0001412147f0(&self->field_0x28);
+  if (self_00 != (MIACharacterStatus *)0x0) {
+    fVar6 = MIACharacterStatus__GetMaxLife(self_00);
+    *MaxValue = fVar6;
+    bCalc = false;
+    if (self->field_0x30 != '\0') {
+      MIACharacterStatus__GetStatusInfo(self_00,'\x02',Value,Rate);
+      bCalc = self->field_0x30;
+    }
+    MIACharacterStatus__GetRecoveryInfo
+              (self_00,'\x02',*(float *)((longlong)Info + 0x28),(bool)bCalc,Value,Predict);
+  }
+  plVar4 = *(longlong **)((longlong)Info + 0x88);
+  if (plVar4 != (longlong *)0x0) {
+    LOCK();
+    plVar1 = plVar4 + 1;
+    lVar5 = *plVar1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    UNLOCK();
+    if ((int)lVar5 == 1) {
+      (**(code **)*plVar4)(plVar4);
+      LOCK();
+      piVar2 = (int *)((longlong)plVar4 + 0xc);
+      iVar3 = *piVar2;
+      *piVar2 = *piVar2 + -1;
+      UNLOCK();
+      if (iVar3 == 1) {
+        (**(code **)(*plVar4 + 8))(plVar4,1);
+      }
+    }
+  }
+  plVar4 = *(longlong **)((longlong)Info + 0x68);
+  if (plVar4 != (longlong *)0x0) {
+    LOCK();
+    plVar1 = plVar4 + 1;
+    lVar5 = *plVar1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    UNLOCK();
+    if ((int)lVar5 == 1) {
+      (**(code **)*plVar4)(plVar4);
+      LOCK();
+      piVar2 = (int *)((longlong)plVar4 + 0xc);
+      iVar3 = *piVar2;
+      *piVar2 = *piVar2 + -1;
+      UNLOCK();
+      if (iVar3 == 1) {
+        (**(code **)(*plVar4 + 8))(plVar4,1);
+      }
+    }
+  }
+  plVar4 = *(longlong **)((longlong)Info + 0x48);
+  if (plVar4 != (longlong *)0x0) {
+    LOCK();
+    plVar1 = plVar4 + 1;
+    lVar5 = *plVar1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    UNLOCK();
+    if ((int)lVar5 == 1) {
+      (**(code **)*plVar4)(plVar4);
+      LOCK();
+      piVar2 = (int *)((longlong)plVar4 + 0xc);
+      iVar3 = *piVar2;
+      *piVar2 = *piVar2 + -1;
+      UNLOCK();
+      if (iVar3 == 1) {
+        (**(code **)(*plVar4 + 8))(plVar4,1);
+      }
+    }
+  }
+  if (*(longlong *)((longlong)Info + 0x18) != 0) {
+    FUN_140f3d0b0();
+  }
+  *(undefined **)Info = &UNK_143391470;
+  return;
+}
+
+// MIACookingControl:Initialize   [adapter]
+// void Initialize(UMIACharacterStatus* InStatus, const bool bInIsAbys)
+// Source/MadeInAbyss/Private/MIACookingControl.cpp line 16
+// Body RVA 0xDE4810   Wrapper RVA 0xE405F0
+// Reads initialized recipe flags and supplied character status. No save or skill service is invoked.
+void MIACookingControl__Initialize(MIACookingControl *self,void *InStatus,bool bInIsAbys)
+
+{
+  bool bVar1;
+  int iVar2;
+  uint uVar3;
+  void *pvVar4;
+  longlong lVar5;
+  longlong lVar6;
+  MIAFlagManagerSubsystem *self_00;
+  uint uVar7;
+  int iVar8;
+  longlong lStack_18;
+  int iStack_10;
+  
+  FUN_141212650(&self->field_0x28);
+  iVar8 = 0;
+  self->field_0x30 = bInIsAbys;
+  self_00 = (MIAFlagManagerSubsystem *)0x0;
+  pvVar4 = MIAGameInstance__GetGameInstance();
+  if (pvVar4 == (void *)0x0) goto LAB_140de48bd;
+  lVar5 = FUN_140e572c0();
+  if ((lVar5 == 0) || (lVar6 = FUN_140e572c0(), lVar6 == 0)) {
+LAB_140de4880:
+    lVar5 = 0;
+  }
+  else if ((*(int *)(lVar5 + 0x38) < *(int *)(lVar6 + 0x38)) ||
+          (*(longlong *)(*(longlong *)(lVar5 + 0x30) + (longlong)*(int *)(lVar6 + 0x38) * 8) !=
+           lVar6 + 0x30)) goto LAB_140de4880;
+  self_00 = (MIAFlagManagerSubsystem *)FUN_14287a040((longlong)pvVar4 + 0xd0,lVar5);
+  if (self_00 != (MIAFlagManagerSubsystem *)0x0) {
+    lVar5 = FUN_140e572c0();
+    if ((*(int *)(lVar5 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+         (longlong)*(int *)(lVar5 + 0x38) * 8) == lVar5 + 0x30)) goto LAB_140de48bd;
+  }
+  self_00 = (MIAFlagManagerSubsystem *)0x0;
+LAB_140de48bd:
+  MIADatabaseFunctionLibrary__GetCookingRecipetList(&lStack_18);
+  if (0 < iStack_10) {
+    lVar5 = 0;
+    do {
+      uVar3 = *(uint *)(lVar5 + lStack_18);
+      lVar6 = FUN_140d7c090((ulonglong)uVar3);
+      if (lVar6 != 0) {
+        if (*(int *)(lVar6 + 0x14) == 999) {
+          if ((self_00 != (MIAFlagManagerSubsystem *)0x0) &&
+             (bVar1 = MIAFlagManagerSubsystem__IsReleasedRecipe(self_00,uVar3), bVar1)) {
+LAB_140de4907:
+            iVar2 = MIADatabaseFunctionLibrary__GetCookingRecipeIndex(uVar3);
+            if (-1 < iVar2) {
+              uVar7 = iVar2 >> 0x1f & 7;
+              uVar3 = iVar2 + uVar7;
+              iVar2 = (int)uVar3 >> 3;
+              if (iVar2 < *(int *)&self->field_0x40) {
+                *(byte *)(*(longlong *)&self->field_0x38 + (longlong)iVar2) =
+                     *(byte *)(*(longlong *)&self->field_0x38 + (longlong)iVar2) |
+                     (byte)(1 << ((uVar3 & 7) - uVar7 & 0x1f));
+              }
+            }
+          }
+        }
+        else if (*(int *)(lVar6 + 0x14) == 0) goto LAB_140de4907;
+      }
+      iVar8 = iVar8 + 1;
+      lVar5 = lVar5 + 4;
+    } while (iVar8 < iStack_10);
+  }
+  if (lStack_18 != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// MIACookingControl:IsReleasedRecipe   [adapter]
+// bool IsReleasedRecipe(const int32 ID) const
+// Source/MadeInAbyss/Private/MIACookingControl.cpp line 11
+// Body RVA 0xDE4980   Wrapper RVA 0xE406C0
+// Reads initialized recipe flags and supplied character status. No save or skill service is invoked.
+bool MIACookingControl__IsReleasedRecipe(MIACookingControl *self,int ID)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  
+  iVar1 = MIADatabaseFunctionLibrary__GetCookingRecipeIndex(ID);
+  if (-1 < iVar1) {
+    uVar2 = iVar1 >> 0x1f & 7;
+    iVar1 = iVar1 + uVar2;
+    iVar3 = iVar1 >> 3;
+    if ((iVar3 < *(int *)&self->field_0x40) &&
+       (((byte)(1 << (((byte)iVar1 & 7) - (char)uVar2 & 0x1f)) &
+        *(byte *)((longlong)iVar3 + *(longlong *)&self->field_0x38)) != 0)) {
+      return true;
+    }
+  }
+  return false;
+}

@@ -1,0 +1,307 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAWeatherManagerComponent:GetActiveWeatherVolumeInfo   [reconstructed]
+// void GetActiveWeatherVolumeInfo(FMIAWeatherParams& OutWeatherParams, int32& OutVolumeIndex) const
+// Source/MadeInAbyss/Private/MIAWeatherManagerComponent.cpp line 87
+// Body RVA 0xDF5170   Wrapper RVA 0xEEB510
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAWeatherManagerComponent__GetActiveWeatherVolumeInfo
+               (MIAWeatherManagerComponent *self,void *OutWeatherParams,int *OutVolumeIndex)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  void *pvVar3;
+  
+  pvVar3 = MIAGameInstance__GetGameInstance();
+  if ((pvVar3 != (void *)0x0) && (*(char *)((longlong)pvVar3 + 0x490) != '\0')) {
+    uVar2 = *(undefined8 *)((longlong)pvVar3 + 0x49c);
+    *(undefined8 *)OutWeatherParams = *(undefined8 *)((longlong)pvVar3 + 0x494);
+    *(undefined8 *)((longlong)OutWeatherParams + 8) = uVar2;
+    uVar2 = *(undefined8 *)((longlong)pvVar3 + 0x4ac);
+    *(undefined8 *)((longlong)OutWeatherParams + 0x10) = *(undefined8 *)((longlong)pvVar3 + 0x4a4);
+    *(undefined8 *)((longlong)OutWeatherParams + 0x18) = uVar2;
+    *(undefined8 *)((longlong)OutWeatherParams + 0x20) = *(undefined8 *)((longlong)pvVar3 + 0x4b4);
+    *(undefined4 *)((longlong)OutWeatherParams + 0x28) = *(undefined4 *)((longlong)pvVar3 + 0x4bc);
+    *OutVolumeIndex = *(int *)((longlong)pvVar3 + 0x4c0);
+    return;
+  }
+  lVar1 = *(longlong *)((longlong)pvVar3 + 0x488);
+  if (lVar1 != 0) {
+    uVar2 = *(undefined8 *)(lVar1 + 0x40);
+    *(undefined8 *)OutWeatherParams = *(undefined8 *)(lVar1 + 0x38);
+    *(undefined8 *)((longlong)OutWeatherParams + 8) = uVar2;
+    uVar2 = *(undefined8 *)(lVar1 + 0x50);
+    *(undefined8 *)((longlong)OutWeatherParams + 0x10) = *(undefined8 *)(lVar1 + 0x48);
+    *(undefined8 *)((longlong)OutWeatherParams + 0x18) = uVar2;
+    *(undefined8 *)((longlong)OutWeatherParams + 0x20) = *(undefined8 *)(lVar1 + 0x58);
+    *(undefined4 *)((longlong)OutWeatherParams + 0x28) = *(undefined4 *)(lVar1 + 0x60);
+    if (*(char *)(lVar1 + 0x71) != '\0') {
+      *OutVolumeIndex = *(int *)(lVar1 + 0x68);
+      return;
+    }
+    *OutVolumeIndex = *(int *)(lVar1 + 100);
+  }
+  return;
+}
+
+// MIAWeatherManagerComponent:InitializeWeatherState   [adapter]
+// void InitializeWeatherState()
+// Source/MadeInAbyss/Private/MIAWeatherManagerComponent.cpp line 65
+// Body RVA 0xDF5230   Wrapper RVA 0xEEB640
+// Reads actual weather rows. Overlap priority, state persistence, forecast cycle and transition interpolation approximate the retail manager.
+void MIAWeatherManagerComponent__InitializeWeatherState(MIAWeatherManagerComponent *self)
+
+{
+  undefined8 *puVar1;
+  longlong lVar2;
+  void *pvVar3;
+  undefined8 *puVar4;
+  
+  pvVar3 = MIAGameInstance__GetGameInstance();
+  if ((pvVar3 != (void *)0x0) && (lVar2 = *(longlong *)((longlong)pvVar3 + 0x488), lVar2 != 0)) {
+    FUN_140df5a60(lVar2);
+    puVar4 = *(undefined8 **)&self->field_0xb0;
+    puVar1 = puVar4 + *(int *)&self->field_0xb8;
+    for (; puVar4 != puVar1; puVar4 = puVar4 + 1) {
+      FUN_140df5ae0(lVar2,*puVar4);
+    }
+  }
+  return;
+}
+
+// MIAWeatherManagerComponent:InitializeWeatherVolumes   [adapter]
+// void InitializeWeatherVolumes()
+// Source/MadeInAbyss/Private/MIAWeatherManagerComponent.cpp line 48
+// Body RVA 0xDF52B0   Wrapper RVA 0xEEB660
+// Reads actual weather rows. Overlap priority, state persistence, forecast cycle and transition interpolation approximate the retail manager.
+void MIAWeatherManagerComponent__InitializeWeatherVolumes(MIAWeatherManagerComponent *self)
+
+{
+  undefined1 *puVar1;
+  longlong *plVar2;
+  int iVar3;
+  longlong lVar4;
+  void *pvVar5;
+  undefined8 *puVar6;
+  longlong lVar7;
+  longlong *plVar8;
+  undefined1 auStackX_8 [8];
+  longlong *plStack_28;
+  undefined8 uStack_20;
+  
+  puVar1 = &self->field_0xb0;
+  *(undefined4 *)&self->field_0xb8 = 0;
+  if (*(int *)&self->field_0xbc != 0) {
+    FUN_140660ed0(puVar1,0);
+  }
+  lVar4 = *(longlong *)&self->field_0xa8;
+  if (lVar4 == 0) {
+    lVar4 = FUN_142397c20(self);
+  }
+  pvVar5 = MIAGameInstance__GetGameInstance();
+  if (pvVar5 == (void *)0x0) {
+    lVar7 = 0;
+  }
+  else {
+    lVar7 = *(longlong *)((longlong)pvVar5 + 0x488);
+  }
+  if ((lVar4 != 0) && (lVar7 != 0)) {
+    plStack_28 = (longlong *)0x0;
+    uStack_20 = 0;
+    puVar6 = (undefined8 *)FUN_141037cf0(auStackX_8,&UNK_143540c80,1);
+    FUN_1424f1b60(lVar4,*puVar6,&plStack_28);
+    plVar2 = plStack_28 + (int)uStack_20;
+    for (plVar8 = plStack_28; plVar8 != plVar2; plVar8 = plVar8 + 1) {
+      lVar4 = *plVar8;
+      if (lVar4 != 0) {
+        lVar7 = FUN_140eebb40();
+        if ((*(int *)(lVar7 + 0x38) <= *(int *)(*(longlong *)(lVar4 + 0x10) + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)(lVar4 + 0x10) + 0x30) +
+             (longlong)*(int *)(lVar7 + 0x38) * 8) == lVar7 + 0x30)) {
+          iVar3 = *(int *)&self->field_0xb8;
+          *(int *)&self->field_0xb8 = iVar3 + 1;
+          if (*(int *)&self->field_0xbc < iVar3 + 1) {
+            FUN_1405edaf0(puVar1,iVar3);
+          }
+          *(longlong *)(*(longlong *)puVar1 + (longlong)iVar3 * 8) = lVar4;
+        }
+      }
+    }
+    if (plStack_28 != (longlong *)0x0) {
+      FUN_140f3d0b0(plStack_28);
+    }
+  }
+  return;
+}
+
+// MIAWeatherManagerComponent:UpdateActiveWeatherParams   [adapter]
+// void UpdateActiveWeatherParams(float deltaTime)
+// Source/MadeInAbyss/Private/MIAWeatherManagerComponent.cpp line 14
+// Body RVA 0xDF5450   Wrapper RVA 0xEEB680
+// Reads actual weather rows. Overlap priority, state persistence, forecast cycle and transition interpolation approximate the retail manager. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAWeatherManagerComponent__UpdateActiveWeatherParams
+               (MIAWeatherManagerComponent *self,float deltaTime)
+
+{
+  int *piVar1;
+  float fVar2;
+  int iVar3;
+  int iVar4;
+  longlong lVar5;
+  longlong lVar6;
+  code *pcVar7;
+  float fVar8;
+  float fVar9;
+  void *pvVar10;
+  longlong *plVar11;
+  int *piVar12;
+  longlong *plVar13;
+  longlong *plVar14;
+  longlong *plVar15;
+  ulonglong uVar16;
+  float fVar17;
+  float fVar18;
+  float fVar19;
+  int aiStackX_18 [2];
+  int *piStack_98;
+  undefined1 uStack_90;
+  undefined7 uStack_8f;
+  undefined8 uStack_88;
+  undefined8 uStack_80;
+  longlong *plStack_78;
+  undefined8 uStack_70;
+  uint uStack_68;
+  undefined4 uStack_64;
+  uint uStack_60;
+  
+  pvVar10 = MIAGameInstance__GetGameInstance();
+  fVar9 = _DAT_14349b074;
+  fVar8 = _DAT_143347524;
+  if (pvVar10 == (void *)0x0) {
+    return;
+  }
+  lVar5 = *(longlong *)((longlong)pvVar10 + 0x488);
+  if (lVar5 == 0) {
+    return;
+  }
+  piVar12 = *(int **)(lVar5 + 0x28);
+  plVar14 = (longlong *)0x0;
+  piVar1 = piVar12 + (longlong)*(int *)(lVar5 + 0x30) * 3;
+  uStack_88 = (longlong *)0x0;
+  plVar15 = (longlong *)0x0;
+  uStack_80 = (longlong *)0x0;
+  plStack_78 = (longlong *)0x0;
+  plVar13 = (longlong *)0x0;
+  if (piVar12 != piVar1) {
+    do {
+      plVar11 = *(longlong **)&self->field_0xb0;
+      plVar13 = plVar11 + *(int *)&self->field_0xb8;
+      if (plVar11 != plVar13) {
+        do {
+          lVar6 = *plVar11;
+          if (*(int *)(lVar6 + 600) == *piVar12) {
+            iVar4 = piVar12[1];
+            if (iVar4 < *(int *)(lVar6 + 0x268)) {
+              fVar2 = (float)piVar12[2];
+              fVar19 = fVar2 + deltaTime;
+              fVar17 = *(float *)((longlong)iVar4 * 0x2c + *(longlong *)(lVar6 + 0x260)) * fVar9;
+              piVar12[2] = (int)fVar19;
+              fVar18 = fVar17 - fVar8;
+              if (fVar19 < fVar17) {
+                if ((fVar2 < fVar18) && (fVar18 <= fVar19)) {
+                  uStack_90 = *(undefined1 *)
+                               ((longlong)((iVar4 + 1) % *(int *)(lVar6 + 0x268)) * 0x2c + 0x20 +
+                               *(longlong *)(lVar6 + 0x260));
+                  piStack_98 = piVar12;
+                  if (plVar14 == plVar15) {
+                    FUN_140df4e80(&uStack_88,plVar14,&piStack_98);
+                    plVar14 = uStack_80;
+                    plVar15 = plStack_78;
+                  }
+                  else {
+                    *plVar14 = (longlong)piVar12;
+                    plVar14[1] = CONCAT71(uStack_8f,uStack_90);
+                    uStack_80 = plVar14 + 2;
+                    plVar14 = uStack_80;
+                  }
+                }
+              }
+              else {
+                iVar3 = *(int *)(lVar6 + 0x268);
+                piVar12[2] = 0;
+                piVar12[1] = (iVar4 + 1) % iVar3;
+              }
+            }
+            else {
+              piVar12[1] = 0;
+              piVar12[2] = 0;
+            }
+            break;
+          }
+          plVar11 = plVar11 + 1;
+        } while (plVar11 != plVar13);
+      }
+      piVar12 = piVar12 + 3;
+    } while (piVar12 != piVar1);
+    plVar13 = uStack_88;
+  }
+  iVar4 = *(int *)(lVar5 + 100);
+  aiStackX_18[0] = 0;
+  uStack_68 = uStack_68 & 0xffffff00;
+  uStack_88 = (longlong *)CONCAT44(_UNK_143540c94,_DAT_143540c90);
+  uStack_80 = (longlong *)CONCAT44(_UNK_143540c9c,_UNK_143540c98);
+  uStack_64 = 0xffffffff;
+  plStack_78 = (longlong *)0x0;
+  uStack_70 = 0;
+  uStack_60 = uStack_60 & 0xffffff00;
+  self->field_0xc0 = 0xb;
+  *(undefined8 *)&self->field_0xc8 = 0;
+  FUN_140df5770(self,&uStack_88,aiStackX_18);
+  if (plVar13 != plVar14) {
+    plVar11 = plVar13;
+    do {
+      if (*plVar11 == *(longlong *)&self->field_0xc8) {
+        if (plVar11 != plVar14) {
+          self->field_0xc0 = (char)plVar11[1];
+        }
+        break;
+      }
+      plVar11 = plVar11 + 2;
+    } while (plVar11 != plVar14);
+  }
+  *(undefined8 *)&self->field_0xc8 = 0;
+  if (*(char *)(lVar5 + 0x71) != '\0') {
+    if (iVar4 == aiStackX_18[0]) goto LAB_140df56ef;
+    *(undefined1 *)(lVar5 + 0x71) = 0;
+    *(undefined4 *)(lVar5 + 0x68) = 0;
+  }
+  *(int *)(lVar5 + 100) = aiStackX_18[0];
+  *(longlong **)(lVar5 + 0x38) = uStack_88;
+  *(longlong **)(lVar5 + 0x40) = uStack_80;
+  *(longlong **)(lVar5 + 0x48) = plStack_78;
+  *(undefined8 *)(lVar5 + 0x50) = uStack_70;
+  *(ulonglong *)(lVar5 + 0x58) = CONCAT44(uStack_64,uStack_68);
+  *(uint *)(lVar5 + 0x60) = uStack_60;
+LAB_140df56ef:
+  if (plVar13 != (longlong *)0x0) {
+    uVar16 = (longlong)plVar15 - (longlong)plVar13 & 0xfffffffffffffff0;
+    plVar14 = plVar13;
+    if (0xfff < uVar16) {
+      plVar14 = (longlong *)plVar13[-1];
+      uVar16 = uVar16 + 0x27;
+      if (0x1f < (ulonglong)((longlong)plVar13 + (-8 - (longlong)plVar14))) {
+        _invalid_parameter_noinfo_noreturn();
+        pcVar7 = (code *)swi(3);
+        (*pcVar7)();
+        return;
+      }
+    }
+    func_0x000140643500(plVar14,uVar16);
+  }
+  return;
+}

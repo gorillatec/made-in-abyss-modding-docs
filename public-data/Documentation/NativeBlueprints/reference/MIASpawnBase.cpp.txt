@@ -1,0 +1,60 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASpawnBase:DrawOutline   [verified]
+// void DrawOutline(float Duration)
+// Source/MadeInAbyss/Private/MIASpawnBase.cpp line 64
+// Body RVA 0x5DD580   Wrapper RVA 0xE684F0
+// Win64 returns immediately. Shared implementation typed as LibDebug:MarkPackageDirty. Review this method’s own wrapper. This address serves 12 catalog entries.
+void LibDebug__MarkPackageDirty(void *Actor)
+
+{
+  return;
+}
+
+// MIASpawnBase:FoundPlayer   [reconstructed]
+// void FoundPlayer(const float DurationTime)
+// Source/MadeInAbyss/Private/MIASpawnBase.cpp line 51
+// Body RVA 0xD8B020   Wrapper RVA 0xED89A0
+// Stores the local spawner timeout before forwarding to the manager. The manager requests a reaction when its previous timer is zero. The SDK does not run the full spawner tick or game mode voice handler.
+void MIASpawnBase__FoundPlayer(MIASpawnBase *self,float DurationTime)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  
+  *(float *)&self->field_0x30c = DurationTime;
+  lVar1 = FUN_142293620(self);
+  if (lVar1 != 0) {
+    lVar2 = FUN_140e5eb50();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)(lVar1 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)(lVar1 + 0x10) + 0x30) + (longlong)*(int *)(lVar2 + 0x38) * 8)
+        == lVar2 + 0x30)) {
+      FUN_140d914c0(*(undefined8 *)(lVar1 + 0x4e8),DurationTime);
+    }
+  }
+  return;
+}
+
+// MIASpawnBase:IsTerritoryInside   [adapter]
+// bool IsTerritoryInside(const FVector& TargetLocation, float Offset) const
+// Source/MadeInAbyss/Private/MIASpawnBase.cpp line 37
+// Body RVA 0xD8BAD0   Wrapper RVA 0xED8A50
+// SetTerritoryBase supplies the native cached origin. Uses the spawner transform when unset.
+bool MIASpawnBase__IsTerritoryInside(MIASpawnBase *self,void *TargetLocation,float Offset)
+
+{
+  float fVar1;
+  float fVar2;
+  float fVar3;
+  
+  fVar2 = *(float *)TargetLocation - *(float *)&self->field_0x2c0;
+  fVar1 = *(float *)((longlong)TargetLocation + 4) - *(float *)&self->field_0x2c4;
+  fVar3 = *(float *)((longlong)TargetLocation + 8) - *(float *)&self->field_0x2c8;
+  if (((SQRT(fVar1 * fVar1 + fVar2 * fVar2) <= Offset + self->TerritoryRadius) && (0.0 <= fVar3)) &&
+     (fVar3 <= Offset + self->TerritoryHeight)) {
+    return true;
+  }
+  return false;
+}

@@ -1,0 +1,278 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIACaptureCharacter:IsSameRequest   [reconstructed]
+// bool IsSameRequest() const
+// Source/MadeInAbyss/Private/MIACaptureCharacter.cpp line 126
+// Body RVA 0xDE3C00   Wrapper RVA 0xE2EAF0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIACaptureCharacter__IsSameRequest(MIACaptureCharacter *self)
+
+{
+  char cVar1;
+  int iVar2;
+  
+  if (self->GeneratedCharaId == self->ReqCharaId) {
+    cVar1 = func_0x000140dd3cd0(&self->field_0x4e8,&self->field_0x544);
+    if (cVar1 != '\0') {
+      cVar1 = FUN_140ddc6c0(&self->field_0x508,&self->field_0x568);
+      if ((cVar1 != '\0') && (*(int *)&self->field_0x530 == *(int *)&self->field_0x590)) {
+        iVar2 = func_0x000143281adb(*(undefined8 *)&self->field_0x528,
+                                    *(undefined8 *)&self->field_0x588,
+                                    (longlong)*(int *)&self->field_0x530 << 2);
+        if (((iVar2 == 0) &&
+            (((self->bGeneratedNamed == self->bReqNamed &&
+              (self->bGeneratedPlayer == self->bReqPlayer)) &&
+             (self->field_0x53a == self->field_0x59a)))) &&
+           ((self->bGeneratedSecondWhistle == self->bReqSecondWhistle &&
+            (self->bGeneratedRoomWear == self->bReqRoomWear)))) {
+          return true;
+        }
+      }
+    }
+  }
+  return false;
+}
+
+// MIACaptureCharacter:SetBleeding   [reconstructed]
+// bool SetBleeding()
+// Source/MadeInAbyss/Private/MIACaptureCharacter.cpp line 94
+// Body RVA 0xDE3F50   Wrapper RVA 0xE2ED20
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIACaptureCharacter__SetBleeding(MIACaptureCharacter *self)
+
+{
+  if (self->BloodyExpressionComponent != (MIABloodyExpressionComponent *)0x0) {
+    MIABloodyExpressionComponent__BleedOnOff
+              (self->BloodyExpressionComponent,self->bBleeding,true,true,true,true,0.0);
+  }
+  return true;
+}
+
+// MIACaptureCharacter:SetBleedingFlag   [reconstructed]
+// bool SetBleedingFlag(const bool bFlag)
+// Source/MadeInAbyss/Private/MIACaptureCharacter.cpp line 89
+// Body RVA 0xDE3F90   Wrapper RVA 0xE2ED50
+// 
+bool MIACaptureCharacter__SetBleedingFlag(MIACaptureCharacter *self,bool bFlag)
+
+{
+  self->bBleeding = bFlag;
+  return true;
+}
+
+// MIACaptureCharacter:SetFixedFlag   [reconstructed]
+// void SetFixedFlag(const bool bFlag)
+// Source/MadeInAbyss/Private/MIACaptureCharacter.cpp line 85
+// Body RVA 0xDE3FA0   Wrapper RVA 0xE2EDE0
+// 
+void MIACaptureCharacter__SetFixedFlag(MIACaptureCharacter *self,bool bFlag)
+
+{
+  self->bFixed = bFlag;
+  return;
+}
+
+// MIACaptureCharacter:SetGeneratedInfo   [reconstructed]
+// void SetGeneratedInfo(const FMIACharacterAppearance InAppearance, const FMIAEquipCostume InCostume, const TArray<int32>& InParts, const bool bInNamed, const int32 InCharaId, const bool bInPlayer, const EWhistleRank InWhistleRank, const bool bInSecondWhistle, const bool bInRoomWear)
+// Source/MadeInAbyss/Private/MIACaptureCharacter.cpp line 73
+// Body RVA 0xDE3FB0   Wrapper RVA 0xE2EE70
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIACaptureCharacter__SetGeneratedInfo
+               (MIACaptureCharacter *self,void *InAppearance,void *InCostume,void *InParts,
+               bool bInNamed,int InCharaId,bool bInPlayer,uchar InWhistleRank,bool bInSecondWhistle,
+               bool bInRoomWear)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  
+  uVar1 = *(undefined4 *)InAppearance;
+  uVar2 = *(undefined4 *)((longlong)InAppearance + 4);
+  uVar3 = *(undefined4 *)((longlong)InAppearance + 8);
+  uVar4 = *(undefined4 *)((longlong)InAppearance + 0xc);
+  uVar5 = *(undefined4 *)((longlong)InAppearance + 0x10);
+  uVar6 = *(undefined4 *)((longlong)InAppearance + 0x14);
+  uVar7 = *(undefined4 *)((longlong)InAppearance + 0x18);
+  uVar8 = *(undefined4 *)((longlong)InAppearance + 0x1c);
+  self->GeneratedCharaId = InCharaId;
+  *(undefined4 *)&self->field_0x4e8 = uVar1;
+  *(undefined4 *)&self->field_0x4ec = uVar2;
+  *(undefined4 *)&self->field_0x4f0 = uVar3;
+  *(undefined4 *)&self->field_0x4f4 = uVar4;
+  *(undefined4 *)&self->field_0x4f8 = uVar5;
+  *(undefined4 *)&self->field_0x4fc = uVar6;
+  *(undefined4 *)&self->field_0x500 = uVar7;
+  *(undefined4 *)&self->field_0x504 = uVar8;
+  FUN_140ce9630(&self->field_0x508,InCostume);
+  FUN_14097dd90(&self->field_0x528,InParts);
+  self->bGeneratedNamed = bInNamed;
+  self->bGeneratedPlayer = bInPlayer;
+  self->field_0x53a = InWhistleRank;
+  self->bGeneratedSecondWhistle = bInSecondWhistle;
+  self->bGeneratedRoomWear = bInRoomWear;
+  if (*(longlong *)((longlong)InCostume + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)InCostume != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// MIACaptureCharacter:SetIdleWalkRun   [reconstructed]
+// void SetIdleWalkRun(UBlendSpaceBase* Asset)
+// Source/MadeInAbyss/Private/MIACaptureCharacter.cpp line 65
+// Body RVA 0xDE4070   Wrapper RVA 0xE2F170
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIACaptureCharacter__SetIdleWalkRun(MIACaptureCharacter *self,void *Asset)
+
+{
+  int iVar1;
+  longlong lVar2;
+  longlong lVar3;
+  
+  lVar2 = func_0x000142405e10(self->Mesh);
+  if (lVar2 != 0) {
+    lVar3 = FUN_140e18610();
+    iVar1 = *(int *)(lVar3 + 0x38);
+    if ((((iVar1 <= *(int *)(*(longlong *)(lVar2 + 0x10) + 0x38)) &&
+         (*(longlong *)(*(longlong *)(*(longlong *)(lVar2 + 0x10) + 0x30) + (longlong)iVar1 * 8) ==
+          lVar3 + 0x30)) && (Asset != (void *)0x0)) && (*(void **)(lVar2 + 800) != Asset)) {
+      *(void **)(lVar2 + 800) = Asset;
+      (**(code **)(*(longlong *)self->Mesh + 0x998))
+                (self->Mesh,CONCAT71((int7)(int3)((uint)iVar1 >> 8),1));
+    }
+  }
+  return;
+}
+
+// MIACaptureCharacter:SetRequestInfo   [reconstructed]
+// void SetRequestInfo(const FMIACharacterAppearance InAppearance, const FMIAEquipCostume InCostume, const TArray<int32>& InParts, const bool bInNamed, const int32 InCharaId, const bool bInPlayer, const EWhistleRank InWhistleRank, const bool bInSecondWhistle, const bool bInRoomWear)
+// Source/MadeInAbyss/Private/MIACaptureCharacter.cpp line 53
+// Body RVA 0xDE40F0   Wrapper RVA 0xE2F1F0
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIACaptureCharacter__SetRequestInfo
+               (MIACaptureCharacter *self,void *InAppearance,void *InCostume,void *InParts,
+               bool bInNamed,int InCharaId,bool bInPlayer,uchar InWhistleRank,bool bInSecondWhistle,
+               bool bInRoomWear)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  
+  uVar1 = *(undefined4 *)InAppearance;
+  uVar2 = *(undefined4 *)((longlong)InAppearance + 4);
+  uVar3 = *(undefined4 *)((longlong)InAppearance + 8);
+  uVar4 = *(undefined4 *)((longlong)InAppearance + 0xc);
+  uVar5 = *(undefined4 *)((longlong)InAppearance + 0x10);
+  uVar6 = *(undefined4 *)((longlong)InAppearance + 0x14);
+  uVar7 = *(undefined4 *)((longlong)InAppearance + 0x18);
+  uVar8 = *(undefined4 *)((longlong)InAppearance + 0x1c);
+  self->ReqCharaId = InCharaId;
+  *(undefined4 *)&self->field_0x544 = uVar1;
+  *(undefined4 *)&self->field_0x548 = uVar2;
+  *(undefined4 *)&self->field_0x54c = uVar3;
+  *(undefined4 *)&self->field_0x550 = uVar4;
+  *(undefined4 *)&self->field_0x554 = uVar5;
+  *(undefined4 *)&self->field_0x558 = uVar6;
+  *(undefined4 *)&self->field_0x55c = uVar7;
+  *(undefined4 *)&self->field_0x560 = uVar8;
+  FUN_140ce9630(&self->field_0x568,InCostume);
+  FUN_14097dd90(&self->field_0x588,InParts);
+  self->bReqNamed = bInNamed;
+  self->bReqPlayer = bInPlayer;
+  self->field_0x59a = InWhistleRank;
+  self->bReqSecondWhistle = bInSecondWhistle;
+  self->bReqRoomWear = bInRoomWear;
+  if (*(longlong *)((longlong)InCostume + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)InCostume != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// MIACaptureCharacter:SetRequestToGeneratedInfo   [reconstructed]
+// void SetRequestToGeneratedInfo()
+// Source/MadeInAbyss/Private/MIACaptureCharacter.cpp line 41
+// Body RVA 0xDE41B0   Wrapper RVA 0xE2F4F0
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIACaptureCharacter__SetRequestToGeneratedInfo(MIACaptureCharacter *self)
+
+{
+  self->GeneratedCharaId = self->ReqCharaId;
+  *(undefined4 *)&self->field_0x4e8 = *(undefined4 *)&self->field_0x544;
+  *(undefined4 *)&self->field_0x4ec = *(undefined4 *)&self->field_0x548;
+  *(undefined4 *)&self->field_0x4f0 = *(undefined4 *)&self->field_0x54c;
+  *(undefined4 *)&self->field_0x4f4 = *(undefined4 *)&self->field_0x550;
+  *(undefined4 *)&self->field_0x4f8 = *(undefined4 *)&self->field_0x554;
+  *(undefined4 *)&self->field_0x4fc = *(undefined4 *)&self->field_0x558;
+  *(undefined4 *)&self->field_0x500 = *(undefined4 *)&self->field_0x55c;
+  *(undefined4 *)&self->field_0x504 = *(undefined4 *)&self->field_0x560;
+  FUN_140ce9630(&self->field_0x508,&self->field_0x568);
+  FUN_14097dd90(&self->field_0x528,&self->field_0x588);
+  self->bGeneratedNamed = self->bReqNamed;
+  self->bGeneratedPlayer = self->bReqPlayer;
+  self->field_0x53a = self->field_0x59a;
+  self->bGeneratedSecondWhistle = self->bReqSecondWhistle;
+  self->bGeneratedRoomWear = self->bReqRoomWear;
+  return;
+}
+
+// MIACaptureCharacter:SetRuckId   [reconstructed]
+// FMIAEquipCostume SetRuckId(const FMIAEquipCostume InCostume, const int32 RuckId)
+// Source/MadeInAbyss/Private/MIACaptureCharacter.cpp line 35
+// Body RVA 0xDE4250   Wrapper RVA 0xE2F510
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIACaptureCharacter__SetRuckId
+                 (MIACaptureCharacter *self,void *resultBuffer,void *InCostume,int RuckId)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  
+  *(undefined8 *)resultBuffer = 0;
+  iVar1 = *(int *)((longlong)InCostume + 8);
+  uVar2 = *(undefined8 *)InCostume;
+  *(int *)((longlong)resultBuffer + 8) = iVar1;
+  if (iVar1 == 0) {
+    *(undefined4 *)((longlong)resultBuffer + 0xc) = 0;
+  }
+  else {
+    FUN_1406c5e50(resultBuffer,iVar1,0);
+    func_0x000143281ac9(*(undefined8 *)resultBuffer,uVar2,(longlong)iVar1 << 2);
+  }
+  *(undefined8 *)((longlong)resultBuffer + 0x10) = 0;
+  iVar1 = *(int *)((longlong)InCostume + 0x18);
+  uVar2 = *(undefined8 *)((longlong)InCostume + 0x10);
+  *(int *)((longlong)resultBuffer + 0x18) = iVar1;
+  if (iVar1 == 0) {
+    *(undefined4 *)((longlong)resultBuffer + 0x1c) = 0;
+  }
+  else {
+    FUN_1407739d0((longlong)resultBuffer + 0x10,iVar1,0);
+    func_0x000143281ac9(*(undefined8 *)((longlong)resultBuffer + 0x10),uVar2,(longlong)iVar1 * 0xc);
+  }
+  FUN_140ddc890(resultBuffer,5,RuckId);
+  if (*(longlong *)((longlong)InCostume + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)InCostume != 0) {
+    FUN_140f3d0b0();
+  }
+  return resultBuffer;
+}

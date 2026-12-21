@@ -1,0 +1,318 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAAnimAIBase:AimingToTarget   [adapter]
+// void AimingToTarget(const FVector Muzzle, const FVector Target, float InterpSpeed)
+// Source/MadeInAbyss/Private/MIAAnimAIBase.cpp line 90
+// Body RVA 0xC87850   Wrapper RVA 0xE18CE0
+// Yaw and pitch use the owning character and blend asset in the editor. Transition timing is approximated. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAnimAIBase__AimingToTarget(MIAAnimAIBase *self,void *Muzzle,void *Target,float InterpSpeed)
+
+{
+  float fVar1;
+  float fVar2;
+  undefined1 auVar3 [16];
+  float fVar4;
+  uint uVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  int iVar9;
+  undefined8 uVar10;
+  longlong lVar11;
+  undefined8 *puVar12;
+  int iVar13;
+  float fVar14;
+  float fStackX_8;
+  float fStackX_c;
+  undefined8 uStack_108;
+  float fStack_100;
+  undefined8 uStack_fc;
+  undefined4 uStack_f4;
+  float fStack_f0;
+  float fStack_ec;
+  undefined8 uStack_d8;
+  float fStack_d0;
+  float fStack_cc;
+  undefined1 auStack_c8 [16];
+  longlong alStack_b8 [22];
+  
+  if ((self->OwningCharacter != (void *)0x0) && (self->AimOffsetAsset != (void *)0x0)) {
+    fStack_100 = *(float *)((longlong)Target + 8) - *(float *)((longlong)Muzzle + 8);
+    uStack_108 = CONCAT44(*(float *)((longlong)Target + 4) - *(float *)((longlong)Muzzle + 4),
+                          *(float *)Target - *(float *)Muzzle);
+    uVar10 = FUN_140fba6a0(alStack_b8,&uStack_108);
+    FUN_140fbf600(uVar10,&fStack_f0);
+    fVar8 = _DAT_143359060;
+    fVar7 = _DAT_14335905c;
+    fVar6 = _DAT_143359040;
+    fVar14 = _DAT_143343b88;
+    iVar13 = 0;
+    do {
+      lVar11 = func_0x00014230b170(self->AimOffsetAsset,iVar13);
+      FUN_1405dfa40(alStack_b8,lVar11);
+      fVar1 = *(float *)(lVar11 + 0x10);
+      fVar2 = *(float *)(lVar11 + 0x14);
+      if (iVar13 == 0) {
+        lVar11 = *(longlong *)((longlong)self->OwningCharacter + 0x130);
+        if (lVar11 == 0) {
+          uStack_f4 = _DAT_144755ee0;
+          puVar12 = &uStack_fc;
+          uStack_fc = _DAT_144755ed8;
+        }
+        else {
+          fVar4 = *(float *)(lVar11 + 0x1c0);
+          uStack_d8 = *(undefined8 *)(lVar11 + 0x1c0);
+          fStack_d0 = *(float *)(lVar11 + 0x1c8);
+          fStack_cc = *(float *)(lVar11 + 0x1cc);
+          auVar3._4_4_ = -(uint)(*(float *)(lVar11 + 0x184) != *(float *)(lVar11 + 0x1c4));
+          auVar3._0_4_ = -(uint)(*(float *)(lVar11 + 0x180) != fVar4);
+          auVar3._8_4_ = -(uint)(*(float *)(lVar11 + 0x188) != fStack_d0);
+          auVar3._12_4_ = -(uint)(*(float *)(lVar11 + 0x18c) != fStack_cc);
+          iVar9 = movmskps((int)self->OwningCharacter,auVar3);
+          if (iVar9 != 0) {
+            *(float *)(lVar11 + 0x180) = fVar4;
+            *(float *)(lVar11 + 0x184) = *(float *)(lVar11 + 0x1c4);
+            *(float *)(lVar11 + 0x188) = fStack_d0;
+            *(float *)(lVar11 + 0x18c) = fStack_cc;
+            puVar12 = (undefined8 *)FUN_140fbf790(&uStack_d8,auStack_c8);
+            *(undefined8 *)(lVar11 + 400) = *puVar12;
+            *(undefined4 *)(lVar11 + 0x198) = *(undefined4 *)(puVar12 + 1);
+          }
+          fStack_100 = *(float *)(lVar11 + 0x198);
+          puVar12 = &uStack_108;
+          uStack_108 = *(undefined8 *)(lVar11 + 400);
+        }
+        uStack_d8 = *puVar12;
+        fStack_d0 = *(float *)(puVar12 + 1);
+        fStackX_8 = fStack_ec - (float)((ulonglong)uStack_d8 >> 0x20);
+        if (fStackX_8 <= fVar14) {
+          fVar4 = fStackX_8;
+          if (fStackX_8 < fVar7) {
+            fStackX_8 = fStackX_8 + fVar6;
+            fVar4 = fStackX_8;
+          }
+        }
+        else {
+          fStackX_8 = fStackX_8 + fVar8;
+          fVar4 = fStackX_8;
+        }
+      }
+      else {
+        fStackX_c = fStack_f0;
+        fVar4 = fStack_f0;
+      }
+      if ((fVar4 < fVar1) || (fVar2 < fVar4)) {
+        if (alStack_b8[0] == 0) {
+          return;
+        }
+        FUN_140f3d0b0();
+        return;
+      }
+      if (alStack_b8[0] != 0) {
+        FUN_140f3d0b0();
+      }
+      fVar1 = _DAT_143359000;
+      uVar5 = _DAT_143343d70;
+      iVar13 = iVar13 + 1;
+    } while (iVar13 < 2);
+    fVar14 = *(float *)&self->field_0x378;
+    if ((float)((uint)(*(float *)&self->field_0x378 - fStackX_8) & _DAT_143343d70) <= _DAT_143359000
+       ) {
+      *(float *)&self->field_0x378 = fStackX_8;
+      fVar14 = fStackX_8;
+    }
+    if ((float)((uint)(*(float *)&self->field_0x37c - fStackX_c) & uVar5) <= fVar1) {
+      *(float *)&self->field_0x37c = fStackX_c;
+    }
+    if ((fVar14 != fStackX_8) || (fStackX_c != *(float *)&self->field_0x37c)) {
+      lVar11 = (**(code **)(*(longlong *)self + 0x150))(self);
+      puVar12 = (undefined8 *)
+                FUN_140fc34f0(&uStack_108,&self->field_0x378,&fStackX_8,
+                              *(undefined4 *)(lVar11 + 0x530),InterpSpeed);
+      *(undefined8 *)&self->field_0x378 = *puVar12;
+    }
+  }
+  return;
+}
+
+// MIAAnimAIBase:GetAimOffsetMax   [reconstructed]
+// void GetAimOffsetMax(float& Up, float& Down, float& Right, float& Left)
+// Source/MadeInAbyss/Private/MIAAnimAIBase.cpp line 82
+// Body RVA 0xC87B80   Wrapper RVA 0xE18E00
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAAnimAIBase__GetAimOffsetMax
+               (MIAAnimAIBase *self,float *Up,float *Down,float *Right,float *Left)
+
+{
+  longlong lVar1;
+  
+  if (self->AimOffsetAsset != (void *)0x0) {
+    lVar1 = func_0x00014230b170(self->AimOffsetAsset,0);
+    *Left = *(float *)(lVar1 + 0x10);
+    lVar1 = func_0x00014230b170(self->AimOffsetAsset,0);
+    *Right = *(float *)(lVar1 + 0x14);
+    lVar1 = func_0x00014230b170(self->AimOffsetAsset,1);
+    *Down = *(float *)(lVar1 + 0x10);
+    lVar1 = func_0x00014230b170(self->AimOffsetAsset,1);
+    *Up = *(float *)(lVar1 + 0x14);
+  }
+  return;
+}
+
+// MIAAnimAIBase:ResetAimingMode   [reconstructed]
+// void ResetAimingMode()
+// Source/MadeInAbyss/Private/MIAAnimAIBase.cpp line 78
+// Body RVA 0xE188D0   Wrapper RVA 0xE18FA0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+/* WARNING: Removing unreachable block (ram,0x000140c883a9) */
+/* WARNING: Removing unreachable block (ram,0x000140c883bf) */
+/* WARNING: Removing unreachable block (ram,0x000140c883cc) */
+/* WARNING: Removing unreachable block (ram,0x000140c883e2) */
+/* WARNING: Removing unreachable block (ram,0x000140c8843c) */
+/* WARNING: Removing unreachable block (ram,0x000140c883ef) */
+/* WARNING: Removing unreachable block (ram,0x000140c88405) */
+
+void MIAAnimAIBase__ResetAimingMode(MIAAnimAIBase *self)
+
+{
+  longlong *plVar1;
+  
+  plVar1 = self->OwningCharacter;
+  if (plVar1 == (longlong *)0x0) {
+    return;
+  }
+  if (self->AimType == 1) {
+    (**(code **)(*plVar1 + 0x7c0))(plVar1,0);
+  }
+  self->AimType = 0;
+  return;
+}
+
+// MIAAnimAIBase:SetAimingMode   [reconstructed]
+// void SetAimingMode(UBlendSpaceBase* Asset, UAnimMontage* Montage)
+// Source/MadeInAbyss/Private/MIAAnimAIBase.cpp line 64
+// Body RVA 0xC88350   Wrapper RVA 0xE18FC0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAnimAIBase__SetAimingMode(MIAAnimAIBase *self,void *Asset,void *Montage)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  
+  plVar1 = self->OwningCharacter;
+  if (plVar1 != (longlong *)0x0) {
+    if (self->AimType == 1) {
+      (**(code **)(*plVar1 + 0x7c0))(plVar1,0);
+    }
+    if (Asset == (void *)0x0) {
+      self->AimType = 0;
+      return;
+    }
+    lVar2 = FUN_142923fe0();
+    if ((*(int *)(*(longlong *)((longlong)Asset + 0x10) + 0x38) < *(int *)(lVar2 + 0x38)) ||
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)Asset + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) != lVar2 + 0x30)) {
+      lVar2 = FUN_1429240b0();
+      if ((*(int *)(*(longlong *)((longlong)Asset + 0x10) + 0x38) < *(int *)(lVar2 + 0x38)) ||
+         (*(longlong *)
+           (*(longlong *)(*(longlong *)((longlong)Asset + 0x10) + 0x30) +
+           (longlong)*(int *)(lVar2 + 0x38) * 8) != lVar2 + 0x30)) {
+        self->AimType = 2;
+        self->BlendSpaceAsset = Asset;
+        return;
+      }
+    }
+    self->AimType = 1;
+    self->AimOffsetAsset = Asset;
+    if (Montage != (void *)0x0) {
+      (**(code **)(*(longlong *)self->OwningCharacter + 0x7b8))
+                (self->OwningCharacter,Montage,_DAT_143343b74,0);
+      return;
+    }
+  }
+  return;
+}
+
+// MIAAnimAIBase:SetWalkAim   [existing]
+// void SetWalkAim(float InAimTarget, bool bForce)
+// Source/MadeInAbyss/Private/MIAAnimAIBase.cpp line 50
+// Body RVA 0xE19080   Wrapper RVA 0xE19080
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIAAnimAIBase__execSetWalkAim(MIAAnimAIBase *self,void *Stack,void *output)
+
+{
+  float fVar1;
+  float afStackX_8 [2];
+  int aiStackX_10 [2];
+  
+  afStackX_8[0] = 0.0;
+  if (*(longlong *)((longlong)Stack + 0x20) == 0) {
+    *(undefined8 *)((longlong)Stack + 0x80) =
+         *(undefined8 *)(*(longlong *)((longlong)Stack + 0x80) + 0x20);
+    func_0x000141208550(Stack,afStackX_8);
+  }
+  else {
+    func_0x000141208520(Stack,*(undefined8 *)((longlong)Stack + 0x18),afStackX_8);
+  }
+  aiStackX_10[0] = 0;
+  if (*(longlong *)((longlong)Stack + 0x20) == 0) {
+    *(undefined8 *)((longlong)Stack + 0x80) =
+         *(undefined8 *)(*(longlong *)((longlong)Stack + 0x80) + 0x20);
+    func_0x000141208550(Stack,aiStackX_10);
+  }
+  else {
+    func_0x000141208520(Stack,*(undefined8 *)((longlong)Stack + 0x18),aiStackX_10);
+  }
+  *(ulonglong *)((longlong)Stack + 0x20) =
+       (ulonglong)(*(longlong *)((longlong)Stack + 0x20) != 0) +
+       *(longlong *)((longlong)Stack + 0x20);
+  fVar1 = *(float *)&self->field_0x390;
+  if (*(float *)&self->field_0x390 <= afStackX_8[0]) {
+    fVar1 = afStackX_8[0];
+  }
+  if (*(float *)&self->field_0x394 <= fVar1) {
+    fVar1 = *(float *)&self->field_0x394;
+  }
+  *(float *)&self->field_0x398 = fVar1;
+  if (aiStackX_10[0] != 0) {
+    self->WalkAimAngle = fVar1;
+  }
+  return;
+}
+
+// MIAAnimAIBase:SetZWalk   [adapter]
+// void SetZWalk(bool flag)
+// Source/MadeInAbyss/Private/MIAAnimAIBase.cpp line 43
+// Body RVA 0xC88460   Wrapper RVA 0xE19160
+// Yaw and pitch use the owning character and blend asset in the editor. Transition timing is approximated. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAnimAIBase__SetZWalk(MIAAnimAIBase *self,bool flag)
+
+{
+  longlong lVar1;
+  undefined4 uVar2;
+  
+  if (self->OwningCharacter != (void *)0x0) {
+    self->bZWalk = flag;
+    if (flag) {
+      uVar2 = _DAT_143343b74;
+    }
+    else {
+      uVar2 = 0;
+    }
+    *(undefined4 *)&self->field_0x3ac = uVar2;
+    lVar1 = *(longlong *)((longlong)self->OwningCharacter + 0x288);
+    *(byte *)(lVar1 + 0x1f0) = !flag << 3 | *(byte *)(lVar1 + 0x1f0) & 0xf7;
+    if (self->IdleWalkRun == self->IdleWalkRunAiming) {
+      self->ZAimBlendWeight = *(float *)&self->field_0x3ac;
+    }
+  }
+  return;
+}

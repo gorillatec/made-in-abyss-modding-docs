@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blueprint source · Made in Abyss SDK</title>
+<style>
+:root{--ink:#13323b;--muted:#506670;--line:#d3e1dc;--teal:#00695f;--pale:#e6f3ee;--gold:#96570c}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f3;color:var(--ink);font:15px/1.5 "Segoe UI",sans-serif}
+header{padding:23px 32px 25px;background:#10333d;color:white}header .mini{color:#96e5cd}.mini{color:var(--teal);font:600 12px/1.45 Consolas,monospace;text-transform:uppercase;letter-spacing:.09em}
+h1{font:normal clamp(27px,4vw,39px)/1.1 Georgia,serif;letter-spacing:-.02em;margin:10px 0 7px}h2{font:normal 28px/1.2 Georgia,serif;overflow-wrap:anywhere;margin:5px 0}h3{font-size:16px;margin:0 0 10px;overflow-wrap:anywhere}a{color:var(--teal);text-underline-offset:3px}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}header a{color:#a2edd3}header p{color:#d1e7e5;margin:5px 0 0}
+input,select,button{font:inherit;color:var(--ink);padding:9px 10px;border-radius:5px;border:1px solid #b8cfc9;background:#fff;max-width:100%}input,select{width:100%}button{cursor:pointer}button:hover,button:focus{background:var(--pale)}button:disabled{opacity:.5;cursor:default}
+main{display:grid;grid-template-columns:clamp(290px,28vw,412px) 1fr;max-width:1840px;margin:auto;gap:18px;padding:19px 24px}
+aside,#reader{min-width:0}aside>div,#reader>div{background:#fff;border:1px solid var(--line);border-radius:9px}aside>div{position:sticky;top:12px}
+.control{padding:15px;border-bottom:1px solid var(--line)}label{display:block;font-size:13px;font-weight:650;color:var(--muted)}label input,label select{font-weight:400;font-size:14px;margin:5px 0 8px}
+#found,.small,small{font-size:13px;color:var(--muted);overflow-wrap:anywhere}.links{display:flex;flex-wrap:wrap;gap:6px}.links button{font-size:12px;color:var(--teal);border:none;background:var(--pale);padding:5px 8px;font-weight:600}
+#packages{max-height:calc(100vh - 308px);min-height:210px;overflow-y:auto}#packages button{display:block;width:100%;text-align:left;border:0;border-left:4px solid transparent;border-radius:0;border-bottom:1px solid var(--line);padding:12px 13px;overflow-wrap:anywhere;font-weight:600}
+#packages button.active{background:var(--pale);border-left-color:var(--teal)}#packages small{display:block;font-weight:400;margin-top:3px}
+#reader>div{padding:19px;margin-bottom:12px}#heading{overflow-wrap:anywhere}#heading label{margin-top:16px}#notice{background:#fcf6e9;font-size:14px;color:#674717;margin:14px 0 0;border-left:3px solid #bc7e2e;padding:10px 13px}
+.status{color:#005f52;background:var(--pale);padding:4px 8px;font-size:12px;border-radius:5px}.line{display:grid;grid-template-columns:37px minmax(0,1fr);border-top:1px solid #e3ebe8;align-items:start}code,pre{font:13.5px/1.62 Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap;word-break:break-word}
+summary,details button{cursor:pointer}summary{font-weight:600;color:var(--teal);overflow-wrap:anywhere}details{min-width:0}details[open]>summary{margin-bottom:10px}
+#program details{padding:9px}#program details[open]{background:#f2f8f6}#program summary{color:var(--ink);font-weight:400}#program summary b{font:600 13px/1.45 Consolas,monospace;color:var(--teal);margin-right:10px}
+.addr{color:var(--muted);text-align:right;font:12px/1.55 Consolas,monospace;padding:11px 5px 0}
+pre{margin:7px 0;background:#10343c;color:#ddf7ed;border-radius:5px;padding:13px;max-height:460px;overflow:auto}
+.calls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:7px}.calls a,.calls span{border:1px solid var(--line);border-radius:6px;padding:9px 10px;text-decoration:none;font-size:14px;overflow-wrap:anywhere}
+.calls a:hover{background:var(--pale)}.calls small{display:block;margin-top:3px}.calltip{margin-bottom:12px}
+#funcname{color:var(--teal);margin-bottom:5px}.muted{color:var(--muted)}#reader .inset{margin:10px 0 0}footer{padding:15px 24px 28px;font-size:13px;color:var(--muted)}
+@media(max-width:790px){main{display:block;padding:10px}header{padding:19px}aside>div{position:static;margin-bottom:10px}#reader>div{padding:14px}#packages{min-height:0;max-height:210px}.flex{gap:9px}h2{font-size:24px}}
+</style></head><body>
+<header><div class="flex"><div><div class="mini">Made in Abyss SDK &nbsp; / &nbsp; Build 10136809</div><h1>Blueprint source browser</h1></div><div class="links"><a href="scripts.html">Script sources</a> &nbsp; <a href="../RecoveredBindings/index.html">Bindings</a> &nbsp; <a href="README.html">Agent guide</a> &nbsp; </div></div>
+<p>2,683 packages &nbsp; · &nbsp; 20,880 functions &nbsp; · &nbsp; 54,827 recorded call sites</p></header>
+<main><aside><div><div class="control">
+<label>Package, function or call target<input id="q" type="search" placeholder="Search decoded code" autocomplete="off" spellcheck="false"></label>
+<label>Show<select id="scope"><option value="*">All packages with functions</option><option>Blueprint</option><option>WidgetBlueprint</option><option>AnimBlueprint</option><option>LevelSequence</option><option>World</option><option value="new">Installed graph recoveries</option></select></label>
+<div class="links"><button data-q="FlyMoveTo">FlyMoveTo</button><button data-q="ABP_EnemyBird">ABP_EnemyBird</button><button data-q="BP_EnemyCoreLogic">Enemy core</button></div>
+<div id="found" style="margin-top:10px" aria-live="polite"></div>
+</div><div id="packages"></div></div></aside>
+<section id="reader"><div id="heading"><span id="kind" class="mini"></span><h2 id="name"></h2><div class="small" id="path"></div>
+<label>Function<select id="function"></select></label>
+<div class="flex"><span id="status" class="status"></span><button id="callers">Find packages that call this function</button></div>
+<p class="small"><a href="player_lookups.csv" download>Player lookup sites</a> · <a href="blueprint_replication.csv" download>Replication flags</a> · <a href="README.html">Query guide</a></p><p id="notice">The instructions come from the shipped game. The editor status applies to the whole package. Call records alone cannot establish execution, replication or which object received a virtual call.</p></div>
+<div><details open><summary id="ctitle">Calls</summary><div id="calls" class="calls"></div></details></div>
+<div><div class="flex"><h3 id="funcname"></h3><span id="quantity" class="small"></span></div><p class="small" id="flags"></p><p class="small">Expand an instruction to inspect its operands. The left column gives instruction ordinals. Expression offsets shown inside a row come from the package export.</p><div id="program"></div></div>
+<div><details><summary>Package reference map</summary><pre id="refs"></pre></details></div></section></main>
+<footer>Local reference for Unreal Engine 4.25.4. The SQLite database retains complete decoded records. The browser hides serializer class tags for readability. No network service is required.</footer>
+<script src="index-data.js"></script><script src="installed.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),el=(t,s,c)=>{const x=document.createElement(t);if(s!==undefined)x.textContent=s;if(c)x.className=c;return x};
+const all=window.logicIndex,installed=window.recoveredStatus||{},byPath=new Map(all.map(r=>[r[0],r])),cache=new Map();
+const label=a=>a.split('/').pop(),short=a=>a.split('/').pop().split('.').pop(),flat=x=>JSON.stringify(x);
+const index=all.map(v=>[v,[v[0],...v[4].map(f=>f[0]),...v[6]].join(' ').toLowerCase()]);
+let list=all,limit=60,current,version=0,lookFor=null,blob;
+function filter(){
+ const query=$('q').value.toLowerCase().trim().split(/\s+/),scope=$('scope').value;
+ list=index.filter(([v,s])=>(scope==='*'||v[1]===scope||(scope==='new'&&installed[v[0]]?.graph))&&query.every(q=>s.includes(q))&&(!lookFor||v[6].includes(lookFor))).map(r=>r[0]);
+ limit=60;showList()
+}
+function showList(){
+ const host=$('packages');host.replaceChildren();$('found').textContent=list.length.toLocaleString('en-US')+' packages'+(lookFor?' with this exact target':'');
+ for(const v of list.slice(0,limit)){
+  const b=el('button',label(v[0]),v===current?'active':'');b.title=v[0];b.append(el('small',v[1]+' · '+v[4].length+' functions · '+v[5]+' calls'));
+  b.onclick=()=>{const q=$('q').value.trim().toLowerCase();const idx=q?v[4].findIndex(f=>f[0].toLowerCase().includes(q)):-1;openPkg(v,idx<0?0:idx);if(innerWidth<790)$('reader').scrollIntoView()};host.append(b)
+ }
+ if(!list.length)host.append(el('p','Try a shorter name or choose another category.','small'));
+ if(list.length>limit){const b=el('button','Show 60 more');b.onclick=()=>{const s=host.scrollTop;limit+=60;showList();host.scrollTop=s};host.append(b)}
+}
+const promises=new Map();
+window.loadKismet=async(key,body)=>{
+ try{
+ const bytes=Uint8Array.from(atob(body),c=>c.charCodeAt(0)),stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+ const data=JSON.parse(await new Response(stream).text());if(cache.size>6)cache.delete(cache.keys().next().value);
+ cache.set(key,data);promises.get(key).resolve(data);
+ }catch(e){promises.get(key).reject(e)}
+};
+function load(key){
+ if(cache.has(key))return Promise.resolve(cache.get(key));
+ if(promises.has(key))return promises.get(key).promise;
+ let resolve,reject;const promise=new Promise((yes,no)=>{resolve=yes;reject=no});promises.set(key,{resolve,reject,promise});
+ const sc=el('script');sc.src='data/'+key+'.js';sc.onerror=()=>reject(new Error('Missing local data file '+key));document.head.append(sc);
+ return promise.finally(()=>{promises.delete(key);sc.remove()})
+}
+function status(v){
+ const r=installed[v[0]];
+ if(r)return r.label;
+ if(v[3]==='Batch reconstruction'||v[3]==='PlayerCore')return 'Earlier SDK package. Check graph status.';
+ if(v[3]==='Engine or stock plugin')return 'Stock engine reference';
+ return 'Decoded retail reference';
+}
+async function openPkg(v,idx=0){
+ const seq=++version;current=v;blob=null;
+ $('kind').textContent=v[1];$('name').textContent=label(v[0]);$('path').textContent=v[0];$('status').textContent=status(v);
+ $('function').replaceChildren(...v[4].map(([name],i)=>new Option(name,i)));$('function').value=String(idx);
+ $('program').textContent='Reading local data…';for(const id of ['calls','refs','flags','funcname','quantity'])$(id).textContent='';
+ const host=$('packages');const top=host.scrollTop;showList();host.scrollTop=top;
+ try{const p=await load(v[2]);if(seq!==version)return;blob=p[v[0]];render()}
+ catch(e){$('program').textContent='Unable to read the local shard. Open the original folder in a recent browser or use Logic.sqlite. '+e.message}
+}
+function desc(x,refs,depth=0){
+ if(x===null||x===undefined)return '';if(typeof x!=='object')return String(x);if(depth>5)return '…';
+ const tok=x.Token||'',arg=y=>desc(y,refs,depth+1);
+ if(tok==='Let'||tok==='LetObj'||tok==='LetWeakObjPtr'||tok==='LetBool')return arg(x.Variable)+' ← '+arg(x.Expression);
+ if(tok==='Context'||tok==='ClassContext'||tok==='Context_FailSilent')return arg(x.ObjectExpression)+'.'+arg(x.ContextExpression);
+ if(tok==='InstanceVariable'||tok==='LocalVariable'||tok==='LocalOutVariable')return (x.Variable?.New?.Path||[]).join('.');
+ if(tok==='Self')return 'self';if(tok==='False'||tok==='True')return tok.toLowerCase();
+ if(tok==='Nothing'||tok==='EndOfScript')return '';
+ if(tok==='Return')return arg(x.ReturnExpression);
+ if(tok==='JumpIfNot'||tok==='PopExecutionFlowIfNot')return arg(x.BooleanExpression||x.Condition)+'   ↳ '+(x.CodeOffset??'stack');
+ if(tok==='Jump'||tok==='PushExecutionFlow')return '→ '+(x.CodeOffset??x.PushingAddress??'');
+ if(tok==='ComputedJump')return arg(x.CodeOffsetExpression);
+ if(tok==='BindDelegate')return (x.FunctionName||'')+' on '+arg(x.ObjectTerm||x.Object);
+ if(x.StackNode!==undefined||x.VirtualFunctionName!==undefined)return short(refs[x.StackNode]||x.VirtualFunctionName||'?')+'('+(x.Parameters||[]).map(arg).join(', ')+')';
+ if(tok==='ObjectConst')return label(refs[x.Value]||String(x.Value));
+ if(typeof x.Value==='string')return JSON.stringify(x.Value);if(typeof x.Value==='number')return String(x.Value);
+ if(x.Expression)return arg(x.Expression);return tok
+}
+function render(){
+ if(!blob)return;
+ const idx=Number($('function').value),[path,flags,bc,calls,offsets]=blob.f[idx];
+ $('funcname').textContent=current[4][idx][0];$('quantity').textContent=bc.length+' instructions';$('flags').textContent=flags.replaceAll('FUNC_','').replaceAll(', ',' · ');
+ $('ctitle').textContent=calls.length+' recorded call sites';$('calls').replaceChildren();
+ const counts=new Map();
+ for(const [target,mode,op] of calls){const k=flat([target,mode,op]);counts.set(k,(counts.get(k)||0)+1)}
+ for(const [k,count] of counts){
+  const [target,mode,op]=JSON.parse(k),pkg=byPath.get(target.split('.')[0]),name=target.split(':').pop();
+  const linked=pkg&&pkg[4].some(f=>f[0]===name),native=target.startsWith('/Script/MadeInAbyss.');
+  const a=el(linked||native?'a':'span',short(target)+(count>1?' × '+count:''));a.title=target;
+  a.append(el('small',op+' · '+mode.replace('_',' ')));
+  if(linked){a.href='#'+encodeURIComponent(target);a.onclick=e=>{e.preventDefault();openPkg(pkg,pkg[4].findIndex(f=>f[0]===name))}}
+  else if(native)a.href='../RecoveredBindings/index.html#'+encodeURIComponent(name);
+  $('calls').append(a)
+ }
+ $('program').replaceChildren();
+ bc.forEach((x,i)=>{
+  const row=el('div',undefined,'line'),d=el('details'),s=el('summary');s.append(el('b',x.Token));
+  const summary=desc(x,blob.r);if(summary&&summary!==x.Token)s.append(el('code',summary.length>450?summary.slice(0,447)+'…':summary));
+  d.append(s);
+  d.ontoggle=()=>{if(d.open&&!d.querySelector('pre')){if(offsets[i]!==undefined)d.append(el('small','Expression offset '+offsets[i]));d.append(el('pre',JSON.stringify(x,null,2)))}};
+  row.append(el('span',String(i),'addr'),d);$('program').append(row)
+ });
+ $('refs').textContent=JSON.stringify(blob.r,null,2);
+ $('callers').onclick=()=>{lookFor=path;$('q').value='';$('scope').value='*';filter();$('packages').scrollTop=0;$('q').focus()};
+ try{history.replaceState(null,'','#'+encodeURIComponent(path))}catch{}
+}
+$('function').onchange=render;for(const n of ['q','scope'])$(n).addEventListener(n==='q'?'input':'change',()=>{lookFor=null;filter()});
+for(const b of document.querySelectorAll('[data-q]'))b.onclick=()=>{$('q').value=b.dataset.q;$('scope').value='*';lookFor=null;filter();const v=list.find(x=>label(x[0])===b.dataset.q)||list[0];if(v)openPkg(v)};
+let hash='';try{hash=decodeURIComponent(location.hash.slice(1))}catch{}
+let initial=byPath.get(hash.split('.')[0])||all.find(v=>label(v[0])==='BTTask_FlyingMoveTo')||all[0];
+filter();openPkg(initial,Math.max(0,initial[4].findIndex(f=>f[0]===hash.split(':').pop())));
+</script></body></html>

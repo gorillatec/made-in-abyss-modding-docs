@@ -1,0 +1,65 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// CenteringWidget:SetNumberOfDisplayWidgets   [adapter]
+// bool SetNumberOfDisplayWidgets(const int32 InNumber)
+// Source/MadeInAbyss/Private/CenteringWidget.cpp line 8
+// Body RVA 0xD68E30   Wrapper RVA 0xDFA3B0
+// Uses available widget and spacer arrays for layout.
+bool CenteringWidget__SetNumberOfDisplayWidgets(CenteringWidget *self,int InNumber)
+
+{
+  int iVar1;
+  longlong *plVar2;
+  int iVar3;
+  undefined8 uVar4;
+  longlong lVar5;
+  int iVar6;
+  
+  iVar6 = 0;
+  self->DisplayNum = InNumber;
+  if (0 < *(int *)&self->field_0x278) {
+    lVar5 = 0;
+    do {
+      plVar2 = *(longlong **)(lVar5 + *(longlong *)&self->field_0x270);
+      if (plVar2 != (longlong *)0x0) {
+        uVar4 = 1;
+        if (iVar6 < InNumber) {
+          uVar4 = 4;
+        }
+        (**(code **)(*plVar2 + 0x270))(plVar2,uVar4);
+      }
+      iVar6 = iVar6 + 1;
+      lVar5 = lVar5 + 8;
+    } while (iVar6 < *(int *)&self->field_0x278);
+  }
+  iVar6 = 0;
+  if (0 < *(int *)&self->field_0x288) {
+    lVar5 = 0;
+    do {
+      plVar2 = *(longlong **)(*(longlong *)&self->field_0x280 + lVar5 * 8);
+      if (plVar2 != (longlong *)0x0) {
+        uVar4 = 1;
+        if (iVar6 < InNumber + -1) {
+          uVar4 = 4;
+        }
+        (**(code **)(*plVar2 + 0x270))(plVar2,uVar4);
+        if ((lVar5 < InNumber + -1) && (0 < *(int *)&self->field_0x2a0)) {
+          iVar3 = *(int *)&self->field_0x2a0 + -1;
+          iVar1 = InNumber + -2;
+          if (iVar1 < 0) {
+            iVar3 = 0;
+          }
+          else if (iVar1 < iVar3) {
+            iVar3 = iVar1;
+          }
+          FUN_142089440(*(undefined8 *)(*(longlong *)&self->field_0x280 + lVar5 * 8),
+                        *(undefined8 *)(*(longlong *)&self->field_0x298 + (longlong)iVar3 * 8));
+        }
+      }
+      iVar6 = iVar6 + 1;
+      lVar5 = lVar5 + 1;
+    } while (iVar6 < *(int *)&self->field_0x288);
+  }
+  return true;
+}

@@ -1,0 +1,284 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAPresentControl:DeleteItem   [adapter]
+// bool DeleteItem(const FMIAMenuItemInfo& InItem)
+// Source/MadeInAbyss/Private/MIAPresentControl.cpp line 30
+// Body RVA 0xDEF840   Wrapper RVA 0xEC3320
+// Delegates to the editor inventory view and filters by item kind and work.
+bool MIAPresentControl__DeleteItem(MIAPresentControl *self,void *InItem)
+
+{
+  int ID;
+  char cVar1;
+  bool bVar2;
+  int iVar3;
+  int iVar4;
+  void *pvVar5;
+  longlong *plVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  longlong lVar9;
+  int iStack_28;
+  undefined4 uStack_24;
+  int iStack_20;
+  
+  if (*(int *)((longlong)InItem + 4) == 0) {
+    return false;
+  }
+  plVar6 = (longlong *)FUN_140de8700(self);
+  if (plVar6 != (longlong *)0x0) {
+    (**(code **)(*plVar6 + 0x90))(plVar6,*(undefined4 *)InItem,1);
+  }
+  if ((self->field_0x38 != '\0') && (lVar7 = func_0x0001412147f0(&self->field_0x30), lVar7 != 0)) {
+    uVar8 = FUN_140e20700();
+    cVar1 = FUN_1410c1ee0(*(undefined8 *)(lVar7 + 0x10),uVar8);
+    if (cVar1 != '\0') {
+      FUN_140e21240(lVar7);
+    }
+    lVar9 = FUN_140e1fdf0();
+    if (((*(int *)(lVar9 + 0x38) <= *(int *)(*(longlong *)(lVar7 + 0x10) + 0x38)) &&
+        (*(longlong *)
+          (*(longlong *)(*(longlong *)(lVar7 + 0x10) + 0x30) + (longlong)*(int *)(lVar9 + 0x38) * 8)
+         == lVar9 + 0x30)) && (plVar6 = *(longlong **)(lVar7 + 0xa0), plVar6 != (longlong *)0x0)) {
+      lVar7 = FUN_140eb5be0();
+      if ((*(int *)(lVar7 + 0x38) <= *(int *)(plVar6[2] + 0x38)) &&
+         (*(longlong *)(*(longlong *)(plVar6[2] + 0x30) + (longlong)*(int *)(lVar7 + 0x38) * 8) ==
+          lVar7 + 0x30)) {
+        (**(code **)(*plVar6 + 0x9b0))(plVar6);
+      }
+    }
+  }
+  bVar2 = MIADatabaseFunctionLibrary__CanUseItem(*(int *)((longlong)InItem + 4));
+  if (!bVar2) {
+    return false;
+  }
+  if (self->field_0x38 != '\0') {
+    lVar7 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar7 == 0) {
+      return false;
+    }
+    iVar4 = *(int *)((longlong)InItem + 4);
+    bVar2 = false;
+    if (*(uint *)(lVar7 + 0x34c) < 8) {
+      iVar3 = func_0x000140ddd270(lVar7 + 0x1b0);
+      if (iVar3 == iVar4) {
+        bVar2 = true;
+        pvVar5 = (void *)func_0x0001412147f0(lVar7 + 0x254);
+        if ((pvVar5 == (void *)0x0) ||
+           (iVar3 = MIABagInterface__event_GetHaveItemNum(pvVar5,iVar3), iVar3 < 1)) {
+          func_0x000140ddd440(lVar7 + 0x1b0,*(undefined4 *)(lVar7 + 0x34c));
+          *(undefined4 *)(lVar7 + 0x34c) = 0xffffffff;
+        }
+      }
+      else {
+        FUN_140dd71e0(lVar7,&iStack_28,iVar3);
+        ID = iStack_28;
+        if (iStack_28 == iVar4) {
+          bVar2 = true;
+          cVar1 = FUN_140dd73c0(lVar7,iVar3);
+          if (cVar1 != '\0') {
+            FUN_140ddab20(lVar7,cVar1,0);
+            pvVar5 = (void *)func_0x0001412147f0(lVar7 + 0x254);
+            if ((pvVar5 == (void *)0x0) ||
+               (iVar3 = MIABagInterface__event_GetHaveItemNum(pvVar5,ID), iVar3 < 1)) {
+              func_0x000140ddaa70(lVar7,cVar1);
+            }
+          }
+        }
+      }
+    }
+    lVar9 = lVar7 + 0x1b0;
+    if ((*(uint *)(lVar7 + 0x350) < 8) && (iVar3 = func_0x000140ddd270(lVar9), iVar3 == iVar4)) {
+      bVar2 = true;
+      pvVar5 = (void *)func_0x0001412147f0(lVar7 + 0x254);
+      if ((pvVar5 == (void *)0x0) ||
+         (iVar4 = MIABagInterface__event_GetHaveItemNum(pvVar5,iVar3), iVar4 < 1)) {
+        func_0x000140ddd440(lVar9,*(undefined4 *)(lVar7 + 0x350));
+        *(undefined4 *)(lVar7 + 0x350) = 0xffffffff;
+      }
+    }
+    else if (bVar2 == false) {
+      FUN_140ddd2d0(lVar9,&iStack_28,iVar4);
+      if ((0 < iStack_20) &&
+         (((pvVar5 = (void *)func_0x0001412147f0(lVar7 + 0x254), pvVar5 == (void *)0x0 ||
+           (iVar4 = MIABagInterface__event_GetHaveItemNum(pvVar5,iVar4), iVar4 < 1)) &&
+          (iVar4 = 0, 0 < iStack_20)))) {
+        lVar7 = 0;
+        do {
+          func_0x000140ddd440(lVar9,*(undefined4 *)(lVar7 + CONCAT44(uStack_24,iStack_28)));
+          iVar4 = iVar4 + 1;
+          lVar7 = lVar7 + 4;
+        } while (iVar4 < iStack_20);
+      }
+      if (CONCAT44(uStack_24,iStack_28) == 0) {
+        return false;
+      }
+      FUN_140f3d0b0();
+      return false;
+    }
+    FUN_140601d80(lVar7 + 0xb8,0);
+    return bVar2;
+  }
+  lVar7 = FUN_140de8700(self);
+  if (lVar7 == 0) {
+    return false;
+  }
+  iVar4 = func_0x000140dcf480(lVar7,*(undefined4 *)((longlong)InItem + 4));
+  if (0 < iVar4) {
+    return false;
+  }
+  lVar7 = FUN_140de8f30(self);
+  if (lVar7 == 0) {
+    return false;
+  }
+  func_0x000140ddd470(lVar7,*(undefined4 *)((longlong)InItem + 4));
+  return false;
+}
+
+// MIAPresentControl:GetCarryEquipSlot   [adapter]
+// int32 GetCarryEquipSlot(const int32 ItemId) const
+// Source/MadeInAbyss/Private/MIAPresentControl.cpp line 25
+// Body RVA 0xDEF9A0   Wrapper RVA 0xEC33E0
+// Delegates to the editor inventory view and filters by item kind and work.
+int MIAPresentControl__GetCarryEquipSlot(MIAPresentControl *self,int ItemId)
+
+{
+  int *piVar1;
+  longlong lVar2;
+  void *pvVar3;
+  undefined8 *puVar4;
+  int iVar5;
+  
+  if (self->field_0x38 == '\0') {
+    pvVar3 = MIAGameInstance__GetGameInstance();
+    if (pvVar3 == (void *)0x0) {
+      return -1;
+    }
+    puVar4 = (undefined8 *)((longlong)pvVar3 + 0x2b0);
+  }
+  else {
+    lVar2 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar2 == 0) {
+      return -1;
+    }
+    puVar4 = (undefined8 *)(lVar2 + 0x1b0);
+  }
+  if (puVar4 == (undefined8 *)0x0) {
+    return -1;
+  }
+  iVar5 = 0;
+  if (0 < *(int *)(puVar4 + 1)) {
+    lVar2 = 0;
+    piVar1 = (int *)*puVar4;
+    do {
+      if (*piVar1 == ItemId) {
+        return iVar5;
+      }
+      iVar5 = iVar5 + 1;
+      lVar2 = lVar2 + 1;
+      piVar1 = piVar1 + 1;
+    } while (lVar2 < *(int *)(puVar4 + 1));
+  }
+  return -1;
+}
+
+// MIAPresentControl:GetItems   [adapter]
+// TArray<FMIAMenuItemInfo> GetItems(const EItemKind InKind, const int32 InWork)
+// Source/MadeInAbyss/Private/MIAPresentControl.cpp line 13
+// Body RVA 0xDEFA00   Wrapper RVA 0xEC3470
+// Delegates to the editor inventory view and filters by item kind and work.
+void * MIAPresentControl__GetItems
+                 (MIAPresentControl *self,void *resultBuffer,uchar InKind,int InWork)
+
+{
+  undefined8 *puVar1;
+  ulonglong *puVar2;
+  uint uVar3;
+  uint uVar4;
+  int iVar5;
+  longlong lVar6;
+  bool bVar7;
+  undefined8 uVar8;
+  uint uVar9;
+  char cVar10;
+  longlong lVar11;
+  ulonglong uVar12;
+  uint *puVar13;
+  longlong lVar14;
+  int iVar15;
+  longlong lVar16;
+  undefined2 auStackX_8 [4];
+  uint uStack_44;
+  
+  iVar15 = 0;
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  if (self->field_0x38 == '\0') {
+    MIAGameInstance__GetGameInstance();
+  }
+  else {
+    func_0x0001412147f0(&self->field_0x28);
+  }
+  lVar11 = FUN_140de8700(self);
+  if ((lVar11 != 0) && (0 < *(int *)(lVar11 + 0x10))) {
+    lVar16 = 0;
+    do {
+      uVar9 = uStack_44;
+      puVar13 = (uint *)(*(longlong *)(lVar11 + 8) + lVar16);
+      uVar12 = FUN_140d7c590((ulonglong)*puVar13);
+      if ((uVar12 == 0) ||
+         ((InKind != '\0' && (cVar10 = func_0x000140d82780(uVar12,InKind,InWork), cVar10 == '\0'))))
+      {
+        bVar7 = false;
+      }
+      else {
+        bVar7 = true;
+      }
+      if (bVar7) {
+        uVar3 = *puVar13;
+        uVar8 = *(undefined8 *)(puVar13 + 1);
+        uVar4 = puVar13[3];
+        uStack_44 = uStack_44 & 0xffffff00;
+        if ((uVar4 == 0) || (1 < (int)puVar13[1])) {
+          iVar5 = *(int *)((longlong)resultBuffer + 8);
+          lVar14 = (longlong)iVar5;
+          *(int *)((longlong)resultBuffer + 8) = iVar5 + 1;
+          if (*(int *)((longlong)resultBuffer + 0xc) < iVar5 + 1) {
+            FUN_1406606c0(resultBuffer,iVar5);
+          }
+          lVar6 = *(longlong *)resultBuffer;
+          puVar1 = (undefined8 *)(lVar6 + lVar14 * 0x28);
+          *puVar1 = CONCAT44(uVar3,iVar15);
+          puVar1[1] = uVar8;
+          puVar2 = (ulonglong *)(lVar6 + 0x10 + lVar14 * 0x28);
+          *puVar2 = CONCAT44(uVar9,uVar4) & 0xffffff00ffffffff;
+          puVar2[1] = uVar12;
+          *(undefined8 *)(lVar6 + 0x20 + lVar14 * 0x28) = 0;
+        }
+      }
+      iVar15 = iVar15 + 1;
+      lVar16 = lVar16 + 0x10;
+    } while (iVar15 < *(int *)(lVar11 + 0x10));
+  }
+  if (0 < *(int *)((longlong)resultBuffer + 8)) {
+    auStackX_8[0] = 0xd;
+    FUN_140de1dc0(*(undefined8 *)resultBuffer,*(int *)((longlong)resultBuffer + 8),0xd,auStackX_8);
+  }
+  return resultBuffer;
+}
+
+// MIAPresentControl:Initialize   [adapter]
+// void Initialize(UMIACharacterStatus* InStatus, UObject* InBackPack, const bool bInIsAbys)
+// Source/MadeInAbyss/Private/MIAPresentControl.cpp line 8
+// Body RVA 0xDEFBB0   Wrapper RVA 0xEC3580
+// Delegates to the editor inventory view and filters by item kind and work.
+void MIAPresentControl__Initialize
+               (MIAPresentControl *self,void *InStatus,void *InBackPack,bool bInIsAbys)
+
+{
+  FUN_141212650(&self->field_0x28);
+  FUN_141212650(&self->field_0x30,InBackPack);
+  self->field_0x38 = bInIsAbys;
+  return;
+}

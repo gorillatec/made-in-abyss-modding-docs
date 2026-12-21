@@ -1,0 +1,213 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASignificanceManagerComponent:UpdateSignificance   [adapter]
+// void UpdateSignificance(const TArray<FTransform>& Viewpoints)
+// Source/MadeInAbyss/Private/MIASignificanceManagerComponent.cpp line 8
+// Body RVA 0xD615B0   Wrapper RVA 0xED4090
+// Sorts the registered editor actors by nearest viewpoint, with project bucket limits. Private significance delegates are unavailable. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIASignificanceManagerComponent__UpdateSignificance
+               (MIASignificanceManagerComponent *self,void *Viewpoints)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  longlong lVar3;
+  longlong *plVar4;
+  undefined8 uVar5;
+  longlong lVar6;
+  ulonglong uVar7;
+  ulonglong uVar8;
+  longlong lVar9;
+  longlong **pplVar10;
+  int iVar11;
+  longlong *plVar12;
+  longlong *plVar13;
+  ulonglong uVar14;
+  uint uVar15;
+  longlong **pplStackX_8;
+  ulonglong auStackX_18 [2];
+  longlong lStack_88;
+  ulonglong uStack_80;
+  longlong *plStack_78;
+  longlong *plStack_70;
+  longlong lStack_68;
+  longlong lStack_58;
+  undefined8 uStack_50;
+  longlong lStack_48;
+  
+  lVar2 = *(longlong *)&self->field_0xa8;
+  if ((lVar2 != 0) || (lVar2 = FUN_142397c20(self), lVar2 != 0)) {
+    FUN_1406bcea0(&DAT_144226e30,&pplStackX_8,lVar2);
+    if ((int)pplStackX_8 == -1) {
+      return;
+    }
+    lVar2 = _DAT_144226e30 + (longlong)(int)pplStackX_8 * 0x18;
+    if (lVar2 == 0) {
+      return;
+    }
+    plVar12 = *(longlong **)(lVar2 + 8);
+    if (plVar12 == (longlong *)0x0) {
+      return;
+    }
+    plStack_78 = *(longlong **)Viewpoints;
+    lStack_88 = 0;
+    uStack_80 = 0;
+    plStack_70 = (longlong *)CONCAT44(plStack_70._4_4_,*(undefined4 *)((longlong)Viewpoints + 8));
+    (**(code **)(*plVar12 + 0x260))(plVar12,&plStack_78);
+    FUN_1409acf80(plVar12,&lStack_88,1);
+    pplVar10 = (longlong **)&self->field_0xb0;
+    lStack_68 = 0;
+    lStack_48 = 0;
+    plStack_78 = (longlong *)0x0;
+    plStack_70 = (longlong *)0x0;
+    lStack_58 = 0;
+    uStack_50 = 0;
+    pplStackX_8 = pplVar10;
+    FUN_140d61c10(&plStack_78,(*(longlong *)&self->field_0xb8 - (longlong)*pplVar10) / 0x18,
+                  &lStack_58);
+    if (lStack_58 != 0) {
+      uVar7 = lStack_48 - lStack_58 & 0xfffffffffffffff8;
+      lVar2 = lStack_58;
+      if (0xfff < uVar7) {
+        lVar2 = *(longlong *)(lStack_58 + -8);
+        uVar7 = uVar7 + 0x27;
+        if (0x1f < (lStack_58 - lVar2) - 8U) goto LAB_140d61a1c;
+      }
+      func_0x000140643500(lVar2,uVar7);
+    }
+    plVar12 = plStack_78;
+    lVar6 = *(longlong *)&self->field_0xb8 - (longlong)*pplVar10;
+    uVar7 = 0;
+    lVar2 = lVar6 >> 0x3f;
+    if (lVar6 / 0x18 + lVar2 != lVar2) {
+      lVar2 = 0;
+      do {
+        auStackX_18[0] = 0;
+        FUN_140d60ae0(lVar2 + (longlong)plVar12,
+                      *(longlong *)(lVar2 + 8 + (longlong)*pplVar10) -
+                      *(longlong *)(lVar2 + (longlong)*pplVar10) >> 3,auStackX_18);
+        lVar2 = lVar2 + 0x18;
+        uVar7 = uVar7 + 1;
+      } while (uVar7 < (ulonglong)((*(longlong *)&self->field_0xb8 - (longlong)*pplVar10) / 0x18));
+    }
+    uVar7 = uStack_80 & 0xffffffff;
+    lVar2 = ((longlong)plStack_70 - (longlong)plVar12) / 6 +
+            ((longlong)plStack_70 - (longlong)plVar12 >> 0x3f);
+    iVar11 = 0;
+    uVar14 = 0;
+    auStackX_18[0] = (lVar2 >> 2) - (lVar2 >> 0x3f);
+    if (auStackX_18[0] != 0) {
+      lVar2 = 0;
+      do {
+        if ((int)uVar7 <= iVar11) goto LAB_140d6194c;
+        uVar8 = 0;
+        uVar15 = ((int)auStackX_18[0] - (int)uVar14) - 1;
+        lVar3 = (longlong)(int)uVar15;
+        lVar6 = plVar12[lVar3 * 3];
+        plVar12 = plVar12 + lVar3 * 3;
+        plVar13 = *pplStackX_8;
+        lVar9 = lVar2;
+        if (plVar12[1] - lVar6 >> 3 != 0) {
+          do {
+            lVar2 = lVar9;
+            if ((int)uVar7 <= iVar11) break;
+            iVar11 = iVar11 + 1;
+            lVar2 = lVar9 + 1;
+            lVar9 = *(longlong *)(*(longlong *)(lStack_88 + lVar9 * 8) + 0x10);
+            *(longlong *)(lVar6 + uVar8 * 8) = lVar9;
+            for (plVar4 = (longlong *)plVar13[lVar3 * 3];
+                plVar4 != (longlong *)(plVar13 + lVar3 * 3)[1]; plVar4 = plVar4 + 1) {
+              if (*plVar4 == lVar9) goto LAB_140d61847;
+            }
+            FUN_140ed36c0(lVar9,uVar15 & 0xff);
+LAB_140d61847:
+            lVar6 = *plVar12;
+            uVar8 = uVar8 + 1;
+            uVar7 = uStack_80 & 0xffffffff;
+            lVar9 = lVar2;
+          } while (uVar8 < (ulonglong)(plVar12[1] - lVar6 >> 3));
+        }
+        uVar14 = uVar14 + 1;
+        plVar12 = plStack_78;
+      } while (uVar14 < auStackX_18[0]);
+      pplVar10 = pplStackX_8;
+    }
+    if (iVar11 < (int)uVar7) {
+      plVar13 = *pplVar10;
+      lVar2 = plVar12[1] - *plVar12 >> 3;
+      uVar14 = ((int)uVar7 - iVar11) + lVar2;
+      if ((ulonglong)(plVar12[2] - *plVar12 >> 3) < uVar14) {
+        if (0x1fffffffffffffff < uVar14) {
+          FUN_140aecc60();
+          pcVar1 = (code *)swi(3);
+          (*pcVar1)();
+          return;
+        }
+        uVar5 = FUN_140b0b880(plVar12,uVar14);
+        func_0x000143281acf(uVar5,*plVar12,plVar12[1] - *plVar12);
+        FUN_140b0b650(plVar12,uVar5,lVar2,uVar14);
+        uVar7 = uStack_80 & 0xffffffff;
+      }
+      if (iVar11 < (int)uVar7) {
+        lVar2 = (longlong)iVar11 * 8;
+        do {
+          lVar6 = *(longlong *)(*(longlong *)(lVar2 + lStack_88) + 0x10);
+          for (plVar4 = (longlong *)*plVar13; plVar4 != (longlong *)plVar13[1]; plVar4 = plVar4 + 1)
+          {
+            if (*plVar4 == lVar6) goto LAB_140d61941;
+          }
+          FUN_140ed36c0(lVar6,0);
+          uVar7 = uStack_80 & 0xffffffff;
+LAB_140d61941:
+          iVar11 = iVar11 + 1;
+          lVar2 = lVar2 + 8;
+        } while (iVar11 < (int)uVar7);
+      }
+    }
+LAB_140d6194c:
+    plVar13 = plStack_70;
+    if (pplStackX_8 != &plStack_78) {
+      FUN_140d607c0(pplStackX_8,plVar12,plStack_70,(ulonglong)pplStackX_8 & 0xff);
+    }
+    plVar4 = plVar12;
+    if (plVar12 != (longlong *)0x0) {
+      for (; plVar4 != plVar13; plVar4 = plVar4 + 3) {
+        lVar2 = *plVar4;
+        if (lVar2 != 0) {
+          uVar7 = plVar4[2] - lVar2 & 0xfffffffffffffff8;
+          lVar6 = lVar2;
+          if (0xfff < uVar7) {
+            lVar6 = *(longlong *)(lVar2 + -8);
+            uVar7 = uVar7 + 0x27;
+            if (0x1f < (lVar2 - lVar6) - 8U) goto LAB_140d61a1c;
+          }
+          func_0x000140643500(lVar6,uVar7);
+          *plVar4 = 0;
+          plVar4[1] = 0;
+          plVar4[2] = 0;
+        }
+      }
+      uVar7 = ((lStack_68 - (longlong)plVar12) / 0x18) * 0x18;
+      plVar13 = plVar12;
+      if (0xfff < uVar7) {
+        plVar13 = (longlong *)plVar12[-1];
+        uVar7 = uVar7 + 0x27;
+        if (0x1f < (ulonglong)((longlong)plVar12 + (-8 - (longlong)plVar13))) {
+LAB_140d61a1c:
+          _invalid_parameter_noinfo_noreturn();
+          pcVar1 = (code *)swi(3);
+          (*pcVar1)();
+          return;
+        }
+      }
+      func_0x000140643500(plVar13,uVar7);
+    }
+    if (lStack_88 != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return;
+}

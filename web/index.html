@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122c32">
+  <meta name="description" content="Search the Made in Abyss modding reference for classes, functions, Blueprints and guides.">
+  <title>Made in Abyss Modding Reference</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="search-index.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to search</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./" aria-label="Made in Abyss modding reference home"><span class="brand-mark" aria-hidden="true">◈</span><span>MADE IN ABYSS <b>MODDING</b></span></a>
+      <nav aria-label="Main navigation"><a href="#explore">Search</a><a href="Documentation/RecoveredBindings/classes.html">Classes</a><a href="Documentation/RecoveredLogic/index.html">Blueprints</a><a href="Documentation/Native522/index.html">Native code</a><a href="guides-home.html">Guides</a><a href="https://github.com/gorillatec/made-in-abyss-modding-docs">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+  <noscript><p style="padding:1em;text-align:center">JavaScript is required to search this reference.</p></noscript>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy"><div class="eyebrow"><span></span> COMMUNITY REFERENCE</div>
+          <h1 id="hero-title">Find your way<br><em>through the Abyss.</em></h1>
+          <p>Explore the game's classes, functions, Blueprints and modding knowledge in one searchable reference.</p>
+          <form id="search-form" class="search-box" role="search">
+            <label class="sr-only" for="search">Search the reference</label>
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.9" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <input id="search" type="search" placeholder="Search a class, function or topic" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd><button type="submit">Search <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="hero-hint">Try <button type="button" data-query="MIAEnemyBase">MIAEnemyBase</button><span>·</span><button type="button" data-query="CustomTimeDilation">CustomTimeDilation</button><span>·</span><button type="button" data-query="Spawn">Spawn</button></div>
+        </div>
+        <div class="hero-illustration" aria-hidden="true"><div class="compass"><span class="compass-n">N</span><span class="compass-s">S</span><span class="compass-e">E</span><span class="compass-w">W</span><i class="cross-h"></i><i class="cross-v"></i><div class="rings"><div class="needle"></div><span class="compass-core">◈</span></div></div><div class="map-label"><span>REFERENCE INDEX</span><strong>CHART YOUR PATH</strong></div></div>
+      </div>
+      <div class="coordinates" aria-hidden="true"><span>FIELD NOTES &nbsp; / &nbsp; 01</span><span>RESEARCH · CREATE · EXPLORE</span></div>
+    </section>
+    <section id="explore" class="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading"><div><span class="section-kicker">THE REFERENCE</span><h2 id="catalog-title">Explore the index</h2><p>Search by name or browse by category.</p></div><div class="catalog-count"><strong id="total">—</strong><span>INDEXED ENTRIES</span></div></div>
+      <div class="catalog-layout"><aside class="filters" aria-label="Filter search results"><div class="filter-heading"><span>CATEGORIES</span><span aria-hidden="true">↘</span></div><div id="filters" class="filter-list"></div><div class="filter-note"><span>◈</span><p>Entries link to their original reference pages, including recovery notes where available.</p></div></aside>
+        <div class="result-panel"><div class="result-heading"><div><span id="active-kind">All entries</span><small id="result-count" role="status" aria-live="polite">Loading reference…</small></div><span class="result-label">REFERENCE / SEARCH</span></div><div id="results" class="results" aria-busy="true"></div><div id="empty" class="empty" hidden><span aria-hidden="true">◇</span><h3>No entries found</h3><p>Try a shorter search or another category.</p><button id="clear-search" type="button">Clear search</button></div><div class="more-wrap"><button id="more" type="button" hidden>Show more <span aria-hidden="true">↓</span></button></div></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><div><span class="footer-brand">◈ &nbsp; MADE IN ABYSS MODDING</span><p>An unofficial community reference for build 10136809. Reconstructed methods and SDK adapters have different limits. Check each entry's evidence before relying on it.</p></div><a href="https://github.com/gorillatec/made-in-abyss-modding-docs">View the repository ↗</a></div></footer>
+</body>
+</html>

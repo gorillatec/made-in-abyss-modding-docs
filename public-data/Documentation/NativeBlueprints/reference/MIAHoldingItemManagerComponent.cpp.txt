@@ -1,0 +1,13 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAHoldingItemManagerComponent:GetCurrentHeadLightItem   [reconstructed]
+// AMIAHoldingItemBase* GetCurrentHeadLightItem() const
+// Source/MadeInAbyss/Private/MIAHoldingItemManagerComponent.cpp line 68
+// Body RVA 0xDA91C0   Wrapper RVA 0xE8B170
+// 
+void * MIAHoldingItemManagerComponent__GetCurrentHeadLightItem(MIAHoldingItemManagerComponent *self)
+
+{
+  return self->CurrentHeadLightItem;
+}

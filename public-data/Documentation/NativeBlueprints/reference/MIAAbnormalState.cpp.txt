@@ -1,0 +1,33 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAAbnormalState:IsAbnormalState   [existing]
+// bool IsAbnormalState(const EAbnormalState State) const
+// Source/MadeInAbyss/Private/MIAAbnormalState.cpp line 118
+// Body RVA 0xDD3080   Wrapper RVA 0xE0CA10
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+bool MIAAbnormalState__IsAbnormalState(MIAAbnormalState *self,uchar State)
+
+{
+  return (*(uint *)&self->field_0x40 >> (State & 0x1f) & 1) != 0;
+}
+
+// MIAAbnormalState:IsPoisoning   [reconstructed]
+// bool IsPoisoning() const
+// Source/MadeInAbyss/Private/MIAAbnormalState.cpp line 110
+// Body RVA 0xDD30B0   Wrapper RVA 0xE0CAD0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAAbnormalState__IsPoisoning(MIAAbnormalState *self)
+
+{
+  uint uVar1;
+  
+  uVar1 = 0;
+  do {
+    if ((*(uint *)&self->field_0x40 >> (uVar1 & 0x1f) & 1) != 0) {
+      return true;
+    }
+    uVar1 = uVar1 + 1;
+  } while ((int)uVar1 < 4);
+  return false;
+}

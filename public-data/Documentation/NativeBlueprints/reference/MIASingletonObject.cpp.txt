@@ -1,0 +1,313 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASingletonObject:DeathEvent   [adapter]
+// void DeathEvent(bool bBeforeAnim)
+// Source/MadeInAbyss/Private/MIASingletonObject.cpp line 114
+// Body RVA 0xD62640   Wrapper RVA 0xED49C0
+// SetDeathContext supplies the hidden death reason and source. Reaction playback requires the audio service. Ghidra reported a decompiler warning. Inspect the listing before relying on this output. The game mode reaction voice handler is an existing stub. This forwards the request only.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIASingletonObject__DeathEvent(MIASingletonObject *self,bool bBeforeAnim)
+
+{
+  undefined8 uVar1;
+  longlong *plVar2;
+  longlong lVar3;
+  void *WorldContext;
+  
+  uVar1 = (**(code **)(*(longlong *)self + 0x150))();
+  plVar2 = (longlong *)FUN_1424f3900(uVar1,0);
+  if (plVar2 == (longlong *)0x0) {
+    return;
+  }
+  lVar3 = FUN_140eb5be0();
+  if (*(int *)(plVar2[2] + 0x38) < *(int *)(lVar3 + 0x38)) {
+    return;
+  }
+  if (*(longlong *)(*(longlong *)(plVar2[2] + 0x30) + (longlong)*(int *)(lVar3 + 0x38) * 8) !=
+      lVar3 + 0x30) {
+    return;
+  }
+  if (bBeforeAnim) {
+    WorldContext = (void *)(**(code **)(*(longlong *)self + 0x150))(self);
+    LibSound__PlayReactionVoice(WorldContext,'\x16',_DAT_143343b74);
+    switch((char)plVar2[0x17a]) {
+    case '\0':
+      if (self->GameoverLevelCommon == (void *)0x0) {
+        return;
+      }
+      FUN_140e64d10(self->GameoverLevelCommon);
+      break;
+    default:
+      goto LAB_140d6276c;
+    case '\x02':
+      if (self->GameoverLevelUnique == (void *)0x0) {
+        return;
+      }
+      MIAGameoverLevelUnique__event_GimmickDeath
+                (self->GameoverLevelUnique,*(int *)((longlong)plVar2 + 0xbd4));
+      break;
+    case '\x03':
+      if (self->GameoverLevelCommon == (void *)0x0) {
+        return;
+      }
+      FUN_140e64c50(self->GameoverLevelCommon);
+      break;
+    case '\x04':
+      if (self->GameoverLevelCommon == (void *)0x0) {
+        return;
+      }
+      FUN_140e64c90(self->GameoverLevelCommon);
+      break;
+    case '\x05':
+      if (self->GameoverLevelCommon == (void *)0x0) {
+        return;
+      }
+      FUN_140e64cd0(self->GameoverLevelCommon);
+      break;
+    case '\x06':
+      goto code_r0x000140d62745;
+    }
+  }
+  else {
+    if ((char)plVar2[0x17a] != '\x01') {
+      return;
+    }
+code_r0x000140d62745:
+    if (self->GameoverLevelUnique == (void *)0x0) {
+      return;
+    }
+    MIAGameoverLevelUnique__event_EnemyDeath
+              (self->GameoverLevelUnique,*(int *)((longlong)plVar2 + 0xbd4));
+  }
+  (**(code **)(*plVar2 + 0x8c0))(plVar2,_DAT_14466c3a0);
+LAB_140d6276c:
+  return;
+}
+
+// MIASingletonObject:GetGameBuildDate   [reconstructed]
+// FString GetGameBuildDate()
+// Source/MadeInAbyss/Private/MIASingletonObject.cpp line 110
+// Body RVA 0xD627A0   Wrapper RVA 0xED4A50
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIASingletonObject__GetGameBuildDate(MIASingletonObject *self,void *resultBuffer)
+
+{
+  int iVar1;
+  
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  FUN_1405dd520(resultBuffer,0x11);
+  iVar1 = *(int *)((longlong)resultBuffer + 8) + 0x11;
+  *(int *)((longlong)resultBuffer + 8) = iVar1;
+  if (*(int *)((longlong)resultBuffer + 0xc) < iVar1) {
+    FUN_1405dd4a0(resultBuffer);
+  }
+  FUN_1405feb50(*(undefined8 *)resultBuffer,0x11,&UNK_143513a18,0x11,0x3f);
+  return resultBuffer;
+}
+
+// MIASingletonObject:GetInstance   [existing]
+// static UMIASingletonObject* GetInstance()
+// Source/MadeInAbyss/Private/MIASingletonObject.cpp line 106
+// Body RVA 0xD62800   Wrapper RVA 0xED4AD0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIASingletonObject__GetInstance(void)
+
+{
+  void *pvVar1;
+  longlong lVar2;
+  
+  if (_DAT_1448f61a8 == 0) {
+    return (void *)0x0;
+  }
+  pvVar1 = *(void **)(_DAT_1448f61a8 + 0x288);
+  if (pvVar1 != (void *)0x0) {
+    lVar2 = FUN_140ed4140();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      return pvVar1;
+    }
+  }
+  return (void *)0x0;
+}
+
+// MIASingletonObject:PlayActionSe   [adapter]
+// UAudioComponent* PlayActionSe(const AActor* Actor, int32 Kind, int32 ID, int32 WeaponType)
+// Source/MadeInAbyss/Private/MIASingletonObject.cpp line 94
+// Body RVA 0xD668B0   Wrapper RVA 0xED4B00
+// Replays observed cue parameters using UE audio. Requires a sound device and populated assets. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIASingletonObject__PlayActionSe
+                 (MIASingletonObject *self,void *Actor,int Kind,int ID,int WeaponType)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  longlong lVar4;
+  void *pvVar5;
+  longlong lVar6;
+  undefined8 *puVar7;
+  uint uVar8;
+  undefined1 auStackX_8 [8];
+  
+  if ((self->bSoundfxMuted == false) && (Actor != (void *)0x0)) {
+    iVar1 = *(int *)((longlong)Actor + 0xc);
+    iVar3 = 0;
+    if (iVar1 < _DAT_1447b8594) {
+      uVar8 = iVar1 >> 0x1f & 0xffff;
+      uVar2 = iVar1 + uVar8;
+      lVar4 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar2 >> 0x10) * 8) +
+              (longlong)(int)((uVar2 & 0xffff) - uVar8) * 0x18;
+    }
+    else {
+      lVar4 = 0;
+    }
+    if (((*(uint *)(lVar4 + 8) >> 0x1d & 1) == 0) &&
+       ((*(byte *)((longlong)Actor + 0x58) & 0x20) == 0)) {
+      lVar4 = FUN_140e31d70();
+      if ((*(int *)(*(longlong *)((longlong)Actor + 0x10) + 0x38) < *(int *)(lVar4 + 0x38)) ||
+         ((*(longlong *)
+            (*(longlong *)(*(longlong *)((longlong)Actor + 0x10) + 0x30) +
+            (longlong)*(int *)(lVar4 + 0x38) * 8) != lVar4 + 0x30 ||
+          (*(char *)((longlong)Actor + 0x5b8) == '\0')))) {
+        if (Kind == 0) {
+          pvVar5 = (void *)(**(code **)(*(longlong *)self + 0x150))(self);
+          iVar3 = LibCollision__GetSurfaceType(pvVar5,Actor);
+        }
+        pvVar5 = (void *)FUN_140d66fa0(self,Actor,self->ActionSoundAsset);
+        if (pvVar5 != (void *)0x0) {
+          if ((Kind == 6) && (ID == 0)) {
+            lVar4 = (**(code **)(*(longlong *)self + 0x150))(self);
+            lVar4 = *(longlong *)(lVar4 + 0x188);
+            if (lVar4 != 0) {
+              lVar6 = FUN_140e5eb50();
+              if ((*(int *)(lVar6 + 0x38) <= *(int *)(*(longlong *)(lVar4 + 0x10) + 0x38)) &&
+                 (*(longlong *)
+                   (*(longlong *)(*(longlong *)(lVar4 + 0x10) + 0x30) +
+                   (longlong)*(int *)(lVar6 + 0x38) * 8) == lVar6 + 0x30)) {
+                ID = (int)*(byte *)(lVar4 + 0x270);
+                goto LAB_140d669f5;
+              }
+            }
+            ID = 2;
+          }
+LAB_140d669f5:
+          puVar7 = (undefined8 *)FUN_141037de0(auStackX_8,&UNK_143513a30,1);
+          FUN_1423a0560(pvVar5,*puVar7,Kind);
+          puVar7 = (undefined8 *)FUN_141037de0(auStackX_8,&UNK_1433cfa24,1);
+          FUN_1423a0560(pvVar5,*puVar7,ID);
+          puVar7 = (undefined8 *)FUN_141037de0(auStackX_8,&UNK_14347f540,1);
+          FUN_1423a0560(pvVar5,*puVar7,iVar3);
+          puVar7 = (undefined8 *)FUN_141037de0(auStackX_8,&UNK_143513a40,1);
+          FUN_1423a0560(pvVar5,*puVar7,WeaponType);
+          return pvVar5;
+        }
+      }
+    }
+  }
+  return (void *)0x0;
+}
+
+// MIASingletonObject:PlayAdvSe   [adapter]
+// UAudioComponent* PlayAdvSe(const int32 ID, const float Volume)
+// Source/MadeInAbyss/Private/MIASingletonObject.cpp line 84
+// Body RVA 0xD66AB0   Wrapper RVA 0xED4C40
+// Replays observed cue parameters using UE audio. Requires a sound device and populated assets. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIASingletonObject__PlayAdvSe(MIASingletonObject *self,int ID,float Volume)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  void *pvVar4;
+  undefined1 auStackX_8 [8];
+  undefined1 auStackX_20 [8];
+  undefined8 uStack_28;
+  undefined4 uStack_20;
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  
+  uVar1 = (**(code **)(*(longlong *)self + 0x150))();
+  lVar2 = FUN_1424f3570(uVar1,0);
+  uStack_28 = _DAT_144755ed8;
+  uStack_20 = _DAT_144755ee0;
+  uStack_10 = _DAT_144755ed0;
+  uStack_18 = _DAT_144755ec8;
+  puVar3 = (undefined8 *)FUN_141037cf0(auStackX_8,&UNK_1433dc13a,1);
+  pvVar4 = (void *)FUN_142508700(self->AdvSoundAsset,*(undefined8 *)(lVar2 + 0x130),*puVar3,
+                                 &uStack_18,&uStack_28,0,1,_DAT_143343b74,_DAT_143343b74,0,0,0,1);
+  if (pvVar4 != (void *)0x0) {
+    puVar3 = (undefined8 *)FUN_141037de0(auStackX_20,&UNK_143508de0,1);
+    FUN_1423a0560(pvVar4,*puVar3,ID / 10);
+    puVar3 = (undefined8 *)FUN_141037de0(auStackX_20,&UNK_143508df0,1);
+    FUN_1423a0560(pvVar4,*puVar3,ID % 10);
+  }
+  return pvVar4;
+}
+
+// MIASingletonObject:PlayEnemySe   [existing]
+// UAudioComponent* PlayEnemySe(const AActor* Actor, USoundCue* SoundCue, int32 Kind, int32 ID)
+// Source/MadeInAbyss/Private/MIASingletonObject.cpp line 42
+// Body RVA 0xD66E10   Wrapper RVA 0xED4E70
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIASingletonObject__PlayEnemySe
+                 (MIASingletonObject *self,void *Actor,void *SoundCue,int Kind,int ID)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  longlong lVar4;
+  void *pvVar5;
+  undefined8 *puVar6;
+  uint uVar7;
+  undefined1 auStackX_18 [8];
+  
+  if (SoundCue != (void *)0x0) {
+    iVar1 = *(int *)((longlong)SoundCue + 0xc);
+    if (iVar1 < _DAT_1447b8594) {
+      uVar7 = iVar1 >> 0x1f & 0xffff;
+      uVar2 = iVar1 + uVar7;
+      lVar4 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar2 >> 0x10) * 8) +
+              (longlong)(int)((uVar2 & 0xffff) - uVar7) * 0x18;
+    }
+    else {
+      lVar4 = 0;
+    }
+    if ((((*(uint *)(lVar4 + 8) >> 0x1d & 1) == 0) && (self->bSoundfxMuted == false)) &&
+       ((*(byte *)((longlong)Actor + 0x58) & 0x20) == 0)) {
+      lVar4 = FUN_140e31d70();
+      if ((((*(int *)(*(longlong *)((longlong)Actor + 0x10) + 0x38) < *(int *)(lVar4 + 0x38)) ||
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)((longlong)Actor + 0x10) + 0x30) +
+             (longlong)*(int *)(lVar4 + 0x38) * 8) != lVar4 + 0x30)) ||
+          (*(char *)((longlong)Actor + 0x5b8) == '\0')) &&
+         (pvVar5 = (void *)FUN_140d66fa0(self,Actor,SoundCue), pvVar5 != (void *)0x0)) {
+        puVar6 = (undefined8 *)FUN_141037de0(auStackX_18,&UNK_143513a30,1);
+        FUN_1423a0560(pvVar5,*puVar6,Kind);
+        puVar6 = (undefined8 *)FUN_141037de0(auStackX_18,&UNK_1433cfa24,1);
+        FUN_1423a0560(pvVar5,*puVar6,ID);
+        lVar4 = (**(code **)(*(longlong *)self + 0x150))(self);
+        if (((lVar4 != 0) && (Kind == 0)) && (ID == 0)) {
+          uVar3 = FUN_140c8fad0(lVar4,Actor);
+          puVar6 = (undefined8 *)FUN_141037de0(auStackX_18,&UNK_14347f540,1);
+          FUN_1423a0560(pvVar5,*puVar6,uVar3);
+        }
+        return pvVar5;
+      }
+    }
+  }
+  return (void *)0x0;
+}

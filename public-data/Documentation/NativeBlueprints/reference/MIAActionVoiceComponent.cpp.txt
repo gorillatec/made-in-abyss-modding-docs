@@ -1,0 +1,281 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAActionVoiceComponent:Load   [adapter]
+// void Load()
+// Source/MadeInAbyss/Private/MIAActionVoiceComponent.cpp line 56
+// Body RVA 0xD35DE0   Wrapper RVA 0xE10220
+// Uses UE audio and a per-kind VoiceChoices list for the private supporter lottery. Loading is synchronous in the editor.
+void MIAActionVoiceComponent__Load(MIAActionVoiceComponent *self)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  undefined1 *puVar3;
+  int iVar4;
+  void *pvVar5;
+  undefined8 *puVar6;
+  undefined8 uVar7;
+  char cVar8;
+  longlong lVar9;
+  undefined *puVar10;
+  int iVar11;
+  longlong lVar12;
+  undefined *puVar13;
+  int iVar14;
+  char *pcVar15;
+  undefined *puVar16;
+  undefined4 in_stack_ffffffffffffff58;
+  undefined2 uVar17;
+  undefined *puStack_88;
+  undefined8 uStack_80;
+  undefined8 *puStack_78;
+  undefined4 uStack_70;
+  undefined8 uStack_68;
+  undefined4 uStack_60;
+  undefined4 uStack_5c;
+  undefined1 auStack_58 [8];
+  longlong *plStack_50;
+  undefined8 uStack_48;
+  longlong lStack_40;
+  undefined8 uStack_38;
+  
+  uVar17 = (undefined2)((uint)in_stack_ffffffffffffff58 >> 0x10);
+  if (self->VoiceBank < 1) {
+    return;
+  }
+  pvVar5 = MIAGameInstance__GetGameInstance();
+  if (pvVar5 == (void *)0x0) {
+    cVar8 = '\x01';
+  }
+  else {
+    cVar8 = *(char *)((longlong)pvVar5 + 0x1b2);
+  }
+  pcVar15 = "ja";
+  if (cVar8 == '\0') {
+    pcVar15 = "en";
+  }
+  puVar10 = &UNK_143344a50;
+  iVar14 = 0;
+  puStack_88 = (undefined *)0x0;
+  uStack_80 = 0;
+  lVar9 = -1;
+  puVar16 = (undefined *)0x0;
+  if (*pcVar15 == '\0') {
+LAB_140d35edc:
+    puVar13 = &UNK_143344a50;
+  }
+  else {
+    lVar12 = -1;
+    do {
+      lVar12 = lVar12 + 1;
+    } while (pcVar15[lVar12] != '\0');
+    iVar11 = (int)lVar12 + 1;
+    iVar4 = 0;
+    if (0 < iVar11) {
+      FUN_1405dd520(&puStack_88,iVar11);
+      iVar14 = (int)uStack_80;
+      iVar4 = uStack_80._4_4_;
+    }
+    iVar14 = iVar11 + iVar14;
+    uStack_80 = CONCAT44(uStack_80._4_4_,iVar14);
+    if (iVar4 < iVar14) {
+      FUN_1405dd4a0(&puStack_88);
+      iVar14 = (int)uStack_80;
+    }
+    puVar13 = puStack_88;
+    FUN_1405feb50(puStack_88,iVar11,pcVar15,iVar11,CONCAT22(uVar17,0x3f));
+    puVar16 = puVar13;
+    if (iVar14 == 0) goto LAB_140d35edc;
+  }
+  FUN_140f12aa0(&puStack_88,&UNK_143508d50,puVar13,self->VoiceBank,self->VoiceBank);
+  puVar3 = &self->field_0xd0;
+  if ((undefined **)puVar3 == &puStack_88) {
+    if (puStack_88 != (undefined *)0x0) {
+      FUN_140f3d0b0();
+    }
+  }
+  else {
+    if (*(longlong *)puVar3 != 0) {
+      FUN_140f3d0b0();
+    }
+    *(undefined **)puVar3 = puStack_88;
+    *(int *)&self->field_0xd8 = (int)uStack_80;
+    *(int *)&self->field_0xdc = uStack_80._4_4_;
+  }
+  if (*(int *)&self->field_0xd8 == 0) {
+    puStack_88 = &UNK_143344a50;
+  }
+  else {
+    puVar10 = *(undefined **)puVar3;
+    puStack_88 = puVar10;
+    if (puVar10 == (undefined *)0x0) {
+      uStack_80._0_4_ = 0;
+      goto LAB_140d35f8d;
+    }
+  }
+  do {
+    lVar9 = lVar9 + 1;
+  } while (*(short *)(puVar10 + lVar9 * 2) != 0);
+  uStack_80._0_4_ = (int)lVar9;
+LAB_140d35f8d:
+  uStack_38 = 0;
+  lStack_40 = 0;
+  uStack_48 = 0;
+  uStack_68 = (code *)puStack_88;
+  uStack_60 = (int)uStack_80;
+  uStack_5c = uStack_80._4_4_;
+  FUN_141204810(&uStack_48,&uStack_68);
+  uStack_60 = 0;
+  uStack_68 = FUN_140d36100;
+  puStack_88 = (undefined *)0x0;
+  uStack_80 = 0;
+  FUN_1405dd520(&puStack_88,0x20);
+  iVar14 = (int)uStack_80 + 0x20;
+  uStack_80 = CONCAT44(uStack_80._4_4_,iVar14);
+  if (uStack_80._4_4_ < iVar14) {
+    FUN_1405dd4a0(&puStack_88);
+  }
+  FUN_140f302e0(puStack_88,&UNK_143393e60,0x40);
+  puStack_78 = (undefined8 *)0x0;
+  puVar6 = (undefined8 *)FUN_140f42590(0,0x30);
+  uStack_70 = 3;
+  puStack_78 = puVar6;
+  if (puVar6 != (undefined8 *)0x0) {
+    *puVar6 = &UNK_143382bb0;
+    FUN_141212650(puVar6 + 1,self);
+    *(undefined4 *)(puVar6 + 2) = (undefined4)uStack_68;
+    *(undefined4 *)((longlong)puVar6 + 0x14) = uStack_68._4_4_;
+    *(undefined4 *)(puVar6 + 3) = uStack_60;
+    *(undefined4 *)((longlong)puVar6 + 0x1c) = uStack_5c;
+    uVar7 = func_0x000140f08080();
+    puVar6[5] = uVar7;
+    *puVar6 = &UNK_143382c08;
+  }
+  pvVar5 = MIASingletonObject__GetInstance();
+  FUN_14285e7f0((longlong)pvVar5 + 0xa8,auStack_58,&uStack_48,&puStack_78,0,0,0,&puStack_88);
+  if (plStack_50 != (longlong *)0x0) {
+    plVar1 = plStack_50 + 1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    if ((int)*plVar1 == 0) {
+      (**(code **)*plStack_50)(plStack_50);
+      piVar2 = (int *)((longlong)plStack_50 + 0xc);
+      *piVar2 = *piVar2 + -1;
+      if (*piVar2 == 0) {
+        (**(code **)(*plStack_50 + 8))(plStack_50,1);
+      }
+    }
+  }
+  if (lStack_40 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (puVar16 != (undefined *)0x0) {
+    FUN_140f3d0b0(puVar16);
+  }
+  return;
+}
+
+// MIAActionVoiceComponent:PlayLotVoice   [adapter]
+// void PlayLotVoice(ESupporterVoiceKind Kind)
+// Source/MadeInAbyss/Private/MIAActionVoiceComponent.cpp line 51
+// Body RVA 0xD36170   Wrapper RVA 0xE10240
+// Uses UE audio and a per-kind VoiceChoices list for the private supporter lottery. Loading is synchronous in the editor. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAActionVoiceComponent__PlayLotVoice(MIAActionVoiceComponent *self,uchar Kind)
+
+{
+  undefined4 uVar1;
+  uchar uVar2;
+  int iVar3;
+  void *pvVar4;
+  longlong lVar5;
+  longlong *plVar6;
+  undefined8 uVar7;
+  uchar auStackX_10 [8];
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (((1 < (byte)(Kind - 9)) && (1 < (byte)(Kind - 0x15))) && (0.0 < *(float *)&self->field_0xcc))
+  {
+    return;
+  }
+  auStackX_10[0] = '\0';
+  iVar3 = MIAActionVoiceComponent__GetSupportVoice(self,Kind,auStackX_10);
+  if ((uchar)iVar3 == '\0') {
+    return;
+  }
+  pvVar4 = MIAActionVoiceComponent__PlayVoice(self,(uchar)iVar3,'\x01');
+  uVar2 = auStackX_10[0];
+  if ((pvVar4 != (void *)0x0) && (auStackX_10[0] != '\0')) {
+    lVar5 = *(longlong *)&self->field_0xa8;
+    if (lVar5 == 0) {
+      lVar5 = FUN_142397c20(self);
+    }
+    plVar6 = (longlong *)FUN_140c87510(lVar5,1);
+    uVar1 = _DAT_143343b70;
+    if (plVar6 != (longlong *)0x0) {
+      uStack_24._0_3_ = CONCAT21(1,uVar2);
+      FUN_141212650(&uStack_20,0);
+      FUN_141212650(&uStack_20,pvVar4);
+      uStack_18 = uVar1;
+      uStack_14 = uStack_24;
+      uStack_10 = uStack_20;
+      uStack_c = uStack_1c;
+      uVar7 = (**(code **)(*plVar6 + 0x8a8))(plVar6);
+      FUN_140d36610(uVar7,&uStack_18);
+      *(undefined4 *)&self->field_0xcc = 0x41200000;
+      goto LAB_140d3627d;
+    }
+  }
+  *(undefined4 *)&self->field_0xcc = 0x41200000;
+  if (pvVar4 == (void *)0x0) {
+    return;
+  }
+LAB_140d3627d:
+  *(undefined4 *)&self->field_0x100 = 0;
+  if (*(int *)&self->field_0x104 != 0) {
+    FUN_1405ee190(&self->field_0xf8,0);
+  }
+  return;
+}
+
+// MIAActionVoiceComponent:PlayVoice   [adapter]
+// UAudioComponent* PlayVoice(const uint8 VoiceNo, const uint8 Priority)
+// Source/MadeInAbyss/Private/MIAActionVoiceComponent.cpp line 37
+// Body RVA 0xD364D0   Wrapper RVA 0xE10350
+// Uses UE audio and a per-kind VoiceChoices list for the private supporter lottery. Loading is synchronous in the editor.
+void * MIAActionVoiceComponent__PlayVoice
+                 (MIAActionVoiceComponent *self,uchar VoiceNo,uchar Priority)
+
+{
+  longlong lVar1;
+  void *pvVar2;
+  undefined8 *puVar3;
+  undefined1 auStackX_8 [8];
+  
+  if (((self->VoiceSoundAsset != (void *)0x0) && (self->field_0x108 == '\0')) &&
+     ((*(byte *)(*(longlong *)&self->field_0xa0 + 0x58) & 0x20) == 0)) {
+    lVar1 = func_0x0001412147f0(&self->field_0xc0);
+    if ((lVar1 == 0) || ((byte)self->field_0xc9 <= Priority)) {
+      pvVar2 = MIASingletonObject__GetInstance();
+      pvVar2 = (void *)FUN_140d66fa0(pvVar2,*(undefined8 *)&self->field_0xa0,self->VoiceSoundAsset);
+      if (pvVar2 != (void *)0x0) {
+        puVar3 = (undefined8 *)FUN_141037de0(auStackX_8,&UNK_143508de0,1);
+        FUN_1423a0560(pvVar2,*puVar3,VoiceNo / 10);
+        puVar3 = (undefined8 *)FUN_141037de0(auStackX_8,&UNK_143508df0,1);
+        FUN_1423a0560(pvVar2,*puVar3,(uint)VoiceNo + (VoiceNo / 10) * -10);
+        self->field_0xc8 = VoiceNo;
+        self->field_0xc9 = Priority;
+        FUN_141212650(&self->field_0xc0,pvVar2);
+        return pvVar2;
+      }
+    }
+  }
+  return (void *)0x0;
+}

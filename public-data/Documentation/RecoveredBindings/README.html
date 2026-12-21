@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reference notes</title><style>body{max-width:1040px;margin:40px auto;padding:0 24px;background:#f4f6f3;color:#15313b;font:16px/1.6 system-ui}a{color:#00695d}pre{overflow:auto;padding:18px;background:#e8f1ed}code{font-family:Consolas,monospace}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #abc4bd;padding:8px}</style><nav><a href="index.html">Return to reference</a> · <a href="../../index.html">Search all docs</a></nav><main><h1 id="angelscript-bindings-and-native-reference">AngelScript bindings and native reference</h1>
+<p>Open <a href="index.html">the binding browser</a> or <a href="classes.html">the class browser</a> locally. Both work without a service or a running game. The binding browser starts on the main game module. The class browser searches fields, methods and enum entries as well as type names. You can link to one type using a fragment such as <code>classes.html#/Script/MadeInAbyss.MIADamageType</code>.</p>
+<h2 id="what-came-from-the-game">What came from the game</h2>
+<ul>
+<li>The verified Steam release is build 10136809 for UE 4.25.4. Bindings.json preserves every class and struct in the packaged cache. A method or field record contains its declaration, recorded name and metadata. Decoding and re-encoding reproduced the original bytes. HeaderPaths.json holds the 6,644 original header paths. These paths describe the developer’s source layout.</li>
+<li>The cache includes 5,441 bound types, 7,969 methods and 15,795 fields. Additional path records bring the union to 6,705 types. Of 2,056 empty field declarations, 2,048 have Boolean property evidence and seven have one-bit declarations in the corresponding engine header. <code>/Script/UnrealEd.FbxExportOption:bTranslationRetargeting</code> is absent from this editor and remains untyped. The original empty strings are preserved.</li>
+<li>All 2,454 methods and 3,036 fields bound to the six SDK source modules have both a generated SDK declaration and a matching runtime reflection entry, including inherited names. The main MadeInAbyss module has 764 bound types, 2,272 methods and 2,877 fields. There are 500 default argument values in 351 main module signatures, or 543 in 384 signatures for all six modules. Apply script defaults only when calling the corresponding script binding.</li>
+<li>manifest.json records cache and header-map digests, collection sizes and the provenance of the older reflection data.</li>
+</ul>
+<h2 id="choosing-the-correct-evidence">Choosing the correct evidence</h2>
+<p>The original cache contains script-facing signatures. The generated SDK headers are for authoring. Some names differ only in capitalization. Follow the exact spelling of the interface you use. Many generated C++ bodies are empty, constant-return or event stubs. This documentation does not add executable implementations.</p>
+<p>The existing UE4SS object dump dated September 2026 describes a historical loaded game session. The index retains symbolic names, parent links, owner-relative field offsets, bit masks, argument records, and source line numbers. It strips process addresses. In 26 rows the dump could not resolve a class or enum target. Those property records retain their property kind.</p>
+<p>A fresh editor survey of 7,437 registered types and delegate signatures uses the SDK’s Win64 development editor and the installed UE 4.25.4 build. Editor-only classes, modules that were inactive during one survey, SDK stubs, alignment, and engine fork differences affect coverage. Among the 2,877 main-module field bindings, 1,863 have different offsets in the historical dump and the editor. A match also needs confirmation against the active runtime before use. Prefer reflected lookups by name. The numeric metadata in the original cache remains uninterpreted.</p>
+<h2 id="queries-for-a-modding-agent">Queries for a modding agent</h2>
+<p>Bindings.sqlite uses ordinary SQLite tables and FTS5. Open it in read-only mode. Join to the logic database using the exact function or class path. Virtual dispatch can have additional receivers.</p>
+<pre><code class="language-sql">SELECT * FROM sdk_defaults WHERE path LIKE '%:FlyMoveTo';
+
+SELECT path, original_script, header, line, cpp_declaration, source
+FROM method_evidence
+WHERE path = '/Script/MadeInAbyss.MIAAIControllerBase:FlyMoveTo';
+
+SELECT path, recovered_kind, declared_by, snapshot_bit_mask, snapshot_line
+FROM declarations_missing_from_cache
+WHERE path LIKE '/Script/MadeInAbyss.%';
+
+SELECT path, snapshot_offset, editor_offset
+FROM differing_layouts
+WHERE path LIKE '/Script/MadeInAbyss.MIAPlayer%';
+
+SELECT path, category, source FROM native_search
+WHERE native_search MATCH 'FlyMoveTo' LIMIT 25;
+
+SELECT name, cpp_type, flags, cpp_default
+FROM editor_parameters
+WHERE owner = '/Script/MadeInAbyss.MIAAIControllerBase:FlyMoveTo'
+ORDER BY ordinal;
+</code></pre>
+<h3 id="database-guide">Database guide</h3>
+<table>
+<thead>
+<tr>
+<th>Need</th>
+<th>Tables or views</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shipped script declarations</td>
+<td>types, methods, fields, game_defaults, sdk_defaults, search</td>
+</tr>
+<tr>
+<td>Declaration location, exact name, inheritance</td>
+<td>local_headers, binding_links, method_evidence, field_evidence</td>
+</tr>
+<tr>
+<td>Original resolved Blueprint calls</td>
+<td>call_packages and RecoveredLogic’s calls table</td>
+</tr>
+<tr>
+<td>Older loaded game snapshot</td>
+<td>runtime_symbols, runtime_enumerators, reflection_sources</td>
+</tr>
+<tr>
+<td>SDK and engine reflection</td>
+<td>editor_types, editor_fields, editor_methods, editor_parameters, editor_enumerators, editor_flags</td>
+</tr>
+<tr>
+<td>Compare the two surveys</td>
+<td>differing_layouts, native_search</td>
+</tr>
+</tbody>
+</table>
+<p>The runtime parameter records use a function path as owner. The offset in those rows describes that function’s parameter storage. The named flags in editor_flags come from the installed engine headers. The SDK’s AngelScript reference module provides selected reflected types in the editor. The game’s script virtual machine and native implementations are separate dependencies.</p></main></html>

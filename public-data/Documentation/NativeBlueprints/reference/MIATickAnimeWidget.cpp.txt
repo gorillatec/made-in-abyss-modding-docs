@@ -1,0 +1,81 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIATickAnimeWidget:CalcCurrentValue   [reconstructed]
+// float CalcCurrentValue() const
+// Source/MadeInAbyss/Private/MIATickAnimeWidget.cpp line 40
+// Body RVA 0xDF3520   Wrapper RVA 0xEE3340
+// 
+float MIATickAnimeWidget__CalcCurrentValue(MIATickAnimeWidget *self)
+
+{
+  if ((self->bIsAnimation != false) && (0.0 < self->EndTime)) {
+    return (self->Time * self->DifferenceValue) / self->EndTime + self->CurrentValue;
+  }
+  return self->CurrentValue;
+}
+
+// MIATickAnimeWidget:EndTickAnimation   [reconstructed]
+// bool EndTickAnimation()
+// Source/MadeInAbyss/Private/MIATickAnimeWidget.cpp line 34
+// Body RVA 0xDF3560   Wrapper RVA 0xEE3370
+// 
+bool MIATickAnimeWidget__EndTickAnimation(MIATickAnimeWidget *self)
+
+{
+  self->bIsAnimation = false;
+  self->TargetValue = -1.0;
+  return false;
+}
+
+// MIATickAnimeWidget:ResetTickAnimation   [reconstructed]
+// void ResetTickAnimation()
+// Source/MadeInAbyss/Private/MIATickAnimeWidget.cpp line 27
+// Body RVA 0xDF3650   Wrapper RVA 0xEE33A0
+// 
+void MIATickAnimeWidget__ResetTickAnimation(MIATickAnimeWidget *self)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  undefined1 auStackX_8 [32];
+  
+  if (self->bIsAnimation == false) {
+    return;
+  }
+  MIATickAnimeWidget__event_SetAnimeWidget(self,self->TargetValue,true);
+  lVar1 = *(longlong *)self;
+  auStackX_8[0] = 0;
+  uVar2 = FUN_1411f7cd0(self,uRam0000000144689960);
+  (**(code **)(lVar1 + 0x210))(self,uVar2,auStackX_8);
+  return;
+}
+
+// MIATickAnimeWidget:SetAnimationTime   [reconstructed]
+// void SetAnimationTime(const float InTime)
+// Source/MadeInAbyss/Private/MIATickAnimeWidget.cpp line 23
+// Body RVA 0xDF3690   Wrapper RVA 0xEE33C0
+// 
+void MIATickAnimeWidget__SetAnimationTime(MIATickAnimeWidget *self,float InTime)
+
+{
+  self->AnimationTime = InTime;
+  return;
+}
+
+// MIATickAnimeWidget:SetTickAnimation   [reconstructed]
+// void SetTickAnimation(const float InCurrent, const float InTarget)
+// Source/MadeInAbyss/Private/MIATickAnimeWidget.cpp line 13
+// Body RVA 0xDF36A0   Wrapper RVA 0xEE3440
+// 
+void MIATickAnimeWidget__SetTickAnimation(MIATickAnimeWidget *self,float InCurrent,float InTarget)
+
+{
+  self->TargetValue = InTarget;
+  self->CurrentValue = InCurrent;
+  self->bIsAnimation = true;
+  self->Time = 0.0;
+  self->EndTime = self->AnimationTime;
+  self->DifferenceValue = InTarget - InCurrent;
+  return;
+}

@@ -1,0 +1,314 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAMappingFunctionLibrary:AddStamp   [reconstructed]
+// static void AddStamp(int32& Index, const int32 MapId, const FVector& Location, const EMappingStampType StampType)
+// Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp line 115
+// Body RVA 0xD30BC0   Wrapper RVA 0xE98600
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAMappingFunctionLibrary__AddStamp(int *Index,int MapId,void *Location,uchar StampType)
+
+{
+  longlong lVar1;
+  void *in_0;
+  longlong lVar2;
+  char *pcVar3;
+  longlong lVar4;
+  int iVar5;
+  
+  in_0 = MIAGameInstance__GetGameInstance();
+  if (in_0 != (void *)0x0) {
+    lVar2 = FUN_140d2f7f0(in_0);
+    if (lVar2 != 0) {
+      iVar5 = 0;
+      if (0 < *(int *)(lVar2 + 0x128)) {
+        lVar1 = *(longlong *)(lVar2 + 0x120);
+        lVar4 = 0;
+        pcVar3 = (char *)(lVar1 + 0x10);
+        do {
+          if (*pcVar3 == '\0') {
+            if (iVar5 != -1) {
+              lVar2 = (longlong)iVar5;
+              *(int *)(lVar1 + lVar2 * 0x14) = MapId;
+              *(undefined8 *)(lVar1 + 4 + lVar2 * 0x14) = *(undefined8 *)Location;
+              *(undefined4 *)(lVar1 + 0xc + lVar2 * 0x14) = *(undefined4 *)((longlong)Location + 8);
+              *(uchar *)(lVar1 + 0x10 + lVar2 * 0x14) = StampType;
+            }
+            goto LAB_140d30c2c;
+          }
+          iVar5 = iVar5 + 1;
+          lVar4 = lVar4 + 1;
+          pcVar3 = pcVar3 + 0x14;
+        } while (lVar4 < *(int *)(lVar2 + 0x128));
+      }
+      iVar5 = -1;
+LAB_140d30c2c:
+      *Index = iVar5;
+    }
+  }
+  return;
+}
+
+// MIAMappingFunctionLibrary:GetMarkingPointsForDetailMap   [adapter]
+// static void GetMarkingPointsForDetailMap(const UObject* WorldContextObject, const int32 MapId, TArray<FMIAMarkingPointInfo>& MarkingPoints)
+// Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp line 86
+// Body RVA 0xD31170   Wrapper RVA 0xE98990
+// Collects SDK markers and stamps. Quest visibility, minimap clipping and icon overrides use simplified editor rules.
+void MIAMappingFunctionLibrary__GetMarkingPointsForDetailMap
+               (void *WorldContextObject,int MapId,void *MarkingPoints)
+
+{
+  undefined1 auStackX_18 [16];
+  
+  MIAMappingFunctionLibrary__GetMarkingPoints(WorldContextObject,MapId,true,MarkingPoints);
+  auStackX_18[0] = 0;
+  FUN_140d2fab0(*(undefined8 *)MarkingPoints,*(undefined4 *)((longlong)MarkingPoints + 8),0,
+                auStackX_18);
+  return;
+}
+
+// MIAMappingFunctionLibrary:GetMarkingPointsForMiniMap   [adapter]
+// static void GetMarkingPointsForMiniMap(const UObject* WorldContextObject, const int32 MapId, const bool bEdge, TArray<FMIAMarkingPointInfo>& MarkingPoints)
+// Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp line 82
+// Body RVA 0xD311B0   Wrapper RVA 0xE98AA0
+// Collects SDK markers and stamps. Quest visibility, minimap clipping and icon overrides use simplified editor rules.
+void MIAMappingFunctionLibrary__GetMarkingPointsForMiniMap
+               (void *WorldContextObject,int MapId,bool bEdge,void *MarkingPoints)
+
+{
+  undefined8 *puVar1;
+  char cVar2;
+  int iVar3;
+  longlong lVar4;
+  undefined8 uVar5;
+  bool bVar6;
+  char *pcVar7;
+  char *pcVar8;
+  longlong lVar9;
+  undefined1 auStackX_20 [8];
+  char *pcStack_28;
+  undefined8 uStack_20;
+  
+  pcStack_28 = (char *)0x0;
+  uStack_20 = 0;
+  MIAMappingFunctionLibrary__GetMarkingPoints(WorldContextObject,MapId,true,&pcStack_28);
+  pcVar8 = pcStack_28 + (longlong)(int)uStack_20 * 0x30;
+  for (pcVar7 = pcStack_28; pcVar7 != pcVar8; pcVar7 = pcVar7 + 0x30) {
+    cVar2 = *pcVar7;
+    if ((((cVar2 == '\x01') || (cVar2 == '\x02')) || (cVar2 == '\x03')) || (cVar2 == '\x04')) {
+      bVar6 = true;
+    }
+    else {
+      bVar6 = false;
+    }
+    if (bEdge == bVar6) {
+      iVar3 = *(int *)((longlong)MarkingPoints + 8);
+      lVar9 = (longlong)iVar3;
+      *(int *)((longlong)MarkingPoints + 8) = iVar3 + 1;
+      if (*(int *)((longlong)MarkingPoints + 0xc) < iVar3 + 1) {
+        FUN_140660a20(MarkingPoints,iVar3);
+      }
+      uVar5 = *(undefined8 *)(pcVar7 + 8);
+      lVar4 = *(longlong *)MarkingPoints;
+      puVar1 = (undefined8 *)(lVar4 + lVar9 * 0x30);
+      *puVar1 = *(undefined8 *)pcVar7;
+      puVar1[1] = uVar5;
+      uVar5 = *(undefined8 *)(pcVar7 + 0x18);
+      puVar1 = (undefined8 *)(lVar4 + 0x10 + lVar9 * 0x30);
+      *puVar1 = *(undefined8 *)(pcVar7 + 0x10);
+      puVar1[1] = uVar5;
+      uVar5 = *(undefined8 *)(pcVar7 + 0x28);
+      puVar1 = (undefined8 *)(lVar4 + 0x20 + lVar9 * 0x30);
+      *puVar1 = *(undefined8 *)(pcVar7 + 0x20);
+      puVar1[1] = uVar5;
+    }
+  }
+  auStackX_20[0] = 0;
+  FUN_140d2fab0(*(undefined8 *)MarkingPoints,*(undefined4 *)((longlong)MarkingPoints + 8),0,
+                auStackX_20);
+  pcVar7 = pcStack_28;
+  if (pcStack_28 == (char *)0x0) {
+    return;
+  }
+  if (pcStack_28 != (char *)0x0) {
+    if (plRam0000000144775f70 == (longlong *)0x0) {
+      FUN_140f3d730();
+    }
+    (**(code **)(*plRam0000000144775f70 + 0x30))(plRam0000000144775f70,pcVar7);
+  }
+  return;
+}
+
+// MIAMappingFunctionLibrary:GetMarkingPointType   [reconstructed]
+// static void GetMarkingPointType(const FMIAMarkingPointInfo& MarkingPoint, EMappingPointType& PointType)
+// Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp line 78
+// Body RVA 0xD30D10   Wrapper RVA 0xE98750
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAMappingFunctionLibrary__GetMarkingPointType(void *MarkingPoint,uchar *PointType)
+
+{
+  uchar uVar1;
+  
+  if (*(void **)((longlong)MarkingPoint + 0x20) == (void *)0x0) {
+    *PointType = *(uchar *)MarkingPoint;
+    return;
+  }
+  uVar1 = MIAGimmickBase__event_GetMappingPointType(*(void **)((longlong)MarkingPoint + 0x20));
+  *PointType = uVar1;
+  return;
+}
+
+// MIAMappingFunctionLibrary:GetStampNum   [reconstructed]
+// static void GetStampNum(bool& bAddable, int32& Num, int32& Max)
+// Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp line 68
+// Body RVA 0xD312C0   Wrapper RVA 0xE98C00
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAMappingFunctionLibrary__GetStampNum(bool *bAddable,int *Num,int *Max)
+
+{
+  char cVar1;
+  int iVar2;
+  void *in_0;
+  longlong lVar3;
+  char *pcVar4;
+  int iVar5;
+  longlong lVar6;
+  
+  *bAddable = false;
+  in_0 = MIAGameInstance__GetGameInstance();
+  if (in_0 != (void *)0x0) {
+    lVar3 = FUN_140d2f7f0(in_0);
+    if (lVar3 != 0) {
+      lVar6 = (longlong)*(int *)(lVar3 + 0x128);
+      iVar5 = 0;
+      if (0 < lVar6) {
+        pcVar4 = (char *)(*(longlong *)(lVar3 + 0x120) + 0x10);
+        do {
+          cVar1 = *pcVar4;
+          pcVar4 = pcVar4 + 0x14;
+          iVar2 = iVar5 + 1;
+          if (cVar1 == '\0') {
+            iVar2 = iVar5;
+          }
+          iVar5 = iVar2;
+          lVar6 = lVar6 + -1;
+        } while (lVar6 != 0);
+      }
+      *Num = iVar5;
+      iVar5 = *(int *)(lVar3 + 0x128);
+      *Max = iVar5;
+      *bAddable = *Num < iVar5;
+    }
+  }
+  return;
+}
+
+// MIAMappingFunctionLibrary:IsMarkedPoint2   [adapter]
+// static void IsMarkedPoint2(const UObject* WorldContextObject, const FMIAMarkingPointInfo& MarkingPoint, bool& bVisible, int32& IconId, FVector& Location)
+// Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp line 53
+// Body RVA 0xD31460   Wrapper RVA 0xE98DF0
+// Collects SDK markers and stamps. Quest visibility, minimap clipping and icon overrides use simplified editor rules.
+void MIAMappingFunctionLibrary__IsMarkedPoint2
+               (void *WorldContextObject,void *MarkingPoint,bool *bVisible,int *IconId,
+               void *Location)
+
+{
+  char cVar1;
+  byte bVar2;
+  int iVar3;
+  void *pvVar4;
+  longlong lVar5;
+  uint uVar6;
+  
+  pvVar4 = MIAGameInstance__GetGameInstance();
+  if (pvVar4 == (void *)0x0) {
+LAB_140d3155f:
+    *bVisible = false;
+    return;
+  }
+  *bVisible = true;
+  if (*(void **)((longlong)MarkingPoint + 0x20) == (void *)0x0) {
+    bVar2 = *(byte *)MarkingPoint;
+  }
+  else {
+    bVar2 = MIAGimmickBase__event_GetMappingPointType(*(void **)((longlong)MarkingPoint + 0x20));
+  }
+  uVar6 = (uint)bVar2;
+  if ((*(int *)((longlong)pvVar4 + 0x480) <= (int)uVar6) ||
+     (*(char *)((ulonglong)bVar2 + *(longlong *)((longlong)pvVar4 + 0x478)) == '\0'))
+  goto LAB_140d3155f;
+  if (bVar2 == 5) {
+    iVar3 = *(byte *)((longlong)MarkingPoint + 0x28) - 1;
+  }
+  else {
+    if ((*(uint *)((longlong)MarkingPoint + 0x2c) != 0) &&
+       (lVar5 = FUN_140d7d4c0((ulonglong)*(uint *)((longlong)MarkingPoint + 0x2c)), lVar5 != 0)) {
+      cVar1 = *(char *)(lVar5 + 0x31);
+      if (cVar1 == '\0') {
+        *IconId = 2;
+      }
+      else if (cVar1 == '\x01') {
+        *IconId = 3;
+      }
+      else {
+        if (cVar1 != '\x02') goto LAB_140d3155f;
+        *IconId = 4;
+      }
+      goto LAB_140d31549;
+    }
+    if (uVar6 == 1) {
+      iVar3 = 0;
+    }
+    else if (uVar6 == 2) {
+      iVar3 = 1;
+    }
+    else if (uVar6 == 3) {
+      iVar3 = 5;
+    }
+    else if (uVar6 == 4) {
+      iVar3 = 6;
+    }
+    else {
+      iVar3 = -1;
+    }
+  }
+  *IconId = iVar3;
+LAB_140d31549:
+  *(undefined8 *)Location = *(undefined8 *)((longlong)MarkingPoint + 8);
+  *(undefined4 *)((longlong)Location + 8) = *(undefined4 *)((longlong)MarkingPoint + 0x10);
+  return;
+}
+
+// MIAMappingFunctionLibrary:IsVisibleMarkingPoint   [reconstructed]
+// static void IsVisibleMarkingPoint(const UObject* WorldContextObject, const FMIAMarkingPointInfo& MarkingPoint, bool& bVisible)
+// Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp line 49
+// Body RVA 0xD31580   Wrapper RVA 0xE98FE0
+// 
+void MIAMappingFunctionLibrary__IsVisibleMarkingPoint
+               (void *WorldContextObject,void *MarkingPoint,bool *bVisible)
+
+{
+  *bVisible = true;
+  return;
+}
+
+// MIAMappingFunctionLibrary:RemoveStamp   [reconstructed]
+// static void RemoveStamp(const int32 Index)
+// Source/MadeInAbyss/Private/MIAMappingFunctionLibrary.cpp line 14
+// Body RVA 0xD31BA0   Wrapper RVA 0xE99220
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAMappingFunctionLibrary__RemoveStamp(int Index)
+
+{
+  void *in_0;
+  longlong lVar1;
+  
+  in_0 = MIAGameInstance__GetGameInstance();
+  if (in_0 != (void *)0x0) {
+    lVar1 = FUN_140d2f7f0(in_0);
+    if (((lVar1 != 0) && (-1 < Index)) && (Index < *(int *)(lVar1 + 0x128))) {
+      *(undefined1 *)(*(longlong *)(lVar1 + 0x120) + 0x10 + (longlong)Index * 0x14) = 0;
+    }
+  }
+  return;
+}

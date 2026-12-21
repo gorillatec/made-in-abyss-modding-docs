@@ -1,0 +1,3996 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAMenuItemListInfomation:AddMIAItem   [adapter]
+// bool AddMIAItem(const EMenuItemTabKind Kind, const FMIAItem& InItem)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 804
+// Body RVA 0xDE6ED0   Wrapper RVA 0xEA0820
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+bool MIAMenuItemListInfomation__AddMIAItem(MIAMenuItemListInfomation *self,uchar Kind,void *InItem)
+
+{
+  undefined1 uVar1;
+  longlong *plVar2;
+  void *pvVar3;
+  
+  if (Kind == '\0') {
+    plVar2 = (longlong *)FUN_140de8700(self);
+    if (plVar2 != (longlong *)0x0) {
+      uVar1 = (**(code **)(*plVar2 + 0x88))(plVar2,InItem);
+      FUN_140debd90(self);
+      return (bool)uVar1;
+    }
+  }
+  else if (Kind == '\x02') {
+    pvVar3 = MIAGameInstance__GetGameInstance();
+    if ((pvVar3 != (void *)0x0) &&
+       (plVar2 = (longlong *)((longlong)pvVar3 + 0x330), plVar2 != (longlong *)0x0)) {
+                    /* WARNING: Could not recover jumptable at 0x000140de6f42. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      uVar1 = (**(code **)(*plVar2 + 0x88))(plVar2,InItem);
+      return (bool)uVar1;
+    }
+  }
+  return false;
+}
+
+// MIAMenuItemListInfomation:BuyItem   [adapter]
+// void BuyItem(const int32 ID, const int32 Num, const int32 Storage)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 788
+// Body RVA 0xDE6FC0   Wrapper RVA 0xEA0990
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+void MIAMenuItemListInfomation__BuyItem(MIAMenuItemListInfomation *self,int ID,int Num,int Storage)
+
+{
+  int iVar1;
+  MIAGameInstance *self_00;
+  MIAFlagManagerSubsystem *self_01;
+  undefined1 auStack_28 [16];
+  
+  iVar1 = MIADatabaseFunctionLibrary__GetTradePrice(ID,false);
+  self_00 = MIAGameInstance__GetGameInstance();
+  if (self_00 != (MIAGameInstance *)0x0) {
+    MIAGameInstance__AddMoney(self_00,-(iVar1 * Num));
+    self_01 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(self_00);
+    if (self_01 != (MIAFlagManagerSubsystem *)0x0) {
+      MIAFlagManagerSubsystem__ObtainItemFlagOn(self_01,ID);
+    }
+  }
+  MIADatabaseFunctionLibrary__MakeMIAItem(auStack_28,ID,Num,-1);
+  MIAMenuItemListInfomation__ForcedAddItem(self,-(Storage != 0) & 2,auStack_28);
+  return;
+}
+
+// MIAMenuItemListInfomation:CanSelectCarryItems   [adapter]
+// int32 CanSelectCarryItems(const EMenuItemTabKind Kind, const int32 Index) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 782
+// Body RVA 0xDE7070   Wrapper RVA 0xEA0A90
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+int MIAMenuItemListInfomation__CanSelectCarryItems
+              (MIAMenuItemListInfomation *self,uchar Kind,int Index)
+
+{
+  char cVar1;
+  longlong lVar2;
+  void *pvVar3;
+  uint uVar4;
+  uint uVar5;
+  undefined1 auStack_38 [4];
+  undefined4 uStack_34;
+  
+  uVar5 = 0;
+  MIAMenuItemListInfomation__GetItem(self,auStack_38,Kind,Index);
+  if (self->bIsAbys == false) {
+    pvVar3 = MIAGameInstance__GetGameInstance();
+    if (pvVar3 == (void *)0x0) {
+      return 0;
+    }
+    lVar2 = (longlong)pvVar3 + 0x2b0;
+  }
+  else {
+    lVar2 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar2 == 0) {
+      return 0;
+    }
+    lVar2 = lVar2 + 0x1b0;
+  }
+  if (lVar2 != 0) {
+    uVar4 = 0;
+    do {
+      cVar1 = func_0x000140ddd160(lVar2,uVar4,uStack_34);
+      if (cVar1 != '\0') {
+        uVar5 = uVar5 | 1 << (uVar4 & 0x1f);
+      }
+      uVar4 = uVar4 + 1;
+    } while ((int)uVar4 < 8);
+  }
+  return uVar5;
+}
+
+// MIAMenuItemListInfomation:CanSynthesizeItem   [adapter]
+// bool CanSynthesizeItem(const ESyntheticCategory Category, const int32 ID) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 777
+// Body RVA 0xDE7110   Wrapper RVA 0xEA0B50
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+bool MIAMenuItemListInfomation__CanSynthesizeItem
+               (MIAMenuItemListInfomation *self,uchar Category,int ID)
+
+{
+  int iVar1;
+  uint uVar2;
+  void *in_0;
+  longlong lVar3;
+  int iVar4;
+  
+  iVar1 = -1;
+  if (Category == '\x02') {
+    iVar1 = ID;
+  }
+  else {
+    lVar3 = FUN_140d7e0d0(ID);
+    if (lVar3 != 0) {
+      iVar1 = *(int *)(lVar3 + 0x18);
+    }
+  }
+  uVar2 = MIADatabaseFunctionLibrary__IsSynthesizeItem(iVar1);
+  if (uVar2 != 0xffffffff) {
+    if (uVar2 == 0) {
+      return true;
+    }
+    if (uVar2 == 999) {
+      in_0 = MIAGameInstance__GetGameInstance();
+      if (in_0 != (void *)0x0) {
+        lVar3 = FUN_140d2f7f0(in_0);
+        if (lVar3 != 0) {
+          iVar1 = MIADatabaseFunctionLibrary__GetCookingRecipeIndex(iVar1);
+          if (-1 < iVar1) {
+            uVar2 = iVar1 >> 0x1f & 7;
+            iVar1 = iVar1 + uVar2;
+            iVar4 = iVar1 >> 3;
+            if ((iVar4 < *(int *)(lVar3 + 0xd8)) &&
+               (((byte)(1 << (((byte)iVar1 & 7) - (char)uVar2 & 0x1f)) &
+                *(byte *)((longlong)iVar4 + *(longlong *)(lVar3 + 0xd0))) != 0)) {
+              return true;
+            }
+          }
+          return false;
+        }
+      }
+    }
+    else {
+      lVar3 = FUN_140de9b10(self);
+      if (lVar3 != 0) {
+        if (-1 < (int)uVar2) {
+          if (((int)(uVar2 >> 3) < *(int *)(lVar3 + 0x28)) &&
+             (((byte)(1 << ((byte)uVar2 & 7)) &
+              *(byte *)((ulonglong)(uVar2 >> 3) + *(longlong *)(lVar3 + 0x20))) != 0)) {
+            return true;
+          }
+        }
+        return false;
+      }
+    }
+  }
+  return false;
+}
+
+// MIAMenuItemListInfomation:CanSynthesizeMenuItem   [adapter]
+// bool CanSynthesizeMenuItem(const int32 ID) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 773
+// Body RVA 0xDE71E0   Wrapper RVA 0xEA0C10
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+bool MIAMenuItemListInfomation__CanSynthesizeMenuItem(MIAMenuItemListInfomation *self,int ID)
+
+{
+  int iVar1;
+  uint uVar2;
+  void *in_0;
+  longlong lVar3;
+  int iVar4;
+  
+  uVar2 = MIADatabaseFunctionLibrary__IsSynthesizeItem(ID);
+  if (uVar2 != 0xffffffff) {
+    if (uVar2 == 0) {
+      return true;
+    }
+    if (uVar2 == 999) {
+      in_0 = MIAGameInstance__GetGameInstance();
+      if (in_0 != (void *)0x0) {
+        lVar3 = FUN_140d2f7f0(in_0);
+        if (lVar3 != 0) {
+          iVar1 = MIADatabaseFunctionLibrary__GetCookingRecipeIndex(ID);
+          if (-1 < iVar1) {
+            uVar2 = iVar1 >> 0x1f & 7;
+            iVar1 = iVar1 + uVar2;
+            iVar4 = iVar1 >> 3;
+            if ((iVar4 < *(int *)(lVar3 + 0xd8)) &&
+               (((byte)(1 << (((byte)iVar1 & 7) - (char)uVar2 & 0x1f)) &
+                *(byte *)((longlong)iVar4 + *(longlong *)(lVar3 + 0xd0))) != 0)) {
+              return true;
+            }
+          }
+          return false;
+        }
+      }
+    }
+    else {
+      lVar3 = FUN_140de9b10(self);
+      if (lVar3 != 0) {
+        if (-1 < (int)uVar2) {
+          if (((int)(uVar2 >> 3) < *(int *)(lVar3 + 0x28)) &&
+             (((byte)(1 << ((byte)uVar2 & 7)) &
+              *(byte *)((ulonglong)(uVar2 >> 3) + *(longlong *)(lVar3 + 0x20))) != 0)) {
+            return true;
+          }
+        }
+        return false;
+      }
+    }
+  }
+  return false;
+}
+
+// MIAMenuItemListInfomation:CanTradeItem   [adapter]
+// bool CanTradeItem(const EShopActionKind InAct, const FMIAMenuItemInfo& Item, const int32 Storage)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 767
+// Body RVA 0xDE7290   Wrapper RVA 0xEA0CA0
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+bool MIAMenuItemListInfomation__CanTradeItem
+               (MIAMenuItemListInfomation *self,uchar InAct,void *Item,int Storage)
+
+{
+  char cVar1;
+  void *pvVar2;
+  undefined1 auStack_18 [16];
+  
+  if (*(longlong *)((longlong)Item + 0x18) != 0) {
+    if (InAct == '\0') {
+      pvVar2 = MIAGameInstance__GetGameInstance();
+      if ((pvVar2 != (void *)0x0) &&
+         (*(int *)(*(longlong *)((longlong)Item + 0x18) + 0x60) <=
+          *(int *)((longlong)pvVar2 + 0x328))) {
+        MIADatabaseFunctionLibrary__MakeMIAItem(auStack_18,*(int *)((longlong)Item + 4),1,-1);
+        if (Storage == 0) {
+          cVar1 = func_0x000140d82760(*(undefined8 *)((longlong)Item + 0x18),4);
+          if (cVar1 == '\0') {
+            return true;
+          }
+        }
+        else {
+          pvVar2 = MIAGameInstance__GetGameInstance();
+          if (((pvVar2 != (void *)0x0) && ((longlong)pvVar2 + 0x330 != 0)) &&
+             (cVar1 = FUN_140dd2300((longlong)pvVar2 + 0x330,auStack_18), cVar1 != '\0')) {
+            return true;
+          }
+        }
+      }
+    }
+    else if (0 < *(int *)(*(longlong *)((longlong)Item + 0x18) + 0x60)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIAMenuItemListInfomation:ChangeTabInfo   [adapter]
+// void ChangeTabInfo(UPARAM(Ref) FMIAMenuItemTabInfo& Tab, const TArray<uint8>& NewRefineBits, const bool IsResize)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 758
+// Body RVA 0xDE7350   Wrapper RVA 0xEA0DF0
+// Rebuilds menu tabs and navigation from reflected bag rows. Specialized sort, refine and shop filtering may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void MIAMenuItemListInfomation__ChangeTabInfo
+               (MIAMenuItemListInfomation *self,void *Tab,void *NewRefineBits,bool IsResize)
+
+{
+  longlong *plVar1;
+  undefined8 *puVar2;
+  undefined8 uVar3;
+  int iVar4;
+  longlong *plVar5;
+  undefined8 *puVar6;
+  bool bExcludeEquip;
+  longlong alStack_48 [2];
+  undefined1 auStack_38 [48];
+  
+  if (IsResize) {
+    if (*(char *)Tab == '\x04') {
+      plVar5 = (longlong *)
+               FUN_140de8770(self,alStack_48,*(undefined1 *)((longlong)Tab + 4),NewRefineBits);
+      plVar1 = (longlong *)((longlong)Tab + 0x10);
+      if (plVar1 != plVar5) {
+        if (*plVar1 != 0) {
+          FUN_140f3d0b0();
+        }
+        *plVar1 = *plVar5;
+        *plVar5 = 0;
+        *(int *)((longlong)Tab + 0x18) = (int)plVar5[1];
+        *(undefined4 *)((longlong)Tab + 0x1c) = *(undefined4 *)((longlong)plVar5 + 0xc);
+        plVar5[1] = 0;
+      }
+      if (alStack_48[0] != 0) {
+        FUN_140f3d0b0();
+      }
+    }
+    else {
+      bExcludeEquip = false;
+      self->field_0x53 = 0;
+      iVar4 = *(int *)((longlong)Tab + 4);
+      if (iVar4 != -1) {
+        if (iVar4 == -2) {
+          self->field_0x53 = 0x1c;
+        }
+        else {
+          bExcludeEquip = true;
+          self->field_0x53 = (iVar4 == 0) + '\x1a';
+        }
+      }
+      plVar5 = MIAMenuItemListInfomation__GetItems
+                         (self,alStack_48,*(uchar *)Tab,NewRefineBits,bExcludeEquip);
+      plVar1 = (longlong *)((longlong)Tab + 0x10);
+      if (plVar1 != plVar5) {
+        if (*plVar1 != 0) {
+          FUN_140f3d0b0();
+        }
+        *plVar1 = *plVar5;
+        *plVar5 = 0;
+        *(int *)((longlong)Tab + 0x18) = (int)plVar5[1];
+        *(undefined4 *)((longlong)Tab + 0x1c) = *(undefined4 *)((longlong)plVar5 + 0xc);
+        plVar5[1] = 0;
+      }
+      if (alStack_48[0] != 0) {
+        FUN_140f3d0b0();
+      }
+      self->field_0x53 = 0;
+    }
+    plVar1 = *(longlong **)((longlong)Tab + 8);
+    if (plVar1 != (longlong *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000140de7486. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (**(code **)(*plVar1 + 0x2b8))(plVar1,*(undefined4 *)((longlong)Tab + 0x18));
+      return;
+    }
+  }
+  else if (*(longlong **)((longlong)Tab + 8) != (longlong *)0x0) {
+    iVar4 = (**(code **)(**(longlong **)((longlong)Tab + 8) + 0x2d0))();
+    puVar2 = (undefined8 *)(*(longlong *)((longlong)Tab + 0x10) + (longlong)iVar4 * 0x28);
+    puVar6 = MIAMenuItemListInfomation__GetItem
+                       (self,auStack_38,*(uchar *)Tab,
+                        *(int *)(*(longlong *)((longlong)Tab + 0x10) + (longlong)iVar4 * 0x28));
+    uVar3 = puVar6[1];
+    *puVar2 = *puVar6;
+    puVar2[1] = uVar3;
+    uVar3 = puVar6[3];
+    puVar2[2] = puVar6[2];
+    puVar2[3] = uVar3;
+    puVar2[4] = puVar6[4];
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:CheckItemEquipError   [adapter]
+// int32 CheckItemEquipError(const EMenuItemTabKind Kind, const int32 Index)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 751
+// Body RVA 0xDE74F0   Wrapper RVA 0xEA0F60
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+int MIAMenuItemListInfomation__CheckItemEquipError
+              (MIAMenuItemListInfomation *self,uchar Kind,int Index)
+
+{
+  uchar uVar1;
+  undefined1 uVar2;
+  longlong lVar3;
+  void *pvVar4;
+  undefined8 uVar5;
+  undefined1 auStack_38 [4];
+  int iStack_34;
+  undefined8 uStack_20;
+  
+  MIAMenuItemListInfomation__GetItem(self,auStack_38,Kind,Index);
+  uVar1 = MIAMenuItemListInfomation__GetItemEquipKind(self,iStack_34);
+  if (uVar1 == '\x02') {
+    if (self->bIsAbys == false) {
+      pvVar4 = MIAGameInstance__GetGameInstance();
+      if (pvVar4 == (void *)0x0) {
+        return -1;
+      }
+      lVar3 = (longlong)pvVar4 + 0x290;
+    }
+    else {
+      lVar3 = func_0x0001412147f0(&self->field_0x28);
+      if (lVar3 == 0) {
+        return -1;
+      }
+      lVar3 = lVar3 + 400;
+    }
+    if ((lVar3 != 0) && (uVar5 = FUN_140ddcd70(lVar3), (int)uVar5 < 1)) {
+      return 1;
+    }
+  }
+  else if (uVar1 == '\x01') {
+    if (self->bIsAbys == false) {
+      pvVar4 = MIAGameInstance__GetGameInstance();
+      if (pvVar4 == (void *)0x0) {
+        return -1;
+      }
+      lVar3 = (longlong)pvVar4 + 0x290;
+    }
+    else {
+      lVar3 = func_0x0001412147f0(&self->field_0x28);
+      if (lVar3 == 0) {
+        return -1;
+      }
+      lVar3 = lVar3 + 400;
+    }
+    if (lVar3 != 0) {
+      uVar2 = FUN_140de75e0(self,uStack_20);
+      func_0x000140ddcc60(lVar3,uVar2);
+    }
+  }
+  return -1;
+}
+
+// MIAMenuItemListInfomation:CreateMenuTabInfos   [adapter]
+// TArray<FMIAMenuItemTabInfo> CreateMenuTabInfos(UObject* Owner, const TArray<uint8>& InRefBits, const int32 InLineSize, const int32 InPageSize, const bool bIsSelect, const ESelectItemKind InSelKind)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 735
+// Body RVA 0xDE7680   Wrapper RVA 0xEA1020
+// Rebuilds menu tabs and navigation from reflected bag rows. Specialized sort, refine and shop filtering may differ.
+void * MIAMenuItemListInfomation__CreateMenuTabInfos
+                 (MIAMenuItemListInfomation *self,void *resultBuffer,void *Owner,void *InRefBits,
+                 int InLineSize,int InPageSize,bool bIsSelect,uchar InSelKind)
+
+{
+  uchar *puVar1;
+  uchar Kind;
+  int iVar2;
+  uint uVar3;
+  void *pvVar4;
+  longlong *plVar5;
+  undefined8 uVar6;
+  uchar *puVar7;
+  char cVar8;
+  longlong lVar9;
+  int iVar10;
+  uchar *puVar11;
+  undefined4 uStackX_10;
+  longlong alStack_98 [2];
+  ulonglong uStack_88;
+  uchar *puStack_80;
+  uint uStack_78;
+  int iStack_74;
+  longlong alStack_60 [4];
+  
+  cVar8 = '\0';
+  puStack_80 = (uchar *)0x0;
+  iStack_74 = 0;
+  pvVar4 = MIAGameInstance__GetGameInstance();
+  if (pvVar4 != (void *)0x0) {
+    cVar8 = *(char *)((longlong)pvVar4 + 0x388);
+  }
+  uStack_78 = 1;
+  FUN_1406605d0(&puStack_80,0);
+  uVar3 = uStack_78;
+  *puStack_80 = '\0';
+  if (self->bCtlBox == false) {
+    if (bIsSelect) goto LAB_140de7759;
+    if (cVar8 == '\0') goto LAB_140de7704;
+  }
+  else {
+LAB_140de7704:
+    lVar9 = (longlong)(int)uStack_78;
+    uStack_78 = uStack_78 + 1;
+    if (iStack_74 < (int)uStack_78) {
+      FUN_1406605d0(&puStack_80,uVar3);
+    }
+    puStack_80[lVar9] = '\x02';
+    if (bIsSelect) goto LAB_140de7759;
+  }
+  uVar3 = uStack_78;
+  lVar9 = (longlong)(int)uStack_78;
+  uStack_78 = uStack_78 + 1;
+  if (iStack_74 < (int)uStack_78) {
+    FUN_1406605d0(&puStack_80,uVar3);
+  }
+  puStack_80[lVar9] = '\x03';
+LAB_140de7759:
+  uStackX_10 = 0xffffffff;
+  if ((bIsSelect) && (InSelKind == '\x01')) {
+    self->field_0x53 = 0x1c;
+    uStackX_10 = 0xfffffffe;
+  }
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  if (0 < (int)uStack_78) {
+    alStack_98[0] = 0;
+    puVar11 = puStack_80;
+    uStack_88 = (ulonglong)uStack_78;
+    do {
+      Kind = *puVar11;
+      lVar9 = 0;
+      iVar10 = 0;
+      plVar5 = MIAMenuItemListInfomation__GetItems(self,alStack_98,Kind,InRefBits,false);
+      if (alStack_60 != plVar5) {
+        lVar9 = *plVar5;
+        *plVar5 = 0;
+        iVar10 = (int)plVar5[1];
+        plVar5[1] = 0;
+      }
+      if (alStack_98[0] != 0) {
+        FUN_140f3d0b0();
+      }
+      FUN_1411f1300(Owner,&UNK_143344b70);
+      uVar6 = FUN_140df7910();
+      plVar5 = (longlong *)FUN_141206070(uVar6,Owner,0,0,0,0,0,0,0);
+      if (plVar5 != (longlong *)0x0) {
+        (**(code **)(*plVar5 + 0x260))(plVar5,iVar10,InLineSize,InPageSize,0);
+      }
+      iVar2 = *(int *)((longlong)resultBuffer + 8);
+      *(int *)((longlong)resultBuffer + 8) = iVar2 + 1;
+      if (*(int *)((longlong)resultBuffer + 0xc) < iVar2 + 1) {
+        FUN_140660640(resultBuffer,iVar2);
+      }
+      puVar7 = (uchar *)((longlong)iVar2 * 0x20 + *(longlong *)resultBuffer);
+      *puVar7 = Kind;
+      puVar1 = puVar7 + 0x10;
+      *(undefined4 *)(puVar7 + 4) = uStackX_10;
+      *(longlong **)(puVar7 + 8) = plVar5;
+      puVar1[0] = '\0';
+      puVar1[1] = '\0';
+      puVar1[2] = '\0';
+      puVar1[3] = '\0';
+      puVar1[4] = '\0';
+      puVar1[5] = '\0';
+      puVar1[6] = '\0';
+      puVar1[7] = '\0';
+      *(int *)(puVar7 + 0x18) = iVar10;
+      if (iVar10 == 0) {
+        puVar7[0x1c] = '\0';
+        puVar7[0x1d] = '\0';
+        puVar7[0x1e] = '\0';
+        puVar7[0x1f] = '\0';
+      }
+      else {
+        FUN_140738b00(puVar1,iVar10,0);
+        func_0x000143281ac9(*(undefined8 *)puVar1,lVar9,(longlong)iVar10 * 0x28);
+      }
+      if (lVar9 != 0) {
+        FUN_140f3d0b0(lVar9);
+      }
+      puVar11 = puVar11 + 1;
+      uStack_88 = uStack_88 - 1;
+    } while (uStack_88 != 0);
+    uStack_88 = 0;
+  }
+  self->field_0x53 = 0;
+  if (puStack_80 != (uchar *)0x0) {
+    FUN_140f3d0b0(puStack_80);
+  }
+  return resultBuffer;
+}
+
+// MIAMenuItemListInfomation:CreateShopTabInfo   [adapter]
+// TArray<FMIAMenuItemTabInfo> CreateShopTabInfo(UObject* Owner, const TArray<uint8>& InRefBits, const int32 InLineSize, const int32 InPageSize, const int32 InKind)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 720
+// Body RVA 0xDE7980   Wrapper RVA 0xEA1250
+// Rebuilds menu tabs and navigation from reflected bag rows. Specialized sort, refine and shop filtering may differ.
+void * MIAMenuItemListInfomation__CreateShopTabInfo
+                 (MIAMenuItemListInfomation *self,void *resultBuffer,void *Owner,void *InRefBits,
+                 int InLineSize,int InPageSize,int InKind)
+
+{
+  uchar *puVar1;
+  uchar Kind;
+  int iVar2;
+  uint uVar3;
+  undefined8 *puVar4;
+  longlong *plVar5;
+  undefined1 *puVar6;
+  void *pvVar7;
+  ulonglong *puVar8;
+  undefined8 uVar9;
+  uchar *puVar10;
+  char cVar11;
+  longlong lVar12;
+  ulonglong uVar13;
+  uchar *puVar14;
+  ulonglong uVar15;
+  int iVar16;
+  ulonglong uStack_a8;
+  uchar *puStack_a0;
+  uint uStack_98;
+  int iStack_94;
+  longlong alStack_90 [2];
+  undefined8 auStack_80 [4];
+  ulonglong auStack_60 [4];
+  
+  puVar14 = (uchar *)0x0;
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  if (InKind < 0) {
+    puStack_a0 = (uchar *)0x0;
+    cVar11 = '\0';
+    iStack_94 = 0;
+    pvVar7 = MIAGameInstance__GetGameInstance();
+    if (pvVar7 != (void *)0x0) {
+      cVar11 = *(char *)((longlong)pvVar7 + 0x388);
+    }
+    uStack_98 = 1;
+    self->field_0x53 = (InKind == -1) + '\x1a';
+    FUN_1406605d0(&puStack_a0,0);
+    uVar3 = uStack_98;
+    *puStack_a0 = '\0';
+    if (cVar11 == '\0') {
+      lVar12 = (longlong)(int)uStack_98;
+      uStack_98 = uStack_98 + 1;
+      if (iStack_94 < (int)uStack_98) {
+        FUN_1406605d0(&puStack_a0,uVar3);
+      }
+      puStack_a0[lVar12] = '\x02';
+    }
+    if (0 < (int)uStack_98) {
+      uStack_a8 = (ulonglong)uStack_98;
+      puVar14 = puStack_a0;
+      do {
+        uVar13 = 0;
+        Kind = *puVar14;
+        puVar8 = MIAMenuItemListInfomation__GetItems(self,alStack_90,Kind,InRefBits,true);
+        uVar15 = uVar13;
+        if (auStack_60 != puVar8) {
+          uVar15 = *puVar8;
+          *puVar8 = 0;
+          uVar13 = (ulonglong)(uint)puVar8[1];
+          puVar8[1] = 0;
+        }
+        if (alStack_90[0] != 0) {
+          FUN_140f3d0b0();
+        }
+        FUN_1411f1300(Owner,&UNK_143344b70);
+        uVar9 = FUN_140df7910();
+        plVar5 = (longlong *)FUN_141206070(uVar9,Owner,0,0,0,0,0,0,0);
+        iVar16 = (int)uVar13;
+        if (plVar5 != (longlong *)0x0) {
+          (**(code **)(*plVar5 + 0x260))(plVar5,uVar13,InLineSize,InPageSize,0);
+        }
+        iVar2 = *(int *)((longlong)resultBuffer + 8);
+        *(int *)((longlong)resultBuffer + 8) = iVar2 + 1;
+        if (*(int *)((longlong)resultBuffer + 0xc) < iVar2 + 1) {
+          FUN_140660640(resultBuffer,iVar2);
+        }
+        puVar10 = (uchar *)((longlong)iVar2 * 0x20 + *(longlong *)resultBuffer);
+        *puVar10 = Kind;
+        puVar1 = puVar10 + 0x10;
+        *(uint *)(puVar10 + 4) = (uint)(InKind != -1);
+        *(longlong **)(puVar10 + 8) = plVar5;
+        puVar1[0] = '\0';
+        puVar1[1] = '\0';
+        puVar1[2] = '\0';
+        puVar1[3] = '\0';
+        puVar1[4] = '\0';
+        puVar1[5] = '\0';
+        puVar1[6] = '\0';
+        puVar1[7] = '\0';
+        *(int *)(puVar10 + 0x18) = iVar16;
+        if (iVar16 == 0) {
+          puVar10[0x1c] = '\0';
+          puVar10[0x1d] = '\0';
+          puVar10[0x1e] = '\0';
+          puVar10[0x1f] = '\0';
+        }
+        else {
+          FUN_140738b00(puVar1,uVar13,0);
+          func_0x000143281ac9(*(undefined8 *)puVar1,uVar15,(longlong)iVar16 * 0x28);
+        }
+        if (uVar15 != 0) {
+          FUN_140f3d0b0(uVar15);
+        }
+        puVar14 = puVar14 + 1;
+        uStack_a8 = uStack_a8 - 1;
+      } while (uStack_a8 != 0);
+    }
+    self->field_0x53 = 0;
+    if (puStack_a0 == (uchar *)0x0) {
+      return resultBuffer;
+    }
+    puVar14 = puStack_a0;
+  }
+  else {
+    iVar16 = 0;
+    puVar4 = (undefined8 *)FUN_140de8770(self,&puStack_a0,InKind & 0xff);
+    if (auStack_80 != puVar4) {
+      puVar14 = (uchar *)*puVar4;
+      *puVar4 = 0;
+      iVar16 = *(int *)(puVar4 + 1);
+      puVar4[1] = 0;
+    }
+    if (puStack_a0 != (uchar *)0x0) {
+      FUN_140f3d0b0();
+    }
+    plVar5 = (longlong *)FUN_140de6bf0(Owner);
+    if (plVar5 != (longlong *)0x0) {
+      (**(code **)(*plVar5 + 0x260))(plVar5,iVar16,InLineSize,InPageSize,0);
+    }
+    iVar2 = *(int *)((longlong)resultBuffer + 8);
+    *(int *)((longlong)resultBuffer + 8) = iVar2 + 1;
+    if (*(int *)((longlong)resultBuffer + 0xc) < iVar2 + 1) {
+      FUN_140660640(resultBuffer,iVar2);
+    }
+    puVar6 = (undefined1 *)((longlong)iVar2 * 0x20 + *(longlong *)resultBuffer);
+    *(longlong **)(puVar6 + 8) = plVar5;
+    puVar4 = (undefined8 *)(puVar6 + 0x10);
+    *puVar6 = 4;
+    *(int *)(puVar6 + 4) = InKind;
+    *puVar4 = 0;
+    *(int *)(puVar6 + 0x18) = iVar16;
+    if (iVar16 == 0) {
+      *(undefined4 *)(puVar6 + 0x1c) = 0;
+    }
+    else {
+      FUN_140738b00(puVar4,iVar16,0);
+      func_0x000143281ac9(*puVar4,puVar14,(longlong)iVar16 * 0x28);
+    }
+    if (puVar14 == (uchar *)0x0) {
+      return resultBuffer;
+    }
+  }
+  FUN_140f3d0b0(puVar14);
+  return resultBuffer;
+}
+
+// MIAMenuItemListInfomation:CreateSyntheticTabInfo   [adapter]
+// TArray<FSimpleTabInfo> CreateSyntheticTabInfo(UObject* Owner, const int32 InPageSize)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 704
+// Body RVA 0xDE7CF0   Wrapper RVA 0xEA1440
+// Rebuilds menu tabs and navigation from reflected bag rows. Specialized sort, refine and shop filtering may differ.
+void * MIAMenuItemListInfomation__CreateSyntheticTabInfo
+                 (MIAMenuItemListInfomation *self,void *resultBuffer,void *Owner,int InPageSize)
+
+{
+  undefined8 *puVar1;
+  uchar Category;
+  int ID;
+  bool bVar2;
+  void *pvVar3;
+  undefined8 uVar4;
+  ListCursor *self_00;
+  uchar *puVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  longlong lVar9;
+  longlong lVar10;
+  longlong lVar11;
+  char cStack_98;
+  int iStack_94;
+  longlong lStack_88;
+  longlong lStack_80;
+  int iStack_78;
+  int iStack_74;
+  longlong lStack_70;
+  undefined8 uStack_68;
+  longlong lStack_60;
+  int iStack_58;
+  undefined4 uStack_54;
+  undefined8 uStack_50;
+  
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  cStack_98 = '\0';
+  pvVar3 = MIAGameInstance__GetGameInstance();
+  if (pvVar3 != (void *)0x0) {
+    cStack_98 = *(char *)((longlong)pvVar3 + 0x388);
+  }
+  lStack_88 = 0;
+  iStack_94 = 0;
+  do {
+    lVar11 = 0;
+    puVar5 = *(uchar **)&self->field_0x58;
+    lStack_60 = 0;
+    uStack_54 = 0;
+    uStack_50 = 0;
+    if (iStack_94 < *(int *)&self->field_0x60) {
+      puVar5 = puVar5 + lStack_88;
+    }
+    Category = *puVar5;
+    MIADatabaseFunctionLibrary__GetSyntheticIdListByCategory(&lStack_80,Category);
+    if (cStack_98 != '\0') {
+      uStack_68._0_4_ = 0;
+      lStack_70 = 0;
+      uStack_68 = 0;
+      if (0 < iStack_78) {
+        FUN_1406c6700(&lStack_70,iStack_78);
+      }
+      iVar8 = 0;
+      lVar10 = lStack_70;
+      iVar7 = (int)uStack_68;
+      if (0 < iStack_78) {
+        lVar11 = 0;
+        do {
+          ID = *(int *)(lVar11 + lStack_80);
+          bVar2 = MIAMenuItemListInfomation__CanSynthesizeItem(self,Category,ID);
+          if (bVar2) {
+            lVar9 = (longlong)iVar7;
+            iVar6 = iVar7 + 1;
+            uStack_68 = CONCAT44(uStack_68._4_4_,iVar6);
+            if (uStack_68._4_4_ < iVar6) {
+              FUN_1405eda70(&lStack_70,iVar7);
+              lVar10 = lStack_70;
+              iVar6 = (int)uStack_68;
+            }
+            iVar7 = iVar6;
+            *(int *)(lVar10 + lVar9 * 4) = ID;
+          }
+          iVar8 = iVar8 + 1;
+          lVar11 = lVar11 + 4;
+        } while (iVar8 < iStack_78);
+        lVar11 = lStack_60;
+      }
+      iStack_78 = iVar7;
+      if ((iVar7 != 0) || (iStack_74 != 0)) {
+        FUN_1406c5e50(&lStack_80,iVar7);
+        func_0x000143281ac9(lStack_80,lVar10,(longlong)iVar7 << 2);
+      }
+      if (lVar10 != 0) {
+        FUN_140f3d0b0(lVar10);
+      }
+    }
+    iVar7 = iStack_78;
+    lVar10 = lStack_80;
+    iStack_58 = iStack_78;
+    if (iStack_78 != 0) {
+      FUN_1406c5e50(&lStack_60,iStack_78,0);
+      lVar11 = lStack_60;
+      func_0x000143281ac9(lStack_60,lVar10,(longlong)iVar7 << 2);
+    }
+    iVar7 = iStack_58;
+    FUN_1411f1300(Owner,&UNK_143344b70);
+    uVar4 = FUN_140e06d70();
+    self_00 = (ListCursor *)FUN_141206070(uVar4,Owner,0,0,0,0,0,0,0);
+    if (self_00 != (ListCursor *)0x0) {
+      ListCursor__Initialize(self_00,iVar7,InPageSize,0);
+    }
+    iVar8 = *(int *)((longlong)resultBuffer + 8);
+    lVar10 = (longlong)iVar8;
+    *(int *)((longlong)resultBuffer + 8) = iVar8 + 1;
+    if (*(int *)((longlong)resultBuffer + 0xc) < iVar8 + 1) {
+      FUN_1405edb70(resultBuffer,iVar8);
+    }
+    lVar9 = *(longlong *)resultBuffer;
+    *(undefined8 *)(lVar9 + lVar10 * 0x18) = 0;
+    *(int *)(lVar9 + 8 + lVar10 * 0x18) = iVar7;
+    puVar1 = (undefined8 *)(lVar9 + lVar10 * 0x18);
+    if (iVar7 == 0) {
+      *(undefined4 *)((longlong)puVar1 + 0xc) = 0;
+    }
+    else {
+      FUN_1406c5e50(puVar1,iVar7,0);
+      func_0x000143281ac9(*puVar1,lVar11);
+    }
+    puVar1[2] = self_00;
+    if (lStack_80 != 0) {
+      FUN_140f3d0b0();
+    }
+    if (lVar11 != 0) {
+      FUN_140f3d0b0(lVar11);
+    }
+    lStack_88 = lStack_88 + 1;
+    iStack_94 = iStack_94 + 1;
+  } while (lStack_88 < 5);
+  return resultBuffer;
+}
+
+// MIAMenuItemListInfomation:DeleteItem   [adapter]
+// bool DeleteItem(const EMenuItemTabKind Kind, const int32 Index, const int32 Num)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 697
+// Body RVA 0xDE7FC0   Wrapper RVA 0xEA15A0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+bool MIAMenuItemListInfomation__DeleteItem
+               (MIAMenuItemListInfomation *self,uchar Kind,int Index,int Num)
+
+{
+  undefined1 uVar1;
+  longlong *plVar2;
+  void *pvVar3;
+  
+  if (Kind == '\0') {
+    plVar2 = (longlong *)FUN_140de8700(self);
+    if (plVar2 != (longlong *)0x0) {
+      uVar1 = (**(code **)(*plVar2 + 0x90))(plVar2,Index,Num);
+      FUN_140debd90(self);
+      return (bool)uVar1;
+    }
+  }
+  else if (Kind == '\x02') {
+    pvVar3 = MIAGameInstance__GetGameInstance();
+    if ((pvVar3 != (void *)0x0) &&
+       (plVar2 = (longlong *)((longlong)pvVar3 + 0x330), plVar2 != (longlong *)0x0)) {
+                    /* WARNING: Could not recover jumptable at 0x000140de8048. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      uVar1 = (**(code **)(*plVar2 + 0x90))(plVar2,Index,Num);
+      return (bool)uVar1;
+    }
+  }
+  return false;
+}
+
+// MIAMenuItemListInfomation:EquipItem   [adapter]
+// void EquipItem(const FMIASelectItemInfo& SelInfo, const EMenuItemTabKind Kind, const int32 Index, const int32 Num, int32& OldSlot, bool& bDelResize)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 664
+// Body RVA 0xDE8070   Wrapper RVA 0xEA16A0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+void MIAMenuItemListInfomation__EquipItem
+               (MIAMenuItemListInfomation *self,void *SelInfo,uchar Kind,int Index,int Num,
+               int *OldSlot,bool *bDelResize)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  bool bVar3;
+  int iVar4;
+  longlong lVar5;
+  void *pvVar6;
+  longlong *plVar7;
+  longlong lVar8;
+  MIACharacterStatus *self_00;
+  longlong lVar9;
+  longlong lStack_78;
+  int iStack_70;
+  undefined1 auStack_68 [4];
+  undefined4 uStack_64;
+  
+  *OldSlot = -1;
+  *bDelResize = false;
+  MIAMenuItemListInfomation__GetItem(self,auStack_68,Kind,Index);
+  uVar1 = *(undefined1 *)((longlong)SelInfo + 0x14);
+  bVar3 = self->bIsAbys;
+  if (*(char *)SelInfo == '\x01') {
+    if (bVar3 == false) {
+      pvVar6 = MIAGameInstance__GetGameInstance();
+      if (pvVar6 == (void *)0x0) goto LAB_140de8112;
+      lVar5 = (longlong)pvVar6 + 0x2b0;
+    }
+    else {
+      lVar5 = func_0x0001412147f0(&self->field_0x28);
+      if (lVar5 == 0) goto LAB_140de8112;
+      lVar5 = lVar5 + 0x1b0;
+    }
+    if (lVar5 != 0) {
+      iVar4 = FUN_140ddd1b0(lVar5,*(undefined4 *)((longlong)SelInfo + 0x14),uStack_64);
+      *OldSlot = iVar4;
+    }
+LAB_140de8112:
+    if (Kind != '\x02') {
+      return;
+    }
+    if (Num < 1) {
+      return;
+    }
+    bVar3 = MIAMenuItemListInfomation__DeleteItem(self,'\x02',Index,Num);
+    *bDelResize = bVar3;
+    func_0x000140de6bc0(auStack_68,&lStack_78,Num);
+    lVar5 = FUN_140de8700(self);
+    if (lVar5 != 0) {
+      FUN_140dcee90(lVar5,&lStack_78);
+      FUN_140debd90(self);
+      return;
+    }
+    plVar7 = (longlong *)FUN_140de8700(self);
+    if (plVar7 == (longlong *)0x0) {
+      return;
+    }
+    (**(code **)(*plVar7 + 0x88))(plVar7,&lStack_78);
+    FUN_140debd90(self);
+    return;
+  }
+  if (*(char *)SelInfo != '\x02') {
+    if (bVar3 == false) {
+      pvVar6 = MIAGameInstance__GetGameInstance();
+      if (pvVar6 == (void *)0x0) goto LAB_140de847c;
+      lVar5 = (longlong)pvVar6 + 0x290;
+    }
+    else {
+      lVar5 = func_0x0001412147f0(&self->field_0x28);
+      if (lVar5 == 0) goto LAB_140de847c;
+      lVar5 = lVar5 + 400;
+    }
+    lVar8 = FUN_140de8700(self);
+    if (lVar5 == 0) {
+      return;
+    }
+    if (lVar8 == 0) {
+      return;
+    }
+    uVar2 = *(undefined4 *)((longlong)SelInfo + 0x18);
+    if (*(int *)((longlong)SelInfo + 4) != 0) {
+      func_0x000140dcece0(lVar8,uVar1,uVar2);
+      FUN_140ddced0(lVar5,uVar1,uVar2);
+    }
+    FUN_140ddc7e0(lVar5,uVar1,uStack_64,uVar2);
+    if (Kind != '\0') {
+      bVar3 = MIAMenuItemListInfomation__DeleteItem(self,Kind,Index,1);
+      *bDelResize = bVar3;
+      func_0x000140de6bc0(auStack_68,&lStack_78,1);
+      lVar5 = FUN_140de8700(self);
+      if (lVar5 == 0) {
+        plVar7 = (longlong *)FUN_140de8700(self);
+        if (plVar7 != (longlong *)0x0) {
+          (**(code **)(*plVar7 + 0x88))(plVar7,&lStack_78);
+          goto LAB_140de8435;
+        }
+      }
+      else {
+        FUN_140dcee90(lVar5,&lStack_78);
+LAB_140de8435:
+        FUN_140debd90(self);
+      }
+      Index = func_0x000140dcf4c0(lVar8,uStack_64);
+      if (Index == -1) goto LAB_140de845e;
+    }
+    func_0x000140dcfb60(lVar8,Index,uVar1,uVar2);
+    goto LAB_140de845e;
+  }
+  if (bVar3 == false) {
+    pvVar6 = MIAGameInstance__GetGameInstance();
+    if (pvVar6 == (void *)0x0) goto LAB_140de847c;
+    lVar5 = (longlong)pvVar6 + 0x290;
+  }
+  else {
+    lVar5 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar5 == 0) {
+LAB_140de847c:
+      FUN_140de8700(self);
+      return;
+    }
+    lVar5 = lVar5 + 400;
+  }
+  lVar8 = FUN_140de8700(self);
+  if (lVar5 == 0) {
+    return;
+  }
+  if (lVar8 == 0) {
+    return;
+  }
+  FUN_140ddcc80(lVar5,&lStack_78,uVar1,uStack_64);
+  iVar4 = 0;
+  if (0 < iStack_70) {
+    lVar9 = 0;
+    do {
+      uVar2 = *(undefined4 *)(lStack_78 + lVar9);
+      func_0x000140dcece0(lVar8,uVar1,uVar2);
+      FUN_140ddced0(lVar5,uVar1,uVar2);
+      lVar9 = lVar9 + 4;
+      iVar4 = iVar4 + 1;
+    } while (iVar4 < iStack_70);
+  }
+  if (lStack_78 != 0) {
+    FUN_140f3d0b0();
+  }
+  func_0x000140dced40(lVar8,uVar1);
+  FUN_140ddc890(lVar5,uVar1,uStack_64);
+  if (Kind == '\0') {
+LAB_140de8318:
+    func_0x000140dcfb90(lVar8,Index,uVar1);
+  }
+  else {
+    bVar3 = MIAMenuItemListInfomation__DeleteItem(self,Kind,Index,1);
+    *bDelResize = bVar3;
+    func_0x000140de6bc0(auStack_68,&lStack_78,1);
+    lVar5 = FUN_140de8700(self);
+    if (lVar5 == 0) {
+      plVar7 = (longlong *)FUN_140de8700(self);
+      if (plVar7 != (longlong *)0x0) {
+        (**(code **)(*plVar7 + 0x88))(plVar7,&lStack_78);
+        goto LAB_140de82fe;
+      }
+    }
+    else {
+      FUN_140dcee90(lVar5,&lStack_78);
+LAB_140de82fe:
+      FUN_140debd90(self);
+    }
+    Index = func_0x000140dcf4c0(lVar8,uStack_64);
+    if (Index != -1) goto LAB_140de8318;
+  }
+  if (iStack_70 < 1) {
+    return;
+  }
+LAB_140de845e:
+  if ((self->bIsAbys != false) &&
+     (self_00 = (MIACharacterStatus *)func_0x0001412147f0(&self->field_0x28),
+     self_00 != (MIACharacterStatus *)0x0)) {
+    MIACharacterStatus__UpdateAccessoryParamater(self_00);
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:ExtractMenuTabKinds   [reconstructed]
+// TArray<EMenuItemTabKind> ExtractMenuTabKinds(const TArray<FMIAMenuItemTabInfo>& Tabs) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 658
+// Body RVA 0xDE84A0   Wrapper RVA 0xEA18A0
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+void * MIAMenuItemListInfomation__ExtractMenuTabKinds
+                 (MIAMenuItemListInfomation *self,void *resultBuffer,void *Tabs)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  longlong lVar3;
+  int iVar4;
+  longlong lVar5;
+  
+  iVar4 = 0;
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  if (0 < *(int *)((longlong)Tabs + 8)) {
+    lVar5 = 0;
+    do {
+      iVar2 = *(int *)((longlong)resultBuffer + 8);
+      lVar3 = *(longlong *)Tabs;
+      *(int *)((longlong)resultBuffer + 8) = iVar2 + 1;
+      if (*(int *)((longlong)resultBuffer + 0xc) < iVar2 + 1) {
+        FUN_1406605d0(resultBuffer,iVar2);
+      }
+      puVar1 = (undefined1 *)(lVar3 + lVar5);
+      iVar4 = iVar4 + 1;
+      lVar5 = lVar5 + 0x20;
+      *(undefined1 *)((longlong)iVar2 + *(longlong *)resultBuffer) = *puVar1;
+    } while (iVar4 < *(int *)((longlong)Tabs + 8));
+  }
+  return resultBuffer;
+}
+
+// MIAMenuItemListInfomation:GetAccessoryId   [reconstructed]
+// int32 GetAccessoryId(const ECostumePart Part, const int32 Index) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 640
+// Body RVA 0xDE85E0   Wrapper RVA 0xEA1AB0
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+int MIAMenuItemListInfomation__GetAccessoryId(MIAMenuItemListInfomation *self,uchar Part,int Index)
+
+{
+  uchar *puVar1;
+  longlong lVar2;
+  longlong lVar3;
+  int iVar4;
+  
+  if (self->bIsAbys == false) {
+    lVar2 = FUN_140d56000();
+    if (lVar2 == 0) {
+      return 0;
+    }
+    lVar2 = lVar2 + 0x290;
+  }
+  else {
+    lVar2 = FUN_1412147f0(&self->field_0x28);
+    if (lVar2 == 0) {
+      return 0;
+    }
+    lVar2 = lVar2 + 400;
+  }
+  if (lVar2 == 0) {
+    return 0;
+  }
+  iVar4 = 0;
+  if (0 < *(int *)(lVar2 + 0x18)) {
+    lVar3 = 0;
+    puVar1 = *(uchar **)(lVar2 + 0x10);
+    do {
+      if ((*puVar1 == Part) && (*(int *)(puVar1 + 8) == Index)) {
+        return *(int *)(*(uchar **)(lVar2 + 0x10) + (longlong)iVar4 * 0xc + 4);
+      }
+      iVar4 = iVar4 + 1;
+      lVar3 = lVar3 + 1;
+      puVar1 = puVar1 + 0xc;
+    } while (lVar3 < *(int *)(lVar2 + 0x18));
+  }
+  return 0;
+}
+
+// MIAMenuItemListInfomation:GetAccessorySlot   [reconstructed]
+// TArray<int32> GetAccessorySlot(const ECostumePart Part) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 630
+// Body RVA 0xDE8650   Wrapper RVA 0xEA1B70
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+void * MIAMenuItemListInfomation__GetAccessorySlot
+                 (MIAMenuItemListInfomation *self,void *resultBuffer,uchar Part)
+
+{
+  longlong lVar1;
+  undefined8 *puVar2;
+  undefined7 in_register_00000081;
+  longlong alStack_18 [2];
+  
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  if (self->bIsAbys == false) {
+    lVar1 = FUN_140d56000(self,resultBuffer,CONCAT71(in_register_00000081,Part));
+    if (lVar1 == 0) {
+      return resultBuffer;
+    }
+    lVar1 = lVar1 + 0x290;
+  }
+  else {
+    lVar1 = FUN_1412147f0(&self->field_0x28);
+    if (lVar1 == 0) {
+      return resultBuffer;
+    }
+    lVar1 = lVar1 + 400;
+  }
+  if (lVar1 != 0) {
+    puVar2 = (undefined8 *)FUN_140ddca60(lVar1,alStack_18,Part);
+    if (resultBuffer != puVar2) {
+      if (*(longlong *)resultBuffer != 0) {
+        FUN_140f3d0b0();
+      }
+      *(undefined8 *)resultBuffer = *puVar2;
+      *puVar2 = 0;
+      *(undefined4 *)((longlong)resultBuffer + 8) = *(undefined4 *)(puVar2 + 1);
+      *(undefined4 *)((longlong)resultBuffer + 0xc) = *(undefined4 *)((longlong)puVar2 + 0xc);
+      puVar2[1] = 0;
+    }
+    if (alStack_18[0] != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return resultBuffer;
+}
+
+// MIAMenuItemListInfomation:GetCapacity   [adapter]
+// int32 GetCapacity(const EMenuItemTabKind eKind) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 625
+// Body RVA 0xDE8920   Wrapper RVA 0xEA1C40
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+int MIAMenuItemListInfomation__GetCapacity(MIAMenuItemListInfomation *self,uchar eKind)
+
+{
+  int iVar1;
+  void *pvVar2;
+  
+  if (eKind == '\x02') {
+    pvVar2 = MIAGameInstance__GetGameInstance();
+    if ((pvVar2 != (void *)0x0) && ((longlong *)((longlong)pvVar2 + 0x330) != (longlong *)0x0)) {
+                    /* WARNING: Could not recover jumptable at 0x000140de8946. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      iVar1 = (**(code **)(*(longlong *)((longlong)pvVar2 + 0x330) + 0x28))();
+      return iVar1;
+    }
+  }
+  return 0;
+}
+
+// MIAMenuItemListInfomation:GetCarryThrowAwayMax   [adapter]
+// int32 GetCarryThrowAwayMax(const int32 ItemId) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 614
+// Body RVA 0xDE8A10   Wrapper RVA 0xEA1D60
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+int MIAMenuItemListInfomation__GetCarryThrowAwayMax(MIAMenuItemListInfomation *self,int ItemId)
+
+{
+  int iVar1;
+  longlong lVar2;
+  int iVar3;
+  
+  lVar2 = FUN_140de8700(self);
+  if (lVar2 == 0) {
+    return 1;
+  }
+  iVar1 = func_0x000140dd1830(lVar2,ItemId);
+  iVar3 = 99;
+  if (iVar1 < 100) {
+    iVar3 = iVar1;
+  }
+  return iVar3;
+}
+
+// MIAMenuItemListInfomation:GetChangeCostumeSelectBit   [reconstructed]
+// int32 GetChangeCostumeSelectBit() const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 610
+// Body RVA 0xDE8A50   Wrapper RVA 0xEA1DF0
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+int MIAMenuItemListInfomation__GetChangeCostumeSelectBit(MIAMenuItemListInfomation *self)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  uVar1 = 0;
+  uVar2 = 0;
+  do {
+    if ((char)uVar2 != '\x05') {
+      uVar1 = uVar1 | 1 << (uVar2 & 0x1f);
+    }
+    uVar2 = uVar2 + 1;
+  } while ((int)uVar2 < 6);
+  return uVar1;
+}
+
+// MIAMenuItemListInfomation:GetCostumePartFromId   [reconstructed]
+// ECostumePart GetCostumePartFromId(const int32 ID) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 598
+// Body RVA 0xDE8A70   Wrapper RVA 0xEA1E20
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+uchar MIAMenuItemListInfomation__GetCostumePartFromId(MIAMenuItemListInfomation *self,int ID)
+
+{
+  char cVar1;
+  longlong lVar2;
+  
+  lVar2 = FUN_140d7c590((ulonglong)(uint)ID);
+  if (lVar2 != 0) {
+    cVar1 = func_0x000140d82760(lVar2,8);
+    if (cVar1 != '\0') {
+      return '\0';
+    }
+    cVar1 = func_0x000140d82760(lVar2,10);
+    if (cVar1 != '\0') {
+      return '\x01';
+    }
+    cVar1 = func_0x000140d82760(lVar2,0xb);
+    if (cVar1 != '\0') {
+      return '\x02';
+    }
+    cVar1 = func_0x000140d82760(lVar2,9);
+    if (cVar1 != '\0') {
+      return '\x03';
+    }
+    cVar1 = func_0x000140d82760(lVar2,0xc);
+    if (cVar1 != '\0') {
+      return '\x04';
+    }
+    cVar1 = func_0x000140d82760(lVar2,4);
+    if (cVar1 != '\0') {
+      return '\x05';
+    }
+  }
+  return '\x06';
+}
+
+// MIAMenuItemListInfomation:GetEquipCostume   [adapter]
+// FMIAEquipCostume GetEquipCostume() const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 587
+// Body RVA 0xDE8B10   Wrapper RVA 0xEA1EB0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+void * MIAMenuItemListInfomation__GetEquipCostume
+                 (MIAMenuItemListInfomation *self,void *resultBuffer)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  void *pvVar4;
+  ulonglong uVar5;
+  undefined8 *puVar6;
+  
+  if (self->bIsAbys == false) {
+    pvVar4 = MIAGameInstance__GetGameInstance();
+    if (pvVar4 != (void *)0x0) {
+      puVar6 = (undefined8 *)((longlong)pvVar4 + 0x290);
+      goto LAB_140de8b67;
+    }
+  }
+  else {
+    lVar3 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar3 != 0) {
+      puVar6 = (undefined8 *)(lVar3 + 400);
+LAB_140de8b67:
+      if (puVar6 != (undefined8 *)0x0) {
+        *(undefined8 *)resultBuffer = 0;
+        iVar1 = *(int *)(puVar6 + 1);
+        uVar2 = *puVar6;
+        *(int *)((longlong)resultBuffer + 8) = iVar1;
+        if (iVar1 == 0) {
+          *(undefined4 *)((longlong)resultBuffer + 0xc) = 0;
+        }
+        else {
+          FUN_1406c5e50(resultBuffer,iVar1,0);
+          func_0x000143281ac9(*(undefined8 *)resultBuffer,uVar2,(longlong)iVar1 << 2);
+        }
+        *(undefined8 *)((longlong)resultBuffer + 0x10) = 0;
+        iVar1 = *(int *)(puVar6 + 3);
+        uVar2 = puVar6[2];
+        *(int *)((longlong)resultBuffer + 0x18) = iVar1;
+        if (iVar1 == 0) {
+          *(undefined4 *)((longlong)resultBuffer + 0x1c) = 0;
+        }
+        else {
+          FUN_1407739d0((longlong)resultBuffer + 0x10,iVar1,0);
+          func_0x000143281ac9(*(undefined8 *)((longlong)resultBuffer + 0x10),uVar2,
+                              (longlong)iVar1 * 0xc);
+        }
+        goto LAB_140de8bf1;
+      }
+    }
+  }
+  FUN_140ddc270(resultBuffer);
+LAB_140de8bf1:
+  if (self->bIsAbys == false) {
+    pvVar4 = MIAGameInstance__GetGameInstance();
+    if (pvVar4 == (void *)0x0) {
+      return resultBuffer;
+    }
+    lVar3 = (longlong)pvVar4 + 0x2c0;
+  }
+  else {
+    lVar3 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar3 == 0) {
+      return resultBuffer;
+    }
+    lVar3 = lVar3 + 0x1c0;
+  }
+  if (lVar3 != 0) {
+    uVar5 = FUN_140ddddc0(lVar3);
+    FUN_140ddc890(resultBuffer,5,uVar5 & 0xffffffff);
+  }
+  return resultBuffer;
+}
+
+// MIAMenuItemListInfomation:GetEquipCostumeInfo   [reconstructed]
+// void GetEquipCostumeInfo(const ECostumePart Part, int32& ItemId, TArray<int32>& AccId)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 571
+// Body RVA 0xDE8D00   Wrapper RVA 0xEA1FA0
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+void MIAMenuItemListInfomation__GetEquipCostumeInfo
+               (MIAMenuItemListInfomation *self,uchar Part,int *ItemId,void *AccId)
+
+{
+  int iVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  undefined7 in_register_00000011;
+  longlong alStack_18 [2];
+  
+  *ItemId = 0;
+  if (self->bIsAbys == false) {
+    lVar2 = FUN_140d56000(self,CONCAT71(in_register_00000011,Part));
+    if (lVar2 == 0) {
+      return;
+    }
+    lVar2 = lVar2 + 0x290;
+  }
+  else {
+    lVar2 = FUN_1412147f0(&self->field_0x28);
+    if (lVar2 == 0) {
+      return;
+    }
+    lVar2 = lVar2 + 400;
+  }
+  if (lVar2 != 0) {
+    iVar1 = func_0x000140ddcc60(lVar2,Part);
+    *ItemId = iVar1;
+    puVar3 = (undefined8 *)FUN_140ddca60(lVar2,alStack_18,Part);
+    if (AccId != puVar3) {
+      if (*(longlong *)AccId != 0) {
+        FUN_140f3d0b0();
+      }
+      *(undefined8 *)AccId = *puVar3;
+      *puVar3 = 0;
+      *(undefined4 *)((longlong)AccId + 8) = *(undefined4 *)(puVar3 + 1);
+      *(undefined4 *)((longlong)AccId + 0xc) = *(undefined4 *)((longlong)puVar3 + 0xc);
+      puVar3[1] = 0;
+    }
+    if (alStack_18[0] != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:GetEquipDetail   [reconstructed]
+// void GetEquipDetail(const FMIAMenuItemInfo& InItem, EItemEquipKind& EquipKind, int32& Index)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 553
+// Body RVA 0xDE8DE0   Wrapper RVA 0xEA20D0
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+void MIAMenuItemListInfomation__GetEquipDetail
+               (MIAMenuItemListInfomation *self,void *InItem,uchar *EquipKind,int *Index)
+
+{
+  uchar uVar1;
+  byte bVar2;
+  uint uVar3;
+  longlong lVar4;
+  
+  *EquipKind = '\x03';
+  *Index = -1;
+  if (*(char *)((longlong)InItem + 0x14) != '\x01') {
+    return;
+  }
+  uVar1 = MIAMenuItemListInfomation__GetItemEquipKind(self,*(int *)((longlong)InItem + 4));
+  if (uVar1 == '\0') {
+    if (self->bIsAbys == false) {
+      lVar4 = FUN_140d56000();
+      if (lVar4 == 0) {
+        return;
+      }
+      lVar4 = lVar4 + 0x2b0;
+    }
+    else {
+      lVar4 = FUN_1412147f0(&self->field_0x28);
+      if (lVar4 == 0) {
+        return;
+      }
+      lVar4 = lVar4 + 0x1b0;
+    }
+    if (lVar4 == 0) {
+      return;
+    }
+    uVar3 = func_0x000140ddd290(lVar4,*(undefined4 *)((longlong)InItem + 4));
+    if (uVar3 == 0xffffffff) {
+      return;
+    }
+    *EquipKind = '\0';
+  }
+  else {
+    if (uVar1 != '\x01') {
+      return;
+    }
+    bVar2 = FUN_140de75e0(self,*(undefined8 *)((longlong)InItem + 0x18));
+    if ((byte)(bVar2 - 5) < 2) {
+      return;
+    }
+    *EquipKind = '\x01';
+    uVar3 = (uint)bVar2;
+  }
+  *Index = uVar3;
+  return;
+}
+
+// MIAMenuItemListInfomation:GetEquipItem   [reconstructed]
+// FMIAItem GetEquipItem(const int32 Index) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 548
+// Body RVA 0xDE8EA0   Wrapper RVA 0xEA2230
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+void * MIAMenuItemListInfomation__GetEquipItem
+                 (MIAMenuItemListInfomation *self,void *resultBuffer,int Index)
+
+{
+  int ID;
+  longlong lVar1;
+  
+  if (self->bIsAbys == false) {
+    lVar1 = FUN_140d56000();
+    if (lVar1 == 0) goto LAB_140de8f0c;
+    lVar1 = lVar1 + 0x2b0;
+  }
+  else {
+    lVar1 = FUN_1412147f0(&self->field_0x28);
+    if (lVar1 == 0) goto LAB_140de8f0c;
+    lVar1 = lVar1 + 0x1b0;
+  }
+  if (lVar1 != 0) {
+    ID = func_0x000140ddd270(lVar1,Index);
+    MIADatabaseFunctionLibrary__MakeMIAItem(resultBuffer,ID,1,-1);
+    return resultBuffer;
+  }
+LAB_140de8f0c:
+  *(undefined4 *)((longlong)resultBuffer + 8) = 0xffffffff;
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined4 *)((longlong)resultBuffer + 0xc) = 0;
+  return resultBuffer;
+}
+
+// MIAMenuItemListInfomation:GetEquipItemId   [reconstructed]
+// int32 GetEquipItemId(const int32 Index) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 542
+// Body RVA 0xDE8F70   Wrapper RVA 0xEA22D0
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+int MIAMenuItemListInfomation__GetEquipItemId(MIAMenuItemListInfomation *self,int Index)
+
+{
+  longlong lVar1;
+  longlong *plVar2;
+  
+  if (self->bIsAbys == false) {
+    lVar1 = FUN_140d56000();
+    if (lVar1 == 0) {
+      return 0;
+    }
+    plVar2 = (longlong *)(lVar1 + 0x2b0);
+  }
+  else {
+    lVar1 = FUN_1412147f0(&self->field_0x28);
+    if (lVar1 == 0) {
+      return 0;
+    }
+    plVar2 = (longlong *)(lVar1 + 0x1b0);
+  }
+  if (plVar2 == (longlong *)0x0) {
+    return 0;
+  }
+  if ((Index < 0) || ((int)plVar2[1] <= Index)) {
+    return 0;
+  }
+  return *(int *)(*plVar2 + (longlong)Index * 4);
+}
+
+// MIAMenuItemListInfomation:GetItem   [adapter]
+// FMIAMenuItemInfo GetItem(const EMenuItemTabKind Kind, const int32 Index) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 521
+// Body RVA 0xDE8FC0   Wrapper RVA 0xEA2360
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIAMenuItemListInfomation__GetItem
+                 (MIAMenuItemListInfomation *self,void *resultBuffer,uchar Kind,int Index)
+
+{
+  int iVar1;
+  ulonglong uVar2;
+  char cVar3;
+  longlong lVar4;
+  ulonglong *puVar5;
+  void *pvVar6;
+  undefined8 uVar7;
+  longlong lVar8;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  int iStack_48;
+  int iStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  int iStack_38;
+  uint uStack_34;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  
+  lVar8 = 0;
+  *(undefined4 *)((longlong)resultBuffer + 8) = 0xffffffff;
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 0xc) = 0;
+  *(undefined1 *)((longlong)resultBuffer + 0x14) = 0;
+  *(undefined8 *)((longlong)resultBuffer + 0x18) = 0;
+  *(undefined8 *)((longlong)resultBuffer + 0x20) = 0;
+  if (Index < 0) {
+    return resultBuffer;
+  }
+  uStack_58 = _DAT_1434c6820;
+  uStack_50 = _UNK_1434c6828;
+  if (Kind == '\0') {
+    lVar4 = FUN_140de8700(self);
+    if (lVar4 == 0) goto LAB_140de9071;
+  }
+  else if (Kind == '\x02') {
+    pvVar6 = MIAGameInstance__GetGameInstance();
+    if ((pvVar6 == (void *)0x0) || (lVar4 = (longlong)pvVar6 + 0x330, lVar4 == 0))
+    goto LAB_140de9071;
+  }
+  else {
+    if ((Kind != '\x03') || (pvVar6 = MIAGameInstance__GetGameInstance(), pvVar6 == (void *)0x0))
+    goto LAB_140de9071;
+    lVar4 = (longlong)pvVar6 + 0x358;
+  }
+  puVar5 = (ulonglong *)func_0x000140dd1860(lVar4,&uStack_58,Index);
+  uStack_58 = *puVar5;
+  uStack_50 = puVar5[1];
+LAB_140de9071:
+  if (self->bIsAbys == false) {
+    pvVar6 = MIAGameInstance__GetGameInstance();
+    if (pvVar6 != (void *)0x0) {
+      lVar8 = (longlong)pvVar6 + 0x2b0;
+    }
+  }
+  else {
+    lVar4 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar4 != 0) {
+      lVar8 = lVar4 + 0x1b0;
+    }
+  }
+  uVar2 = uStack_58;
+  iVar1 = (int)uStack_58;
+  if (0 < (int)uStack_58) {
+    lVar4 = FUN_140d7c590(uStack_58 & 0xffffffff);
+    uStack_40 = uStack_58._4_4_;
+    uStack_3c = (undefined4)uStack_50;
+    iStack_44 = iVar1;
+    iStack_38 = uStack_50._4_4_;
+    uStack_34 = uStack_34 & 0xffffff00;
+    uStack_30 = 0;
+    uStack_28 = 0;
+    *(ulonglong *)resultBuffer = CONCAT44(iVar1,Index);
+    *(ulonglong *)((longlong)resultBuffer + 8) = CONCAT44((undefined4)uStack_50,uStack_58._4_4_);
+    *(int *)((longlong)resultBuffer + 0x10) = uStack_50._4_4_;
+    *(uint *)((longlong)resultBuffer + 0x14) = uStack_34;
+    *(undefined4 *)((longlong)resultBuffer + 0x18) = 0;
+    *(undefined4 *)((longlong)resultBuffer + 0x1c) = 0;
+    *(undefined8 *)((longlong)resultBuffer + 0x20) = 0;
+    iStack_48 = Index;
+    if ((Kind == '\0') &&
+       ((uStack_50._4_4_ != 0 ||
+        ((lVar8 != 0 && (cVar3 = func_0x000140ddd400(lVar8,uVar2 & 0xffffffff), cVar3 != '\0'))))))
+    {
+      *(undefined1 *)((longlong)resultBuffer + 0x14) = 1;
+    }
+    *(longlong *)((longlong)resultBuffer + 0x18) = lVar4;
+    if ((lVar4 != 0) && (cVar3 = func_0x000140d82770(lVar4,5), cVar3 != '\0')) {
+      uVar7 = FUN_140d7c090(uVar2 & 0xffffffff);
+      *(undefined8 *)((longlong)resultBuffer + 0x20) = uVar7;
+    }
+  }
+  return resultBuffer;
+}
+
+// MIAMenuItemListInfomation:GetItemEquipKind   [reconstructed]
+// EItemEquipKind GetItemEquipKind(const int32 ID) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 515
+// Body RVA 0xDE9170   Wrapper RVA 0xEA2450
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+uchar MIAMenuItemListInfomation__GetItemEquipKind(MIAMenuItemListInfomation *self,int ID)
+
+{
+  char cVar1;
+  char cVar2;
+  longlong lVar3;
+  
+  lVar3 = FUN_140d7c590((ulonglong)(uint)ID);
+  if (lVar3 == 0) {
+    return '\0';
+  }
+  cVar1 = FUN_140de75e0(self,lVar3);
+  cVar2 = func_0x000140d82760(lVar3,0x14);
+  if (cVar2 == '\0') {
+    return cVar1 != '\x06';
+  }
+  return '\x02';
+}
+
+// MIAMenuItemListInfomation:GetItemListMenuInfo   [adapter]
+// void GetItemListMenuInfo(const EMenuItemTabKind Kind, const int32 Index, TArray<EItemListMenuSubProcess>& Processes, int32& SelectBit)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 500
+// Body RVA 0xDE9200   Wrapper RVA 0xEA24E0
+// Rebuilds menu tabs and navigation from reflected bag rows. Specialized sort, refine and shop filtering may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAMenuItemListInfomation__GetItemListMenuInfo
+               (MIAMenuItemListInfomation *self,uchar Kind,int Index,void *Processes,int *SelectBit)
+
+{
+  int iVar1;
+  uchar uVar2;
+  char cVar3;
+  char cVar4;
+  void *pvVar5;
+  undefined8 uVar6;
+  longlong lVar7;
+  longlong *plVar8;
+  uint uVar9;
+  longlong lVar10;
+  bool bVar11;
+  undefined1 auStack_68 [16];
+  undefined1 auStack_58 [4];
+  int iStack_54;
+  int iStack_50;
+  int iStack_48;
+  longlong lStack_40;
+  
+  uVar9 = 0;
+  *SelectBit = 0;
+  MIAMenuItemListInfomation__GetItem(self,auStack_58,Kind,Index);
+  uVar2 = MIAMenuItemListInfomation__GetItemEquipKind(self,iStack_54);
+  if ((iStack_48 != 0) && (uVar2 == '\x02')) {
+    return;
+  }
+  if ((Kind & 0xfd) == 0) {
+    if ((lStack_40 != 0) && (cVar3 = func_0x000140d82760(lStack_40,4), cVar3 == '\0')) {
+      if (uVar2 == '\0') {
+        cVar3 = func_0x000140d82770(lStack_40,0);
+        if (cVar3 != '\0') {
+LAB_140de9296:
+          iVar1 = *(int *)((longlong)Processes + 8);
+          *(int *)((longlong)Processes + 8) = iVar1 + 1;
+          if (*(int *)((longlong)Processes + 0xc) < iVar1 + 1) {
+            FUN_1406605d0(Processes,iVar1);
+          }
+          *(undefined1 *)((longlong)iVar1 + *(longlong *)Processes) = 4;
+        }
+      }
+      else if ((uVar2 != '\x01') || (iStack_48 == 0)) goto LAB_140de9296;
+    }
+    if (Kind != '\0') goto LAB_140de92e3;
+    if (self->bCtlBox != false) {
+      iVar1 = *(int *)((longlong)Processes + 8);
+      *(int *)((longlong)Processes + 8) = iVar1 + 1;
+      if (*(int *)((longlong)Processes + 0xc) < iVar1 + 1) {
+        FUN_1406605d0(Processes,iVar1);
+      }
+      *(undefined1 *)((longlong)iVar1 + *(longlong *)Processes) = 2;
+    }
+  }
+  else {
+LAB_140de92e3:
+    if (Kind == '\x02') {
+      iVar1 = *(int *)((longlong)Processes + 8);
+      *(int *)((longlong)Processes + 8) = iVar1 + 1;
+      if (*(int *)((longlong)Processes + 0xc) < iVar1 + 1) {
+        FUN_1406605d0(Processes,iVar1);
+      }
+      *(undefined1 *)((longlong)iVar1 + *(longlong *)Processes) = 1;
+    }
+    else if (Kind == '\x03') goto LAB_140de9346;
+  }
+  if ((lStack_40 != 0) && (cVar3 = func_0x000140d82770(lStack_40,3), cVar3 == '\0')) {
+    iVar1 = *(int *)((longlong)Processes + 8);
+    *(int *)((longlong)Processes + 8) = iVar1 + 1;
+    if (*(int *)((longlong)Processes + 0xc) < iVar1 + 1) {
+      FUN_1406605d0(Processes,iVar1);
+    }
+    *(undefined1 *)((longlong)iVar1 + *(longlong *)Processes) = 0;
+  }
+LAB_140de9346:
+  if ((iStack_54 != 0) && (0 < *(int *)((longlong)Processes + 8))) {
+    lVar10 = 0;
+    do {
+      cVar3 = *(char *)(lVar10 + *(longlong *)Processes);
+      if (cVar3 == '\0') {
+        if (iStack_48 == 0) {
+LAB_140de93b8:
+          iVar1 = iStack_54;
+          pvVar5 = MIAGameInstance__GetGameInstance();
+          if (((pvVar5 == (void *)0x0) || (*(char *)((longlong)pvVar5 + 0x388) == '\0')) ||
+             ((0x38 < iVar1 - 0x10ddU ||
+              ((0x100000000000081U >> ((ulonglong)(iVar1 - 0x10ddU) & 0x3f) & 1) == 0))))
+          goto LAB_140de94ef;
+        }
+        else {
+          uVar2 = MIAMenuItemListInfomation__GetItemEquipKind(self,iStack_54);
+          if (uVar2 == '\x01') {
+            if (1 < iStack_50) goto LAB_140de93b8;
+          }
+          else if (uVar2 != '\x02') goto LAB_140de93b8;
+        }
+      }
+      else {
+        if (cVar3 != '\x04') {
+          if (lStack_40 != 0) {
+            if (Kind == '\0') {
+              if (iStack_48 == 0) {
+LAB_140de9483:
+                if (((cVar3 != '\x01') && (self->bCtlBox != false)) &&
+                   ((pvVar5 = MIAGameInstance__GetGameInstance(), pvVar5 != (void *)0x0 &&
+                    ((longlong)pvVar5 + 0x330 != 0)))) {
+                  uVar6 = func_0x000140de6bc0(auStack_58,auStack_68,1);
+                  cVar3 = FUN_140dd2300((longlong)pvVar5 + 0x330,uVar6);
+                  if (cVar3 != '\0') goto LAB_140de94ef;
+                }
+              }
+              else {
+                uVar2 = MIAMenuItemListInfomation__GetItemEquipKind(self,iStack_54);
+                if (uVar2 == '\x01') {
+                  if (1 < iStack_50) goto LAB_140de9483;
+                }
+                else if (uVar2 != '\x02') goto LAB_140de9483;
+              }
+            }
+            else if (((Kind == '\x02') && (self->bCtlBox != false)) &&
+                    (cVar4 = func_0x000140d82760(lStack_40,4), cVar4 == '\0')) {
+              bVar11 = cVar3 == '\x01';
+              goto LAB_140de94ed;
+            }
+          }
+          goto LAB_140de94f8;
+        }
+        uVar6 = (**(code **)(*(longlong *)self + 0x150))(self);
+        lVar7 = FUN_1424f3900(uVar6,0);
+        if (lVar7 != 0) {
+          FUN_14218f770();
+          plVar8 = (longlong *)FUN_1411f9890(lVar7);
+          if (plVar8 != (longlong *)0x0) {
+            cVar3 = (**(code **)(*plVar8 + 0x18))(plVar8);
+            bVar11 = cVar3 == '\0';
+LAB_140de94ed:
+            if (!bVar11) goto LAB_140de94f8;
+          }
+        }
+LAB_140de94ef:
+        *SelectBit = *SelectBit | 1 << (uVar9 & 0x1f);
+      }
+LAB_140de94f8:
+      uVar9 = uVar9 + 1;
+      lVar10 = lVar10 + 1;
+    } while ((int)uVar9 < *(int *)((longlong)Processes + 8));
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:GetLimitWeight   [adapter]
+// float GetLimitWeight(const EMenuItemTabKind Kind) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 436
+// Body RVA 0xDE97E0   Wrapper RVA 0xEA27F0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+float MIAMenuItemListInfomation__GetLimitWeight(MIAMenuItemListInfomation *self,uchar Kind)
+
+{
+  longlong *plVar1;
+  float fVar2;
+  
+  if (Kind == '\0') {
+    plVar1 = (longlong *)FUN_140de8700(self);
+    if (plVar1 != (longlong *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000140de97fc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      fVar2 = (float)(**(code **)(*plVar1 + 0x10))(plVar1);
+      return fVar2;
+    }
+  }
+  return 0.0;
+}
+
+// MIAMenuItemListInfomation:GetMaxCapacity   [adapter]
+// int32 GetMaxCapacity(const EMenuItemTabKind eKind) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 432
+// Body RVA 0xDE9840   Wrapper RVA 0xEA2950
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+int MIAMenuItemListInfomation__GetMaxCapacity(MIAMenuItemListInfomation *self,uchar eKind)
+
+{
+  int iVar1;
+  void *pvVar2;
+  
+  if (eKind == '\x02') {
+    pvVar2 = MIAGameInstance__GetGameInstance();
+    if ((pvVar2 != (void *)0x0) && ((longlong *)((longlong)pvVar2 + 0x330) != (longlong *)0x0)) {
+                    /* WARNING: Could not recover jumptable at 0x000140de9866. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      iVar1 = (**(code **)(*(longlong *)((longlong)pvVar2 + 0x330) + 0x20))();
+      return iVar1;
+    }
+  }
+  return 0;
+}
+
+// MIAMenuItemListInfomation:GetMoveItemMax   [adapter]
+// int32 GetMoveItemMax(const EMenuItemTabKind Kind, const FMIAItem& Item) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 413
+// Body RVA 0xDE9880   Wrapper RVA 0xEA29E0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+int MIAMenuItemListInfomation__GetMoveItemMax(MIAMenuItemListInfomation *self,uchar Kind,void *Item)
+
+{
+  longlong *plVar1;
+  uchar uVar2;
+  int iVar3;
+  int iVar4;
+  void *pvVar5;
+  
+  iVar3 = 1;
+  if (Kind == '\0') {
+    return *(int *)((longlong)Item + 4);
+  }
+  if (Kind == '\x02') {
+    pvVar5 = MIAGameInstance__GetGameInstance();
+    iVar3 = 1;
+    if ((pvVar5 != (void *)0x0) &&
+       (plVar1 = (longlong *)((longlong)pvVar5 + 0x330), plVar1 != (longlong *)0x0)) {
+      iVar3 = (**(code **)(*plVar1 + 0x68))(plVar1,Item);
+    }
+    if (*(int *)((longlong)Item + 0xc) != 0) {
+      uVar2 = MIAMenuItemListInfomation__GetItemEquipKind(self,*(int *)Item);
+      if (uVar2 == '\x01') {
+        iVar4 = *(int *)((longlong)Item + 4) + -1;
+        if (iVar3 != *(int *)((longlong)Item + 4)) {
+          iVar4 = iVar3;
+        }
+        return iVar4;
+      }
+      if (uVar2 == '\x02') {
+        iVar3 = 0;
+      }
+    }
+  }
+  return iVar3;
+}
+
+// MIAMenuItemListInfomation:GetMoveVolume   [adapter]
+// float GetMoveVolume(const EMenuItemTabKind Kind, const EItemListMenuSubProcess Process, const int32 ID, const int32 Num, const int32 Work) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 399
+// Body RVA 0xDE9920   Wrapper RVA 0xEA2AD0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+float MIAMenuItemListInfomation__GetMoveVolume
+                (MIAMenuItemListInfomation *self,uchar Kind,uchar Process,int ID,int Num,int Work)
+
+{
+  longlong *plVar1;
+  longlong lVar2;
+  void *pvVar3;
+  float fVar4;
+  
+  fVar4 = 0.0;
+  if (Kind == '\0') {
+    if ((ID != 0) && (lVar2 = FUN_140d7c590((ulonglong)(uint)ID), lVar2 != 0)) {
+      fVar4 = (float)(Num * *(int *)(lVar2 + 0x58));
+    }
+    if ((Process & 0xfd) == 0) {
+      fVar4 = *(float *)&self->field_0x54 - fVar4;
+      if (0.0 < fVar4) {
+        return fVar4;
+      }
+      return 0.0;
+    }
+  }
+  else if (((Kind == '\x02') && (pvVar3 = MIAGameInstance__GetGameInstance(), pvVar3 != (void *)0x0)
+           ) && (plVar1 = (longlong *)((longlong)pvVar3 + 0x330), plVar1 != (longlong *)0x0)) {
+    fVar4 = (float)(**(code **)(*plVar1 + 0x70))(plVar1,(ulonglong)(uint)ID,Num,Work);
+  }
+  return fVar4 + *(float *)&self->field_0x54;
+}
+
+// MIAMenuItemListInfomation:GetStorageNum   [adapter]
+// int32 GetStorageNum(const int32 ID) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 384
+// Body RVA 0xDE9B50   Wrapper RVA 0xEA2CC0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+int MIAMenuItemListInfomation__GetStorageNum(MIAMenuItemListInfomation *self,int ID)
+
+{
+  int iVar1;
+  int iVar2;
+  longlong lVar3;
+  void *pvVar4;
+  
+  lVar3 = FUN_140d7c590((ulonglong)(uint)ID);
+  iVar1 = 0;
+  if (lVar3 != 0) {
+    lVar3 = FUN_140de8700(self);
+    iVar1 = 0;
+    if (lVar3 != 0) {
+      iVar1 = func_0x000140dcf480(lVar3,ID);
+    }
+    if (self->bCtlBox != false) {
+      pvVar4 = MIAGameInstance__GetGameInstance();
+      if ((pvVar4 != (void *)0x0) && ((longlong)pvVar4 + 0x330 != 0)) {
+        iVar2 = func_0x000140dd1830((longlong)pvVar4 + 0x330,ID);
+        iVar1 = iVar1 + iVar2;
+      }
+    }
+  }
+  return iVar1;
+}
+
+// MIAMenuItemListInfomation:GetSynthesizeBackpackWeight   [adapter]
+// float GetSynthesizeBackpackWeight(const FMIASyntheticInfo& Info, const int32 Num) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 374
+// Body RVA 0xDE9BD0   Wrapper RVA 0xEA2D50
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+float MIAMenuItemListInfomation__GetSynthesizeBackpackWeight
+                (MIAMenuItemListInfomation *self,void *Info,int Num)
+
+{
+  ulonglong uVar1;
+  int iVar2;
+  void *pvVar3;
+  longlong *plVar4;
+  longlong lVar5;
+  longlong lVar6;
+  int iVar7;
+  int iVar8;
+  longlong lVar9;
+  float fVar10;
+  
+  if ((self->bCtlBox == false) ||
+     (pvVar3 = MIAGameInstance__GetGameInstance(), pvVar3 == (void *)0x0)) {
+    lVar6 = 0;
+  }
+  else {
+    lVar6 = (longlong)pvVar3 + 0x330;
+  }
+  plVar4 = (longlong *)FUN_140de8700(self);
+  if (plVar4 == (longlong *)0x0) {
+    return 0.0;
+  }
+  fVar10 = (float)(**(code **)(*plVar4 + 0x18))(plVar4);
+  iVar8 = 0;
+  if (0 < *(int *)((longlong)Info + 0x10)) {
+    lVar9 = 0;
+    do {
+      uVar1 = *(ulonglong *)(lVar9 + *(longlong *)((longlong)Info + 8));
+      iVar7 = (int)(uVar1 >> 0x20) * Num;
+      if (lVar6 != 0) {
+        iVar2 = func_0x000140dd1830(lVar6,uVar1 & 0xffffffff);
+        iVar2 = iVar7 - iVar2;
+        iVar7 = 0;
+        if (-1 < iVar2) {
+          iVar7 = iVar2;
+        }
+      }
+      if (0 < iVar7) {
+        iVar2 = func_0x000140dd1830(plVar4,uVar1 & 0xffffffff);
+        if (iVar7 <= iVar2) {
+          iVar2 = iVar7;
+        }
+        if ((0 < iVar2) && (lVar5 = FUN_140d7c590(uVar1 & 0xffffffff), lVar5 != 0)) {
+          fVar10 = fVar10 - (float)(iVar2 * *(int *)(lVar5 + 0x58));
+        }
+      }
+      iVar8 = iVar8 + 1;
+      lVar9 = lVar9 + 0x10;
+    } while (iVar8 < *(int *)((longlong)Info + 0x10));
+  }
+  lVar6 = FUN_140d7c590((ulonglong)*(uint *)Info);
+  if (lVar6 != 0) {
+    fVar10 = fVar10 + (float)(Num * *(int *)(lVar6 + 0x58));
+  }
+  return fVar10;
+}
+
+// MIAMenuItemListInfomation:GetSynthesizeItemMax   [reconstructed]
+// int32 GetSynthesizeItemMax(const int32 ID)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 370
+// Body RVA 0xDE9D20   Wrapper RVA 0xEA2E50
+// Translated from static evidence. Execution in the retail game is unverified.
+int MIAMenuItemListInfomation__GetSynthesizeItemMax(MIAMenuItemListInfomation *self,int ID)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 auStack_28 [8];
+  longlong lStack_20;
+  
+  MIAMenuItemListInfomation__MakeSyntheticInfo(self,auStack_28,ID);
+  iVar1 = func_0x000140df33f0(auStack_28);
+  iVar2 = 99;
+  if (iVar1 < 100) {
+    iVar2 = iVar1;
+  }
+  if (lStack_20 != 0) {
+    FUN_140f3d0b0();
+  }
+  return iVar2;
+}
+
+// MIAMenuItemListInfomation:GetSyntheticCategory   [reconstructed]
+// ESyntheticCategory GetSyntheticCategory(const int32 Index) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 365
+// Body RVA 0xDE9D60   Wrapper RVA 0xEA2EE0
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+uchar MIAMenuItemListInfomation__GetSyntheticCategory(MIAMenuItemListInfomation *self,int Index)
+
+{
+  if ((Index < 0) || (*(int *)&self->field_0x60 <= Index)) {
+    return **(uchar **)&self->field_0x58;
+  }
+  return *(uchar *)((longlong)Index + *(longlong *)&self->field_0x58);
+}
+
+// MIAMenuItemListInfomation:GetSyntheticCategoryIndex   [reconstructed]
+// int32 GetSyntheticCategoryIndex(const ESyntheticCategory InCategory) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 361
+// Body RVA 0xDE9D80   Wrapper RVA 0xEA2F70
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+int MIAMenuItemListInfomation__GetSyntheticCategoryIndex
+              (MIAMenuItemListInfomation *self,uchar InCategory)
+
+{
+  longlong lVar1;
+  int iVar2;
+  
+  iVar2 = 0;
+  if (0 < *(int *)&self->field_0x60) {
+    lVar1 = 0;
+    do {
+      if (*(uchar *)(*(longlong *)&self->field_0x58 + lVar1) == InCategory) {
+        return iVar2;
+      }
+      iVar2 = iVar2 + 1;
+      lVar1 = lVar1 + 1;
+    } while (lVar1 < *(int *)&self->field_0x60);
+  }
+  return 0;
+}
+
+// MIAMenuItemListInfomation:GetSyntheticError   [adapter]
+// int32 GetSyntheticError(const int32 ID)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 347
+// Body RVA 0xDE9DB0   Wrapper RVA 0xEA3000
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+int MIAMenuItemListInfomation__GetSyntheticError(MIAMenuItemListInfomation *self,int ID)
+
+{
+  bool bVar1;
+  char cVar2;
+  int iVar3;
+  int iVar4;
+  void *in_0;
+  MIAFlagManagerSubsystem *self_00;
+  longlong lVar5;
+  undefined1 auStack_28 [8];
+  longlong lStack_20;
+  
+  iVar3 = MIADatabaseFunctionLibrary__IsSynthesizeItem(ID);
+  if (iVar3 == -1) {
+    return 4;
+  }
+  if (iVar3 == 999) {
+    in_0 = MIAGameInstance__GetGameInstance();
+    if (in_0 != (void *)0x0) {
+      self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0);
+      if (self_00 != (MIAFlagManagerSubsystem *)0x0) {
+        bVar1 = MIAFlagManagerSubsystem__IsReleasedRecipe(self_00,ID);
+        if (bVar1) goto LAB_140de9e5b;
+      }
+    }
+    return 2;
+  }
+  if (iVar3 != 0) {
+    lVar5 = FUN_140de9b10(self);
+    if (lVar5 != 0) {
+      cVar2 = func_0x000140dde000(lVar5,iVar3);
+      if (cVar2 != '\0') goto LAB_140de9e5b;
+    }
+    return 1;
+  }
+LAB_140de9e5b:
+  MIAMenuItemListInfomation__MakeSyntheticInfo(self,auStack_28,ID);
+  iVar4 = func_0x000140df33f0(auStack_28);
+  iVar3 = 99;
+  if (iVar4 < 100) {
+    iVar3 = iVar4;
+  }
+  if (lStack_20 != 0) {
+    FUN_140f3d0b0();
+  }
+  iVar4 = 0;
+  if (iVar3 < 1) {
+    iVar4 = 3;
+  }
+  return iVar4;
+}
+
+// MIAMenuItemListInfomation:GetTargetItem   [adapter]
+// FMIAItem GetTargetItem(const ESelectItemKind Kind, const int32 Index, const int32 SlotIdx) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 337
+// Body RVA 0xDE9EB0   Wrapper RVA 0xEA3090
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+void * MIAMenuItemListInfomation__GetTargetItem
+                 (MIAMenuItemListInfomation *self,void *resultBuffer,uchar Kind,int Index,
+                 int SlotIdx)
+
+{
+  int iVar1;
+  longlong lVar2;
+  void *pvVar3;
+  
+  if (Kind == '\x01') {
+    if (self->bIsAbys == false) {
+      pvVar3 = MIAGameInstance__GetGameInstance();
+      if (pvVar3 != (void *)0x0) {
+        lVar2 = (longlong)pvVar3 + 0x2b0;
+        goto LAB_140de9f5b;
+      }
+    }
+    else {
+      lVar2 = func_0x0001412147f0(&self->field_0x28);
+      if (lVar2 != 0) {
+        lVar2 = lVar2 + 0x1b0;
+LAB_140de9f5b:
+        if (lVar2 != 0) {
+          iVar1 = func_0x000140ddd270(lVar2,Index);
+          goto LAB_140de9f6b;
+        }
+      }
+    }
+LAB_140de9f69:
+    iVar1 = 0;
+  }
+  else {
+    if (Kind == '\x02') {
+      if (self->bIsAbys == false) {
+        pvVar3 = MIAGameInstance__GetGameInstance();
+        if (pvVar3 != (void *)0x0) {
+          lVar2 = (longlong)pvVar3 + 0x290;
+          goto LAB_140de9f1d;
+        }
+      }
+      else {
+        lVar2 = func_0x0001412147f0(&self->field_0x28);
+        if (lVar2 != 0) {
+          lVar2 = lVar2 + 400;
+LAB_140de9f1d:
+          if (lVar2 != 0) {
+            iVar1 = func_0x000140ddcc60(lVar2,Index & 0xff);
+            goto LAB_140de9f6b;
+          }
+        }
+      }
+      goto LAB_140de9f69;
+    }
+    if (Kind != '\x03') {
+      *(undefined8 *)resultBuffer = 0;
+      goto LAB_140de9f74;
+    }
+    iVar1 = MIAMenuItemListInfomation__GetAccessoryId(self,(uchar)Index,SlotIdx);
+  }
+LAB_140de9f6b:
+  *(int *)resultBuffer = iVar1;
+  *(undefined4 *)((longlong)resultBuffer + 4) = 1;
+LAB_140de9f74:
+  *(undefined4 *)((longlong)resultBuffer + 0xc) = 0;
+  *(undefined4 *)((longlong)resultBuffer + 8) = 0xffffffff;
+  return resultBuffer;
+}
+
+// MIAMenuItemListInfomation:GetThrowAwayNumMax   [adapter]
+// int32 GetThrowAwayNumMax(const FMIAItem& Item) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 332
+// Body RVA 0xDE9F90   Wrapper RVA 0xEA31A0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+int MIAMenuItemListInfomation__GetThrowAwayNumMax(MIAMenuItemListInfomation *self,void *Item)
+
+{
+  int iVar1;
+  uchar uVar2;
+  
+  iVar1 = *(int *)((longlong)Item + 4);
+  if (*(int *)((longlong)Item + 0xc) != 0) {
+    uVar2 = MIAMenuItemListInfomation__GetItemEquipKind(self,*(int *)Item);
+    if (uVar2 == '\x01') {
+      return *(int *)((longlong)Item + 4) + -1;
+    }
+  }
+  return iVar1;
+}
+
+// MIAMenuItemListInfomation:GetTotalNum   [adapter]
+// int32 GetTotalNum(const int32 ID) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 326
+// Body RVA 0xDE9FD0   Wrapper RVA 0xEA3250
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+int MIAMenuItemListInfomation__GetTotalNum(MIAMenuItemListInfomation *self,int ID)
+
+{
+  int iVar1;
+  int iVar2;
+  longlong lVar3;
+  void *pvVar4;
+  
+  iVar1 = 0;
+  lVar3 = FUN_140de8700(self);
+  if (lVar3 != 0) {
+    iVar1 = func_0x000140dd1830(lVar3,ID);
+  }
+  pvVar4 = MIAGameInstance__GetGameInstance();
+  if ((pvVar4 == (void *)0x0) || ((longlong)pvVar4 + 0x330 == 0)) {
+    return iVar1;
+  }
+  iVar2 = func_0x000140dd1830((longlong)pvVar4 + 0x330,ID);
+  return iVar2 + iVar1;
+}
+
+// MIAMenuItemListInfomation:GetTradeItemMax   [adapter]
+// int32 GetTradeItemMax(const EShopActionKind InAct, const FMIAListItem& ListItem, const int32 Storage) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 315
+// Body RVA 0xDEA030   Wrapper RVA 0xEA32E0
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+int MIAMenuItemListInfomation__GetTradeItemMax
+              (MIAMenuItemListInfomation *self,uchar InAct,void *ListItem,int Storage)
+
+{
+  longlong *plVar1;
+  int iVar2;
+  int iVar3;
+  void *pvVar4;
+  longlong lVar5;
+  int iVar6;
+  
+  iVar3 = *(int *)((longlong)ListItem + 0xc);
+  if (InAct != '\0') {
+    return iVar3;
+  }
+  pvVar4 = MIAGameInstance__GetGameInstance();
+  if (pvVar4 != (void *)0x0) {
+    lVar5 = FUN_140d7c590((ulonglong)*(uint *)((longlong)ListItem + 8));
+    if (lVar5 != 0) {
+      iVar3 = 99;
+      iVar6 = 99;
+      if (*(int *)(lVar5 + 0x60) != 0) {
+        iVar2 = *(int *)((longlong)pvVar4 + 0x328) / *(int *)(lVar5 + 0x60);
+        iVar6 = 99;
+        if (iVar2 < 100) {
+          iVar6 = iVar2;
+        }
+      }
+      if (((Storage == 1) && (pvVar4 = MIAGameInstance__GetGameInstance(), pvVar4 != (void *)0x0))
+         && (plVar1 = (longlong *)((longlong)pvVar4 + 0x330), plVar1 != (longlong *)0x0)) {
+        iVar3 = (**(code **)(*plVar1 + 0x68))(plVar1,(longlong)ListItem + 8);
+      }
+      if (iVar6 < iVar3) {
+        iVar3 = iVar6;
+      }
+    }
+  }
+  return iVar3;
+}
+
+// MIAMenuItemListInfomation:GetWeight   [adapter]
+// float GetWeight(const EMenuItemTabKind Kind) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 310
+// Body RVA 0xDEA100   Wrapper RVA 0xEA3410
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+float MIAMenuItemListInfomation__GetWeight(MIAMenuItemListInfomation *self,uchar Kind)
+
+{
+  longlong *plVar1;
+  float fVar2;
+  
+  if (Kind == '\0') {
+    plVar1 = (longlong *)FUN_140de8700(self);
+    if (plVar1 != (longlong *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000140dea11c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      fVar2 = (float)(**(code **)(*plVar1 + 0x18))(plVar1);
+      return fVar2;
+    }
+  }
+  return 0.0;
+}
+
+// MIAMenuItemListInfomation:Initialize   [reconstructed]
+// void Initialize(UMIACharacterStatus* InStatus, UObject* InBackPack, const bool bInIsAbys, const bool bInCtlBox, const bool bInCallTent, const bool bInSafeHouse)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 302
+// Body RVA 0xDEA2F0   Wrapper RVA 0xEA35A0
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+void MIAMenuItemListInfomation__Initialize
+               (MIAMenuItemListInfomation *self,void *InStatus,void *InBackPack,bool bInIsAbys,
+               bool bInCtlBox,bool bInCallTent,bool bInSafeHouse)
+
+{
+  FUN_141212650(&self->field_0x28);
+  FUN_141212650(&self->field_0x30,InBackPack);
+  self->bCtlBox = bInCtlBox;
+  self->bSafeHouse = bInSafeHouse;
+  self->bIsAbys = bInIsAbys;
+  return;
+}
+
+// MIAMenuItemListInfomation:InitMoveVolume   [adapter]
+// void InitMoveVolume(const EMenuItemTabKind Kind)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 298
+// Body RVA 0xDEA130   Wrapper RVA 0xEA34A0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+void MIAMenuItemListInfomation__InitMoveVolume(MIAMenuItemListInfomation *self,uchar Kind)
+
+{
+  int iVar1;
+  longlong *plVar2;
+  void *pvVar3;
+  undefined4 uVar4;
+  
+  if (Kind == '\0') {
+    plVar2 = (longlong *)FUN_140de8700(self);
+    if (plVar2 != (longlong *)0x0) {
+      uVar4 = (**(code **)(*plVar2 + 0x18))(plVar2);
+      *(undefined4 *)&self->field_0x54 = uVar4;
+      return;
+    }
+  }
+  else if (Kind == '\x02') {
+    pvVar3 = MIAGameInstance__GetGameInstance();
+    if ((pvVar3 != (void *)0x0) && ((longlong *)((longlong)pvVar3 + 0x330) != (longlong *)0x0)) {
+      iVar1 = (**(code **)(*(longlong *)((longlong)pvVar3 + 0x330) + 0x28))();
+      *(float *)&self->field_0x54 = (float)iVar1;
+    }
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:InitNewDisplay   [adapter]
+// void InitNewDisplay(const EShopKind eKind)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 288
+// Body RVA 0xDEA190   Wrapper RVA 0xEA3520
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+void MIAMenuItemListInfomation__InitNewDisplay(MIAMenuItemListInfomation *self,uchar eKind)
+
+{
+  byte Whistle;
+  byte bVar1;
+  int iVar2;
+  uint uVar3;
+  undefined1 *puVar4;
+  void *in_0;
+  MIAFlagManagerSubsystem *self_00;
+  longlong lVar5;
+  uint uVar6;
+  longlong lVar7;
+  int iVar8;
+  byte *pbVar9;
+  longlong lStack_28;
+  int iStack_20;
+  
+  iVar8 = 0;
+  lVar7 = 0x40;
+  *(undefined4 *)&self->field_0x70 = 0;
+  if (*(int *)&self->field_0x74 != 0x40) {
+    FUN_140660e70(&self->field_0x68,0x40);
+  }
+  do {
+    iVar2 = *(int *)&self->field_0x70;
+    *(int *)&self->field_0x70 = iVar2 + 1;
+    if (*(int *)&self->field_0x74 < iVar2 + 1) {
+      FUN_1406605d0(&self->field_0x68,iVar2);
+    }
+    puVar4 = (undefined1 *)((longlong)iVar2 + *(longlong *)&self->field_0x68);
+    if (puVar4 != (undefined1 *)0x0) {
+      *puVar4 = 0;
+    }
+    lVar7 = lVar7 + -1;
+  } while (lVar7 != 0);
+  bVar1 = 0;
+  in_0 = MIAGameInstance__GetGameInstance();
+  if (in_0 != (void *)0x0) {
+    Whistle = *(byte *)((longlong)in_0 + 0x270);
+    self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0);
+    if (self_00 != (MIAFlagManagerSubsystem *)0x0) {
+      bVar1 = MIAFlagManagerSubsystem__GetShopDisplayWhistle(self_00,eKind);
+    }
+    if (Whistle != bVar1) {
+      MIADatabaseFunctionLibrary__GetDisplayItemList(&lStack_28,eKind + '\x01',Whistle);
+      if (0 < iStack_20) {
+        lVar7 = 0;
+        do {
+          uVar3 = *(uint *)(lVar7 + lStack_28);
+          lVar5 = FUN_140d7c590((ulonglong)uVar3);
+          if ((lVar5 != 0) && ((int)(bVar1 - 1) < *(int *)(lVar5 + 100))) {
+            iVar2 = MIADatabaseFunctionLibrary__GetItemIndex(uVar3);
+            if (-1 < iVar2) {
+              uVar6 = iVar2 >> 0x1f & 7;
+              uVar3 = iVar2 + uVar6;
+              iVar2 = (int)uVar3 >> 3;
+              if (iVar2 < *(int *)&self->field_0x70) {
+                pbVar9 = (byte *)((longlong)iVar2 + *(longlong *)&self->field_0x68);
+                *pbVar9 = *pbVar9 | (byte)(1 << ((uVar3 & 7) - uVar6 & 0x1f));
+              }
+            }
+          }
+          iVar8 = iVar8 + 1;
+          lVar7 = lVar7 + 4;
+        } while (iVar8 < iStack_20);
+      }
+      if (lStack_28 != 0) {
+        FUN_140f3d0b0();
+      }
+    }
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:IsCarryRemove   [adapter]
+// bool IsCarryRemove(const int32 Index) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 284
+// Body RVA 0xDEA350   Wrapper RVA 0xEA3770
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+bool MIAMenuItemListInfomation__IsCarryRemove(MIAMenuItemListInfomation *self,int Index)
+
+{
+  bool bVar1;
+  int iVar2;
+  longlong lVar3;
+  void *pvVar4;
+  
+  if (self->bIsAbys == false) {
+    pvVar4 = MIAGameInstance__GetGameInstance();
+    if (pvVar4 == (void *)0x0) {
+      return false;
+    }
+    lVar3 = (longlong)pvVar4 + 0x2b0;
+  }
+  else {
+    lVar3 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar3 == 0) {
+      return false;
+    }
+    lVar3 = lVar3 + 0x1b0;
+  }
+  if ((lVar3 != 0) && (bVar1 = MIAMenuItemListInfomation__IsReadyToEquip(self), bVar1)) {
+    iVar2 = func_0x000140ddd270(lVar3,Index);
+    return iVar2 != 0;
+  }
+  return false;
+}
+
+// MIAMenuItemListInfomation:IsCarryThrowAway   [adapter]
+// bool IsCarryThrowAway(const int32 Index) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 280
+// Body RVA 0xDEA3E0   Wrapper RVA 0xEA3800
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+bool MIAMenuItemListInfomation__IsCarryThrowAway(MIAMenuItemListInfomation *self,int Index)
+
+{
+  bool bVar1;
+  char cVar2;
+  int iVar3;
+  longlong lVar4;
+  void *pvVar5;
+  
+  if (self->bIsAbys == false) {
+    pvVar5 = MIAGameInstance__GetGameInstance();
+    if (pvVar5 == (void *)0x0) {
+      return false;
+    }
+    lVar4 = (longlong)pvVar5 + 0x2b0;
+  }
+  else {
+    lVar4 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar4 == 0) {
+      return false;
+    }
+    lVar4 = lVar4 + 0x1b0;
+  }
+  if (lVar4 != 0) {
+    iVar3 = func_0x000140ddd270(lVar4,Index);
+    if ((((iVar3 != 0) && (bVar1 = MIADatabaseFunctionLibrary__IsItemThrownAway(iVar3), bVar1)) &&
+        (cVar2 = FUN_140dea7d0(self,iVar3), cVar2 != '\0')) &&
+       (lVar4 = FUN_140de8700(self), lVar4 != 0)) {
+      iVar3 = func_0x000140dd1830(lVar4,iVar3);
+      return 0 < iVar3;
+    }
+  }
+  return false;
+}
+
+// MIAMenuItemListInfomation:IsEquipItem   [adapter]
+// bool IsEquipItem(const FMIASelectItemInfo& SelInfo, const EMenuItemTabKind Kind, const FMIAMenuItemInfo& Item)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 274
+// Body RVA 0xDEA480   Wrapper RVA 0xEA3890
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+bool MIAMenuItemListInfomation__IsEquipItem
+               (MIAMenuItemListInfomation *self,void *SelInfo,uchar Kind,void *Item)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  ulonglong uVar5;
+  char cVar6;
+  char cVar7;
+  char cVar8;
+  int iVar9;
+  int iVar10;
+  longlong lVar11;
+  void *pvVar12;
+  bool bVar13;
+  longlong lVar14;
+  longlong lVar15;
+  longlong lStack_88;
+  undefined8 uStack_80;
+  undefined4 uStack_78;
+  undefined4 uStack_74;
+  undefined4 uStack_70;
+  undefined4 uStack_6c;
+  longlong lStack_68;
+  int iStack_60;
+  undefined4 auStack_58 [12];
+  
+  if ((*(int *)((longlong)Item + 4) == 0) || (*(longlong *)((longlong)Item + 0x18) == 0)) {
+    return false;
+  }
+  iVar10 = 0;
+  cVar6 = *(char *)((longlong)SelInfo + 0x14);
+  lStack_88 = 0;
+  uStack_80 = 0;
+  if (*(char *)SelInfo == '\x01') {
+    lVar11 = FUN_140de8f30(self);
+    if ((lVar11 != 0) &&
+       (cVar6 = func_0x000140ddd160(lVar11,*(undefined4 *)((longlong)SelInfo + 0x14),
+                                    *(undefined4 *)((longlong)Item + 4)), cVar6 != '\0')) {
+LAB_140dea73c:
+      if ((int)uStack_80 == 0) {
+        bVar13 = true;
+        goto LAB_140dea500;
+      }
+      if (Kind == '\0') {
+        bVar13 = true;
+        goto LAB_140dea500;
+      }
+      MIAMenuItemListInfomation__GetItem(self,auStack_58,Kind,*(int *)Item);
+      if ((((0 < (int)uStack_80) && (Kind == '\x02')) &&
+          (pvVar12 = MIAGameInstance__GetGameInstance(), pvVar12 != (void *)0x0)) &&
+         (((longlong)pvVar12 + 0x330 != 0 &&
+          (iVar10 = FUN_140dd23a0((longlong)pvVar12 + 0x330,&lStack_88,auStack_58[0]), 0 < iVar10)))
+         ) {
+        bVar13 = true;
+        goto LAB_140dea500;
+      }
+    }
+  }
+  else if (*(char *)SelInfo == '\x02') {
+    lVar11 = FUN_140de8c60(self);
+    if (lVar11 != 0) {
+      lVar14 = *(longlong *)((longlong)Item + 0x18);
+      if (lVar14 == 0) {
+LAB_140dea5c0:
+        cVar8 = '\x06';
+      }
+      else {
+        cVar7 = func_0x000140d82760(lVar14,8);
+        if (cVar7 == '\0') {
+          cVar7 = func_0x000140d82760(lVar14,10);
+          if (cVar7 == '\0') {
+            cVar7 = func_0x000140d82760(lVar14,0xb);
+            if (cVar7 == '\0') {
+              cVar7 = func_0x000140d82760(lVar14,9);
+              if (cVar7 == '\0') {
+                cVar7 = func_0x000140d82760(lVar14,0xc);
+                if (cVar7 == '\0') {
+                  cVar7 = func_0x000140d82760(lVar14,4);
+                  cVar8 = '\x05';
+                  if (cVar7 == '\0') goto LAB_140dea5c0;
+                }
+                else {
+                  cVar8 = '\x04';
+                }
+              }
+              else {
+                cVar8 = '\x03';
+              }
+            }
+            else {
+              cVar8 = '\x02';
+            }
+          }
+          else {
+            cVar8 = '\x01';
+          }
+        }
+        else {
+          cVar8 = '\0';
+        }
+      }
+      uVar5 = uStack_80;
+      if ((cVar8 == cVar6) && ((Kind != '\0' || (*(int *)((longlong)Item + 0x10) == 0)))) {
+        if (*(int *)((longlong)SelInfo + 4) == 0) {
+          bVar13 = true;
+          goto LAB_140dea500;
+        }
+        if (*(int *)((longlong)SelInfo + 4) != *(int *)((longlong)Item + 4)) {
+          lVar14 = (longlong)(int)uStack_80;
+          iVar9 = (int)uStack_80 + 1;
+          uStack_80 = CONCAT44(uStack_80._4_4_,iVar9);
+          if (uStack_80._4_4_ < iVar9) {
+            FUN_1405edd10(&lStack_88,uVar5 & 0xffffffff);
+          }
+          uVar2 = *(undefined4 *)((longlong)SelInfo + 8);
+          uVar3 = *(undefined4 *)((longlong)SelInfo + 0xc);
+          uVar4 = *(undefined4 *)((longlong)SelInfo + 0x10);
+          puVar1 = (undefined4 *)(lStack_88 + lVar14 * 0x10);
+          *puVar1 = *(undefined4 *)((longlong)SelInfo + 4);
+          puVar1[1] = uVar2;
+          puVar1[2] = uVar3;
+          puVar1[3] = uVar4;
+          FUN_140ddcc80(lVar11,&lStack_68,cVar6,*(undefined4 *)((longlong)Item + 4));
+          if (0 < iStack_60) {
+            uStack_74 = 1;
+            lVar14 = 0;
+            uStack_70 = 0xffffffff;
+            uStack_6c = 0;
+            do {
+              uStack_78 = func_0x000140ddc9d0(lVar11,cVar6,*(undefined4 *)(lVar14 + lStack_68));
+              uVar5 = uStack_80;
+              lVar15 = (longlong)(int)uStack_80;
+              iVar9 = (int)uStack_80 + 1;
+              uStack_80 = CONCAT44(uStack_80._4_4_,iVar9);
+              if (uStack_80._4_4_ < iVar9) {
+                FUN_1405edd10(&lStack_88,uVar5 & 0xffffffff);
+              }
+              iVar10 = iVar10 + 1;
+              lVar14 = lVar14 + 4;
+              puVar1 = (undefined4 *)(lStack_88 + lVar15 * 0x10);
+              *puVar1 = uStack_78;
+              puVar1[1] = uStack_74;
+              puVar1[2] = uStack_70;
+              puVar1[3] = uStack_6c;
+            } while (iVar10 < iStack_60);
+          }
+          if (lStack_68 != 0) {
+            FUN_140f3d0b0();
+          }
+          goto LAB_140dea73c;
+        }
+      }
+    }
+  }
+  else {
+    lVar11 = FUN_140de8c60(self);
+    if (((lVar11 != 0) &&
+        (cVar6 = func_0x000140d82760(*(undefined8 *)((longlong)Item + 0x18),0x14), uVar5 = uStack_80
+        , cVar6 != '\0')) &&
+       ((iVar10 = *(int *)((longlong)SelInfo + 4), Kind != '\0' ||
+        (*(int *)((longlong)Item + 0x10) == 0)))) {
+      if (iVar10 == 0) {
+        bVar13 = true;
+        goto LAB_140dea500;
+      }
+      if (iVar10 != *(int *)((longlong)Item + 4)) {
+        lVar11 = (longlong)(int)uStack_80;
+        iVar9 = (int)uStack_80 + 1;
+        uStack_80 = CONCAT44(uStack_80._4_4_,iVar9);
+        if (uStack_80._4_4_ < iVar9) {
+          FUN_1405edd10(&lStack_88,uVar5 & 0xffffffff);
+        }
+        *(int *)(lStack_88 + lVar11 * 0x10) = iVar10;
+        *(undefined4 *)(lStack_88 + 4 + lVar11 * 0x10) = 1;
+        *(undefined4 *)(lStack_88 + 8 + lVar11 * 0x10) = 0xffffffff;
+        *(undefined4 *)(lStack_88 + 0xc + lVar11 * 0x10) = 0;
+        goto LAB_140dea73c;
+      }
+    }
+  }
+  bVar13 = false;
+LAB_140dea500:
+  if (lStack_88 != 0) {
+    FUN_140f3d0b0();
+  }
+  return bVar13;
+}
+
+// MIAMenuItemListInfomation:IsItemEquipAccessory   [reconstructed]
+// bool IsItemEquipAccessory(const EMenuItemTabKind Kind, const int32 Index, const ECostumePart Part, const int32 AcceIdx) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 270
+// Body RVA 0x5DD5D0   Wrapper RVA 0xEA3A00
+// The Win64 build always returns true. Shared implementation typed as MIABlueprintLibrary:IsBuildShipping. Review this method’s own wrapper. This address serves 3 catalog entries.
+bool MIABlueprintLibrary__IsBuildShipping(void)
+
+{
+  return true;
+}
+
+// MIAMenuItemListInfomation:IsItemEquipCarry   [adapter]
+// bool IsItemEquipCarry(const EMenuItemTabKind Kind, const int32 Index, const int32 Slot) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 262
+// Body RVA 0xDEA820   Wrapper RVA 0xEA3B40
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+bool MIAMenuItemListInfomation__IsItemEquipCarry
+               (MIAMenuItemListInfomation *self,uchar Kind,int Index,int Slot)
+
+{
+  char cVar1;
+  longlong lVar2;
+  void *pvVar3;
+  undefined1 auStack_38 [4];
+  undefined4 uStack_34;
+  
+  MIAMenuItemListInfomation__GetItem(self,auStack_38,Kind,Index);
+  if (self->bIsAbys == false) {
+    pvVar3 = MIAGameInstance__GetGameInstance();
+    if (pvVar3 == (void *)0x0) {
+      return false;
+    }
+    lVar2 = (longlong)pvVar3 + 0x2b0;
+  }
+  else {
+    lVar2 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar2 == 0) {
+      return false;
+    }
+    lVar2 = lVar2 + 0x1b0;
+  }
+  if ((lVar2 == 0) || (cVar1 = func_0x000140ddd160(lVar2,Slot,uStack_34), cVar1 == '\0')) {
+    return false;
+  }
+  return true;
+}
+
+// MIAMenuItemListInfomation:IsItemEquipCostume   [reconstructed]
+// bool IsItemEquipCostume(const EMenuItemTabKind Kind, const int32 Index, const ECostumePart Part) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 258
+// Body RVA 0x5DD5D0   Wrapper RVA 0xEA3C40
+// The Win64 build always returns true. Shared implementation typed as MIABlueprintLibrary:IsBuildShipping. Review this method’s own wrapper. This address serves 3 catalog entries.
+bool MIABlueprintLibrary__IsBuildShipping(void)
+
+{
+  return true;
+}
+
+// MIAMenuItemListInfomation:IsNewDisplay   [reconstructed]
+// bool IsNewDisplay(const int32 ID) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 237
+// Body RVA 0xDEA980   Wrapper RVA 0xEA3E70
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+bool MIAMenuItemListInfomation__IsNewDisplay(MIAMenuItemListInfomation *self,int ID)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  
+  iVar1 = FUN_140d7b6e0(ID);
+  if (-1 < iVar1) {
+    uVar2 = iVar1 >> 0x1f & 7;
+    iVar1 = iVar1 + uVar2;
+    iVar3 = iVar1 >> 3;
+    if ((iVar3 < *(int *)&self->field_0x70) &&
+       (((byte)(1 << (((byte)iVar1 & 7) - (char)uVar2 & 0x1f)) &
+        *(byte *)((longlong)iVar3 + *(longlong *)&self->field_0x68)) != 0)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIAMenuItemListInfomation:IsNewedSyntheticAll   [reconstructed]
+// bool IsNewedSyntheticAll() const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 230
+// Body RVA 0xDEAA50   Wrapper RVA 0xEA3FC0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAMenuItemListInfomation__IsNewedSyntheticAll(MIAMenuItemListInfomation *self)
+
+{
+  int ID;
+  bool bVar1;
+  void *in_0;
+  MIAFlagManagerSubsystem *self_00;
+  int iVar2;
+  uchar Category;
+  int iVar3;
+  longlong lVar4;
+  longlong lStack_18;
+  int iStack_10;
+  
+  iVar3 = 0;
+  do {
+    Category = (uchar)iVar3;
+    MIADatabaseFunctionLibrary__GetSyntheticIdListByCategory(&lStack_18,Category);
+    iVar2 = 0;
+    if (0 < iStack_10) {
+      lVar4 = 0;
+      do {
+        ID = *(int *)(lVar4 + lStack_18);
+        bVar1 = MIAMenuItemListInfomation__CanSynthesizeItem(self,Category,ID);
+        if (((bVar1) && (in_0 = MIAGameInstance__GetGameInstance(), in_0 != (void *)0x0)) &&
+           (self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0),
+           self_00 != (MIAFlagManagerSubsystem *)0x0)) {
+          if (Category == '\x02') {
+            bVar1 = MIAFlagManagerSubsystem__IsNewedRecipe(self_00,ID);
+          }
+          else {
+            bVar1 = MIAFlagManagerSubsystem__IsNewedSynthesizedItem(self_00,ID);
+          }
+          if (bVar1 != false) {
+            if (lStack_18 != 0) {
+              FUN_140f3d0b0();
+            }
+            return true;
+          }
+        }
+        iVar2 = iVar2 + 1;
+        lVar4 = lVar4 + 4;
+      } while (iVar2 < iStack_10);
+    }
+    if (lStack_18 != 0) {
+      FUN_140f3d0b0();
+    }
+    iVar3 = iVar3 + 1;
+  } while (iVar3 < 5);
+  return false;
+}
+
+// MIAMenuItemListInfomation:IsNewedSyntheticCategory   [adapter]
+// bool IsNewedSyntheticCategory(const ESyntheticCategory Category) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 223
+// Body RVA 0xDEAB40   Wrapper RVA 0xEA3FF0
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+bool MIAMenuItemListInfomation__IsNewedSyntheticCategory
+               (MIAMenuItemListInfomation *self,uchar Category)
+
+{
+  int ID;
+  bool bVar1;
+  void *in_0;
+  MIAFlagManagerSubsystem *self_00;
+  int iVar2;
+  longlong lVar3;
+  longlong lStack_18;
+  int iStack_10;
+  
+  MIADatabaseFunctionLibrary__GetSyntheticIdListByCategory(&lStack_18,Category);
+  iVar2 = 0;
+  if (0 < iStack_10) {
+    lVar3 = 0;
+    do {
+      ID = *(int *)(lVar3 + lStack_18);
+      bVar1 = MIAMenuItemListInfomation__CanSynthesizeItem(self,Category,ID);
+      if (bVar1) {
+        in_0 = MIAGameInstance__GetGameInstance();
+        if (in_0 != (void *)0x0) {
+          self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0);
+          if (self_00 != (MIAFlagManagerSubsystem *)0x0) {
+            if (Category == '\x02') {
+              bVar1 = MIAFlagManagerSubsystem__IsNewedRecipe(self_00,ID);
+            }
+            else {
+              bVar1 = MIAFlagManagerSubsystem__IsNewedSynthesizedItem(self_00,ID);
+            }
+            if (bVar1 != false) {
+              bVar1 = true;
+              goto LAB_140deabdb;
+            }
+          }
+        }
+      }
+      iVar2 = iVar2 + 1;
+      lVar3 = lVar3 + 4;
+    } while (iVar2 < iStack_10);
+  }
+  bVar1 = false;
+LAB_140deabdb:
+  if (lStack_18 != 0) {
+    FUN_140f3d0b0();
+  }
+  return bVar1;
+}
+
+// MIAMenuItemListInfomation:IsNewSynthesizeItem   [adapter]
+// bool IsNewSynthesizeItem(const ESyntheticCategory Category, const int32 ID) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 214
+// Body RVA 0xDEA9E0   Wrapper RVA 0xEA3F00
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+bool MIAMenuItemListInfomation__IsNewSynthesizeItem
+               (MIAMenuItemListInfomation *self,uchar Category,int ID)
+
+{
+  bool bVar1;
+  int iVar2;
+  void *in_0;
+  longlong lVar3;
+  uint uVar4;
+  int iVar5;
+  
+  bVar1 = MIAMenuItemListInfomation__CanSynthesizeItem(self,Category,ID);
+  if (bVar1) {
+    in_0 = MIAGameInstance__GetGameInstance();
+    if (in_0 != (void *)0x0) {
+      lVar3 = FUN_140d2f7f0(in_0);
+      if (lVar3 != 0) {
+        if (Category != '\x02') {
+          iVar2 = FUN_140d804b0(ID);
+          if (-1 < iVar2) {
+            uVar4 = iVar2 >> 0x1f & 7;
+            iVar2 = iVar2 + uVar4;
+            iVar5 = iVar2 >> 3;
+            if ((iVar5 < *(int *)(lVar3 + 0xa8)) &&
+               (((byte)(1 << (((byte)iVar2 & 7) - (char)uVar4 & 0x1f)) &
+                *(byte *)((longlong)iVar5 + *(longlong *)(lVar3 + 0xa0))) != 0)) {
+              return true;
+            }
+          }
+          return false;
+        }
+        iVar2 = MIADatabaseFunctionLibrary__GetCookingRecipeIndex(ID);
+        if (-1 < iVar2) {
+          uVar4 = iVar2 >> 0x1f & 7;
+          iVar2 = iVar2 + uVar4;
+          iVar5 = iVar2 >> 3;
+          if ((iVar5 < *(int *)(lVar3 + 0xe8)) &&
+             (((byte)(1 << (((byte)iVar2 & 7) - (char)uVar4 & 0x1f)) &
+              *(byte *)((longlong)iVar5 + *(longlong *)(lVar3 + 0xe0))) != 0)) {
+            return true;
+          }
+        }
+        return false;
+      }
+    }
+  }
+  return false;
+}
+
+// MIAMenuItemListInfomation:IsReadyToEquip   [reconstructed]
+// bool IsReadyToEquip() const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 208
+// Body RVA 0xDEAC10   Wrapper RVA 0xEA4080
+// The hidden condition resolves to Flag.Player.UsingItem. No owner permits the action. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAMenuItemListInfomation__IsReadyToEquip(MIAMenuItemListInfomation *self)
+
+{
+  char cVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  longlong *plVar4;
+  
+  uVar2 = (**(code **)(*(longlong *)self + 0x150))();
+  lVar3 = FUN_1424f3900(uVar2,0);
+  if (lVar3 != 0) {
+    uVar2 = FUN_14218f770();
+    plVar4 = (longlong *)FUN_1411f9890(lVar3,uVar2);
+    if (plVar4 != (longlong *)0x0) {
+      cVar1 = (**(code **)(*plVar4 + 0x18))(plVar4,_DAT_14466c388);
+      return cVar1 == '\0';
+    }
+  }
+  return true;
+}
+
+// MIAMenuItemListInfomation:IsRemoveAccessory   [reconstructed]
+// bool IsRemoveAccessory(const ECostumePart Part, const int32 Index) const
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 204
+// Body RVA 0xDEAF50   Wrapper RVA 0xEA40B0
+// Menu lookup uses the current Orth player attribute or abyss status snapshot. Missing rows and invalid slots are guarded.
+bool MIAMenuItemListInfomation__IsRemoveAccessory
+               (MIAMenuItemListInfomation *self,uchar Part,int Index)
+
+{
+  int iVar1;
+  longlong lVar2;
+  undefined7 in_register_00000011;
+  
+  if (self->bIsAbys == false) {
+    lVar2 = FUN_140d56000(self,CONCAT71(in_register_00000011,Part));
+    if (lVar2 == 0) {
+      return false;
+    }
+    lVar2 = lVar2 + 0x290;
+  }
+  else {
+    lVar2 = FUN_1412147f0(&self->field_0x28);
+    if (lVar2 == 0) {
+      return false;
+    }
+    lVar2 = lVar2 + 400;
+  }
+  if (lVar2 == 0) {
+    return false;
+  }
+  iVar1 = func_0x000140ddc9d0(lVar2,Part,Index);
+  return iVar1 != 0;
+}
+
+// MIAMenuItemListInfomation:MakeSyntheticInfo   [adapter]
+// FMIASyntheticInfo MakeSyntheticInfo(const int32 ID)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 167
+// Body RVA 0xDEB040   Wrapper RVA 0xEA4230
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+void * MIAMenuItemListInfomation__MakeSyntheticInfo
+                 (MIAMenuItemListInfomation *self,void *resultBuffer,int ID)
+
+{
+  uint uVar1;
+  undefined4 uVar2;
+  longlong lVar3;
+  char cVar4;
+  int iVar5;
+  int iVar6;
+  longlong lVar7;
+  longlong lVar8;
+  void *pvVar9;
+  longlong lVar10;
+  int iStackX_20;
+  
+  func_0x000140df33d0(resultBuffer);
+  lVar7 = FUN_140d7c590((ulonglong)(uint)ID);
+  if (lVar7 == 0) {
+    return resultBuffer;
+  }
+  cVar4 = func_0x000140d82760(lVar7,0x1a);
+  if (cVar4 == '\0') {
+    lVar7 = FUN_140d7e1e0();
+    if (lVar7 == 0) {
+      return resultBuffer;
+    }
+    *(int *)resultBuffer = ID;
+    *(undefined4 *)((longlong)resultBuffer + 4) = *(undefined4 *)(lVar7 + 8);
+    iStackX_20 = 0;
+    if (0 < *(int *)(lVar7 + 0x28)) {
+      lVar10 = 0;
+      do {
+        uVar1 = *(uint *)(*(longlong *)(lVar7 + 0x20) + lVar10);
+        lVar8 = FUN_140d7c590((ulonglong)uVar1);
+        iVar5 = 0;
+        if (lVar8 != 0) {
+          lVar8 = FUN_140de8700(self);
+          if (lVar8 != 0) {
+            iVar5 = func_0x000140dd1830(lVar8,uVar1);
+          }
+          if (((self->bCtlBox != false) &&
+              (pvVar9 = MIAGameInstance__GetGameInstance(), pvVar9 != (void *)0x0)) &&
+             ((longlong)pvVar9 + 0x330 != 0)) {
+            iVar6 = func_0x000140dd1830((longlong)pvVar9 + 0x330,uVar1);
+            iVar5 = iVar5 + iVar6;
+          }
+        }
+        iVar6 = *(int *)((longlong)resultBuffer + 0x10);
+        lVar8 = (longlong)iVar6;
+        uVar2 = *(undefined4 *)(*(longlong *)(lVar7 + 0x20) + 4 + lVar10);
+        *(int *)((longlong)resultBuffer + 0x10) = iVar6 + 1;
+        if (*(int *)((longlong)resultBuffer + 0x14) < iVar6 + 1) {
+          FUN_1405edd10((longlong *)((longlong)resultBuffer + 8),iVar6);
+        }
+        lVar3 = *(longlong *)((longlong)resultBuffer + 8);
+        lVar10 = lVar10 + 8;
+        *(uint *)(lVar3 + lVar8 * 0x10) = uVar1;
+        *(undefined4 *)(lVar3 + 4 + lVar8 * 0x10) = uVar2;
+        *(int *)(lVar3 + 8 + lVar8 * 0x10) = iVar5;
+        iStackX_20 = iStackX_20 + 1;
+        *(undefined4 *)(lVar3 + 0xc + lVar8 * 0x10) = 0;
+      } while (iStackX_20 < *(int *)(lVar7 + 0x28));
+    }
+  }
+  else {
+    lVar7 = FUN_140d7c090((ulonglong)(uint)ID);
+    if (lVar7 == 0) {
+      return resultBuffer;
+    }
+    *(int *)resultBuffer = ID;
+    iStackX_20 = 0;
+    if (0 < *(int *)(lVar7 + 0x20)) {
+      lVar10 = 0;
+      do {
+        uVar1 = *(uint *)(lVar10 + *(longlong *)(lVar7 + 0x18));
+        lVar8 = FUN_140d7c590((ulonglong)uVar1);
+        iVar5 = 0;
+        if (lVar8 != 0) {
+          lVar8 = FUN_140de8700(self);
+          if (lVar8 != 0) {
+            iVar5 = func_0x000140dcf480(lVar8,uVar1);
+          }
+          if (((self->bCtlBox != false) &&
+              (pvVar9 = MIAGameInstance__GetGameInstance(), pvVar9 != (void *)0x0)) &&
+             ((longlong)pvVar9 + 0x330 != 0)) {
+            iVar6 = func_0x000140dd1830((longlong)pvVar9 + 0x330,uVar1);
+            iVar5 = iVar5 + iVar6;
+          }
+        }
+        iVar6 = *(int *)((longlong)resultBuffer + 0x10);
+        lVar8 = (longlong)iVar6;
+        uVar2 = *(undefined4 *)(lVar10 + 4 + *(longlong *)(lVar7 + 0x18));
+        *(int *)((longlong)resultBuffer + 0x10) = iVar6 + 1;
+        if (*(int *)((longlong)resultBuffer + 0x14) < iVar6 + 1) {
+          FUN_1405edd10((longlong *)((longlong)resultBuffer + 8),iVar6);
+        }
+        lVar3 = *(longlong *)((longlong)resultBuffer + 8);
+        lVar10 = lVar10 + 8;
+        *(uint *)(lVar3 + lVar8 * 0x10) = uVar1;
+        *(undefined4 *)(lVar3 + 4 + lVar8 * 0x10) = uVar2;
+        *(int *)(lVar3 + 8 + lVar8 * 0x10) = iVar5;
+        iStackX_20 = iStackX_20 + 1;
+        *(undefined4 *)(lVar3 + 0xc + lVar8 * 0x10) = 0;
+      } while (iStackX_20 < *(int *)(lVar7 + 0x20));
+    }
+  }
+  iVar5 = func_0x000140df33f0(resultBuffer);
+  *(bool *)((longlong)resultBuffer + 0x18) = 1 < iVar5;
+  return resultBuffer;
+}
+
+// MIAMenuItemListInfomation:NewSynthesizeCategoryOff   [adapter]
+// void NewSynthesizeCategoryOff(const ESyntheticCategory Category)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 133
+// Body RVA 0xDEB430   Wrapper RVA 0xEA43E0
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+void MIAMenuItemListInfomation__NewSynthesizeCategoryOff
+               (MIAMenuItemListInfomation *self,uchar Category)
+
+{
+  int ID;
+  bool bVar1;
+  void *pvVar2;
+  MIAFlagManagerSubsystem *self_00;
+  MIAFlagManagerSubsystem *self_01;
+  longlong lVar3;
+  int iVar4;
+  longlong lStack_28;
+  int iStack_20;
+  
+  pvVar2 = MIAGameInstance__GetGameInstance();
+  if ((pvVar2 != (void *)0x0) &&
+     (self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(pvVar2),
+     self_00 != (MIAFlagManagerSubsystem *)0x0)) {
+    MIADatabaseFunctionLibrary__GetSyntheticIdListByCategory(&lStack_28,Category);
+    iVar4 = 0;
+    if (0 < iStack_20) {
+      lVar3 = 0;
+      do {
+        ID = *(int *)(lVar3 + lStack_28);
+        bVar1 = MIAMenuItemListInfomation__CanSynthesizeItem(self,Category,ID);
+        if (((bVar1) && (pvVar2 = MIAGameInstance__GetGameInstance(), pvVar2 != (void *)0x0)) &&
+           (self_01 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(pvVar2),
+           self_01 != (MIAFlagManagerSubsystem *)0x0)) {
+          if (Category == '\x02') {
+            bVar1 = MIAFlagManagerSubsystem__IsNewedRecipe(self_01,ID);
+          }
+          else {
+            bVar1 = MIAFlagManagerSubsystem__IsNewedSynthesizedItem(self_01,ID);
+          }
+          if (bVar1 != false) {
+            if (Category == '\x02') {
+              MIAFlagManagerSubsystem__NewRecipeFlagOff(self_00,ID);
+            }
+            else {
+              MIAFlagManagerSubsystem__NewSynthesizedItemFlagOff(self_00,ID);
+            }
+          }
+        }
+        iVar4 = iVar4 + 1;
+        lVar3 = lVar3 + 4;
+      } while (iVar4 < iStack_20);
+    }
+    if (lStack_28 != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:ReflectOrthParamater   [adapter]
+// void ReflectOrthParamater()
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 128
+// Body RVA 0xDEB530   Wrapper RVA 0xEA4460
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAMenuItemListInfomation__ReflectOrthParamater(MIAMenuItemListInfomation *self)
+
+{
+  longlong lVar1;
+  void *pvVar2;
+  undefined8 unaff_RBX;
+  undefined8 in_R8;
+  undefined8 in_R9;
+  float fVar3;
+  float fVar4;
+  float afStackX_10 [6];
+  
+  lVar1 = func_0x0001412147f0(&self->field_0x28);
+  if (lVar1 != 0) {
+    pvVar2 = MIAGameInstance__GetGameInstance();
+    if (pvVar2 != (void *)0x0) {
+      FUN_140d54050(lVar1 + 0x138,(longlong)pvVar2 + 0x238,in_R8,in_R9,unaff_RBX);
+      fVar3 = (float)FUN_140ddc900(lVar1 + 400,10);
+      if (fVar3 == _DAT_143343b90) {
+        afStackX_10[0] = (float)func_0x000140dd42c0(lVar1 + 0x138,2);
+      }
+      else {
+        afStackX_10[0] = fVar3;
+      }
+      if (afStackX_10[0] != *(float *)(lVar1 + 0x260)) {
+        *(float *)(lVar1 + 0x260) = afStackX_10[0];
+        afStackX_10[0] = afStackX_10[0] + *(float *)(lVar1 + 0x210);
+        FUN_140601d80(lVar1 + 0x88,afStackX_10);
+        fVar4 = *(float *)(lVar1 + 0x260) + *(float *)(lVar1 + 0x210);
+        if ((fVar4 < *(float *)(lVar1 + 0x200)) ||
+           (afStackX_10[0] = *(float *)(lVar1 + 0x200), fVar3 != _DAT_143343b90)) {
+          *(float *)(lVar1 + 0x200) = fVar4;
+          afStackX_10[0] = fVar4;
+        }
+        FUN_140601d80(lVar1 + 0x98,afStackX_10);
+      }
+      return;
+    }
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:RemoveAccessory   [adapter]
+// void RemoveAccessory(const ECostumePart Part, const int32 Index)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 123
+// Body RVA 0xDEB570   Wrapper RVA 0xEA4480
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+void MIAMenuItemListInfomation__RemoveAccessory
+               (MIAMenuItemListInfomation *self,uchar Part,int Index)
+
+{
+  int iVar1;
+  longlong lVar2;
+  void *pvVar3;
+  MIACharacterStatus *self_00;
+  undefined7 in_register_00000011;
+  
+  if (self->bIsAbys == false) {
+    pvVar3 = MIAGameInstance__GetGameInstance();
+    if (pvVar3 == (void *)0x0) {
+      return;
+    }
+    lVar2 = (longlong)pvVar3 + 0x290;
+  }
+  else {
+    lVar2 = func_0x0001412147f0(&self->field_0x28,CONCAT71(in_register_00000011,Part));
+    if (lVar2 == 0) {
+      return;
+    }
+    lVar2 = lVar2 + 400;
+  }
+  if (lVar2 == 0) {
+    return;
+  }
+  iVar1 = func_0x000140ddc9d0(lVar2,Part,Index);
+  if (iVar1 == 0) {
+    return;
+  }
+  lVar2 = FUN_140de8700(self);
+  if (lVar2 != 0) {
+    func_0x000140dcece0(lVar2,Part,Index);
+  }
+  if (self->bIsAbys == false) {
+    pvVar3 = MIAGameInstance__GetGameInstance();
+    if (pvVar3 == (void *)0x0) goto LAB_140deb632;
+    lVar2 = (longlong)pvVar3 + 0x290;
+  }
+  else {
+    lVar2 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar2 == 0) goto LAB_140deb632;
+    lVar2 = lVar2 + 400;
+  }
+  if (lVar2 != 0) {
+    FUN_140ddced0(lVar2,Part,Index);
+  }
+LAB_140deb632:
+  if ((self->bIsAbys != false) &&
+     (self_00 = (MIACharacterStatus *)func_0x0001412147f0(&self->field_0x28),
+     self_00 != (MIACharacterStatus *)0x0)) {
+    MIACharacterStatus__UpdateAccessoryParamater(self_00);
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:RemoveCarryItem   [adapter]
+// void RemoveCarryItem(const int32 Index)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 116
+// Body RVA 0xDEB660   Wrapper RVA 0xEA4540
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+void MIAMenuItemListInfomation__RemoveCarryItem(MIAMenuItemListInfomation *self,int Index)
+
+{
+  longlong lVar1;
+  void *pvVar2;
+  MIACharacterStatus *self_00;
+  
+  if (self->bIsAbys == false) {
+    pvVar2 = MIAGameInstance__GetGameInstance();
+    if (pvVar2 == (void *)0x0) {
+      return;
+    }
+    lVar1 = (longlong)pvVar2 + 0x2b0;
+  }
+  else {
+    lVar1 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar1 == 0) {
+      return;
+    }
+    lVar1 = lVar1 + 0x1b0;
+  }
+  if (((lVar1 != 0) && (func_0x000140ddd440(lVar1,Index), self->bIsAbys != false)) &&
+     (self_00 = (MIACharacterStatus *)func_0x0001412147f0(&self->field_0x28),
+     self_00 != (MIACharacterStatus *)0x0)) {
+    MIACharacterStatus__UpdateEquipItemRemove(self_00,Index);
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:ResetWorkValue   [reconstructed]
+// void ResetWorkValue()
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 112
+// Body RVA 0xE9DDF0   Wrapper RVA 0xEA45C0
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void MIAMenuItemListInfomation__ResetWorkValue(MIAMenuItemListInfomation *self)
+
+{
+  self->WorkValue = 0;
+  return;
+}
+
+// MIAMenuItemListInfomation:SellItem   [adapter]
+// bool SellItem(const EMenuItemTabKind eKind, const int32 Index, const int32 Num)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 102
+// Body RVA 0xDEB770   Wrapper RVA 0xEA45E0
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+bool MIAMenuItemListInfomation__SellItem
+               (MIAMenuItemListInfomation *self,uchar eKind,int Index,int Num)
+
+{
+  bool bVar1;
+  uchar uVar2;
+  int iVar3;
+  MIAGameInstance *self_00;
+  longlong lVar4;
+  undefined1 auStack_38 [4];
+  int iStack_34;
+  undefined4 uStack_28;
+  char cStack_24;
+  
+  MIAMenuItemListInfomation__GetItem(self,auStack_38,eKind,Index);
+  iVar3 = MIADatabaseFunctionLibrary__GetTradePrice(iStack_34,true);
+  self_00 = MIAGameInstance__GetGameInstance();
+  if (self_00 != (MIAGameInstance *)0x0) {
+    MIAGameInstance__AddMoney(self_00,iVar3 * Num);
+  }
+  bVar1 = MIAMenuItemListInfomation__DeleteItem(self,eKind,Index,Num);
+  if (cStack_24 == '\x01') {
+    uVar2 = MIAMenuItemListInfomation__GetItemEquipKind(self,iStack_34);
+    if (uVar2 == '\0') {
+      FUN_140debfd0(self,iStack_34);
+    }
+    else if ((uVar2 == '\x02') && (lVar4 = FUN_140de8c60(self), lVar4 != 0)) {
+      FUN_140ddcf80(lVar4,uStack_28);
+    }
+  }
+  return bVar1;
+}
+
+// MIAMenuItemListInfomation:SetRelicExp   [adapter]
+// bool SetRelicExp(const int32 Exp)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 91
+// Body RVA 0xDEB850   Wrapper RVA 0xEA46E0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+bool MIAMenuItemListInfomation__SetRelicExp(MIAMenuItemListInfomation *self,int Exp)
+
+{
+  char cVar1;
+  void *pvVar2;
+  
+  pvVar2 = MIAGameInstance__GetGameInstance();
+  if ((pvVar2 == (void *)0x0) || (*(char *)((longlong)pvVar2 + 0x388) != '\0')) {
+    return false;
+  }
+  cVar1 = FUN_140ddd560((longlong)pvVar2 + 0x274,Exp);
+  if (cVar1 != '\0') {
+    FUN_140dddc40((longlong)pvVar2 + 0x2c0,*(undefined4 *)((longlong)pvVar2 + 0x274));
+  }
+  return (bool)cVar1;
+}
+
+// MIAMenuItemListInfomation:SetWorkValue   [reconstructed]
+// void SetWorkValue(const int32 Value)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 87
+// Body RVA 0xE9DE00   Wrapper RVA 0xEA4770
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void MIAMenuItemListInfomation__SetWorkValue(MIAMenuItemListInfomation *self,int Value)
+
+{
+  self->WorkValue = Value;
+  return;
+}
+
+// MIAMenuItemListInfomation:SynthesizeItem   [adapter]
+// void SynthesizeItem(const FMIASyntheticInfo& Info, const int32 Num)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 66
+// Body RVA 0xDEB890   Wrapper RVA 0xEA47F0
+// Uses the SDK recipe tables, inventory snapshot and available unlock flags. Retail shop restrictions, discounts, skill gates and transaction events remain approximate.
+void MIAMenuItemListInfomation__SynthesizeItem(MIAMenuItemListInfomation *self,void *Info,int Num)
+
+{
+  uint ID;
+  ulonglong uVar1;
+  char cVar2;
+  bool bVar3;
+  undefined4 uVar4;
+  int iVar5;
+  void *pvVar6;
+  longlong *plVar7;
+  MIACharacterStatus *pMVar8;
+  longlong lVar9;
+  MIAFlagManagerSubsystem *self_00;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+  longlong lVar13;
+  undefined1 auStack_38 [12];
+  int iStack_2c;
+  
+  ID = *(uint *)Info;
+  lVar13 = 0;
+  iVar10 = 0;
+  if (0 < *(int *)((longlong)Info + 0x10)) {
+    do {
+      uVar1 = *(ulonglong *)(lVar13 + *(longlong *)((longlong)Info + 8));
+      iVar11 = (int)(uVar1 >> 0x20) * Num;
+      if (((self->bCtlBox != false) &&
+          (pvVar6 = MIAGameInstance__GetGameInstance(), pvVar6 != (void *)0x0)) &&
+         (plVar7 = (longlong *)((longlong)pvVar6 + 0x330), plVar7 != (longlong *)0x0)) {
+        iVar11 = (**(code **)(*plVar7 + 0xa0))(plVar7,uVar1 & 0xffffffff,iVar11);
+      }
+      if (0 < iVar11) {
+        plVar7 = (longlong *)FUN_140de8700(self);
+        if (plVar7 != (longlong *)0x0) {
+          (**(code **)(*plVar7 + 0xa0))(plVar7,uVar1 & 0xffffffff,iVar11);
+        }
+        if (self->bIsAbys == false) {
+          lVar9 = FUN_140de8700(self);
+          if (((lVar9 != 0) && (iVar11 = func_0x000140dcf480(lVar9,uVar1 & 0xffffffff), iVar11 < 1))
+             && (lVar9 = FUN_140de8f30(self), lVar9 != 0)) {
+            func_0x000140ddd470(lVar9,uVar1 & 0xffffffff);
+          }
+        }
+        else {
+          pMVar8 = (MIACharacterStatus *)func_0x0001412147f0(&self->field_0x28);
+          if (pMVar8 != (MIACharacterStatus *)0x0) {
+            MIACharacterStatus__UpdateSelectItemInfo(pMVar8,(int)uVar1,true);
+          }
+        }
+      }
+      iVar10 = iVar10 + 1;
+      lVar13 = lVar13 + 0x10;
+    } while (iVar10 < *(int *)((longlong)Info + 0x10));
+  }
+  MIADatabaseFunctionLibrary__MakeMIAItem(auStack_38,ID,Num,-1);
+  if (self->bIsAbys == false) {
+    pvVar6 = MIAGameInstance__GetGameInstance();
+    if (pvVar6 != (void *)0x0) {
+      lVar13 = (longlong)pvVar6 + 0x290;
+      goto LAB_140deb9f6;
+    }
+  }
+  else {
+    lVar13 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar13 != 0) {
+      lVar13 = lVar13 + 400;
+LAB_140deb9f6:
+      if ((lVar13 != 0) && (lVar9 = FUN_140d7c590((ulonglong)ID), lVar9 != 0)) {
+        cVar2 = func_0x000140d82760(lVar9,8);
+        if (cVar2 == '\0') {
+          cVar2 = func_0x000140d82760(lVar9,10);
+          if (cVar2 == '\0') {
+            cVar2 = func_0x000140d82760(lVar9,0xb);
+            if (cVar2 == '\0') {
+              cVar2 = func_0x000140d82760(lVar9,9);
+              if (cVar2 == '\0') {
+                cVar2 = func_0x000140d82760(lVar9,0xc);
+                if (cVar2 == '\0') {
+                  cVar2 = func_0x000140d82760(lVar9,4);
+                  if (cVar2 == '\0') goto LAB_140debb26;
+                  iVar10 = 5;
+                }
+                else {
+                  iVar10 = 4;
+                }
+              }
+              else {
+                iVar10 = 3;
+              }
+            }
+            else {
+              iVar10 = 2;
+            }
+          }
+          else {
+            iVar10 = 1;
+          }
+        }
+        else {
+          iVar10 = 0;
+        }
+        uVar4 = func_0x000140ddcc60(lVar13,iVar10);
+        lVar9 = FUN_140de8700(self);
+        if ((lVar9 != 0) && (iVar11 = func_0x000140dd1830(lVar9,uVar4), iVar11 < 1)) {
+          iVar11 = FUN_140ddcb50(lVar13,iVar10);
+          iVar12 = 0;
+          if (0 < iVar11) {
+            do {
+              iVar5 = func_0x000140ddca20(lVar13,iVar10,iVar12);
+              if (iVar5 != -1) {
+                func_0x000140dcece0(lVar9,iVar10,iVar12);
+                FUN_140ddd060(lVar13,iVar5);
+              }
+              iVar12 = iVar12 + 1;
+            } while (iVar12 < iVar11);
+          }
+          FUN_140ddc890(lVar13,iVar10,ID);
+          iStack_2c = iVar10 + 1;
+        }
+      }
+    }
+  }
+LAB_140debb26:
+  if (self->bIsAbys == false) {
+    pvVar6 = MIAGameInstance__GetGameInstance();
+    if (pvVar6 == (void *)0x0) goto LAB_140debb97;
+    lVar13 = (longlong)pvVar6 + 0x300;
+LAB_140debb86:
+    if (lVar13 == 0) goto LAB_140debb97;
+    FUN_140dcee90(lVar13,auStack_38);
+LAB_140debbfb:
+    FUN_140debd90(self);
+  }
+  else {
+    lVar13 = func_0x0001412147f0(&self->field_0x30);
+    if (lVar13 != 0) {
+      lVar9 = FUN_140e1fdf0();
+      if ((*(int *)(lVar9 + 0x38) <= *(int *)(*(longlong *)(lVar13 + 0x10) + 0x38)) &&
+         (*(longlong *)
+           (*(longlong *)(*(longlong *)(lVar13 + 0x10) + 0x30) +
+           (longlong)*(int *)(lVar9 + 0x38) * 8) == lVar9 + 0x30)) {
+        lVar13 = lVar13 + 0xb8;
+        goto LAB_140debb86;
+      }
+    }
+LAB_140debb97:
+    if (self->bIsAbys == false) {
+      pvVar6 = MIAGameInstance__GetGameInstance();
+      if (pvVar6 != (void *)0x0) {
+        plVar7 = (longlong *)((longlong)pvVar6 + 0x300);
+LAB_140debbe8:
+        if (plVar7 != (longlong *)0x0) {
+          (**(code **)(*plVar7 + 0x88))(plVar7,auStack_38);
+          goto LAB_140debbfb;
+        }
+      }
+    }
+    else {
+      lVar13 = func_0x0001412147f0(&self->field_0x30);
+      if (lVar13 != 0) {
+        lVar9 = FUN_140e1fdf0();
+        if ((*(int *)(lVar9 + 0x38) <= *(int *)(*(longlong *)(lVar13 + 0x10) + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)(lVar13 + 0x10) + 0x30) +
+             (longlong)*(int *)(lVar9 + 0x38) * 8) == lVar9 + 0x30)) {
+          plVar7 = (longlong *)(lVar13 + 0xb8);
+          goto LAB_140debbe8;
+        }
+      }
+    }
+  }
+  bVar3 = MIADatabaseFunctionLibrary__CanUseItem(ID);
+  if (bVar3) {
+    if (self->bIsAbys == false) {
+      pvVar6 = MIAGameInstance__GetGameInstance();
+      if (pvVar6 == (void *)0x0) goto LAB_140debc4f;
+      lVar13 = (longlong)pvVar6 + 0x2b0;
+    }
+    else {
+      lVar13 = func_0x0001412147f0(&self->field_0x28);
+      if (lVar13 == 0) goto LAB_140debc4f;
+      lVar13 = lVar13 + 0x1b0;
+    }
+    if (lVar13 != 0) {
+      FUN_140ddd4b0(lVar13,ID);
+    }
+  }
+LAB_140debc4f:
+  pMVar8 = (MIACharacterStatus *)func_0x0001412147f0(&self->field_0x28);
+  if (pMVar8 != (MIACharacterStatus *)0x0) {
+    MIACharacterStatus__UpdateSelectItemInfoWhenAdding(pMVar8,ID);
+  }
+  LibUtilities__UnlockAchievement((*(int *)((longlong)Info + 4) != 0) + 0x12);
+  pvVar6 = MIAGameInstance__GetGameInstance();
+  if ((pvVar6 != (void *)0x0) &&
+     (self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(pvVar6),
+     self_00 != (MIAFlagManagerSubsystem *)0x0)) {
+    MIAFlagManagerSubsystem__ObtainItemFlagOn(self_00,ID);
+    if (*(int *)((longlong)Info + 4) != 0) {
+      MIAFlagManagerSubsystem__SyntheticFlagOn(self_00,*(int *)((longlong)Info + 4));
+    }
+  }
+  pvVar6 = MIASingletonObject__GetInstance();
+  if (*(void **)((longlong)pvVar6 + 0x48) != (void *)0x0) {
+    MIAAngelScriptLevel__event_ExtraEvent(*(void **)((longlong)pvVar6 + 0x48),'\x02',ID);
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:ThrowAwayCarryItem   [adapter]
+// void ThrowAwayCarryItem(const int32 Index, const int32 Num)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 58
+// Body RVA 0xDEBCF0   Wrapper RVA 0xEA48E0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+void MIAMenuItemListInfomation__ThrowAwayCarryItem
+               (MIAMenuItemListInfomation *self,int Index,int Num)
+
+{
+  int iVar1;
+  longlong lVar2;
+  void *pvVar3;
+  longlong *plVar4;
+  
+  if (self->bIsAbys == false) {
+    pvVar3 = MIAGameInstance__GetGameInstance();
+    if (pvVar3 == (void *)0x0) {
+      return;
+    }
+    lVar2 = (longlong)pvVar3 + 0x2b0;
+  }
+  else {
+    lVar2 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar2 == 0) {
+      return;
+    }
+    lVar2 = lVar2 + 0x1b0;
+  }
+  if ((lVar2 != 0) && (iVar1 = func_0x000140ddd270(lVar2,Index), iVar1 != 0)) {
+    plVar4 = (longlong *)FUN_140de8700(self);
+    if (plVar4 != (longlong *)0x0) {
+      (**(code **)(*plVar4 + 0xa0))(plVar4,iVar1,Num);
+      FUN_140debd90(self);
+    }
+    FUN_140debfd0(self,iVar1);
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:UpdateCarrySlot   [adapter]
+// bool UpdateCarrySlot(const int32 Slot, const int32 OldSlot)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 54
+// Body RVA 0xDEBE50   Wrapper RVA 0xEA49A0
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+bool MIAMenuItemListInfomation__UpdateCarrySlot
+               (MIAMenuItemListInfomation *self,int Slot,int OldSlot)
+
+{
+  int iVar1;
+  int iVar2;
+  longlong lVar3;
+  bool bVar4;
+  
+  if ((self->bIsAbys == false) || (lVar3 = func_0x0001412147f0(&self->field_0x28), lVar3 == 0)) {
+    return false;
+  }
+  iVar1 = *(int *)(lVar3 + 0x34c);
+  bVar4 = false;
+  if (OldSlot == -1) {
+    if (iVar1 == Slot) {
+      *(undefined4 *)(lVar3 + 0x34c) = 0xffffffff;
+    }
+    else {
+      if (*(int *)(lVar3 + 0x350) != Slot) {
+        return false;
+      }
+      *(undefined4 *)(lVar3 + 0x350) = 0xffffffff;
+    }
+    FUN_140601d80(lVar3 + 0xb8,0);
+    bVar4 = true;
+  }
+  else {
+    iVar2 = *(int *)(lVar3 + 0x350);
+    if (iVar1 == OldSlot) {
+      *(int *)(lVar3 + 0x34c) = Slot;
+    }
+    else {
+      if (iVar1 == Slot) {
+        *(int *)(lVar3 + 0x34c) = OldSlot;
+        if (iVar2 == OldSlot) {
+          *(int *)(lVar3 + 0x350) = Slot;
+          return false;
+        }
+        return false;
+      }
+      if (iVar2 == OldSlot) {
+        *(int *)(lVar3 + 0x350) = Slot;
+        return false;
+      }
+    }
+    if (iVar2 == Slot) {
+      *(int *)(lVar3 + 0x350) = OldSlot;
+      return false;
+    }
+  }
+  return bVar4;
+}
+
+// MIAMenuItemListInfomation:UpdateCursor   [adapter]
+// void UpdateCursor(UPARAM(Ref) FMIAMenuItemTabInfo& Tab, const FMIAMenuItemInfo& WorkItem)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 48
+// Body RVA 0xDEBEA0   Wrapper RVA 0xEA4A60
+// Rebuilds menu tabs and navigation from reflected bag rows. Specialized sort, refine and shop filtering may differ.
+void MIAMenuItemListInfomation__UpdateCursor
+               (MIAMenuItemListInfomation *self,void *Tab,void *WorkItem)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  int iVar4;
+  
+  if ((0 < *(int *)((longlong)Tab + 0x18)) && (*(longlong **)((longlong)Tab + 8) != (longlong *)0x0)
+     ) {
+    iVar2 = (**(code **)(**(longlong **)((longlong)Tab + 8) + 0x2d0))();
+    iVar1 = *(int *)((longlong)WorkItem + 4);
+    piVar3 = *(int **)((longlong)Tab + 0x10);
+    if ((piVar3[(longlong)iVar2 * 10 + 1] != iVar1) ||
+       (piVar3[(longlong)iVar2 * 10] != *(int *)WorkItem)) {
+      iVar4 = 0;
+      iVar2 = -1;
+      if (0 < *(int *)((longlong)Tab + 0x18)) {
+        do {
+          if ((iVar2 == -1) && (piVar3[1] == iVar1)) {
+            iVar2 = iVar4;
+          }
+          if ((*piVar3 == *(int *)WorkItem) && (piVar3[1] == iVar1)) goto LAB_140debf29;
+          iVar4 = iVar4 + 1;
+          piVar3 = piVar3 + 10;
+        } while (iVar4 < *(int *)((longlong)Tab + 0x18));
+        iVar4 = iVar2;
+        if (iVar2 != -1) {
+LAB_140debf29:
+          (**(code **)(**(longlong **)((longlong)Tab + 8) + 0x2b0))
+                    (*(longlong **)((longlong)Tab + 8),iVar4);
+        }
+      }
+    }
+  }
+  return;
+}
+
+// MIAMenuItemListInfomation:UpdateSettingItem   [adapter]
+// bool UpdateSettingItem(const EMenuItemTabKind Kind, const int32 ID)
+// Source/MadeInAbyss/Private/MIAMenuItemListInfomation.cpp line 42
+// Body RVA 0xDEBF50   Wrapper RVA 0xEA4B90
+// Uses SDK backpack, item box and equipment state. Runtime capacity, carried item metadata and sort filters are approximated. No save data is written.
+bool MIAMenuItemListInfomation__UpdateSettingItem(MIAMenuItemListInfomation *self,uchar Kind,int ID)
+
+{
+  longlong lVar1;
+  int ID_00;
+  char cVar2;
+  int iVar3;
+  void *pvVar4;
+  longlong lVar5;
+  bool bVar6;
+  int iStack_28;
+  undefined4 uStack_24;
+  int iStack_20;
+  
+  if (Kind != '\0') {
+    return false;
+  }
+  if (self->bIsAbys != false) {
+    lVar5 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar5 == 0) {
+      return false;
+    }
+    bVar6 = false;
+    if (*(uint *)(lVar5 + 0x34c) < 8) {
+      iVar3 = func_0x000140ddd270(lVar5 + 0x1b0);
+      if (iVar3 == ID) {
+        bVar6 = true;
+        pvVar4 = (void *)func_0x0001412147f0(lVar5 + 0x254);
+        if ((pvVar4 == (void *)0x0) ||
+           (iVar3 = MIABagInterface__event_GetHaveItemNum(pvVar4,iVar3), iVar3 < 1)) {
+          func_0x000140ddd440(lVar5 + 0x1b0,*(undefined4 *)(lVar5 + 0x34c));
+          *(undefined4 *)(lVar5 + 0x34c) = 0xffffffff;
+        }
+      }
+      else {
+        FUN_140dd71e0(lVar5,&iStack_28,iVar3);
+        ID_00 = iStack_28;
+        if (iStack_28 == ID) {
+          bVar6 = true;
+          cVar2 = FUN_140dd73c0(lVar5,iVar3);
+          if (cVar2 != '\0') {
+            FUN_140ddab20(lVar5,cVar2,0);
+            pvVar4 = (void *)func_0x0001412147f0(lVar5 + 0x254);
+            if ((pvVar4 == (void *)0x0) ||
+               (iVar3 = MIABagInterface__event_GetHaveItemNum(pvVar4,ID_00), iVar3 < 1)) {
+              func_0x000140ddaa70(lVar5,cVar2);
+            }
+          }
+        }
+      }
+    }
+    lVar1 = lVar5 + 0x1b0;
+    if ((*(uint *)(lVar5 + 0x350) < 8) && (iVar3 = func_0x000140ddd270(lVar1), iVar3 == ID)) {
+      bVar6 = true;
+      pvVar4 = (void *)func_0x0001412147f0(lVar5 + 0x254);
+      if ((pvVar4 == (void *)0x0) ||
+         (iVar3 = MIABagInterface__event_GetHaveItemNum(pvVar4,iVar3), iVar3 < 1)) {
+        func_0x000140ddd440(lVar1,*(undefined4 *)(lVar5 + 0x350));
+        *(undefined4 *)(lVar5 + 0x350) = 0xffffffff;
+      }
+    }
+    else if (bVar6 == false) {
+      FUN_140ddd2d0(lVar1,&iStack_28,ID);
+      if ((0 < iStack_20) &&
+         (((pvVar4 = (void *)func_0x0001412147f0(lVar5 + 0x254), pvVar4 == (void *)0x0 ||
+           (iVar3 = MIABagInterface__event_GetHaveItemNum(pvVar4,ID), iVar3 < 1)) &&
+          (iVar3 = 0, 0 < iStack_20)))) {
+        lVar5 = 0;
+        do {
+          func_0x000140ddd440(lVar1,*(undefined4 *)(lVar5 + CONCAT44(uStack_24,iStack_28)));
+          iVar3 = iVar3 + 1;
+          lVar5 = lVar5 + 4;
+        } while (iVar3 < iStack_20);
+      }
+      if (CONCAT44(uStack_24,iStack_28) == 0) {
+        return false;
+      }
+      FUN_140f3d0b0();
+      return false;
+    }
+    FUN_140601d80(lVar5 + 0xb8,0);
+    return bVar6;
+  }
+  lVar5 = FUN_140de8700(self);
+  if (lVar5 == 0) {
+    return false;
+  }
+  iVar3 = func_0x000140dcf480(lVar5,ID);
+  if (0 < iVar3) {
+    return false;
+  }
+  lVar5 = FUN_140de8f30(self);
+  if (lVar5 == 0) {
+    return false;
+  }
+  func_0x000140ddd470(lVar5,ID);
+  return false;
+}

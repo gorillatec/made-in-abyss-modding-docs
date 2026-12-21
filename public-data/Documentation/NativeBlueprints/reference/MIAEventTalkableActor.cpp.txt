@@ -1,0 +1,94 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAEventTalkableActor:SetHide   [reconstructed]
+// void SetHide(bool bHide)
+// Source/MadeInAbyss/Private/MIAEventTalkableActor.cpp line 8
+// Body RVA 0xD95A40   Wrapper RVA 0xE51260
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAEventTalkableActor__SetHide(MIAEventTalkableActor *self,bool bHide)
+
+{
+  longlong *plVar1;
+  byte bVar2;
+  longlong lVar3;
+  longlong lVar4;
+  undefined1 *puVar5;
+  longlong lVar6;
+  int iVar7;
+  undefined1 auStack_108 [32];
+  undefined1 auStack_e8 [184];
+  undefined8 uStack_30;
+  undefined1 *puStack_28;
+  int iStack_20;
+  undefined4 uStack_1c;
+  ulonglong uStack_18;
+  
+  self->bIsHided = bHide;
+  uStack_30 = 0x140d95a5f;
+  (**(code **)(*(longlong *)self + 0x2f8))();
+  uStack_18 = _DAT_14463b1c8 ^ (ulonglong)auStack_108;
+  if ((bool)((byte)self->field_0x5c >> 2 & 1) == !bHide) goto code_r0x0001422a1748;
+  iVar7 = 0;
+  self->field_0x5c = self->field_0x5c & 0xfb | !bHide << 2;
+  puStack_28 = (undefined1 *)0x0;
+  iStack_20 = 0;
+  uStack_1c = 0x18;
+  lVar3 = FUN_142925830();
+  if (lVar3 == 0) {
+code_r0x0001422a1641:
+    lVar6 = 0;
+  }
+  else {
+    lVar4 = FUN_142925830();
+    if (lVar4 == 0) goto code_r0x0001422a1641;
+    if ((*(int *)(lVar3 + 0x38) < *(int *)(lVar4 + 0x38)) ||
+       (lVar6 = lVar3,
+       *(longlong *)(*(longlong *)(lVar3 + 0x30) + (longlong)*(int *)(lVar4 + 0x38) * 8) !=
+       lVar4 + 0x30)) goto code_r0x0001422a1641;
+  }
+  lVar4 = FUN_142925830();
+  if (lVar6 == lVar4) {
+    FUN_14073d620();
+  }
+  else {
+    FUN_14073d830(self,lVar3,auStack_e8);
+  }
+  if (0 < iStack_20) {
+    lVar3 = 0;
+    do {
+      puVar5 = auStack_e8;
+      if (puStack_28 != (undefined1 *)0x0) {
+        puVar5 = puStack_28;
+      }
+      (**(code **)(**(longlong **)(puVar5 + lVar3) + 0x380))();
+      iVar7 = iVar7 + 1;
+      lVar3 = lVar3 + 8;
+    } while (iVar7 < iStack_20);
+  }
+  plVar1 = self->RootComponent;
+  if (plVar1 != (longlong *)0x0) {
+    if ((int)plVar1[0x2f] < 1) {
+      if ((iRam000000014436a344 != 1) || ((*(byte *)((longlong)plVar1 + 0x14c) & 2) == 0)) {
+        bVar2 = (**(code **)(*plVar1 + 0x468))(plVar1,0,1,0);
+        *(byte *)((longlong)plVar1 + 0x14c) = *(byte *)((longlong)plVar1 + 0x14c) & 0xfd;
+        *(byte *)((longlong)plVar1 + 0x14c) =
+             *(byte *)((longlong)plVar1 + 0x14c) | (bVar2 & 1) * '\x02';
+      }
+    }
+    else {
+      lVar3 = *(longlong *)(plVar1[0x2e] + -8 + (longlong)(int)plVar1[0x2f] * 8);
+      *(byte *)(lVar3 + 0x350) = *(byte *)(lVar3 + 0x350) | 2;
+      *(undefined4 *)(lVar3 + 0x10) = 3;
+      *(undefined4 *)(lVar3 + 0x74) = 0xffffffff;
+    }
+  }
+  if (puStack_28 != (undefined1 *)0x0) {
+    FUN_140f3d0b0();
+  }
+code_r0x0001422a1748:
+  FUN_14327c220(uStack_18 ^ (ulonglong)auStack_108);
+  return;
+}

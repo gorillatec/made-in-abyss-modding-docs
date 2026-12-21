@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reference notes</title><style>body{max-width:1040px;margin:40px auto;padding:0 24px;background:#f4f6f3;color:#15313b;font:16px/1.6 system-ui}a{color:#00695d}pre{overflow:auto;padding:18px;background:#e8f1ed}code{font-family:Consolas,monospace}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #abc4bd;padding:8px}</style><nav><a href="index.html">Return to reference</a> · <a href="../../index.html">Search all docs</a></nav><main><h1 id="blueprint-native-recovery">Blueprint native recovery</h1>
+<p><a href="../MultiplayerNative/index.html">Multiplayer dependency pass</a> · Handoff</p>
+<p>The counts and validation below describe the 491-method pass. Source links have been refreshed. The multiplayer pass refined OnSupporterTeleport and GetSurfaceTypeFrom2Points and added separate evidence and test results.</p>
+<p>Open <a href="index.html">the explorer</a> and select <strong>Latest 491</strong> to search this batch. Each entry links to the C++ source, original wrapper evidence, a class reference, called helpers and Blueprint callers. The <a href="translation-review.csv">translation review list</a> sorts the latest methods by review needs and frequency. See <a href="methods.csv">all methods</a>, coverage and validation.</p>
+<p>This is a Win64 Unreal 4.25 editor SDK for Steam build 10136809. The code is intended for authoring, cooking and offline previews. It does not change the installed game executable. Do not assume that the editor will reproduce retail gameplay.</p>
+<h2 id="latest-batch">Latest batch</h2>
+<p>All 491 previous reference entries have compiled C++ bodies. They span 102 classes and 1,261 Blueprint calls. These include 483 methods with direct references and eight found only through typed virtual dispatch. All 491 registered in Unreal with the expected parameter counts.</p>
+<table>
+<thead>
+<tr>
+<th>Implementation</th>
+<th style="text-align: right;">Methods</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reconstructed</td>
+<td style="text-align: right;">179</td>
+<td>C++ translated from observed control flow, fields or value tables. Method-specific test coverage varies.</td>
+</tr>
+<tr>
+<td>SDK adapter</td>
+<td style="text-align: right;">312</td>
+<td>Editor implementation uses available data, UE facilities or supplied context. It may omit side effects or approximate retail algorithms.</td>
+</tr>
+</tbody>
+</table>
+<p>The 491 entries use 490 distinct bodies. Ghidra analyzed them with 126 additional reflected signatures. The pipeline recorded candidate outbound stack argument writes in 237 methods. Register or stack slot reuse can make these hints ambiguous. A total of 152 expanded decompilations contain warnings. Inspect both passes and the assembly before relying on a questionable type or branch. Four forwarders, four enum converters, three capture copies and four option switches use generated translations. The remaining 476 use authored C++ based on static evidence, including manual traces of private helpers.</p>
+<p>A second review traced the music volume calculation, action-help slots, trigger callbacks and name-based lure tracking. SDK callers must supply enemy lure priorities, active prompt references and any external audio service. Lure entries are keyed by the case-insensitive engine name hash. The projectile owner ID identifies the weapon. The projectile's own ID can be different.</p>
+<h2 id="practical-limits">Practical limits</h2>
+<ul>
+<li><strong>Saves</strong> use UE editor slots with the dedicated prefix <code>MadeInAbyss_SDK_Preview</code>. Save, list, load and delete operate on that namespace. The editor serializes a selection of fields and completes storage calls synchronously. These files are incompatible with the game's save format. Never substitute them for player saves.</li>
+<li><strong>Combat and behavior</strong> use reconstructed targeting, movement, gear, status and attack data. Damage modifiers, AI steering, hit filtering, collision responses, drops, ability transitions and encounter timing are estimates where private helpers remain unresolved.</li>
+<li><strong>Inventory and progression</strong> use reflected rows and an SDK backpack or Orth game instance. Some capacity limits, recipe and shop restrictions, quest triggers, skill conditions, progression notifications and picture-book unlocks are approximate. Use SetInventoryContext for an explicit bag and ring snapshot. The adapter does not reproduce the entire runtime initialization chain.</li>
+<li><strong>Rendering and UI</strong> use available component managers and assets. The async mesh proxies finish on the game thread. Special variants, materials, input mapping order, text parsing, weather changes and animation timing can differ. The Win64 Switch keyboard proxy reports cancellation. Achievements emit an editor request without accessing any account.</li>
+<li><strong>External systems</strong> such as platform audio, the story scripting runtime and retail-only managers require separate implementations. The existing base interaction and ability-by-tag helpers can still return false, and the reaction voice handler and parts of the separate USound plugin remain stubs. The corresponding caller entries flag those dependencies. Test the relevant method and dependencies in context before treating a result as verified. DLLs are editor modules.</li>
+</ul>
+<h2 id="cumulative-coverage">Cumulative coverage</h2>
+<p>The inventory still contains 817 directly identified game methods and 49 additional methods reached by typed virtual name dispatch. It covers 4,084 direct calls plus 604 typed virtual calls. An additional 396 name matches lack a sufficiently certain receiver. The group excludes engine and other plugin APIs. Class and method names in this catalog belong to the MadeInAbyss script module.</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th style="text-align: right;">Direct set</th>
+<th style="text-align: right;">Combined</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reconstructed</td>
+<td style="text-align: right;">417</td>
+<td style="text-align: right;">446</td>
+</tr>
+<tr>
+<td>SDK adapter</td>
+<td style="text-align: right;">336</td>
+<td style="text-align: right;">341</td>
+</tr>
+<tr>
+<td>Partial state</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr>
+<td>Existing constant or no-op matched the shipping code</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>Corrected SetAlpha</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Earlier implementation retained</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">45</td>
+</tr>
+<tr>
+<td>Reference only</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>The earlier SetAlpha correction is retained. During a spawn sequence it preserves the input alpha. Otherwise it multiplies input alpha by DrawDistanceAlpha. The preceding recovery batch and its 309 C++ implementations remain in place.</p>
+<h2 id="verification">Verification</h2>
+<p>The latest isolated UE commandlet passed 273 checks. Its attachment check resolves every registered function and compares its argument count. It does not invoke every method. Independent execution of isolated Win64 routines provided 7,411 comparison cases for 13 newly translated methods across 11 groups. These cover skill, storage, option, keyboard, depth and ring conversions. The options comparison group exercises three methods per case. All cases matched the rebuilt C++.</p>
+<p>The commandlet also checks bleeding reference counts, costume and menu navigation, item stacks, quest updates, save/load/delete in a clean preview namespace, capture requests, supporter combo advancement, weather settings, projectile attribution, lure priority handling and earlier regression checks. The expanded data-table tests agreed on 59 of 59 relic grades and 300 of 300 packed route depths. Those two checks compare against project data. The earlier regression checks include 19,980 cursor comparisons, a 48-case SetAlpha matrix and 399 item lookups. The clean editor project compiled 2,259 Blueprints, including all 2,242 selected game Blueprints and 12 mod Blueprints, with zero errors, warnings or load failures. These are offline checks. See validation.json for the test names and module hashes.</p>
+<h2 id="agent-lookup">Agent lookup</h2>
+<p>Run these commands in this directory with Python 3. The CLI opens Native.sqlite read-only and returns a short result list by default.</p>
+<pre><code class="language-powershell">python -B lookup.py --added --status adapter --limit 12
+python -B lookup.py --added --status reconstructed --limit 10
+python -B lookup.py --caller BP_EnemyCoreLogic
+python -B lookup.py MIABloodyExpressionComponent:BleedFromArm --show source
+python -B lookup.py MIABloodyExpressionComponent:BleedFromArm --show expanded
+python -B lookup.py MIABloodyExpressionComponent:BleedFromArm --show evidence
+python -B lookup.py MIACharacterStatus:GetItemIdByKind --show callees
+python -B lookup.py --helper 0xd7c590
+</code></pre>
+<p>The original Ghidra pass is available with --show ghidra. Other views include assembly with --show asm, P-code with --show ops, and the wrapper with --show wrapper. Files in reference contain inspection pseudocode. The actual C++ is in Source/MadeInAbyss.</p>
+<p>Join methods.name to translations.name for the latest batch. The translations table contains the generation method, grouped comparison evidence, call sites with stack hints and expanded output. Join methods.body_rva to expanded_ghidra.rva for the full expanded records. Retrieve the earlier representations from code using methods.source_group and body_rva or wrapper_rva. Compressed fields contain zlib-compressed JSON. The callers table preserves expression paths. The gameplay_dependencies table indexes direct gameplay calls and tail jumps. The helper_methods table has 550 tentative helper bodies. Helper 0xD34FC0 reported an unreadable referenced address. The 46 registration-order entries lack a separately matched direct call in the wrapper. Shared code addresses may carry another method's prototype.</p></main></html>

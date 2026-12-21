@@ -1,0 +1,36 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAAssistListWidget:DisplayAssistList   [reconstructed]
+// bool DisplayAssistList(const TArray<FMIAListItem>& InMainItems, const TArray<FMIAListItem>& InSubItems)
+// Source/MadeInAbyss/Private/MIAAssistListWidget.cpp line 30
+// Body RVA 0xDE1820   Wrapper RVA 0xE1F1D0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAAssistListWidget__DisplayAssistList
+               (MIAAssistListWidget *self,void *InMainItems,void *InSubItems)
+
+{
+  undefined8 *puVar1;
+  int ListSize;
+  
+  FUN_140c27ce0(&self->field_0x280);
+  FUN_140c27ce0(&self->field_0x290);
+  if ((*(int *)&self->field_0x288 < 1) && (*(int *)&self->field_0x298 < 1)) {
+    return false;
+  }
+  if (self->PanelCursor != (ListCursor *)0x0) {
+    ListSize = (0 < *(int *)&self->field_0x298) + 1;
+    ListCursor__Initialize(self->PanelCursor,ListSize,ListSize,0);
+  }
+  puVar1 = *(undefined8 **)&self->field_0x2a8;
+  if (((ListCursor *)*puVar1 != (ListCursor *)0x0) && (0 < *(int *)&self->field_0x288)) {
+    ListCursor__Initialize((ListCursor *)*puVar1,*(int *)&self->field_0x288,self->ListPageSize,0);
+    puVar1 = *(undefined8 **)&self->field_0x2a8;
+  }
+  if (((ListCursor *)puVar1[1] != (ListCursor *)0x0) && (0 < *(int *)&self->field_0x298)) {
+    ListCursor__Initialize((ListCursor *)puVar1[1],*(int *)&self->field_0x298,self->ListPageSize,0);
+    puVar1 = *(undefined8 **)&self->field_0x2a8;
+  }
+  self->WorkListCursor = (void *)*puVar1;
+  return true;
+}

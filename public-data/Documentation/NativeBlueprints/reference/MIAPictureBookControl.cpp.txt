@@ -1,0 +1,948 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAPictureBookControl:GetCharaFeaturesText   [adapter]
+// FText GetCharaFeaturesText(const int32 ID)
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 164
+// Body RVA 0xDEE950   Wrapper RVA 0xEB4BA0
+// Builds four picture-book tabs from cooked data. Fish aliases, per-feature discovery and character release indexing use available SDK flags.
+void * MIAPictureBookControl__GetCharaFeaturesText
+                 (MIAPictureBookControl *self,void *resultBuffer,int ID)
+
+{
+  uint uVar1;
+  void *in_0;
+  MIAFlagManagerSubsystem *self_00;
+  longlong lVar2;
+  undefined8 *puVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  longlong alStack_28 [2];
+  
+  uVar1 = 0;
+  in_0 = MIAGameInstance__GetGameInstance();
+  if (in_0 != (void *)0x0) {
+    self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0);
+    if (self_00 != (MIAFlagManagerSubsystem *)0x0) {
+      uVar1 = MIAFlagManagerSubsystem__GetReleasedCharacterInfo(self_00,ID);
+    }
+  }
+  lVar2 = FUN_140d7d220(ID);
+  if ((uVar1 == 0) || (lVar2 == 0)) {
+    FUN_140f4f560(resultBuffer);
+  }
+  else {
+    uVar4 = 0;
+    iVar5 = 0;
+    alStack_28[0] = 0;
+    alStack_28[1] = 0;
+    if (0 < *(int *)(lVar2 + 0x18)) {
+      do {
+        if ((uVar1 >> (uVar4 & 0x1f) & 1) != 0) {
+          if (iVar5 != 0) {
+            FUN_140f03f20(alStack_28,&UNK_143414e54,2);
+          }
+          iVar5 = iVar5 + 1;
+          puVar3 = (undefined8 *)
+                   FUN_140f7fa80((longlong)(int)uVar4 * 0x20 + *(longlong *)(lVar2 + 0x10));
+          iVar6 = *(int *)(puVar3 + 1) + -1;
+          if (*(int *)(puVar3 + 1) == 0) {
+            iVar6 = 0;
+          }
+          FUN_140f03f20(alStack_28,*puVar3,iVar6);
+        }
+        uVar4 = uVar4 + 1;
+      } while ((int)uVar4 < *(int *)(lVar2 + 0x18));
+    }
+    FUN_140f68ae0(resultBuffer,alStack_28);
+    if (alStack_28[0] != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return resultBuffer;
+}
+
+// MIAPictureBookControl:GetItemName   [adapter]
+// FText GetItemName(const int32 Index) const
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 157
+// Body RVA 0xDEEA60   Wrapper RVA 0xEB4C90
+// Builds four picture-book tabs from cooked data. Fish aliases, per-feature discovery and character release indexing use available SDK flags.
+void * MIAPictureBookControl__GetItemName(MIAPictureBookControl *self,void *resultBuffer,int Index)
+
+{
+  int iVar1;
+  int ID;
+  longlong lVar2;
+  longlong lVar3;
+  longlong lVar4;
+  
+  iVar1 = *(int *)&self->field_0x38;
+  lVar4 = (longlong)iVar1;
+  if ((iVar1 < 0) || (*(int *)&self->field_0x50 <= iVar1)) goto LAB_140deeae8;
+  lVar2 = *(longlong *)&self->field_0x48;
+  if (Index == -1) {
+    lVar3 = *(longlong *)(lVar2 + 0x10 + lVar4 * 0x30);
+    Index = 0;
+    if (lVar3 != 0) {
+      Index = *(int *)(lVar3 + 0x38);
+      goto LAB_140deea9a;
+    }
+  }
+  else {
+LAB_140deea9a:
+    if (Index < 0) goto LAB_140deeae8;
+  }
+  if (Index < *(int *)(lVar2 + 8 + lVar4 * 0x30)) {
+    ID = *(int *)(*(longlong *)(lVar2 + lVar4 * 0x30) + (longlong)Index * 4);
+    if ((char)iVar1 == '\0') {
+      MIADatabaseFunctionLibrary__GetProtistName(resultBuffer,ID);
+      return resultBuffer;
+    }
+    if ((char)iVar1 == '\x01') {
+      MIADatabaseFunctionLibrary__GetMIACharacterName(resultBuffer,ID);
+      return resultBuffer;
+    }
+    MIADatabaseFunctionLibrary__GetItemName(resultBuffer,ID);
+    return resultBuffer;
+  }
+LAB_140deeae8:
+  FUN_140f4f560(resultBuffer);
+  return resultBuffer;
+}
+
+// MIAPictureBookControl:GetListCursor   [reconstructed]
+// UListCursor* GetListCursor() const
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 153
+// Body RVA 0xDEEB00   Wrapper RVA 0xEB4D80
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAPictureBookControl__GetListCursor(MIAPictureBookControl *self)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)&self->field_0x38;
+  if ((iVar1 < 0) || (*(int *)&self->field_0x50 <= iVar1)) {
+    return (void *)0x0;
+  }
+  return *(void **)(*(longlong *)&self->field_0x48 + 0x10 + (longlong)iVar1 * 0x30);
+}
+
+// MIAPictureBookControl:GetListIndex   [reconstructed]
+// int32 GetListIndex() const
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 148
+// Body RVA 0xDEEB30   Wrapper RVA 0xEB4DB0
+// Translated from static evidence. Execution in the retail game is unverified.
+int MIAPictureBookControl__GetListIndex(MIAPictureBookControl *self)
+
+{
+  int iVar1;
+  longlong lVar2;
+  
+  iVar1 = *(int *)&self->field_0x38;
+  if (((iVar1 < 0) || (*(int *)&self->field_0x50 <= iVar1)) ||
+     (lVar2 = *(longlong *)(*(longlong *)&self->field_0x48 + 0x10 + (longlong)iVar1 * 0x30),
+     lVar2 == 0)) {
+    return 0;
+  }
+  return *(int *)(lVar2 + 0x38);
+}
+
+// MIAPictureBookControl:GetListItemId   [reconstructed]
+// int32 GetListItemId(const int32 Index) const
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 143
+// Body RVA 0xDEEB60   Wrapper RVA 0xEB4DE0
+// Translated from static evidence. Execution in the retail game is unverified.
+int MIAPictureBookControl__GetListItemId(MIAPictureBookControl *self,int Index)
+
+{
+  int iVar1;
+  longlong lVar2;
+  longlong *plVar3;
+  
+  iVar1 = *(int *)&self->field_0x38;
+  if (Index == -1) {
+    Index = 0;
+    if (iVar1 < 0) {
+      return 0;
+    }
+    if (iVar1 < *(int *)&self->field_0x50) {
+      lVar2 = *(longlong *)(*(longlong *)&self->field_0x48 + 0x10 + (longlong)iVar1 * 0x30);
+      if (lVar2 != 0) {
+        Index = *(int *)(lVar2 + 0x38);
+      }
+      goto LAB_140deeb9f;
+    }
+  }
+  if (iVar1 < 0) {
+    return 0;
+  }
+  if (*(int *)&self->field_0x50 <= iVar1) {
+    return 0;
+  }
+LAB_140deeb9f:
+  plVar3 = (longlong *)((longlong)iVar1 * 0x30 + *(longlong *)&self->field_0x48);
+  if ((Index < 0) || ((int)plVar3[1] <= Index)) {
+    return 0;
+  }
+  return *(int *)(*plVar3 + (longlong)Index * 4);
+}
+
+// MIAPictureBookControl:GetPageIndex   [reconstructed]
+// int32 GetPageIndex() const
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 138
+// Body RVA 0xDEEBD0   Wrapper RVA 0xEB4E70
+// Translated from static evidence. Execution in the retail game is unverified.
+int MIAPictureBookControl__GetPageIndex(MIAPictureBookControl *self)
+
+{
+  int iVar1;
+  longlong lVar2;
+  
+  iVar1 = *(int *)&self->field_0x38;
+  if (((iVar1 < 0) || (*(int *)&self->field_0x50 <= iVar1)) ||
+     (lVar2 = *(longlong *)(*(longlong *)&self->field_0x48 + 0x10 + (longlong)iVar1 * 0x30),
+     lVar2 == 0)) {
+    return 0;
+  }
+  return *(int *)(lVar2 + 0x3c);
+}
+
+// MIAPictureBookControl:GetProtistFeaturesText   [adapter]
+// FText GetProtistFeaturesText(const int32 ID)
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 134
+// Body RVA 0xDEEC00   Wrapper RVA 0xEB4EA0
+// Builds four picture-book tabs from cooked data. Fish aliases, per-feature discovery and character release indexing use available SDK flags.
+void * MIAPictureBookControl__GetProtistFeaturesText
+                 (MIAPictureBookControl *self,void *resultBuffer,int ID)
+
+{
+  void *in_0;
+  MIAFlagManagerSubsystem *self_00;
+  longlong lVar1;
+  undefined8 *puVar2;
+  int iVar3;
+  uint uVar4;
+  int iVar5;
+  longlong lStack_18;
+  byte bStack_f;
+  undefined8 uStack_10;
+  
+  uVar4 = 99;
+  if (((ID < 2000) && (in_0 = MIAGameInstance__GetGameInstance(), in_0 != (void *)0x0)) &&
+     (self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0),
+     self_00 != (MIAFlagManagerSubsystem *)0x0)) {
+    MIAFlagManagerSubsystem__GetMonsterCollectInfo(self_00,&lStack_18,ID);
+    uVar4 = (uint)bStack_f;
+  }
+  lVar1 = FUN_140d7d220(ID);
+  if ((uVar4 == 0) || (lVar1 == 0)) {
+    FUN_140f4f560(resultBuffer);
+  }
+  else {
+    iVar3 = 0;
+    lStack_18 = 0;
+    uStack_10 = 0;
+    if (0 < *(int *)(lVar1 + 0x18)) {
+      do {
+        if (iVar3 < (int)uVar4) {
+          if (iVar3 != 0) {
+            FUN_140f03f20(&lStack_18,&UNK_143414e54,2);
+          }
+          puVar2 = (undefined8 *)FUN_140f7fa80((longlong)iVar3 * 0x20 + *(longlong *)(lVar1 + 0x10))
+          ;
+          iVar5 = *(int *)(puVar2 + 1) + -1;
+          if (*(int *)(puVar2 + 1) == 0) {
+            iVar5 = 0;
+          }
+          FUN_140f03f20(&lStack_18,*puVar2,iVar5);
+        }
+        iVar3 = iVar3 + 1;
+      } while (iVar3 < *(int *)(lVar1 + 0x18));
+    }
+    FUN_140f68ae0(resultBuffer,&lStack_18);
+    if (lStack_18 != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return resultBuffer;
+}
+
+// MIAPictureBookControl:GetProtistHabitatFloor   [adapter]
+// TArray<int32> GetProtistHabitatFloor(const int32 ID)
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 114
+// Body RVA 0xDEEE70   Wrapper RVA 0xEB5060
+// Builds four picture-book tabs from cooked data. Fish aliases, per-feature discovery and character release indexing use available SDK flags.
+void * MIAPictureBookControl__GetProtistHabitatFloor
+                 (MIAPictureBookControl *self,void *resultBuffer,int ID)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  char cVar3;
+  void *in_0;
+  MIAFlagManagerSubsystem *self_00;
+  longlong lVar4;
+  int iVar5;
+  longlong lVar6;
+  undefined1 auStack_28 [16];
+  
+  iVar5 = 0;
+  *(undefined8 *)resultBuffer = 0;
+  *(undefined8 *)((longlong)resultBuffer + 8) = 0;
+  if (((ID < 2000) && (in_0 = MIAGameInstance__GetGameInstance(), in_0 != (void *)0x0)) &&
+     (self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0),
+     self_00 != (MIAFlagManagerSubsystem *)0x0)) {
+    MIAFlagManagerSubsystem__GetMonsterCollectInfo(self_00,auStack_28,ID);
+    cVar3 = func_0x000140d31fa0(auStack_28,0);
+    if (cVar3 != '\0') {
+      lVar4 = FUN_140d7a660((ulonglong)(uint)ID);
+      if (lVar4 != 0) {
+        if (*(int *)((longlong)resultBuffer + 0xc) < 3) {
+          FUN_1406c6700(resultBuffer,3);
+        }
+        if (0 < *(int *)(lVar4 + 0xd8)) {
+          lVar6 = 0;
+          do {
+            uVar1 = *(undefined4 *)(lVar6 + *(longlong *)(lVar4 + 0xd0));
+            cVar3 = func_0x000140d31f60(auStack_28,uVar1);
+            if (cVar3 != '\0') {
+              iVar2 = *(int *)((longlong)resultBuffer + 8);
+              *(int *)((longlong)resultBuffer + 8) = iVar2 + 1;
+              if (*(int *)((longlong)resultBuffer + 0xc) < iVar2 + 1) {
+                FUN_1405eda70(resultBuffer,iVar2);
+              }
+              *(undefined4 *)(*(longlong *)resultBuffer + (longlong)iVar2 * 4) = uVar1;
+              if (2 < *(int *)((longlong)resultBuffer + 8)) {
+                return resultBuffer;
+              }
+            }
+            iVar5 = iVar5 + 1;
+            lVar6 = lVar6 + 4;
+            if (*(int *)(lVar4 + 0xd8) <= iVar5) {
+              return resultBuffer;
+            }
+          } while( true );
+        }
+      }
+      return resultBuffer;
+    }
+  }
+  return resultBuffer;
+}
+
+// MIAPictureBookControl:GetShowHabitatFloor   [reconstructed]
+// int32 GetShowHabitatFloor() const
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 106
+// Body RVA 0x902F00   Wrapper RVA 0xEB5160
+// 
+int MIAPictureBookControl__GetShowHabitatFloor(MIAPictureBookControl *self)
+
+{
+  return 3;
+}
+
+// MIAPictureBookControl:GetTabIndex   [reconstructed]
+// int32 GetTabIndex() const
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 102
+// Body RVA 0x9CCD70   Wrapper RVA 0xB3F700
+// Shared implementation typed as FaceCursor:GetListIndex. Review this method’s own wrapper. This address serves 3 catalog entries. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int FaceCursor__GetListIndex(FaceCursor *self)
+
+{
+  return *(int *)&self->field_0x38;
+}
+
+// MIAPictureBookControl:Initialize   [adapter]
+// void Initialize(UObject* Owner, const int32 InTabIndex, const int32 InPageSize)
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 77
+// Body RVA 0xDEEFB0   Wrapper RVA 0xEB5190
+// Builds four picture-book tabs from cooked data. Fish aliases, per-feature discovery and character release indexing use available SDK flags.
+void MIAPictureBookControl__Initialize
+               (MIAPictureBookControl *self,void *Owner,int InTabIndex,int InPageSize)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  ListCursor *self_00;
+  uint uVar3;
+  bool bVar4;
+  uint uVar5;
+  void *in_0;
+  MIAFlagManagerSubsystem *self_01;
+  longlong *plVar6;
+  undefined1 *puVar7;
+  undefined8 uVar8;
+  uint uVar9;
+  int iVar10;
+  undefined8 *puVar11;
+  ulonglong uVar12;
+  longlong lVar13;
+  longlong *plVar14;
+  longlong lVar15;
+  int iVar16;
+  int iVar17;
+  longlong lVar18;
+  longlong alStack_48 [2];
+  
+  self_01 = (MIAFlagManagerSubsystem *)0x0;
+  in_0 = MIAGameInstance__GetGameInstance();
+  if (in_0 != (void *)0x0) {
+    self_01 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0);
+    self->field_0x58 = *(char *)((longlong)in_0 + 0x1b1) == '\0';
+  }
+  lVar13 = 4;
+  func_0x000140d285c0(&self->field_0x28,4,4);
+  puVar1 = &self->field_0x48;
+  plVar6 = *(longlong **)puVar1;
+  for (iVar16 = *(int *)&self->field_0x50; iVar16 != 0; iVar16 = iVar16 + -1) {
+    if (plVar6[4] != 0) {
+      FUN_140f3d0b0();
+    }
+    if (*plVar6 != 0) {
+      FUN_140f3d0b0();
+    }
+    plVar6 = plVar6 + 6;
+  }
+  *(undefined4 *)&self->field_0x50 = 0;
+  if (*(int *)&self->field_0x54 != 4) {
+    FUN_1405edfa0(puVar1,4);
+  }
+  do {
+    iVar16 = *(int *)&self->field_0x50;
+    *(int *)&self->field_0x50 = iVar16 + 1;
+    if (*(int *)&self->field_0x54 < iVar16 + 1) {
+      FUN_140660a20(puVar1,iVar16);
+    }
+    puVar11 = (undefined8 *)((longlong)iVar16 * 0x30 + *(longlong *)puVar1);
+    if (puVar11 != (undefined8 *)0x0) {
+      *puVar11 = 0;
+      puVar11[1] = 0;
+      puVar11[2] = 0;
+      *(undefined4 *)(puVar11 + 3) = 0;
+      puVar11[4] = 0;
+      puVar11[5] = 0;
+    }
+    lVar13 = lVar13 + -1;
+  } while (lVar13 != 0);
+  iVar16 = 0;
+  if (0 < *(int *)&self->field_0x50) {
+    alStack_48[0] = 0;
+    do {
+      lVar13 = (longlong)iVar16 * 0x30;
+      plVar14 = (longlong *)(*(longlong *)puVar1 + lVar13);
+      plVar6 = MIADatabaseFunctionLibrary__GetPictureBookList(alStack_48,(uchar)iVar16);
+      if (plVar14 != plVar6) {
+        if (*plVar14 != 0) {
+          FUN_140f3d0b0();
+        }
+        *plVar14 = *plVar6;
+        *plVar6 = 0;
+        *(int *)(plVar14 + 1) = (int)plVar6[1];
+        *(undefined4 *)((longlong)plVar14 + 0xc) = *(undefined4 *)((longlong)plVar6 + 0xc);
+        plVar6[1] = 0;
+      }
+      if (alStack_48[0] != 0) {
+        FUN_140f3d0b0();
+      }
+      lVar18 = *(longlong *)puVar1 + lVar13;
+      uVar5 = *(uint *)(lVar18 + 8);
+      uVar9 = uVar5 & 7;
+      if ((int)uVar5 < 0) {
+        uVar5 = uVar5 + 7;
+        uVar9 = uVar9 - 8;
+      }
+      *(undefined4 *)(lVar18 + 0x28) = 0;
+      uVar3 = ((int)uVar5 >> 3) + 1;
+      if (uVar9 == 0) {
+        uVar3 = (int)uVar5 >> 3;
+      }
+      uVar12 = (ulonglong)uVar3;
+      if (*(uint *)(lVar18 + 0x2c) != uVar3) {
+        FUN_140660e70(lVar18 + 0x20,uVar12);
+      }
+      if (0 < (int)uVar3) {
+        do {
+          iVar17 = *(int *)(lVar18 + 0x28);
+          *(int *)(lVar18 + 0x28) = iVar17 + 1;
+          if (*(int *)(lVar18 + 0x2c) < iVar17 + 1) {
+            FUN_1406605d0(lVar18 + 0x20,iVar17);
+          }
+          puVar7 = (undefined1 *)((longlong)iVar17 + *(longlong *)(lVar18 + 0x20));
+          if (puVar7 != (undefined1 *)0x0) {
+            *puVar7 = 0;
+          }
+          uVar12 = uVar12 - 1;
+        } while (uVar12 != 0);
+      }
+      lVar18 = *(longlong *)puVar1;
+      lVar15 = 0;
+      iVar17 = 0;
+      if (0 < *(int *)(lVar18 + 8 + lVar13)) {
+        do {
+          if ((self_01 != (MIAFlagManagerSubsystem *)0x0) &&
+             (bVar4 = MIAFlagManagerSubsystem__IsReleasedPictureBook
+                                (self_01,(uchar)iVar16,
+                                 *(int *)(lVar15 + *(longlong *)(lVar18 + lVar13))), bVar4)) {
+            lVar18 = *(longlong *)puVar1;
+            uVar9 = iVar17 >> 0x1f & 7;
+            uVar5 = iVar17 + uVar9;
+            iVar10 = (int)uVar5 >> 3;
+            if ((-1 < iVar10) && (iVar10 < *(int *)(lVar18 + lVar13 + 0x28))) {
+              lVar18 = *(longlong *)(lVar18 + lVar13 + 0x20);
+              *(byte *)(lVar18 + iVar10) =
+                   *(byte *)(lVar18 + iVar10) | (byte)(1 << ((uVar5 & 7) - uVar9 & 0x1f));
+              lVar18 = *(longlong *)puVar1;
+            }
+            piVar2 = (int *)(lVar18 + 0x18 + lVar13);
+            *piVar2 = *piVar2 + 1;
+          }
+          lVar18 = *(longlong *)puVar1;
+          iVar17 = iVar17 + 1;
+          lVar15 = lVar15 + 4;
+        } while (iVar17 < *(int *)(lVar18 + 8 + lVar13));
+      }
+      FUN_1411f1300(Owner,&UNK_143344b70);
+      uVar8 = FUN_140e06d70();
+      uVar8 = FUN_141206070(uVar8,Owner,0,0,0,0,0,0,0);
+      *(undefined8 *)(lVar13 + 0x10 + *(longlong *)puVar1) = uVar8;
+      self_00 = *(ListCursor **)(lVar13 + 0x10 + *(longlong *)puVar1);
+      if (self_00 != (ListCursor *)0x0) {
+        ListCursor__Initialize(self_00,*(int *)(lVar13 + 8 + *(longlong *)puVar1),InPageSize,0);
+      }
+      iVar16 = iVar16 + 1;
+    } while (iVar16 < *(int *)&self->field_0x50);
+  }
+  return;
+}
+
+// MIAPictureBookControl:IsReleasedList   [reconstructed]
+// bool IsReleasedList(const int32 Index) const
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 63
+// Body RVA 0xDEF360   Wrapper RVA 0xEB5350
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAPictureBookControl__IsReleasedList(MIAPictureBookControl *self,int Index)
+
+{
+  int iVar1;
+  longlong lVar2;
+  longlong *plVar3;
+  void *in_0;
+  longlong lVar4;
+  int iVar5;
+  uint uVar6;
+  
+  iVar1 = *(int *)&self->field_0x38;
+  if ((((char)iVar1 == '\0') && (-1 < iVar1)) && (iVar1 < *(int *)&self->field_0x50)) {
+    uVar6 = Index;
+    if (Index == -1) {
+      uVar6 = 0;
+      lVar4 = *(longlong *)(*(longlong *)&self->field_0x48 + 0x10 + (longlong)iVar1 * 0x30);
+      if (lVar4 != 0) {
+        uVar6 = *(uint *)(lVar4 + 0x38);
+      }
+    }
+    plVar3 = (longlong *)((longlong)iVar1 * 0x30 + *(longlong *)&self->field_0x48);
+    if (((-1 < (int)uVar6) && ((int)uVar6 < (int)plVar3[1])) &&
+       ((uVar6 = *(uint *)(*plVar3 + (ulonglong)uVar6 * 4), (int)uVar6 < 2000 &&
+        ((in_0 = MIAGameInstance__GetGameInstance(), in_0 != (void *)0x0 &&
+         (lVar4 = FUN_140d2f7f0(in_0), lVar4 != 0)))))) {
+      lVar2 = FUN_140d7a660((ulonglong)uVar6);
+      if (lVar2 != 0) {
+        iVar1 = *(int *)(lVar2 + 0xcc);
+        if ((-1 < iVar1) && (iVar1 < *(int *)(lVar4 + 0x80))) {
+          return (*(byte *)(*(longlong *)(lVar4 + 0x78) + (longlong)iVar1 * 0xc + 1) & 4) != 0;
+        }
+      }
+      return false;
+    }
+  }
+  iVar1 = *(int *)&self->field_0x38;
+  if (Index == -1) {
+    Index = 0;
+    if (iVar1 < 0) {
+      return false;
+    }
+    if (iVar1 < *(int *)&self->field_0x50) {
+      lVar4 = *(longlong *)(*(longlong *)&self->field_0x48 + 0x10 + (longlong)iVar1 * 0x30);
+      if (lVar4 != 0) {
+        Index = *(int *)(lVar4 + 0x38);
+      }
+      goto LAB_140def470;
+    }
+  }
+  if (iVar1 < 0) {
+    return false;
+  }
+  if (*(int *)&self->field_0x50 <= iVar1) {
+    return false;
+  }
+LAB_140def470:
+  lVar4 = (longlong)iVar1 * 0x30 + *(longlong *)&self->field_0x48;
+  uVar6 = Index >> 0x1f & 7;
+  iVar1 = Index + uVar6;
+  iVar5 = iVar1 >> 3;
+  if (((iVar5 < 0) || (*(int *)(lVar4 + 0x28) <= iVar5)) ||
+     (((byte)(1 << (((byte)iVar1 & 7) - (char)uVar6 & 0x1f)) &
+      *(byte *)((longlong)iVar5 + *(longlong *)(lVar4 + 0x20))) == 0)) {
+    return false;
+  }
+  return true;
+}
+
+// MIAPictureBookControl:IsReleasedListItem   [reconstructed]
+// bool IsReleasedListItem(const int32 Index) const
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 59
+// Body RVA 0xDEF430   Wrapper RVA 0xEB53E0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAPictureBookControl__IsReleasedListItem(MIAPictureBookControl *self,int Index)
+
+{
+  int iVar1;
+  longlong lVar2;
+  uint uVar3;
+  int iVar4;
+  
+  iVar1 = *(int *)&self->field_0x38;
+  if (Index == -1) {
+    Index = 0;
+    if (iVar1 < 0) {
+      return false;
+    }
+    if (iVar1 < *(int *)&self->field_0x50) {
+      lVar2 = *(longlong *)(*(longlong *)&self->field_0x48 + 0x10 + (longlong)iVar1 * 0x30);
+      if (lVar2 != 0) {
+        Index = *(int *)(lVar2 + 0x38);
+      }
+      goto LAB_140def470;
+    }
+  }
+  if (iVar1 < 0) {
+    return false;
+  }
+  if (*(int *)&self->field_0x50 <= iVar1) {
+    return false;
+  }
+LAB_140def470:
+  lVar2 = (longlong)iVar1 * 0x30 + *(longlong *)&self->field_0x48;
+  uVar3 = Index >> 0x1f & 7;
+  iVar1 = Index + uVar3;
+  iVar4 = iVar1 >> 3;
+  if (((iVar4 < 0) || (*(int *)(lVar2 + 0x28) <= iVar4)) ||
+     (((byte)(1 << (((byte)iVar1 & 7) - (char)uVar3 & 0x1f)) &
+      *(byte *)((longlong)iVar4 + *(longlong *)(lVar2 + 0x20))) == 0)) {
+    return false;
+  }
+  return true;
+}
+
+// MIAPictureBookControl:IsReleasedNewListItem   [adapter]
+// bool IsReleasedNewListItem(const int32 Index) const
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 48
+// Body RVA 0xDEF4C0   Wrapper RVA 0xEB5470
+// Builds four picture-book tabs from cooked data. Fish aliases, per-feature discovery and character release indexing use available SDK flags.
+bool MIAPictureBookControl__IsReleasedNewListItem(MIAPictureBookControl *self,int Index)
+
+{
+  byte bVar1;
+  bool bVar2;
+  int iVar3;
+  longlong lVar4;
+  void *in_0;
+  longlong lVar5;
+  longlong *plVar6;
+  uint uVar7;
+  ulonglong in_0_00;
+  
+  bVar2 = MIAPictureBookControl__IsReleasedListItem(self,Index);
+  if (!bVar2) {
+    return false;
+  }
+  in_0 = MIAGameInstance__GetGameInstance();
+  if (in_0 == (void *)0x0) {
+    return false;
+  }
+  lVar5 = FUN_140d2f7f0(in_0);
+  if (lVar5 == 0) {
+    return false;
+  }
+  iVar3 = *(int *)&self->field_0x38;
+  in_0_00 = 0;
+  if (Index == -1) {
+    Index = 0;
+    if (iVar3 < 0) goto LAB_140def555;
+    if (*(int *)&self->field_0x50 <= iVar3) goto LAB_140def52d;
+    lVar4 = *(longlong *)(*(longlong *)&self->field_0x48 + 0x10 + (longlong)iVar3 * 0x30);
+    if (lVar4 != 0) {
+      Index = *(int *)(lVar4 + 0x38);
+    }
+  }
+  else {
+LAB_140def52d:
+    if ((iVar3 < 0) || (*(int *)&self->field_0x50 <= iVar3)) goto LAB_140def555;
+  }
+  plVar6 = (longlong *)((longlong)iVar3 * 0x30 + *(longlong *)&self->field_0x48);
+  if ((-1 < Index) && (Index < (int)plVar6[1])) {
+    in_0_00 = (ulonglong)*(uint *)(*plVar6 + (longlong)Index * 4);
+  }
+LAB_140def555:
+  iVar3 = (int)in_0_00;
+  if (self->field_0x38 == '\0') {
+    if (iVar3 < 2000) {
+      lVar4 = FUN_140d7a660(in_0_00);
+      if (lVar4 == 0) {
+        return false;
+      }
+      iVar3 = *(int *)(lVar4 + 0xcc);
+      if (iVar3 < 0) {
+        return false;
+      }
+      uVar7 = iVar3 >> 0x1f & 7;
+      iVar3 = iVar3 + uVar7;
+      bVar1 = ((byte)iVar3 & 7) - (char)uVar7;
+      iVar3 = iVar3 >> 3;
+      if (*(int *)(lVar5 + 0x188) <= iVar3) {
+        return false;
+      }
+      lVar4 = (longlong)iVar3;
+      lVar5 = *(longlong *)(lVar5 + 0x180);
+    }
+    else {
+      iVar3 = FUN_140d4ebb0(lVar5,in_0_00);
+      if (iVar3 < 0) {
+        return false;
+      }
+      uVar7 = iVar3 >> 0x1f & 7;
+      iVar3 = iVar3 + uVar7;
+      bVar1 = ((byte)iVar3 & 7) - (char)uVar7;
+      iVar3 = iVar3 >> 3;
+      if (*(int *)(lVar5 + 0x178) <= iVar3) {
+        return false;
+      }
+      lVar4 = (longlong)iVar3;
+      lVar5 = *(longlong *)(lVar5 + 0x170);
+    }
+  }
+  else if (self->field_0x38 == '\x01') {
+    iVar3 = MIADatabaseFunctionLibrary__GetCharacterIndex(iVar3);
+    if (iVar3 < 0) {
+      return false;
+    }
+    uVar7 = iVar3 >> 0x1f & 7;
+    iVar3 = iVar3 + uVar7;
+    bVar1 = ((byte)iVar3 & 7) - (char)uVar7;
+    iVar3 = iVar3 >> 3;
+    if (*(int *)(lVar5 + 0x198) <= iVar3) {
+      return false;
+    }
+    lVar4 = (longlong)iVar3;
+    lVar5 = *(longlong *)(lVar5 + 400);
+  }
+  else {
+    iVar3 = MIADatabaseFunctionLibrary__GetItemIndex(iVar3);
+    if (iVar3 < 0) {
+      return false;
+    }
+    uVar7 = iVar3 >> 0x1f & 7;
+    iVar3 = iVar3 + uVar7;
+    bVar1 = ((byte)iVar3 & 7) - (char)uVar7;
+    iVar3 = iVar3 >> 3;
+    if (*(int *)(lVar5 + 0x1a8) <= iVar3) {
+      return false;
+    }
+    lVar4 = (longlong)iVar3;
+    lVar5 = *(longlong *)(lVar5 + 0x1a0);
+  }
+  if (((byte)(1 << (bVar1 & 0x1f)) & *(byte *)(lVar4 + lVar5)) == 0) {
+    return false;
+  }
+  return true;
+}
+
+// MIAPictureBookControl:NextOpenItem   [reconstructed]
+// bool NextOpenItem(const bool IsLoop)
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 44
+// Body RVA 0xDEF580   Wrapper RVA 0xEB5500
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAPictureBookControl__NextOpenItem(MIAPictureBookControl *self,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  uint7 in_register_00000011;
+  longlong lVar4;
+  longlong lVar5;
+  int iVar6;
+  
+  lVar4 = (ulonglong)in_register_00000011 << 8;
+  iVar6 = *(int *)&self->field_0x38;
+  if ((((-1 < iVar6) && (iVar6 < *(int *)&self->field_0x50)) &&
+      (lVar5 = (longlong)iVar6 * 0x30 + *(longlong *)&self->field_0x48,
+      *(longlong *)(lVar5 + 0x10) != 0)) &&
+     ((1 < *(int *)(lVar5 + 0x18) && (iVar6 = 0, 0 < *(int *)(lVar5 + 8))))) {
+    do {
+      (**(code **)(**(longlong **)(lVar5 + 0x10) + 0x260))
+                (*(longlong **)(lVar5 + 0x10),CONCAT71((int7)((ulonglong)lVar4 >> 8),1));
+      iVar1 = *(int *)(*(longlong *)(lVar5 + 0x10) + 0x38);
+      uVar3 = iVar1 >> 0x1f & 7;
+      lVar4 = 0;
+      iVar1 = iVar1 + uVar3;
+      iVar2 = iVar1 >> 3;
+      if ((-1 < iVar2) &&
+         ((iVar2 < *(int *)(lVar5 + 0x28) &&
+          (lVar4 = (longlong)iVar2,
+          ((byte)(1 << (((byte)iVar1 & 7) - (char)uVar3 & 0x1f)) &
+          *(byte *)(lVar4 + *(longlong *)(lVar5 + 0x20))) != 0)))) {
+        return true;
+      }
+      iVar6 = iVar6 + 1;
+    } while (iVar6 < *(int *)(lVar5 + 8));
+  }
+  return false;
+}
+
+// MIAPictureBookControl:NextTab   [reconstructed]
+// bool NextTab(const bool IsLoop)
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 38
+// Body RVA 0xDEF630   Wrapper RVA 0xEB5590
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAPictureBookControl__NextTab(MIAPictureBookControl *self,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = *(int *)&self->field_0x30;
+  if ((1 < iVar1) && ((IsLoop || (*(int *)&self->field_0x38 < iVar1 + -1)))) {
+    *(int *)&self->field_0x38 = *(int *)&self->field_0x38 + 1;
+    iVar2 = *(int *)&self->field_0x38;
+    if (iVar1 <= iVar2) {
+      iVar2 = 0;
+    }
+    *(int *)&self->field_0x38 = iVar2;
+    (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+    return true;
+  }
+  return false;
+}
+
+// MIAPictureBookControl:PrevOpenItem   [reconstructed]
+// bool PrevOpenItem(const bool IsLoop)
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 34
+// Body RVA 0xDEF640   Wrapper RVA 0xEB5620
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAPictureBookControl__PrevOpenItem(MIAPictureBookControl *self,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  uint7 in_register_00000011;
+  longlong lVar4;
+  longlong lVar5;
+  int iVar6;
+  
+  lVar4 = (ulonglong)in_register_00000011 << 8;
+  iVar6 = *(int *)&self->field_0x38;
+  if ((((-1 < iVar6) && (iVar6 < *(int *)&self->field_0x50)) &&
+      (lVar5 = (longlong)iVar6 * 0x30 + *(longlong *)&self->field_0x48,
+      *(longlong *)(lVar5 + 0x10) != 0)) &&
+     ((1 < *(int *)(lVar5 + 0x18) && (iVar6 = 0, 0 < *(int *)(lVar5 + 8))))) {
+    do {
+      (**(code **)(**(longlong **)(lVar5 + 0x10) + 0x268))
+                (*(longlong **)(lVar5 + 0x10),CONCAT71((int7)((ulonglong)lVar4 >> 8),1));
+      iVar1 = *(int *)(*(longlong *)(lVar5 + 0x10) + 0x38);
+      uVar3 = iVar1 >> 0x1f & 7;
+      lVar4 = 0;
+      iVar1 = iVar1 + uVar3;
+      iVar2 = iVar1 >> 3;
+      if ((-1 < iVar2) &&
+         ((iVar2 < *(int *)(lVar5 + 0x28) &&
+          (lVar4 = (longlong)iVar2,
+          ((byte)(1 << (((byte)iVar1 & 7) - (char)uVar3 & 0x1f)) &
+          *(byte *)(lVar4 + *(longlong *)(lVar5 + 0x20))) != 0)))) {
+        return true;
+      }
+      iVar6 = iVar6 + 1;
+    } while (iVar6 < *(int *)(lVar5 + 8));
+  }
+  return false;
+}
+
+// MIAPictureBookControl:PrevTab   [reconstructed]
+// bool PrevTab(const bool IsLoop)
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 28
+// Body RVA 0xDEF6F0   Wrapper RVA 0xEB56B0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIAPictureBookControl__PrevTab(MIAPictureBookControl *self,bool IsLoop)
+
+{
+  undefined1 *puVar1;
+  
+  if ((1 < *(int *)&self->field_0x30) && ((IsLoop || (0 < *(int *)&self->field_0x38)))) {
+    puVar1 = &self->field_0x38;
+    *(int *)puVar1 = *(int *)puVar1 + -1;
+    if (*(int *)puVar1 < 0) {
+      *(int *)&self->field_0x38 = *(int *)&self->field_0x30 + -1;
+    }
+    (**(code **)(*(longlong *)&self->field_0x28 + 8))();
+    return true;
+  }
+  return false;
+}
+
+// MIAPictureBookControl:ReleasedNewCategoryOff   [adapter]
+// void ReleasedNewCategoryOff(const uint8 InCategory)
+// Source/MadeInAbyss/Private/MIAPictureBookControl.cpp line 14
+// Body RVA 0xDEF700   Wrapper RVA 0xEB5740
+// Builds four picture-book tabs from cooked data. Fish aliases, per-feature discovery and character release indexing use available SDK flags.
+void MIAPictureBookControl__ReleasedNewCategoryOff(MIAPictureBookControl *self,uchar InCategory)
+
+{
+  bool bVar1;
+  int iVar2;
+  void *in_0;
+  MIAFlagManagerSubsystem *self_00;
+  int iVar3;
+  uint uVar4;
+  longlong *plVar5;
+  uint uVar6;
+  longlong lVar7;
+  int iVar8;
+  
+  if (InCategory == 0xff) {
+    uVar6 = *(uint *)&self->field_0x38;
+  }
+  else {
+    uVar6 = (uint)InCategory;
+  }
+  in_0 = MIAGameInstance__GetGameInstance();
+  if ((((in_0 != (void *)0x0) &&
+       (self_00 = (MIAFlagManagerSubsystem *)FUN_140d2f7f0(in_0),
+       self_00 != (MIAFlagManagerSubsystem *)0x0)) && (-1 < (int)uVar6)) &&
+     ((int)uVar6 < *(int *)&self->field_0x50)) {
+    plVar5 = (longlong *)((longlong)(int)uVar6 * 0x30 + *(longlong *)&self->field_0x48);
+    iVar8 = 0;
+    if (0 < (int)plVar5[1]) {
+      lVar7 = 0;
+      do {
+        uVar4 = iVar8 >> 0x1f & 7;
+        iVar2 = iVar8 + uVar4;
+        iVar3 = iVar2 >> 3;
+        if (((-1 < iVar3) && (iVar3 < (int)plVar5[5])) &&
+           (((byte)(1 << (((byte)iVar2 & 7) - (char)uVar4 & 0x1f)) &
+            *(byte *)((longlong)iVar3 + plVar5[4])) != 0)) {
+          iVar2 = *(int *)(lVar7 + *plVar5);
+          bVar1 = MIAFlagManagerSubsystem__IsNewedPictureBook(self_00,(uchar)uVar6,iVar2);
+          if (bVar1) {
+            MIAFlagManagerSubsystem__NewPictureBookFlagOff(self_00,(uchar)uVar6,iVar2);
+          }
+        }
+        iVar8 = iVar8 + 1;
+        lVar7 = lVar7 + 4;
+      } while (iVar8 < (int)plVar5[1]);
+    }
+  }
+  return;
+}

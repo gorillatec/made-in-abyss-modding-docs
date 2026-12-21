@@ -1,0 +1,364 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAFishBase:FishhookThrown   [adapter]
+// void FishhookThrown(const bool InFlag, const FVector InPoint)
+// Source/MadeInAbyss/Private/MIAFishBase.cpp line 82
+// Body RVA 0xC88950   Wrapper RVA 0xE542D0
+// Uses UE AI movement, available fish rows and the current player skill. Blackboard transitions and animation timing are approximate.
+void MIAFishBase__FishhookThrown(MIAFishBase *self,bool InFlag,void *InPoint)
+
+{
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  
+  if (!InFlag) {
+    self->bEating = false;
+    self->bCaught = false;
+  }
+  uStack_18 = *(undefined8 *)InPoint;
+  uStack_10 = *(undefined4 *)((longlong)InPoint + 8);
+  FUN_140c89710(self->AIController,InFlag,&uStack_18);
+  return;
+}
+
+// MIAFishBase:GetBitingTime   [adapter]
+// float GetBitingTime() const
+// Source/MadeInAbyss/Private/MIAFishBase.cpp line 75
+// Body RVA 0xC88990   Wrapper RVA 0xE543B0
+// Uses UE AI movement, available fish rows and the current player skill. Blackboard transitions and animation timing are approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+float MIAFishBase__GetBitingTime(MIAFishBase *self)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  float fVar3;
+  
+  uVar1 = (**(code **)(*(longlong *)self + 0x150))();
+  lVar2 = FUN_140c87510(uVar1,1);
+  if (lVar2 == 0) {
+    return 0.0;
+  }
+  fVar3 = (float)(**(code **)(*(longlong *)(lVar2 + 0xbf8) + 0x68))
+                           ((longlong *)(lVar2 + 0xbf8),0x18,0xb);
+  if (fVar3 == 0.0) {
+    return _DAT_143343b74 * *(float *)&self->field_0x500;
+  }
+  return _DAT_14338ff8c * *(float *)&self->field_0x500;
+}
+
+// MIAFishBase:MoveStopAndReset   [adapter]
+// void MoveStopAndReset()
+// Source/MadeInAbyss/Private/MIAFishBase.cpp line 69
+// Body RVA 0xC88A30   Wrapper RVA 0xE543E0
+// Uses UE AI movement, available fish rows and the current player skill. Blackboard transitions and animation timing are approximate.
+void MIAFishBase__MoveStopAndReset(MIAFishBase *self)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_18 [16];
+  
+  if (self->AIController != (longlong *)0x0) {
+    (**(code **)(*(longlong *)self->AIController + 0x708))();
+  }
+  (**(code **)(*(longlong *)self + 0x730))(self,auStack_18);
+  (**(code **)(*(longlong *)self->CharacterMovement + 0x420))();
+  uVar1 = *(undefined4 *)&self->field_0x520;
+  *(undefined4 *)((longlong)self->CharacterMovement + 0x18c) = uVar1;
+  *(undefined4 *)((longlong)self->CharacterMovement + 0x198) = uVar1;
+  return;
+}
+
+// MIAFishBase:MoveToFishhook   [adapter]
+// void MoveToFishhook(const FVector Fishhook)
+// Source/MadeInAbyss/Private/MIAFishBase.cpp line 64
+// Body RVA 0xC88AA0   Wrapper RVA 0xE54400
+// Uses UE AI movement, available fish rows and the current player skill. Blackboard transitions and animation timing are approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAFishBase__MoveToFishhook(MIAFishBase *self,void *Fishhook)
+
+{
+  undefined8 uVar1;
+  void *pvVar2;
+  undefined8 *puVar3;
+  longlong lVar4;
+  float fVar5;
+  float fVar6;
+  undefined1 auVar7 [16];
+  float fVar8;
+  float fVar9;
+  float fVar10;
+  undefined8 uStack_78;
+  float fStack_70;
+  undefined8 uStack_68;
+  float fStack_60;
+  
+  pvVar2 = self->RootComponent;
+  if (pvVar2 == (void *)0x0) {
+    fStack_60 = (float)_DAT_144755ed0;
+    puVar3 = &uStack_68;
+    uStack_68 = _DAT_144755ec8;
+  }
+  else {
+    puVar3 = &uStack_78;
+    fStack_70 = (float)*(undefined4 *)((longlong)pvVar2 + 0x1d8);
+    uStack_78 = *(undefined8 *)((longlong)pvVar2 + 0x1d0);
+  }
+  uVar1 = *puVar3;
+  fStack_70 = *(float *)(puVar3 + 1);
+  fVar8 = *(float *)Fishhook - (float)uVar1;
+  uStack_78._4_4_ = (float)((ulonglong)uVar1 >> 0x20);
+  fVar9 = *(float *)((longlong)Fishhook + 4) - uStack_78._4_4_;
+  fVar10 = *(float *)((longlong)Fishhook + 8) - fStack_70;
+  fVar5 = fVar9 * fVar9 + fVar8 * fVar8 + fVar10 * fVar10;
+  if (_DAT_143358f60 < fVar5) {
+    auVar7 = rsqrtss(ZEXT416((uint)fVar5),ZEXT416((uint)fVar5));
+    fVar6 = auVar7._0_4_;
+    fVar6 = fVar6 + fVar6 * (_DAT_143343b70 - fVar5 * _DAT_143343b70 * fVar6 * fVar6);
+    fVar6 = fVar6 + fVar6 * (_DAT_143343b70 - fVar5 * _DAT_143343b70 * fVar6 * fVar6);
+    fVar8 = fVar6 * fVar8;
+    fVar9 = fVar6 * fVar9;
+    fVar10 = fVar6 * fVar10;
+  }
+  fVar5 = *(float *)((longlong)self->CharacterMovement + 0x18c);
+  uStack_78 = uVar1;
+  lVar4 = (**(code **)(*(longlong *)self + 0x150))();
+  fVar6 = *(float *)(lVar4 + 0x530);
+  fStack_60 = fVar10 * fVar5 * fVar6 + fStack_70;
+  uStack_68 = CONCAT44(fVar9 * fVar5 * fVar6 + uStack_78._4_4_,fVar8 * fVar5 * fVar6 + (float)uVar1)
+  ;
+  FUN_1422a17a0(self,&uStack_68,0,0,0);
+  return;
+}
+
+// MIAFishBase:OverwriteAnimSpeed   [reconstructed]
+// void OverwriteAnimSpeed(const float Speed)
+// Source/MadeInAbyss/Private/MIAFishBase.cpp line 59
+// Body RVA 0xC88C90   Wrapper RVA 0xE54490
+// 
+void MIAFishBase__OverwriteAnimSpeed(MIAFishBase *self,float Speed)
+
+{
+  *(float *)((longlong)self->RefAnim + 0x27c) = Speed;
+  self->bOverwriteSpeed = true;
+  return;
+}
+
+// MIAFishBase:RotateToFishhook   [adapter]
+// void RotateToFishhook(const FVector Fishhook, const float Interp)
+// Source/MadeInAbyss/Private/MIAFishBase.cpp line 54
+// Body RVA 0xC88D50   Wrapper RVA 0xE54510
+// Uses UE AI movement, available fish rows and the current player skill. Blackboard transitions and animation timing are approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAFishBase__RotateToFishhook(MIAFishBase *self,void *Fishhook,float Interp)
+
+{
+  void *pvVar1;
+  undefined1 auVar2 [16];
+  undefined4 uVar3;
+  int iVar4;
+  undefined8 uVar5;
+  undefined8 *puVar6;
+  longlong lVar7;
+  undefined8 uStack_a8;
+  float fStack_a0;
+  undefined8 uStack_98;
+  float fStack_90;
+  undefined4 uStack_88;
+  undefined4 uStack_84;
+  undefined4 uStack_80;
+  float fStack_78;
+  float fStack_74;
+  float fStack_70;
+  float fStack_6c;
+  undefined1 auStack_68 [4];
+  undefined4 uStack_64;
+  undefined1 auStack_58 [80];
+  
+  pvVar1 = self->RootComponent;
+  if (pvVar1 == (void *)0x0) {
+    fStack_90 = (float)_DAT_144755ed0;
+    puVar6 = &uStack_98;
+    uStack_98 = _DAT_144755ec8;
+  }
+  else {
+    puVar6 = &uStack_a8;
+    fStack_a0 = (float)*(undefined4 *)((longlong)pvVar1 + 0x1d8);
+    uStack_a8 = *(undefined8 *)((longlong)pvVar1 + 0x1d0);
+  }
+  uStack_98 = *puVar6;
+  fStack_90 = *(float *)(puVar6 + 1);
+  fStack_a0 = *(float *)((longlong)Fishhook + 8) - fStack_90;
+  uStack_a8 = CONCAT44(*(float *)((longlong)Fishhook + 4) - (float)((ulonglong)uStack_98 >> 0x20),
+                       *(float *)Fishhook - (float)uStack_98);
+  uVar5 = FUN_140fba6a0(auStack_58,&uStack_a8);
+  uVar3 = FUN_140fbf600(uVar5,auStack_68);
+  pvVar1 = self->RootComponent;
+  if (pvVar1 == (void *)0x0) {
+    uStack_88 = (undefined4)_DAT_144755ed8;
+    uVar3 = (undefined4)((ulonglong)_DAT_144755ed8 >> 0x20);
+    fStack_a0 = (float)_DAT_144755ee0;
+  }
+  else {
+    fStack_78 = *(float *)((longlong)pvVar1 + 0x1c0);
+    fStack_74 = *(float *)((longlong)pvVar1 + 0x1c4);
+    fStack_70 = *(float *)((longlong)pvVar1 + 0x1c8);
+    fStack_6c = *(float *)((longlong)pvVar1 + 0x1cc);
+    auVar2._4_4_ = -(uint)(*(float *)((longlong)pvVar1 + 0x184) != fStack_74);
+    auVar2._0_4_ = -(uint)(*(float *)((longlong)pvVar1 + 0x180) != fStack_78);
+    auVar2._8_4_ = -(uint)(*(float *)((longlong)pvVar1 + 0x188) != fStack_70);
+    auVar2._12_4_ = -(uint)(*(float *)((longlong)pvVar1 + 0x18c) != fStack_6c);
+    iVar4 = movmskps(uVar3,auVar2);
+    if (iVar4 != 0) {
+      *(float *)((longlong)pvVar1 + 0x180) = fStack_78;
+      *(float *)((longlong)pvVar1 + 0x184) = fStack_74;
+      *(float *)((longlong)pvVar1 + 0x188) = fStack_70;
+      *(float *)((longlong)pvVar1 + 0x18c) = fStack_6c;
+      puVar6 = (undefined8 *)FUN_140fbf790(&fStack_78,&uStack_a8);
+      *(undefined8 *)((longlong)pvVar1 + 400) = *puVar6;
+      *(undefined4 *)((longlong)pvVar1 + 0x198) = *(undefined4 *)(puVar6 + 1);
+    }
+    uStack_88 = (undefined4)*(undefined8 *)((longlong)pvVar1 + 400);
+    uVar3 = (undefined4)((ulonglong)*(undefined8 *)((longlong)pvVar1 + 400) >> 0x20);
+    fStack_a0 = (float)*(undefined4 *)((longlong)pvVar1 + 0x198);
+  }
+  uStack_a8 = CONCAT44(uVar3,uStack_88);
+  uStack_84 = uStack_64;
+  uStack_98 = uStack_a8;
+  fStack_90 = fStack_a0;
+  uStack_80 = fStack_a0;
+  lVar7 = (**(code **)(*(longlong *)self + 0x150))(self);
+  puVar6 = (undefined8 *)
+           FUN_140fbef80(&fStack_78,&uStack_98,&uStack_88,*(undefined4 *)(lVar7 + 0x530),Interp);
+  uStack_a8 = *puVar6;
+  fStack_a0 = *(float *)(puVar6 + 1);
+  FUN_1422a22c0(self,&uStack_a8,0);
+  return;
+}
+
+// MIAFishBase:SetApproachSpeed   [adapter]
+// void SetApproachSpeed()
+// Source/MadeInAbyss/Private/MIAFishBase.cpp line 50
+// Body RVA 0xC88F20   Wrapper RVA 0xE545E0
+// Uses UE AI movement, available fish rows and the current player skill. Blackboard transitions and animation timing are approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAFishBase__SetApproachSpeed(MIAFishBase *self)
+
+{
+  int iVar1;
+  int iVar2;
+  float fVar3;
+  
+  if (0.0 < self->ApproachRate) {
+    iVar1 = rand();
+    iVar2 = 100;
+    if ((int)((float)iVar1 * _DAT_1434be960) < 0x65) {
+      iVar2 = (int)((float)iVar1 * _DAT_1434be960);
+    }
+    if (self->ApproachRate <= (float)iVar2 && (float)iVar2 != self->ApproachRate) {
+      fVar3 = _DAT_143343b74;
+    }
+    else {
+      fVar3 = self->ApproachSpeedScale;
+    }
+    fVar3 = fVar3 * *(float *)&self->field_0x520;
+    *(float *)((longlong)self->CharacterMovement + 0x18c) = fVar3;
+    *(float *)((longlong)self->CharacterMovement + 0x198) = fVar3;
+  }
+  return;
+}
+
+// MIAFishBase:SetTargetPoint   [adapter]
+// void SetTargetPoint(AActor* TargetPoint)
+// Source/MadeInAbyss/Private/MIAFishBase.cpp line 45
+// Body RVA 0xC88FB0   Wrapper RVA 0xE54600
+// Uses UE AI movement, available fish rows and the current player skill. Blackboard transitions and animation timing are approximate.
+void MIAFishBase__SetTargetPoint(MIAFishBase *self,void *TargetPoint)
+
+{
+  void *pvVar1;
+  undefined1 uVar2;
+  undefined1 auStackX_8 [8];
+  
+  pvVar1 = self->AIController;
+  FUN_141037cf0(auStackX_8,&UNK_1434c5f38,1);
+  uVar2 = FUN_142c4f940(*(undefined8 *)((longlong)pvVar1 + 0x328),auStackX_8);
+  FUN_140c73e20(*(undefined8 *)((longlong)pvVar1 + 0x328),uVar2,TargetPoint);
+  return;
+}
+
+// MIAFishBase:StartedEat   [adapter]
+// void StartedEat()
+// Source/MadeInAbyss/Private/MIAFishBase.cpp line 40
+// Body RVA 0xC88FC0   Wrapper RVA 0xE54690
+// Uses UE AI movement, available fish rows and the current player skill. Blackboard transitions and animation timing are approximate.
+void MIAFishBase__StartedEat(MIAFishBase *self)
+
+{
+  longlong *plVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  undefined8 uStack_b8;
+  undefined8 uStack_b0;
+  undefined8 uStack_a8;
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  undefined *puStack_90;
+  undefined8 uStack_88;
+  undefined8 uStack_80;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined4 uStack_38;
+  undefined1 uStack_30;
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  self->bEating = true;
+  plVar1 = *(longlong **)&self->field_0x508;
+  if (plVar1 == (longlong *)0x0) {
+    return;
+  }
+  if (*(char *)((longlong)plVar1 + 0x254) == '\0') {
+    *(undefined1 *)((longlong)plVar1 + 0x254) = 1;
+    uVar2 = (**(code **)(*plVar1 + 0x150))();
+    lVar3 = FUN_140c87510(uVar2);
+    if (lVar3 != 0) {
+      uStack_c = 1;
+      uStack_b8 = 0;
+      uStack_78 = 0;
+      puStack_90 = &UNK_143381428;
+      uStack_70 = 0;
+      uStack_68 = 0;
+      uStack_60 = 0;
+      uStack_58 = 0;
+      uStack_50 = 0;
+      uStack_48 = 0;
+      uStack_40 = 0;
+      uStack_30 = 0;
+      uStack_18 = 0;
+      uStack_10 = 0;
+      uStack_38 = 0;
+      uStack_b0 = 0;
+      uStack_a8 = 0;
+      uStack_a0 = 0;
+      uStack_98 = 0;
+      uStack_88 = 0;
+      uStack_80 = 0;
+      (**(code **)(*(longlong *)(lVar3 + 0x4e8) + 8))
+                ((longlong *)(lVar3 + 0x4e8),uRam000000014466bd70,&uStack_b8);
+    }
+  }
+  return;
+}

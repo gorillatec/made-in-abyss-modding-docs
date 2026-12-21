@@ -1,0 +1,256 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// CostumeCursor:GetFocus   [reconstructed]
+// void GetFocus(ECostumePart& OutPart, int32& OutIndex)
+// Source/MadeInAbyss/Private/CostumeCursor.cpp line 51
+// Body RVA 0xDE0AB0   Wrapper RVA 0xDFB420
+// Translated from static evidence. Execution in the retail game is unverified.
+void CostumeCursor__GetFocus(CostumeCursor *self,uchar *OutPart,int *OutIndex)
+
+{
+  *OutPart = self->field_0x58;
+  if (*(int *)&self->field_0x4c == 0) {
+    *OutIndex = -1;
+    return;
+  }
+  *OutIndex = *(int *)&self->field_0x5c;
+  return;
+}
+
+// CostumeCursor:Initialize   [reconstructed]
+// void Initialize(const FMIAEquipCostume InCostume, const bool bSelRuck)
+// Source/MadeInAbyss/Private/CostumeCursor.cpp line 44
+// Body RVA 0xDE0AD0   Wrapper RVA 0xDFB500
+// Translated from static evidence. Execution in the retail game is unverified.
+void CostumeCursor__Initialize(CostumeCursor *self,void *InCostume,bool bSelRuck)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  FUN_140ce9630(&self->field_0x28);
+  self->field_0x48 = bSelRuck;
+  uVar2 = 0;
+  *(undefined4 *)&self->field_0x4c = 0;
+  *(undefined8 *)&self->field_0x58 = 0;
+  *(undefined8 *)&self->field_0x50 = 0xffffffffffffffff;
+  if (0 < *(int *)&self->field_0x30) {
+    do {
+      if (((char)uVar2 != '\x05') || (self->field_0x48 != '\0')) {
+        iVar1 = FUN_140ddcb50(&self->field_0x28,uVar2 & 0xff);
+        if ((0 < iVar1) && (*(uint *)&self->field_0x50 = uVar2, *(int *)&self->field_0x54 == -1)) {
+          *(uint *)&self->field_0x54 = uVar2;
+        }
+      }
+      uVar2 = uVar2 + 1;
+    } while ((int)uVar2 < *(int *)&self->field_0x30);
+  }
+  if (*(longlong *)((longlong)InCostume + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)InCostume != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// CostumeCursor:NextPart   [reconstructed]
+// bool NextPart(const bool IsLoop)
+// Source/MadeInAbyss/Private/CostumeCursor.cpp line 40
+// Body RVA 0xDE0B70   Wrapper RVA 0xDFB600
+// Translated from static evidence. Execution in the retail game is unverified.
+bool CostumeCursor__NextPart(CostumeCursor *self,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  if (*(int *)&self->field_0x4c == 0) {
+    uVar3 = (uint)(self->field_0x48 != '\0');
+    if ((IsLoop) || (*(int *)&self->field_0x58 < (int)(uVar3 + 4))) {
+      *(int *)&self->field_0x58 = *(int *)&self->field_0x58 + 1;
+      iVar1 = *(int *)&self->field_0x58;
+      if ((int)(uVar3 + 5) <= iVar1) {
+        iVar1 = 0;
+      }
+      *(int *)&self->field_0x58 = iVar1;
+      return true;
+    }
+  }
+  else if ((*(int *)&self->field_0x50 != *(int *)&self->field_0x54) &&
+          ((IsLoop || (*(int *)&self->field_0x50 != *(int *)&self->field_0x58)))) {
+    iVar1 = *(int *)&self->field_0x30;
+    iVar2 = 0;
+    if (iVar1 < 1) {
+      return false;
+    }
+    while( true ) {
+      *(int *)&self->field_0x58 = *(int *)&self->field_0x58 + 1;
+      uVar3 = *(uint *)&self->field_0x58;
+      if (iVar1 <= (int)uVar3) {
+        *(undefined4 *)&self->field_0x58 = 0;
+        uVar3 = 0;
+      }
+      iVar1 = FUN_140ddcb50(&self->field_0x28,uVar3 & 0xff);
+      if (0 < iVar1) break;
+      iVar1 = *(int *)&self->field_0x30;
+      iVar2 = iVar2 + 1;
+      if (iVar1 <= iVar2) {
+        return false;
+      }
+    }
+    if (iVar1 <= *(int *)&self->field_0x5c) {
+      *(int *)&self->field_0x5c = iVar1 + -1;
+    }
+    return true;
+  }
+  return false;
+}
+
+// CostumeCursor:NextSlot   [reconstructed]
+// bool NextSlot(const bool IsLoop)
+// Source/MadeInAbyss/Private/CostumeCursor.cpp line 28
+// Body RVA 0xDE0C50   Wrapper RVA 0xDFB690
+// Translated from static evidence. Execution in the retail game is unverified.
+bool CostumeCursor__NextSlot(CostumeCursor *self,bool IsLoop)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_140ddcb50(&self->field_0x28,self->field_0x58);
+  if (0 < iVar1) {
+    if (*(int *)&self->field_0x4c == 0) {
+      *(undefined4 *)&self->field_0x4c = 1;
+      *(undefined4 *)&self->field_0x5c = 0;
+      return true;
+    }
+    if ((IsLoop) || (*(int *)&self->field_0x5c < iVar1 + -1)) {
+      *(int *)&self->field_0x5c = *(int *)&self->field_0x5c + 1;
+      if (iVar1 <= *(int *)&self->field_0x5c) {
+        *(undefined4 *)&self->field_0x4c = 0;
+        *(int *)&self->field_0x5c = iVar1 + -1;
+      }
+      return true;
+    }
+  }
+  return false;
+}
+
+// CostumeCursor:PrevPart   [reconstructed]
+// bool PrevPart(const bool IsLoop)
+// Source/MadeInAbyss/Private/CostumeCursor.cpp line 24
+// Body RVA 0xDE0CD0   Wrapper RVA 0xDFB720
+// Translated from static evidence. Execution in the retail game is unverified.
+bool CostumeCursor__PrevPart(CostumeCursor *self,bool IsLoop)
+
+{
+  undefined1 *puVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  
+  if (*(int *)&self->field_0x4c == 0) {
+    if ((IsLoop) || (0 < *(int *)&self->field_0x58)) {
+      puVar1 = &self->field_0x58;
+      *(int *)puVar1 = *(int *)puVar1 + -1;
+      if (*(int *)puVar1 < 0) {
+        *(uint *)&self->field_0x58 = (self->field_0x48 != '\0') + 4;
+      }
+      return true;
+    }
+  }
+  else if ((*(int *)&self->field_0x50 != *(int *)&self->field_0x54) &&
+          ((IsLoop || (*(int *)&self->field_0x54 != *(int *)&self->field_0x58)))) {
+    iVar3 = *(int *)&self->field_0x30;
+    iVar4 = 0;
+    if (0 < iVar3) {
+      while( true ) {
+        uVar2 = *(int *)&self->field_0x58 - 1;
+        *(uint *)&self->field_0x58 = uVar2;
+        if ((int)uVar2 < 0) {
+          uVar2 = iVar3 - 1;
+          *(uint *)&self->field_0x58 = uVar2;
+        }
+        iVar3 = FUN_140ddcb50(&self->field_0x28,uVar2 & 0xff);
+        if (0 < iVar3) break;
+        iVar3 = *(int *)&self->field_0x30;
+        iVar4 = iVar4 + 1;
+        if (iVar3 <= iVar4) {
+          return false;
+        }
+      }
+      if (iVar3 <= *(int *)&self->field_0x5c) {
+        *(int *)&self->field_0x5c = iVar3 + -1;
+      }
+      return true;
+    }
+  }
+  return false;
+}
+
+// CostumeCursor:PrevSlot   [reconstructed]
+// bool PrevSlot(const bool IsLoop)
+// Source/MadeInAbyss/Private/CostumeCursor.cpp line 11
+// Body RVA 0xDE0DA0   Wrapper RVA 0xDFB7B0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool CostumeCursor__PrevSlot(CostumeCursor *self,bool IsLoop)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  
+  iVar2 = FUN_140ddcb50(&self->field_0x28,self->field_0x58);
+  if (0 < iVar2) {
+    if (*(int *)&self->field_0x4c != 0) {
+      puVar1 = &self->field_0x5c;
+      *(int *)puVar1 = *(int *)puVar1 + -1;
+      if (*(int *)puVar1 < 0) {
+        *(undefined4 *)&self->field_0x4c = 0;
+        *(undefined4 *)&self->field_0x5c = 0;
+      }
+      return true;
+    }
+    if (IsLoop) {
+      *(undefined4 *)&self->field_0x4c = 1;
+      *(int *)&self->field_0x5c = iVar2 + -1;
+      return true;
+    }
+  }
+  return false;
+}
+
+// CostumeCursor:Update   [reconstructed]
+// void Update(const FMIAEquipCostume InCostume)
+// Source/MadeInAbyss/Private/CostumeCursor.cpp line 7
+// Body RVA 0xDE0E10   Wrapper RVA 0xDFB840
+// Translated from static evidence. Execution in the retail game is unverified.
+void CostumeCursor__Update(CostumeCursor *self,void *InCostume)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  FUN_140ce9630(&self->field_0x28);
+  uVar2 = 0;
+  *(undefined8 *)&self->field_0x50 = 0xffffffffffffffff;
+  if (0 < *(int *)&self->field_0x30) {
+    do {
+      if (((char)uVar2 != '\x05') || (self->field_0x48 != '\0')) {
+        iVar1 = FUN_140ddcb50(&self->field_0x28,uVar2 & 0xff);
+        if ((0 < iVar1) && (*(uint *)&self->field_0x50 = uVar2, *(int *)&self->field_0x54 == -1)) {
+          *(uint *)&self->field_0x54 = uVar2;
+        }
+      }
+      uVar2 = uVar2 + 1;
+    } while ((int)uVar2 < *(int *)&self->field_0x30);
+  }
+  if (*(longlong *)((longlong)InCostume + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)InCostume != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}

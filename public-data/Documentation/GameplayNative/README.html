@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reference notes</title><style>body{max-width:1040px;margin:40px auto;padding:0 24px;background:#f4f6f3;color:#15313b;font:16px/1.6 system-ui}a{color:#00695d}pre{overflow:auto;padding:18px;background:#e8f1ed}code{font-family:Consolas,monospace}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #abc4bd;padding:8px}</style><nav><a href="index.html">Return to reference</a> · <a href="../../index.html">Search all docs</a></nav><main><h1 id="gameplay-recovery-for-build-10136809">Gameplay recovery for build 10136809</h1>
+<p><a href="index.html">Method browser</a> · <a href="methods.csv">Method list</a> · <a href="review.csv">Original 1,000 candidates with current status</a> · Test results</p>
+<p>The eight priority methods cover damage, attack, defense, state timers, enemy detection, party lookup, pose snapshots and spawner wakeup. Three database helpers and spawner initialization support those methods. Four additional methods now return the constants in the shipping build. FoundPlayer also stores the spawner's local timeout before updating the manager.</p>
+<p>These implementations support SDK editor work and cooking. They do not patch the retail game. Names from reflection are distinguished from SDK-only helpers. Private offsets in the evidence are build-specific and cannot be used as layout declarations in a mod.</p>
+<h2 id="multiplayer-findings">Multiplayer findings</h2>
+<ol>
+<li><a href="TargetLoss.html">Companion target loss</a> describes the direct search and blackboard write, and how to test the 1,500-unit boundary. An empty search result can replace a valid TargetActor.</li>
+<li><a href="Spawners.html">Spawner retirement</a> distinguishes detection, activity, requeueing and death. The 300-unit retention margin is horizontal and requires an existing sign.</li>
+<li><a href="Supporters.html">Supporter ownership and Inbyou</a> identifies which tasks cache their target and which resolve player zero independently.</li>
+</ol>
+<p>These paths are verified statically. A paired session is needed to identify which paths account for the multiplayer symptoms.</p>
+<h2 id="using-the-preview">Using the preview</h2>
+<ul>
+<li>Use SetInventoryContext for the selected weapon. Attack can include both accessory effect slots. Defense uses the first five costume slots. Missing positive ammunition IDs safely keep the weapon's base offensive value in the editor. The original code assumes a valid row.</li>
+<li>Use SetTerritoryBase for the cached origin. UpdatePlayerSign samples the active territory branch. The caller supplies a live player position or null and updates bInsideBoxTerritory for a box. The SDK does not schedule the complete native tick. FoundPlayer records both timers, with no simulation of their full countdown.</li>
+<li>Call Initialize and RegisterSpawner before Wakeup. RegisterSpawner populates the pending random groups, including raid membership. Supplying SpawnerList directly only provides the dispatch list. SetFirstSpawnEnemyId represents the first private size record for the special 0x50a case. The lottery reuses a saved map entry, suppresses opted-in spawners for bStopRandomSpawn and processes exclusions, depletion and OnRejected.</li>
+<li>The SDK dispatches WakeupSpawner with the load flag. The base preview enables ticking at 0.25 seconds. Spawner-specific enemy construction, full AI startup, timers and save restoration remain separate work. SDK weak references and null checks protect incomplete editor worlds.</li>
+<li>StateTick handles six state timers. An indefinite timer is -1. A group of expirations produces one change notification. SetDamage may request tutorial 461 after a surviving hit at or below half maximum life.</li>
+</ul>
+<h2 id="validation">Validation</h2>
+<p>Unreal Engine 4.25 Win64 Development passed 351 checks. In a separate project with no test plugin, 2,259 Blueprints compiled with zero errors, warnings or load failures. Both runs used identical replacement editor modules and symbols.</p>
+<p>The test harness compared 604 rows covering 12 methods with instructions from the shipping executable in an offline emulator. The fixtures supplied synthetic objects, database lookups, weapon selection, tutorial service and callback recording. Unreal exercised the same rows, including the real SDK data-table path with temporary in-memory rows. The 604 rows are grouped within the Unreal checks. No accuracy percentage is inferred for untested inputs. Party lookup, pose capture, manager initialization and wakeup used Unreal scenario checks.</p>
+<h2 id="status-at-the-end-of-this-pass">Status at the end of this pass</h2>
+<p>The <a href="../Native522/README.html">next recovery pass</a> covers the 522 identified entries. The linked review table now reflects that pass. The counts below describe the earlier snapshot.</p>
+<p>Of the original 1,000 candidates, 16 received new implementations, 522 have code to inspect, 434 have no direct match, and 28 already agreed with simple returns. Those 28 are retained in the audit. A missing direct match may involve an event, virtual dispatch, or an unresolved entry. The candidate count does not measure the full game's remaining source.</p>
+<h2 id="evidence-lookup">Evidence lookup</h2>
+<p>Gameplay.sqlite contains methods, review, support and metadata. The methods table links the SDK implementation, a wrapper and body decompile, original instruction listing and scope notes. The support table contains 24 auxiliary decompiles. Ghidra pseudocode may infer inaccurate field names or omit indirect inputs. Use the SDK source and review notes alongside the instruction listing. The original project source is unavailable.</p>
+<pre><code class="language-sql">SELECT method, sdk_file, line, note, cpp FROM methods WHERE method LIKE '%Wakeup%';
+SELECT method, assessment FROM review WHERE assessment='Inspect native code';
+</code></pre></main></html>

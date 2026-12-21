@@ -1,0 +1,123 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGA_Player_CrouchBase:OnTick   [adapter]
+// void OnTick(float deltaTime)
+// Source/MadeInAbyss/Private/MIAGA_Player_CrouchBase.cpp line 14
+// Body RVA 0xCB9DE0   Wrapper RVA 0xE6F560
+// Tests the standing capsule against current world collision. Custom game traces may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGA_Player_CrouchBase__OnTick(MIAGA_Player_CrouchBase *self,float deltaTime)
+
+{
+  undefined4 uVar1;
+  longlong *plVar2;
+  longlong lVar3;
+  char cVar4;
+  undefined8 *puVar5;
+  undefined8 uVar6;
+  undefined4 in_XMM1_Db;
+  undefined1 auStack_1b8 [32];
+  void *pvStack_198;
+  undefined4 uStack_190;
+  undefined4 *puStack_188;
+  undefined1 *puStack_180;
+  undefined8 uStack_178;
+  undefined1 auStack_168 [8];
+  undefined8 uStack_160;
+  float fStack_158;
+  undefined8 uStack_150;
+  undefined4 uStack_148;
+  undefined4 uStack_140;
+  undefined4 uStack_13c;
+  float fStack_138;
+  undefined8 uStack_128;
+  ulonglong uStack_120;
+  undefined8 uStack_118;
+  undefined8 uStack_110;
+  undefined8 uStack_108;
+  undefined8 uStack_100;
+  undefined8 uStack_f8;
+  undefined8 uStack_f0;
+  undefined8 uStack_e8;
+  undefined8 uStack_e0;
+  undefined8 uStack_d8;
+  undefined8 uStack_d0;
+  undefined8 uStack_c8;
+  undefined8 uStack_c0;
+  undefined8 uStack_b8;
+  undefined8 uStack_b0;
+  undefined8 uStack_a8;
+  undefined1 auStack_98 [64];
+  longlong lStack_58;
+  longlong lStack_38;
+  ulonglong uStack_28;
+  
+  uStack_28 = _DAT_14463b1c8 ^ (ulonglong)auStack_1b8;
+  plVar2 = *(longlong **)((longlong)self->RefPlayer + 0x288);
+  if (plVar2 != (longlong *)0x0) {
+    cVar4 = (**(code **)(*plVar2 + 0x540))();
+    if (cVar4 == '\0') {
+      (**(code **)(*(longlong *)self->RefPlayer + 0x800))(self->RefPlayer,0);
+    }
+  }
+  FUN_140cba4a0(self,CONCAT44(in_XMM1_Db,deltaTime));
+  FUN_140cba030(self,CONCAT44(in_XMM1_Db,deltaTime));
+  pvStack_198 = self->RefPlayer;
+  lVar3 = *(longlong *)((longlong)pvStack_198 + 0x130);
+  if (lVar3 == 0) {
+    fStack_158 = (float)_DAT_144755ed0;
+    puVar5 = &uStack_160;
+    uStack_160 = _DAT_144755ec8;
+  }
+  else {
+    puVar5 = &uStack_150;
+    uStack_150._0_4_ = *(undefined4 *)(lVar3 + 0x1d0);
+    uStack_148 = *(undefined4 *)(lVar3 + 0x1d8);
+    uStack_150._4_4_ = *(undefined4 *)(lVar3 + 0x1d4);
+  }
+  uStack_160 = *puVar5;
+  fStack_158 = *(float *)(puVar5 + 1);
+  uStack_140 = (undefined4)uStack_160;
+  uStack_13c = (undefined4)((ulonglong)uStack_160 >> 0x20);
+  fStack_138 = fStack_158 + _DAT_14334753c;
+  uVar1 = *(undefined4 *)(*(longlong *)((longlong)pvStack_198 + 0x290) + 0x424);
+  uStack_128 = 0;
+  uStack_a8 = 0;
+  uStack_118 = 0;
+  uStack_110 = 0;
+  uStack_108 = 0;
+  uStack_100 = 0;
+  uStack_f8 = 0;
+  uStack_f0 = 0;
+  uStack_e8 = 0;
+  uStack_e0 = 0;
+  uStack_d8 = 0;
+  uStack_d0 = 0;
+  uStack_c8 = 0;
+  uStack_c0 = 0;
+  uStack_b8 = 0;
+  uStack_b0 = 0;
+  uStack_120 = (ulonglong)_DAT_143343b74;
+  puVar5 = (undefined8 *)FUN_141037cf0(&uStack_150,&UNK_1434ddb40,1);
+  FUN_142383ed0(auStack_98,*puVar5,auStack_168,0);
+  uStack_150._0_4_ = 2;
+  uStack_150._4_4_ = uVar1;
+  uVar6 = (**(code **)(*(longlong *)self + 0x150))(self);
+  uStack_178 = 0x1448d55a8;
+  puStack_180 = auStack_98;
+  puStack_188 = (undefined4 *)&uStack_150;
+  uStack_190 = 0xe;
+  pvStack_198 = (void *)0x1442c9440;
+  cVar4 = FUN_1423a2d70(uVar6,&uStack_128,&uStack_160,&uStack_140);
+  self->CanStandUp = cVar4 == '\0';
+  if (lStack_38 != 0) {
+    FUN_140f3d0b0();
+  }
+  if (lStack_58 != 0) {
+    FUN_140f3d0b0();
+  }
+  FUN_14327c220(uStack_28 ^ (ulonglong)auStack_1b8);
+  return;
+}

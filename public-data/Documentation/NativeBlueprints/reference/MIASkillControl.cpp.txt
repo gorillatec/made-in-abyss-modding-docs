@@ -1,0 +1,314 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASkillControl:AcquireSkill   [adapter]
+// ESkillEffectKind AcquireSkill(const int32 ID)
+// Source/MadeInAbyss/Private/MIASkillControl.cpp line 44
+// Body RVA 0xDF18A0   Wrapper RVA 0xED5650
+// Stores progression in the supplied status or Orth player attribute. Private unlock conditions may add further restrictions.
+uchar MIASkillControl__AcquireSkill(MIASkillControl *self,int ID)
+
+{
+  longlong lVar1;
+  void *pvVar2;
+  longlong lVar3;
+  MIACharacterStatus *self_00;
+  uchar uVar4;
+  
+  uVar4 = '\0';
+  if (self->field_0x30 == '\0') {
+    pvVar2 = MIAGameInstance__GetGameInstance();
+    if (pvVar2 == (void *)0x0) goto LAB_140df192e;
+    lVar1 = (longlong)pvVar2 + 0x2c0;
+  }
+  else {
+    lVar1 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar1 == 0) goto LAB_140df192e;
+    lVar1 = lVar1 + 0x1c0;
+  }
+  if (lVar1 != 0) {
+    lVar3 = FUN_140d7d7e0(ID);
+    FUN_140dde040(lVar1,ID);
+    if (lVar3 != 0) {
+      func_0x000140dddc10(lVar1,-*(int *)(lVar3 + 0x2c));
+      uVar4 = *(uchar *)(lVar3 + 0x30);
+    }
+    FUN_140dddcb0(lVar1);
+  }
+LAB_140df192e:
+  FUN_140df1ca0(self);
+  FUN_140df1980(self);
+  if (self->field_0x30 != '\0') {
+    self_00 = (MIACharacterStatus *)func_0x0001412147f0(&self->field_0x28);
+    if (self_00 != (MIACharacterStatus *)0x0) {
+      MIACharacterStatus__UpdateAcquiredSkill(self_00);
+    }
+  }
+  return uVar4;
+}
+
+// MIASkillControl:CanReleaseSkill   [reconstructed]
+// bool CanReleaseSkill(const int32 ID) const
+// Source/MadeInAbyss/Private/MIASkillControl.cpp line 40
+// Body RVA 0xDF1A40   Wrapper RVA 0xED56E0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIASkillControl__CanReleaseSkill(MIASkillControl *self,int ID)
+
+{
+  if (-1 < ID) {
+    if (((int)((uint)ID >> 3) < *(int *)&self->field_0x40) &&
+       (((byte)(1 << ((byte)ID & 7)) &
+        *(byte *)((ulonglong)((uint)ID >> 3) + *(longlong *)&self->field_0x38)) != 0)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIASkillControl:GetBackpackId   [adapter]
+// int32 GetBackpackId() const
+// Source/MadeInAbyss/Private/MIASkillControl.cpp line 35
+// Body RVA 0xDF1A80   Wrapper RVA 0xED5770
+// Stores progression in the supplied status or Orth player attribute. Private unlock conditions may add further restrictions.
+int MIASkillControl__GetBackpackId(MIASkillControl *self)
+
+{
+  int iVar1;
+  int iVar2;
+  longlong lVar3;
+  void *pvVar4;
+  int iVar5;
+  uint uVar6;
+  int iVar7;
+  longlong lVar8;
+  longlong lStack_18;
+  int iStack_10;
+  
+  if (self->field_0x30 == '\0') {
+    pvVar4 = MIAGameInstance__GetGameInstance();
+    if (pvVar4 == (void *)0x0) {
+      return 0xed9;
+    }
+    lVar3 = (longlong)pvVar4 + 0x2c0;
+  }
+  else {
+    lVar3 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar3 == 0) {
+      return 0xed9;
+    }
+    lVar3 = lVar3 + 0x1c0;
+  }
+  if (lVar3 == 0) {
+    return 0xed9;
+  }
+  iVar7 = 0xed9;
+  FUN_140d7fed0(&lStack_18,10,0);
+  if (-1 < iStack_10 + -1) {
+    lVar8 = (longlong)(iStack_10 + -1);
+    do {
+      iVar1 = *(int *)(*(longlong *)(lStack_18 + lVar8 * 8) + 8);
+      if (-1 < iVar1) {
+        uVar6 = iVar1 >> 0x1f & 7;
+        iVar2 = iVar1 + uVar6;
+        iVar5 = iVar2 >> 3;
+        if ((iVar5 < *(int *)(lVar3 + 0x28)) &&
+           (((byte)(1 << (((byte)iVar2 & 7) - (char)uVar6 & 0x1f)) &
+            *(byte *)((longlong)iVar5 + *(longlong *)(lVar3 + 0x20))) != 0)) {
+          if (0x33 < iVar1) {
+            iVar7 = 0xedb;
+            break;
+          }
+          if (0x30 < iVar1) {
+            iVar7 = 0xeda;
+            break;
+          }
+        }
+      }
+      lVar8 = lVar8 + -1;
+    } while (-1 < lVar8);
+  }
+  if (lStack_18 != 0) {
+    FUN_140f3d0b0(lStack_18);
+  }
+  return iVar7;
+}
+
+// MIASkillControl:GetSkillManagerInfo   [adapter]
+// void GetSkillManagerInfo(int32& NowPt, int32& RelNum) const
+// Source/MadeInAbyss/Private/MIASkillControl.cpp line 28
+// Body RVA 0xDF1AD0   Wrapper RVA 0xED57A0
+// Stores progression in the supplied status or Orth player attribute. Private unlock conditions may add further restrictions.
+void MIASkillControl__GetSkillManagerInfo(MIASkillControl *self,int *NowPt,int *RelNum)
+
+{
+  longlong lVar1;
+  void *pvVar2;
+  
+  *NowPt = 0;
+  *RelNum = *(int *)&self->field_0x34;
+  if (self->field_0x30 == '\0') {
+    pvVar2 = MIAGameInstance__GetGameInstance();
+    if (pvVar2 == (void *)0x0) {
+      return;
+    }
+    lVar1 = (longlong)pvVar2 + 0x2c0;
+  }
+  else {
+    lVar1 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar1 == 0) {
+      return;
+    }
+    lVar1 = lVar1 + 0x1c0;
+  }
+  if (lVar1 != 0) {
+    *NowPt = *(int *)(lVar1 + 0x30);
+  }
+  return;
+}
+
+// MIASkillControl:GetSkillState   [reconstructed]
+// void GetSkillState(const int32 ID, int32& TabIdx, ESkillPlateState& State)
+// Source/MadeInAbyss/Private/MIASkillControl.cpp line 22
+// Body RVA 0xDF1B30   Wrapper RVA 0xED5880
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIASkillControl__GetSkillState(MIASkillControl *self,int ID,int *TabIdx,uchar *State)
+
+{
+  char cVar1;
+  int iVar2;
+  longlong lVar3;
+  void *pvVar4;
+  int iVar5;
+  
+  *TabIdx = 0;
+  *State = '\0';
+  if (self->field_0x30 == '\0') {
+    pvVar4 = MIAGameInstance__GetGameInstance();
+    if (pvVar4 == (void *)0x0) goto LAB_140df1bcd;
+    lVar3 = (longlong)pvVar4 + 0x2c0;
+  }
+  else {
+    lVar3 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar3 == 0) goto LAB_140df1bcd;
+    lVar3 = lVar3 + 0x1c0;
+  }
+  if (lVar3 != 0) {
+    cVar1 = func_0x000140dde000(lVar3,ID);
+    if (cVar1 == '\0') {
+      if (-1 < ID) {
+        if (((int)((uint)ID >> 3) < *(int *)&self->field_0x40) &&
+           (((byte)(1 << ((byte)ID & 7)) &
+            *(byte *)((ulonglong)((uint)ID >> 3) + *(longlong *)&self->field_0x38)) != 0)) {
+          *State = '\x01';
+        }
+      }
+    }
+    else {
+      *State = '\x02';
+    }
+  }
+LAB_140df1bcd:
+  lVar3 = FUN_140d7d7e0(ID);
+  if (lVar3 != 0) {
+    iVar2 = *(byte *)(lVar3 + 0x28) - 1;
+    iVar5 = 0;
+    if (-1 < iVar2) {
+      iVar5 = iVar2;
+    }
+    *TabIdx = iVar5;
+  }
+  return;
+}
+
+// MIASkillControl:Initialize   [adapter]
+// void Initialize(UMIACharacterStatus* InStatus, const bool bInIsAbyss)
+// Source/MadeInAbyss/Private/MIASkillControl.cpp line 16
+// Body RVA 0xDF1C10   Wrapper RVA 0xED59A0
+// Stores progression in the supplied status or Orth player attribute. Private unlock conditions may add further restrictions.
+void MIASkillControl__Initialize(MIASkillControl *self,void *InStatus,bool bInIsAbyss)
+
+{
+  char cVar1;
+  longlong lVar2;
+  void *pvVar3;
+  int iVar4;
+  longlong lVar5;
+  longlong lStack_18;
+  int iStack_10;
+  
+  FUN_141212650(&self->field_0x28);
+  self->field_0x30 = bInIsAbyss;
+  FUN_140df1ca0(self);
+  iVar4 = 0;
+  *(undefined4 *)&self->field_0x34 = 0;
+  if (self->field_0x30 == '\0') {
+    pvVar3 = MIAGameInstance__GetGameInstance();
+    if (pvVar3 == (void *)0x0) {
+      return;
+    }
+    lVar2 = (longlong)pvVar3 + 0x2c0;
+  }
+  else {
+    lVar2 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar2 == 0) {
+      return;
+    }
+    lVar2 = lVar2 + 0x1c0;
+  }
+  if (lVar2 != 0) {
+    MIADatabaseFunctionLibrary__GetSkillIdList(&lStack_18);
+    if (0 < iStack_10) {
+      lVar5 = 0;
+      do {
+        cVar1 = func_0x000140dde000(lVar2,*(undefined4 *)(lVar5 + lStack_18));
+        if (cVar1 != '\0') {
+          *(int *)&self->field_0x34 = *(int *)&self->field_0x34 + 1;
+        }
+        iVar4 = iVar4 + 1;
+        lVar5 = lVar5 + 4;
+      } while (iVar4 < iStack_10);
+    }
+    if (lStack_18 != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return;
+}
+
+// MIASkillControl:IsReleasedSkill   [reconstructed]
+// bool IsReleasedSkill(const int32 ID) const
+// Source/MadeInAbyss/Private/MIASkillControl.cpp line 11
+// Body RVA 0xDF1C50   Wrapper RVA 0xED5A70
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIASkillControl__IsReleasedSkill(MIASkillControl *self,int ID)
+
+{
+  longlong lVar1;
+  void *pvVar2;
+  
+  if (self->field_0x30 == '\0') {
+    pvVar2 = MIAGameInstance__GetGameInstance();
+    if (pvVar2 == (void *)0x0) {
+      return false;
+    }
+    lVar1 = (longlong)pvVar2 + 0x2c0;
+  }
+  else {
+    lVar1 = func_0x0001412147f0(&self->field_0x28);
+    if (lVar1 == 0) {
+      return false;
+    }
+    lVar1 = lVar1 + 0x1c0;
+  }
+  if (lVar1 == 0) {
+    return false;
+  }
+  if (-1 < ID) {
+    if (((int)((uint)ID >> 3) < *(int *)(lVar1 + 0x28)) &&
+       (((byte)(1 << ((byte)ID & 7)) &
+        *(byte *)((ulonglong)((uint)ID >> 3) + *(longlong *)(lVar1 + 0x20))) != 0)) {
+      return true;
+    }
+  }
+  return false;
+}

@@ -1,32 +1,31 @@
-# Made in Abyss modding documentation
+# Made in Abyss modding reference
 
-Public modding guides and an SDK API reference for Unreal Engine 4.25.4. This repository contains documentation, not the game or SDK archive.
+Search the [public documentation site](https://gorillatec.github.io/made-in-abyss-modding-docs/) for classes, inherited fields, Blueprint functions, assets, scripts and recovered native methods. The existing modding guides remain available from the site navigation.
 
-## Preview locally
+The reference describes Steam build 10136809 and the UE 4.25.4 authoring SDK. Reconstructed methods, editor adapters, declarations and remaining stubs have different evidence levels. See each entry's notes and validate gameplay separately. This repository contains documentation and generated reference text. It does not include the game, playable assets or an SDK distribution.
 
-Install Python 3.11 or later, create a virtual environment, then run:
+## Build the site
+
+Install Python 3.11 or later, then run:
 
 ```sh
 python -m pip install -r requirements.txt
-python -m mkdocs serve
+python -m mkdocs build --strict
+python tools/assemble_site.py
+python tools/check_site.py
+python -m http.server --directory site 8000
 ```
 
-Use the preview address printed by MkDocs. Run `python -m mkdocs build --strict` to check the site before publishing.
+Open `http://localhost:8000/`. MkDocs builds the guides. The assembly step adds the searchable reference and preserves the guide home at `guides-home.html`.
 
-## Publish with GitHub Pages
+## Update the reference
 
-1. Create a GitHub repository and upload the contents of this folder, including `.github/workflows/docs.yml`.
-2. In repository **Settings → Pages → Build and deployment**, choose **GitHub Actions**.
-3. Run the **Publish documentation** workflow from the Actions tab. Subsequent pushes to `main` rebuild the site automatically. Adjust the workflow branch if your default branch differs.
+The public data is a snapshot of the local SDK's recovery catalogs. To prepare a new snapshot, provide a local SDK path and choose a new output directory outside the SDK:
 
-The deployment URL appears in the workflow's `github-pages` environment. No machine-specific configuration or local data service is required.
+```sh
+python tools/export.py --sdk /path/to/MadeInAbyssModdingKit --out /path/to/public-data-next --report /path/to/export-report.json
+```
 
-## Editing
+Review the report and exported content before replacing `public-data/`. The exporter excludes the large SQLite databases and local operational files, checks the text and compressed shards for sensitive data, and builds a fresh search index. It does not push changes or publish local data. Changes committed to `main` are built and deployed by the existing GitHub Actions workflow.
 
-Pages are under `docs/`. Navigation and theme settings are in `mkdocs.yml`. Write for a reader who has not seen any development conversation. Keep examples portable and avoid local paths, test receipts, personal details and release-operation history.
-
-## Rights
-
-This is unofficial documentation. Game names and third-party material belong to their respective owners. No license for game assets or source is granted by this repository. Choose an appropriate license for your own documentation before accepting external contributions.
-
-GitHub reference: [Custom workflows for GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+The public class browser works as a static site. The Windows background updater in the SDK is local to that computer and does not automatically upload private files to GitHub.

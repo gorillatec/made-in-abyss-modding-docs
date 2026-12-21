@@ -1,0 +1,289 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIATimedDeviceComponent:ForceExpired   [adapter]
+// void ForceExpired()
+// Source/MadeInAbyss/Private/MIATimedDeviceComponent.cpp line 56
+// Body RVA 0xDC1450   Wrapper RVA 0xEE3A10
+// Dispatches expiry using the public delegate and particle component. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void MIATimedDeviceComponent__ForceExpired(MIATimedDeviceComponent *self)
+
+{
+  self->RemainTime = 0.0;
+                    /* WARNING: Could not recover jumptable at 0x000140dc145d. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*(longlong *)self + 1000))();
+  return;
+}
+
+// MIATimedDeviceComponent:IsActivated   [reconstructed]
+// bool IsActivated() const
+// Source/MadeInAbyss/Private/MIATimedDeviceComponent.cpp line 52
+// Body RVA 0xEE37B0   Wrapper RVA 0xEE3A30
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+bool MIATimedDeviceComponent__IsActivated(MIATimedDeviceComponent *self)
+
+{
+  if ((self->ActivatedParticleComp != (void *)0x0) && (0.0 < self->RemainTime)) {
+    return true;
+  }
+  return false;
+}
+
+// MIATimedDeviceComponent:IsExpired   [reconstructed]
+// bool IsExpired() const
+// Source/MadeInAbyss/Private/MIATimedDeviceComponent.cpp line 48
+// Body RVA 0xEE37D0   Wrapper RVA 0xEE3A70
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+bool MIATimedDeviceComponent__IsExpired(MIATimedDeviceComponent *self)
+
+{
+  return self->RemainTime <= 0.0;
+}
+
+// MIATimedDeviceComponent:Start   [adapter]
+// UParticleSystemComponent* Start(UMIATimedDeviceComponent* takeOverTimedDevice, USceneComponent* AttachToComponent, bool bSwitchOn, bool bTakeOverHideFlag)
+// Source/MadeInAbyss/Private/MIATimedDeviceComponent.cpp line 17
+// Body RVA 0xDC15C0   Wrapper RVA 0xEE3AC0
+// Transfers particle ownership and remaining time. Retail SE actor and visibility manager are unavailable. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIATimedDeviceComponent__Start
+                 (MIATimedDeviceComponent *self,void *takeOverTimedDevice,void *AttachToComponent,
+                 bool bSwitchOn,bool bTakeOverHideFlag)
+
+{
+  byte bVar1;
+  int iVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  undefined8 *puVar5;
+  longlong lVar6;
+  longlong *plVar7;
+  void *pvVar8;
+  uint uVar9;
+  undefined1 auStack_138 [32];
+  void **ppvStack_118;
+  undefined1 uStack_110;
+  undefined1 uStack_108;
+  undefined1 uStack_100;
+  undefined4 auStack_f8 [4];
+  void *pvStack_e8;
+  undefined4 uStack_e0;
+  undefined8 uStack_d8;
+  undefined4 uStack_d0;
+  undefined8 uStack_c8;
+  undefined4 uStack_c0;
+  longlong *plStack_b8;
+  int iStack_b0;
+  undefined1 auStack_a8 [16];
+  undefined8 uStack_98;
+  undefined8 uStack_90;
+  undefined1 uStack_80;
+  byte bStack_7f;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined4 uStack_68;
+  undefined4 uStack_64;
+  undefined4 uStack_60;
+  undefined4 uStack_5c;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  ulonglong uStack_48;
+  
+  uStack_48 = _DAT_14463b1c8 ^ (ulonglong)auStack_138;
+  plVar7 = self->ActivatedParticleComp;
+  if (plVar7 != (longlong *)0x0) {
+    auStack_f8[0] = 0x1000000;
+    (**(code **)(*plVar7 + 0x400))(plVar7,auStack_f8);
+  }
+  if (self->SpawnedSEActor != (void *)0x0) {
+    auStack_f8[0] = 0x1000000;
+    func_0x000142289f50(self->SpawnedSEActor,auStack_f8);
+  }
+  if (takeOverTimedDevice == (void *)0x0) {
+    bVar1 = *(byte *)(*(longlong *)&self->field_0xa0 + 0x58);
+    self->RemainTime = self->DurationTime;
+    self->field_0x108 = bVar1 >> 5 & 1;
+  }
+  else {
+    if (bTakeOverHideFlag) {
+      lVar6 = *(longlong *)((longlong)takeOverTimedDevice + 0xa0);
+    }
+    else {
+      lVar6 = *(longlong *)&self->field_0xa0;
+    }
+    self->field_0x108 = *(byte *)(lVar6 + 0x58) >> 5 & 1;
+    if (*(float *)((longlong)takeOverTimedDevice + 0xb8) ==
+        *(float *)((longlong)takeOverTimedDevice + 0xbc)) {
+      bSwitchOn = false;
+    }
+    self->ActivatedParticleComp = *(void **)((longlong)takeOverTimedDevice + 0xf8);
+    self->SpawnedSEActor = *(void **)((longlong)takeOverTimedDevice + 0x100);
+    self->RemainTime = *(float *)((longlong)takeOverTimedDevice + 0xbc);
+    self->DurationTime = *(float *)((longlong)takeOverTimedDevice + 0xb8);
+    *(undefined8 *)((longlong)takeOverTimedDevice + 0xf8) = 0;
+    *(undefined8 *)((longlong)takeOverTimedDevice + 0x100) = 0;
+    *(undefined1 *)((longlong)takeOverTimedDevice + 0xf4) = 1;
+    (**(code **)(*(longlong *)takeOverTimedDevice + 0x340))(takeOverTimedDevice,0);
+  }
+  if ((AttachToComponent == (void *)0x0) && (*(longlong *)&self->field_0xa0 != 0)) {
+    uVar4 = FUN_14293d3e0();
+    puVar5 = (undefined8 *)FUN_141037de0(&pvStack_e8,&UNK_14352f5a0,1);
+    FUN_142292690(*(undefined8 *)&self->field_0xa0,&plStack_b8,uVar4,*puVar5);
+    if (iStack_b0 != 0) {
+      AttachToComponent = (void *)*plStack_b8;
+      if (AttachToComponent != (void *)0x0) {
+        lVar6 = FUN_142a9b2c0();
+        if ((*(int *)(lVar6 + 0x38) <=
+             *(int *)(*(longlong *)((longlong)AttachToComponent + 0x10) + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)((longlong)AttachToComponent + 0x10) + 0x30) +
+             (longlong)*(int *)(lVar6 + 0x38) * 8) == lVar6 + 0x30)) goto LAB_140dc177a;
+      }
+      AttachToComponent = (void *)0x0;
+    }
+LAB_140dc177a:
+    if (plStack_b8 != (longlong *)0x0) {
+      FUN_140f3d0b0();
+    }
+  }
+  pvVar8 = self->ActivatedParticleComp;
+  if (pvVar8 == (void *)0x0) {
+    self->ActivatedParticleComp = (void *)0x0;
+    if (bSwitchOn != false) {
+      pvVar8 = self->ActivatedParticleTemplate;
+      self->RemainTime = self->RemainTime - _DAT_143358f6c;
+      if (pvVar8 != (void *)0x0) {
+        uStack_e0 = 0x3f800000;
+        pvStack_e8 = (void *)CONCAT44(_DAT_143343b74,_DAT_143343b74);
+        uStack_c0 = _DAT_144755ee0;
+        uStack_d0 = _DAT_144755ed0;
+        lVar6 = *(longlong *)&self->field_0xa8;
+        uStack_c8 = _DAT_144755ed8;
+        uStack_d8 = _DAT_144755ec8;
+        if (lVar6 == 0) {
+          lVar6 = FUN_142397c20(self);
+          pvVar8 = self->ActivatedParticleTemplate;
+        }
+        uStack_100 = 1;
+        ppvStack_118 = &pvStack_e8;
+        uStack_108 = 0;
+        uStack_110 = 1;
+        plVar7 = (longlong *)FUN_1425076a0(lVar6,pvVar8,&uStack_d8,&uStack_c8);
+        self->ActivatedParticleComp = plVar7;
+        (**(code **)(*plVar7 + 0x288))(plVar7,0);
+        func_0x000142413e00(self->ActivatedParticleComp,0);
+        if (AttachToComponent != (void *)0x0) {
+          auStack_f8[0] = 0x1020202;
+          pvStack_e8 = (void *)0x0;
+          FUN_1423fceb0(self->ActivatedParticleComp,AttachToComponent,auStack_f8,0);
+        }
+      }
+    }
+  }
+  else {
+    if (AttachToComponent != (void *)0x0) {
+      auStack_f8[0] = 0x1020202;
+      pvStack_e8 = (void *)0x0;
+      FUN_1423fceb0(pvVar8,AttachToComponent,auStack_f8,0);
+      pvVar8 = self->ActivatedParticleComp;
+    }
+    FUN_142413f20(pvVar8,1);
+  }
+  pvVar8 = self->SpawnedSEActor;
+  if (pvVar8 == (void *)0x0) {
+    self->SpawnedSEActor = (void *)0x0;
+    if (((bSwitchOn == false) || (self->SEActorClass == (void *)0x0)) ||
+       (lVar6 = FUN_140ed7aa0(), lVar6 == 0)) goto LAB_140dc1b00;
+    pvVar8 = self->SEActorClass;
+    if (((*(int *)((longlong)pvVar8 + 0x38) < *(int *)(lVar6 + 0x38)) ||
+        (*(longlong *)
+          (*(longlong *)((longlong)pvVar8 + 0x30) + (longlong)*(int *)(lVar6 + 0x38) * 8) !=
+         lVar6 + 0x30)) || (pvVar8 == (void *)0x0)) goto LAB_140dc1b00;
+    iVar2 = *(int *)((longlong)pvVar8 + 0xc);
+    if (iVar2 < _DAT_1447b8594) {
+      uVar9 = iVar2 >> 0x1f & 0xffff;
+      uVar3 = iVar2 + uVar9;
+      lVar6 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar3 >> 0x10) * 8) +
+              (longlong)(int)((uVar3 & 0xffff) - uVar9) * 0x18;
+    }
+    else {
+      lVar6 = 0;
+    }
+    if (((*(uint *)(lVar6 + 8) >> 0x1d & 1) != 0) || (self->PlaySEId < 1)) goto LAB_140dc1b00;
+    puVar5 = (undefined8 *)((longlong)AttachToComponent + 0x1c0);
+    if (AttachToComponent == (void *)0x0) {
+      puVar5 = (undefined8 *)&DAT_144755c40;
+    }
+    uStack_78 = *puVar5;
+    uStack_70 = puVar5[1];
+    uStack_68 = *(undefined4 *)(puVar5 + 2);
+    uStack_64 = *(undefined4 *)((longlong)puVar5 + 0x14);
+    uStack_60 = *(undefined4 *)(puVar5 + 3);
+    uStack_5c = *(undefined4 *)((longlong)puVar5 + 0x1c);
+    uStack_58 = *(undefined4 *)(puVar5 + 4);
+    uStack_54 = *(undefined4 *)((longlong)puVar5 + 0x24);
+    uStack_50 = *(undefined4 *)(puVar5 + 5);
+    uStack_4c = *(undefined4 *)((longlong)puVar5 + 0x2c);
+    if ((self->SEActorClass == (void *)0x0) || (lVar6 = FUN_140ed7aa0(), lVar6 == 0)) {
+LAB_140dc1a26:
+      pvVar8 = (void *)0x0;
+    }
+    else {
+      pvVar8 = self->SEActorClass;
+      if ((*(int *)((longlong)pvVar8 + 0x38) < *(int *)(lVar6 + 0x38)) ||
+         (*(longlong *)
+           (*(longlong *)((longlong)pvVar8 + 0x30) + (longlong)*(int *)(lVar6 + 0x38) * 8) !=
+          lVar6 + 0x30)) goto LAB_140dc1a26;
+    }
+    lVar6 = *(longlong *)&self->field_0xa8;
+    if (lVar6 == 0) {
+      lVar6 = FUN_142397c20(self);
+    }
+    uVar4 = *(undefined8 *)&self->field_0xa0;
+    func_0x0001428f1560(auStack_a8);
+    bStack_7f = bStack_7f | 4;
+    uStack_80 = 0;
+    uStack_90 = 0;
+    uStack_98 = uVar4;
+    if ((pvVar8 == (void *)0x0) ||
+       (pvVar8 = (void *)FUN_1425ba1f0(lVar6,pvVar8,&uStack_78,auStack_a8), pvVar8 == (void *)0x0))
+    {
+LAB_140dc1aa3:
+      pvVar8 = (void *)0x0;
+    }
+    else {
+      lVar6 = FUN_140ed7aa0();
+      if ((*(int *)(*(longlong *)((longlong)pvVar8 + 0x10) + 0x38) < *(int *)(lVar6 + 0x38)) ||
+         (*(longlong *)
+           (*(longlong *)(*(longlong *)((longlong)pvVar8 + 0x10) + 0x30) +
+           (longlong)*(int *)(lVar6 + 0x38) * 8) != lVar6 + 0x30)) goto LAB_140dc1aa3;
+    }
+    *(int *)((longlong)pvVar8 + 0x228) = self->PlaySEId;
+    FUN_14228ea90(pvVar8,&uStack_78,0,0);
+    self->SpawnedSEActor = pvVar8;
+    if (AttachToComponent == (void *)0x0) goto LAB_140dc1b00;
+  }
+  else if (AttachToComponent == (void *)0x0) goto LAB_140dc1b00;
+  pvStack_e8 = (void *)0x0;
+  auStack_f8[0] = 0x1020202;
+  func_0x000142285f00(pvVar8,AttachToComponent,auStack_f8,0);
+LAB_140dc1b00:
+  if (self->ActivatedParticleComp != (void *)0x0) {
+    FUN_142411e50(self->ActivatedParticleComp,self->field_0x108,1);
+  }
+  plVar7 = self->SpawnedSEActor;
+  if (plVar7 != (longlong *)0x0) {
+    (**(code **)(*plVar7 + 0x2f8))(plVar7,self->field_0x108);
+  }
+  if (bSwitchOn != false) {
+    (**(code **)(*(longlong *)self + 0x340))(self,1);
+  }
+  pvStack_e8 = self->ActivatedParticleComp;
+  FUN_140601d80(&self->field_0xc0,&pvStack_e8);
+  pvVar8 = (void *)FUN_14327c220(uStack_48 ^ (ulonglong)auStack_138);
+  return pvVar8;
+}

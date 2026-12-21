@@ -1,0 +1,422 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASpawnManager:EnemyWasInvited   [adapter]
+// void EnemyWasInvited(const AActor* Item, const AMIAEnemyBase* Enemy)
+// Source/MadeInAbyss/Private/MIASpawnManager.cpp line 166
+// Body RVA 0xD90790   Wrapper RVA 0xEDA8F0
+// Replaces a lower priority group and accumulates matching enemies. The caller supplies the lure list and private enemy priorities.
+void MIASpawnManager__EnemyWasInvited(MIASpawnManager *self,void *Item,void *Enemy)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int *piVar5;
+  undefined *puVar6;
+  ulonglong uVar7;
+  int *piVar8;
+  ulonglong uVar9;
+  undefined1 *puVar10;
+  ulonglong uVar11;
+  undefined *puVar12;
+  undefined8 uStackX_10;
+  undefined8 uStackX_20;
+  undefined *puStack_48;
+  int iStack_40;
+  undefined *puStack_38;
+  int iStack_30;
+  
+  if ((Item != (void *)0x0) || (Enemy == (void *)0x0)) {
+    uStackX_20 = *(undefined8 *)((longlong)Item + 0x18);
+    FUN_14104cb00(&uStackX_20,&puStack_38);
+    puVar6 = &UNK_143344a50;
+    if (iStack_30 != 0) {
+      puVar6 = puStack_38;
+    }
+    iVar3 = func_0x00014099c430(puVar6);
+    if (*(int *)&self->field_0xf8 != *(int *)&self->field_0x124) {
+      puVar10 = &self->field_0x128;
+      if (*(undefined1 **)&self->field_0x130 != (undefined1 *)0x0) {
+        puVar10 = *(undefined1 **)&self->field_0x130;
+      }
+      iVar4 = *(int *)(puVar10 + ((longlong)*(int *)&self->field_0x138 - 1U & (longlong)iVar3) * 4);
+      if (iVar4 != -1) {
+        do {
+          piVar5 = (int *)((longlong)iVar4 * 0x80 + *(longlong *)&self->field_0xf0);
+          if (*piVar5 == iVar3) goto LAB_140d90869;
+          iVar4 = piVar5[0x1e];
+        } while (iVar4 != -1);
+      }
+    }
+    piVar5 = (int *)0x0;
+LAB_140d90869:
+    piVar8 = piVar5 + 2;
+    if (piVar5 == (int *)0x0) {
+      piVar8 = (int *)0x0;
+    }
+    if (puStack_38 != (undefined *)0x0) {
+      FUN_140f3d0b0(puStack_38);
+    }
+    if ((piVar8 != (int *)0x0) && (piVar8[0x18] <= *(int *)((longlong)Enemy + 0x938))) {
+      *(undefined1 *)(piVar8 + 2) = 1;
+      if (piVar8[0x18] < *(int *)((longlong)Enemy + 0x938)) {
+        piVar8[0x18] = *(int *)((longlong)Enemy + 0x938);
+        piVar8[0x1a] = *(int *)((longlong)Enemy + 0x934);
+        piVar8[6] = 0;
+        if (piVar8[7] != 0) {
+          FUN_140660f40(piVar8 + 4,0);
+        }
+        piVar8[0x10] = -1;
+        piVar8[0x11] = 0;
+        FUN_1405e3660(piVar8 + 8,0);
+        if (0 < piVar8[0x16]) {
+          uVar9 = 0;
+          uVar11 = (ulonglong)(uint)piVar8[0x16];
+          do {
+            uVar7 = (longlong)piVar8[0x16] - 1U & uVar9;
+            piVar5 = piVar8 + 0x12;
+            if (*(int **)(piVar8 + 0x14) != (int *)0x0) {
+              piVar5 = *(int **)(piVar8 + 0x14);
+            }
+            uVar9 = uVar9 + 1;
+            piVar5[uVar7] = -1;
+            uVar11 = uVar11 - 1;
+          } while (uVar11 != 0);
+        }
+      }
+      uStackX_10 = *(undefined8 *)((longlong)Enemy + 0x18);
+      FUN_14104cb00(&uStackX_10,&puStack_48);
+      puVar6 = puStack_48;
+      puVar12 = &UNK_143344a50;
+      if (iStack_40 != 0) {
+        puVar12 = puStack_48;
+      }
+      iVar3 = func_0x00014099c430(puVar12);
+      if (puVar6 != (undefined *)0x0) {
+        FUN_140f3d0b0(puVar6);
+      }
+      if (piVar8[6] != piVar8[0x11]) {
+        piVar5 = piVar8 + 0x12;
+        if (*(int **)(piVar8 + 0x14) != (int *)0x0) {
+          piVar5 = *(int **)(piVar8 + 0x14);
+        }
+        iVar4 = piVar5[(longlong)piVar8[0x16] - 1U & (longlong)iVar3];
+        if (iVar4 != -1) {
+          do {
+            if (*(int *)(*(longlong *)(piVar8 + 4) + (longlong)iVar4 * 0x14) == iVar3) {
+              return;
+            }
+            iVar4 = *(int *)(*(longlong *)(piVar8 + 4) + 0xc + (longlong)iVar4 * 0x14);
+          } while (iVar4 != -1);
+        }
+      }
+      FUN_141212650(&puStack_48,Enemy);
+      if (piVar8[0x11] == 0) {
+        iVar4 = piVar8[6];
+        piVar8[6] = iVar4 + 1;
+        if (piVar8[7] < iVar4 + 1) {
+          FUN_140706f00(piVar8 + 4,iVar4);
+        }
+        iVar2 = piVar8[0xe];
+        FUN_1405ed700(piVar8 + 8,iVar2 + 1);
+        piVar8[0xe] = piVar8[0xe] + 1;
+        piVar5 = piVar8 + 8;
+        if (*(int **)(piVar8 + 0xc) != (int *)0x0) {
+          piVar5 = *(int **)(piVar8 + 0xc);
+        }
+        piVar5[(int)(iVar2 + (iVar2 >> 0x1f & 0x1fU)) >> 5] =
+             piVar5[(int)(iVar2 + (iVar2 >> 0x1f & 0x1fU)) >> 5] & ~(1 << ((byte)iVar2 & 0x1f));
+      }
+      else {
+        iVar4 = piVar8[0x10];
+        iVar2 = piVar8[0x11] + -1;
+        iVar1 = *(int *)(*(longlong *)(piVar8 + 4) + 4 + (longlong)iVar4 * 0x14);
+        piVar8[0x10] = iVar1;
+        piVar8[0x11] = iVar2;
+        if (iVar2 != 0) {
+          *(undefined4 *)(*(longlong *)(piVar8 + 4) + (longlong)iVar1 * 0x14) = 0xffffffff;
+        }
+      }
+      piVar5 = piVar8 + 8;
+      if (*(int **)(piVar8 + 0xc) != (int *)0x0) {
+        piVar5 = *(int **)(piVar8 + 0xc);
+      }
+      piVar5[(int)(iVar4 + (iVar4 >> 0x1f & 0x1fU)) >> 5] =
+           piVar5[(int)(iVar4 + (iVar4 >> 0x1f & 0x1fU)) >> 5] | 1 << ((byte)iVar4 & 0x1f);
+      piVar5 = (int *)(*(longlong *)(piVar8 + 4) + (longlong)iVar4 * 0x14);
+      if (piVar5 == (int *)0x0) {
+        piVar5 = (int *)0x0;
+      }
+      else {
+        *piVar5 = iVar3;
+        *(undefined **)(piVar5 + 1) = puStack_48;
+        piVar5[3] = -1;
+      }
+      FUN_140d8fe90(piVar8 + 4,&uStackX_10,*piVar5,piVar5,iVar4,0);
+    }
+  }
+  return;
+}
+
+// MIASpawnManager:HideEnemies   [existing]
+// void HideEnemies(const bool bHide)
+// Source/MadeInAbyss/Private/MIASpawnManager.cpp line 136
+// Body RVA 0xD91750   Wrapper RVA 0xEDAA40
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIASpawnManager__HideEnemies(MIASpawnManager *self,bool bHide)
+
+{
+  uint uVar1;
+  longlong *plVar2;
+  int iVar3;
+  longlong lVar4;
+  longlong *plVar5;
+  uint uVar6;
+  uint uVar7;
+  longlong lVar8;
+  longlong *plVar9;
+  uint uVar10;
+  uint *puVar11;
+  undefined1 *puVar12;
+  undefined1 *puVar13;
+  undefined8 uStackX_8;
+  longlong *plStack_a8;
+  undefined8 uStack_a0;
+  uint uStack_98;
+  uint uStack_94;
+  uint uStack_90;
+  uint uStack_8c;
+  undefined8 uStack_88;
+  int iStack_80;
+  uint uStack_7c;
+  undefined1 *puStack_78;
+  undefined4 uStack_70;
+  uint uStack_6c;
+  int iStack_68;
+  undefined4 uStack_64;
+  longlong *plStack_60;
+  int iStack_58;
+  uint uStack_54;
+  undefined1 *puStack_50;
+  uint uStack_48;
+  uint uStack_44;
+  undefined8 uStack_40;
+  
+  if ((bool)self[1].field_0x68 != bHide) {
+    self[1].field_0x68 = bHide;
+    if (bHide) {
+      plStack_a8 = (longlong *)&self->field_0x28;
+      uVar1 = *(uint *)&self->field_0x50;
+      puVar13 = &self->field_0x38;
+      iStack_80 = 0;
+      uStack_7c = 1;
+      uStack_6c = 0;
+      iStack_68 = 0;
+      if (uVar1 != 0) {
+        puVar11 = (uint *)puVar13;
+        if (*(uint **)&self->field_0x48 != (uint *)0x0) {
+          puVar11 = *(uint **)&self->field_0x48;
+        }
+        uVar10 = *puVar11;
+        iStack_80 = 0;
+        iStack_68 = 0;
+        while (uVar10 == 0) {
+          iStack_80 = iStack_80 + 1;
+          iStack_68 = iStack_68 + 0x20;
+          if ((int)(((int)(uVar1 - 1) >> 0x1f & 0x1fU) + (uVar1 - 1)) >> 5 < iStack_80)
+          goto LAB_140d9184b;
+          uVar10 = puVar11[iStack_80];
+        }
+        uStack_7c = -uVar10 & uVar10;
+        iVar3 = 0x1f;
+        if (uStack_7c != 0) {
+          for (; uStack_7c >> iVar3 == 0; iVar3 = iVar3 + -1) {
+          }
+        }
+        if (uStack_7c == 0) {
+          iVar3 = 0x20;
+        }
+        else {
+          iVar3 = 0x1f - iVar3;
+        }
+        uStack_6c = (iStack_68 - iVar3) + 0x1f;
+        if ((int)uVar1 < (int)uStack_6c) {
+LAB_140d9184b:
+          uStack_6c = uVar1;
+        }
+      }
+      uStack_70 = 0xffffffff;
+      uStack_94 = *(uint *)&self->field_0x50;
+      uStack_a0 = CONCAT44(uStack_7c,iStack_80);
+      uStack_48 = 0xffffffff;
+      uStack_44 = uStack_6c;
+      uStack_88 = CONCAT44(uStack_64,iStack_68);
+      uStack_98 = -1 << ((byte)uStack_94 & 0x1f);
+      iVar3 = (int)uStack_94 >> 5;
+      uVar10 = uStack_94 & 0xffffffe0;
+      iStack_58 = iStack_80;
+      uStack_54 = uStack_7c;
+      if (uStack_94 != uVar1) {
+        puVar12 = puVar13;
+        if (*(undefined1 **)&self->field_0x48 != (undefined1 *)0x0) {
+          puVar12 = *(undefined1 **)&self->field_0x48;
+        }
+        uVar6 = *(uint *)(puVar12 + (longlong)iVar3 * 4) & uStack_98;
+        while (uVar6 == 0) {
+          iVar3 = iVar3 + 1;
+          uVar10 = uVar10 + 0x20;
+          if ((int)(((int)(uVar1 - 1) >> 0x1f & 0x1fU) + (uVar1 - 1)) >> 5 < iVar3)
+          goto LAB_140d91912;
+          uStack_98 = 0xffffffff;
+          uVar6 = *(uint *)(puVar12 + (longlong)iVar3 * 4);
+        }
+        uVar6 = -uVar6 & uVar6;
+        iVar3 = 0x1f;
+        if (uVar6 != 0) {
+          for (; uVar6 >> iVar3 == 0; iVar3 = iVar3 + -1) {
+          }
+        }
+        if (uVar6 == 0) {
+          iVar3 = 0x20;
+        }
+        else {
+          iVar3 = 0x1f - iVar3;
+        }
+        uStack_94 = (uVar10 - iVar3) + 0x1f;
+        if ((int)uVar1 < (int)uStack_94) {
+LAB_140d91912:
+          uStack_94 = uVar1;
+        }
+      }
+      uVar1 = uStack_94;
+      puStack_78 = puVar13;
+      puStack_50 = puVar13;
+      uStack_40 = uStack_88;
+      uStack_90 = uStack_48;
+      uStack_8c = uStack_44;
+      plStack_60 = plStack_a8;
+      while( true ) {
+        if (((uStack_44 == uVar1) && (puStack_50 == puVar13)) &&
+           (plStack_60 == (longlong *)&self->field_0x28)) break;
+        lVar4 = func_0x0001412147f0(*plStack_60 + ((longlong)(int)uStack_44 * 5 + 1) * 4);
+        if (lVar4 != 0) {
+          plStack_a8 = (longlong *)0x0;
+          uStack_a0 = 0;
+          FUN_140d8b890(lVar4,&plStack_a8);
+          plVar5 = plStack_a8 + (int)uStack_a0;
+          if (plStack_a8 != plVar5) {
+            plVar9 = plStack_a8;
+            lVar4 = _DAT_1447b8580;
+            iVar3 = _DAT_1447b8594;
+            do {
+              plVar2 = (longlong *)*plVar9;
+              if (plVar2 != (longlong *)0x0) {
+                uVar10 = *(uint *)((longlong)plVar2 + 0xc);
+                if ((int)uVar10 < iVar3) {
+                  uVar7 = uVar10 & 0xffff;
+                  uVar6 = uVar10;
+                  if ((int)uVar10 < 0) {
+                    uVar6 = uVar10 + 0xffff;
+                    uVar7 = uVar7 - 0x10000;
+                  }
+                  lVar8 = *(longlong *)(lVar4 + (longlong)((int)uVar6 >> 0x10) * 8) +
+                          (longlong)(int)uVar7 * 0x18;
+                }
+                else {
+                  lVar8 = 0;
+                }
+                if ((*(uint *)(lVar8 + 8) >> 0x1d & 1) == 0) {
+                  if ((int)uVar10 < iVar3) {
+                    uVar6 = uVar10 & 0xffff;
+                    if ((int)uVar10 < 0) {
+                      uVar10 = uVar10 + 0xffff;
+                      uVar6 = uVar6 - 0x10000;
+                    }
+                    lVar8 = *(longlong *)(lVar4 + (longlong)((int)uVar10 >> 0x10) * 8) +
+                            (longlong)(int)uVar6 * 0x18;
+                  }
+                  else {
+                    lVar8 = 0;
+                  }
+                  if ((*(uint *)(lVar8 + 8) >> 0x1d & 1) == 0) {
+                    if ((char)plVar2[0xb6] == '\0') {
+                      FUN_141212650(&uStackX_8,plVar2);
+                      iVar3 = *(int *)&self[1].field_0x78;
+                      *(int *)&self[1].field_0x78 = iVar3 + 1;
+                      if (*(int *)&self[1].field_0x7c < iVar3 + 1) {
+                        FUN_1405edaf0(&self[1].field_0x70,iVar3);
+                      }
+                      lVar4 = *(longlong *)&self[1].field_0x70;
+                      *(undefined8 *)(lVar4 + (longlong)iVar3 * 8) = uStackX_8;
+                      (**(code **)(*plVar2 + 0x948))
+                                (plVar2,CONCAT71((int7)((ulonglong)lVar4 >> 8),1));
+                      lVar4 = _DAT_1447b8580;
+                      iVar3 = _DAT_1447b8594;
+                    }
+                  }
+                }
+              }
+              plVar9 = plVar9 + 1;
+            } while (plVar9 != plVar5);
+            puVar13 = puStack_78;
+          }
+          if (plStack_a8 != (longlong *)0x0) {
+            FUN_140f3d0b0(plStack_a8);
+          }
+        }
+        uStack_48 = uStack_48 & ~uStack_54;
+        FUN_1405e4b50(&iStack_58);
+      }
+    }
+    else {
+      iVar3 = 0;
+      if (0 < *(int *)&self[1].field_0x78) {
+        do {
+          plVar5 = (longlong *)
+                   func_0x0001412147f0(*(longlong *)&self[1].field_0x70 + (longlong)iVar3 * 8);
+          if (plVar5 != (longlong *)0x0) {
+            (**(code **)(*plVar5 + 0x948))(plVar5,0);
+          }
+          iVar3 = iVar3 + 1;
+        } while (iVar3 < *(int *)&self[1].field_0x78);
+      }
+      *(undefined4 *)&self[1].field_0x78 = 0;
+      if (*(int *)&self[1].field_0x7c != 0) {
+        FUN_140660ed0(&self[1].field_0x70,0);
+      }
+    }
+  }
+  return;
+}
+
+// MIASpawnManager:RemoveLureItem   [reconstructed]
+// void RemoveLureItem(AMIAGimmickBase* Item)
+// Source/MadeInAbyss/Private/MIASpawnManager.cpp line 118
+// Body RVA 0xD92310   Wrapper RVA 0xEDAAF0
+// The case-insensitive wide-character name hash is shared with EnemyWasInvited.
+void MIASpawnManager__RemoveLureItem(MIASpawnManager *self,void *Item)
+
+{
+  undefined4 uVar1;
+  undefined *puVar2;
+  undefined8 auStackX_8 [4];
+  undefined *puStack_18;
+  int iStack_10;
+  
+  auStackX_8[0] = *(undefined8 *)((longlong)Item + 0x18);
+  FUN_14104cb00(auStackX_8,&puStack_18);
+  puVar2 = &UNK_143344a50;
+  if (iStack_10 != 0) {
+    puVar2 = puStack_18;
+  }
+  uVar1 = func_0x00014099c430(puVar2);
+  FUN_140d92210(&self->field_0xf0,uVar1);
+  if (puStack_18 != (undefined *)0x0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}

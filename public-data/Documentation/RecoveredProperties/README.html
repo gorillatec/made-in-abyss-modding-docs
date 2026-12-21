@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reference notes</title><style>body{max-width:1040px;margin:40px auto;padding:0 24px;background:#f4f6f3;color:#15313b;font:16px/1.6 system-ui}a{color:#00695d}pre{overflow:auto;padding:18px;background:#e8f1ed}code{font-family:Consolas,monospace}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #abc4bd;padding:8px}</style><nav><a href="index.html">Return to reference</a> · <a href="../../index.html">Search all docs</a></nav><main><h1 id="shipped-property-index">Shipped property index</h1>
+<p>Open <a href="index.html">Retail properties</a> locally in a recent Chromium browser. Start with a package name or select an asset type. To search inside the export index, enable <strong>Include object and property names</strong>. The placement view plots unparented actor roots with explicit XY coordinates. Relative coordinates on attached components require the parent transform. A missing transform is not a zero transform.</p>
+<p>Properties.sqlite contains the full decoded records for Steam build 10136809. No previous extraction directory, live game, or network service is required. The browser summarizes long encoded lighting buffers to keep the page data small. Their unabridged values remain in the database.</p>
+<ul>
+<li>42,779 project packages and 657,750 exports were read from the verified archive overlay. Every package header and payload came from its effective version, including patch replacements of individual companion files.</li>
+<li>2,334,115 property entries are indexed by top-level field and class. Look inside the decoded JSON for nested fields, arrays, tables, and specialized sections of exports.</li>
+<li>2,424,081 explicit object and soft-path references were recorded. The count includes internal links, references to external engine packages and multiple references to the same object. Referencing a class in text, dynamic dispatch and indirect soft-path construction can add other dependencies.</li>
+<li>The 2,521 project worlds include 53,214 non-null actor entries and 2,555 streaming references. Every actor index resolved to an export and all streaming references resolved to project packages. This information describes the original placement lists. The SDK’s editor maps have separate representation and authoring constraints.</li>
+</ul>
+<h2 id="queries">Queries</h2>
+<pre><code class="language-sql">SELECT package, export_index, name, class_path, property_count
+FROM exports WHERE name = 'Blocking_Beni';
+
+SELECT world, actor, class_name, rel_x, rel_y, rel_z
+FROM map_actors
+WHERE world = '/Game/MadeInAbyss/Maps/02/Map02'
+ORDER BY actor_order;
+
+SELECT source, destination, class_name
+FROM streaming WHERE source = '/Game/MadeInAbyss/Maps/02/Map02';
+
+SELECT package, object, field, scalar
+FROM fields WHERE field = 'GimmickId' AND scalar = 60;
+
+SELECT package, source_name, field_path, target_package, target_export
+FROM object_references
+WHERE source_id IN (SELECT object_id FROM exports
+    WHERE package='/Game/MadeInAbyss/Core/Event/BP_BossField');
+</code></pre>
+<p>Use the zero-based export number to read one original record. In Python 3, a read-only query works with the standard library.</p>
+<pre><code class="language-python">from pathlib import Path
+import sqlite3, json, gzip, hashlib
+
+db = Path('Properties.sqlite').resolve()
+c = sqlite3.connect(db.as_uri()+'?mode=ro', uri=True)
+path = '/Game/MadeInAbyss/Core/Event/BP_BossField'
+payload, digest, number = c.execute(&quot;&quot;&quot;
+    SELECT d.decoded_json_gzip, p.decoded_sha256, o.export_index
+    FROM packages p JOIN package_data d ON d.package_id=p.id
+    JOIN objects o ON o.package_id=p.id
+    WHERE p.path=? AND o.name=?&quot;&quot;&quot;, (path, 'Effect')).fetchone()
+raw = gzip.decompress(payload)
+assert hashlib.sha256(raw).hexdigest() == digest
+print(json.loads(raw)[number])
+</code></pre>
+<h2 id="how-to-interpret-records">How to interpret records</h2>
+<table>
+<thead>
+<tr>
+<th>Table or view</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>packages, package_data</td>
+<td>Effective game files, checksums and GZIP-compressed decoder JSON</td>
+</tr>
+<tr>
+<td>exports, objects, classes</td>
+<td>Asset names, owner links, template paths, flags and ranges within the cooked payload</td>
+</tr>
+<tr>
+<td>fields, property_index, field_names</td>
+<td>Explicit stored values and structured field counts. Long or nested values are stored in the package record</td>
+</tr>
+<tr>
+<td>object_references, links</td>
+<td>Per-field original paths, resolved packages and numeric target indexes when recorded</td>
+</tr>
+<tr>
+<td>map_actors, actor_components</td>
+<td>Original actor lists and objects whose direct outer is an actor, including non-component children</td>
+</tr>
+<tr>
+<td>streaming</td>
+<td>Per-world links to streamed levels</td>
+</tr>
+<tr>
+<td>parse_notes, metadata</td>
+<td>Exceptions, version identities, totals and decoder diagnostics</td>
+</tr>
+</tbody>
+</table>
+<p>Package and object IDs are database-local. Join to <a href="../RecoveredLogic/index.html">the logic browser</a> or <a href="../RecoveredBindings/classes.html">native class metadata</a> using full Unreal paths. An export index counts from zero and matches the JSON array. Unreal package indexes in other formats may count from one.</p>
+<p>The decoder reported three incomplete Niagara tracks in one sequence, LS_MIA_2_010_10_Effect. The corresponding three property blocks were independently decoded from the original tagged bytes and matched against their exact export ranges. This package has status supplemented. Both the initial and final JSON digests are recorded. In WBP_SaveLayout, export 7 has a trailing space in its original name. The object index retains it while the decoded JSON follows the parser’s trimmed spelling.</p>
+<p>A serialized field captures the stored override. Resolving a runtime value may also require a parent template, class default, named collision profile, construction code, or an active scene. This reference contains no raw executable, PAK archive or editor helper plugin.</p></main></html>

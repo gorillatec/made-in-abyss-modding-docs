@@ -1,0 +1,130 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reference notes</title><style>body{max-width:1040px;margin:40px auto;padding:0 24px;background:#f4f6f3;color:#15313b;font:16px/1.6 system-ui}a{color:#00695d}pre{overflow:auto;padding:18px;background:#e8f1ed}code{font-family:Consolas,monospace}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #abc4bd;padding:8px}</style><nav><a href="index.html">Return to reference</a> · <a href="../../index.html">Search all docs</a></nav><main><h1 id="native-method-recovery-for-steam-build-10136809">Native method recovery for Steam build 10136809</h1>
+<p><a href="index.html">Open the method browser</a> · <a href="methods.csv">All methods</a> · <a href="adapters.csv">Editor adaptations</a> · Unreal results · <a href="../GameplayNative/review.csv">Full audit</a></p>
+<p>This pass covers the 522 methods marked <strong>Inspect native code</strong> after the gameplay pass. Each method has a matching registered wrapper, native target, instruction listing, Ghidra pseudocode and UE 4.25 SDK C++ definition. The project supports mod authoring and cooking. Installing these changes leaves the game executable unchanged.</p>
+<table>
+<thead>
+<tr>
+<th>Subsystem</th>
+<th style="text-align: right;">Reconstructed</th>
+<th style="text-align: right;">Adapter</th>
+<th style="text-align: right;">Already matched</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI and characters</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Abilities and controllers</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Database and skills</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Flags and collections</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Game and map state</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Menus and inventory</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Player</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Status and equipment</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>UI and color</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>Utilities and debug</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>World interactions</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>418</strong></td>
+<td style="text-align: right;"><strong>101</strong></td>
+<td style="text-align: right;"><strong>3</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-to-use-the-evidence">How to use the evidence</h2>
+<ul>
+<li><strong>Reconstructed</strong> means the implementation follows the reviewed native branches and identified dependencies. These functions still rely on the surrounding SDK. Missing data and invalid editor objects may produce guarded returns.</li>
+<li><strong>Adapter</strong> means an identified behavior relies on private state or a runtime service the SDK cannot reproduce entirely. Check the method note before using it as a specification. The remaining gaps are indexed in <a href="adapters.csv">adapters.csv</a>.</li>
+<li><strong>Already matched</strong> covers MIAEventWidget.SetBacklog, MIASpawnKassho.OnStateEnd and MIAKaginematsuHelperComponent.OnStateEndOfPlayer. Their native bodies only release by-value parameters. C++ already performs that cleanup.</li>
+<li>Use the method name or the full reflected symbol as the stable key. Addresses identify this executable only. Shared entries may carry another function's name in the decompiler. Check the registered signature and listing when arguments appear inconsistent. Private offsets refer to the shipping image, whose layout differs from the SDK.</li>
+</ul>
+<h2 id="behavior-to-check-before-using-a-method">Behavior to check before using a method</h2>
+<ul>
+<li><strong>Status and injury</strong>. SetFractureSites has a descending native loop with a signed continuation test for nonzero inputs. The preview collapses repeated arm-state attempts into one bounded attempt. The singular SetFractureSite is separate. StatusTick uses supplied equipment and floor context with a default weight multiplier.</li>
+<li><strong>Save state</strong>. ApplyLoadData uses in-memory state. Private save archives, full spawner restoration, and the player post-load sequence remain incomplete. MakeSaveData records the version, level marker and companion preview fields. UnloadSubLevel now consumes the same latent action ID as AsyncLoadSubLevel.</li>
+<li><strong>World and input</strong>. Player movement, rope setup, inventory reservations, animation callbacks, controller key state, audio scheduling and some ability flows use explicit SDK context where engine-owned state is unavailable. Look up each method's limits individually.</li>
+<li><strong>Initialization</strong>. The abnormal-state and character-status constructors initialize the recovered resistance, accessory suppression and durability multipliers to one. These constructor changes and the two linked methods above account for all existing function-body changes outside the 522 as checked by the source audit.</li>
+<li><strong>Picture book</strong>. Completion uses the last zero-based index with ReleaseVal equal to zero. IsReleasedAllFeatures instead compares against the total feature count. A fish's flag is keyed by its decimal group. Both habitat membership loops in the native completion check call the floor-bit helper.</li>
+<li><strong>Inventory</strong>. Some additions report whether a new slot was created. A stack may change even when the returned Boolean is false. Check <a href="menu-notes.html">menu notes</a> for the overload differences.</li>
+</ul>
+<h2 id="validation">Validation</h2>
+<p>The two headless Ghidra passes decoded 520 distinct wrappers and 519 distinct native bodies, followed by 235 supporting entries. A method can share machine code with another registered name. The source audit checked 1,534 definitions including all 522 reviewed names and found 1,008 other unchanged bodies.</p>
+<p>The Win64 development editor passed 494 checks, including all 522 native bindings and parameter counts. The new value comparison set exercised 920 rows across 18 methods with synthetic objects in an offline emulator and a separate Unreal commandlet. This included 110 bitset cases, 300 rank cases, 304 floor and Orth cases, 64 item comparisons, 6 focus cases, 126 game state cases and 10 injury cases. These are grouped checks. They do not measure equivalence across all inputs or provide paired gameplay validation. The separate clean project Blueprint results are recorded in validation.json.</p>
+<h2 id="for-agent-queries">For agent queries</h2>
+<p>Native522.sqlite provides the methods, code, calls, support and metadata tables. The evidence view joins each SDK implementation to the associated body and wrapper. The calls table records resolved direct edges from Ghidra. Indirect dispatch requires separate review.</p>
+<pre><code class="language-sql">SELECT method, status, annotation, source, line, cpp
+FROM methods WHERE method = 'MIACharacterStatus:StatusTick';
+
+SELECT method, decompile, assembly
+FROM evidence WHERE method LIKE '%:ApplyLoadData';
+
+SELECT m.method, c.site, s.rva, s.typed_c
+FROM methods m JOIN calls c ON c.caller=m.body_rva
+JOIN support s ON s.rva=c.callee WHERE m.method LIKE '%:CollectMonsterInfo';
+</code></pre>
+<h2 id="subsystem-notes">Subsystem notes</h2>
+<ul>
+<li><a href="ability-notes.html">Ability and actor recovery</a></li>
+<li><a href="ai-notes.html">AI and character recovery evidence</a></li>
+<li><a href="game-notes.html">Two linkage corrections in the game group</a></li>
+<li><a href="gimmick-notes.html">Gimmick native recovery</a></li>
+<li><a href="menu-notes.html">Menu and component handoff</a></li>
+<li><a href="player-notes.html">Player module recovery notes</a></li>
+<li><a href="ui-notes.html">Lab interpolation discrepancy</a></li>
+<li><a href="retirement.html">Requeueing a living enemy</a></li>
+</ul>
+<p>The original 1,000-candidate review now has 434 entries with no direct match and 28 earlier matching trivial returns. Unmatched entries include potential inline, virtual and event paths. They require a separate review. The counts cover only this inventory of candidates.</p></main></html>

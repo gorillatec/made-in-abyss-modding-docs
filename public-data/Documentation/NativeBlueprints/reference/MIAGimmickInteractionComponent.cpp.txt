@@ -1,0 +1,26 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGimmickInteractionComponent:GetInteractionCollision   [reconstructed]
+// UActorComponent* GetInteractionCollision()
+// Source/MadeInAbyss/Private/MIAGimmickInteractionComponent.cpp line 87
+// Body RVA 0x738930   Wrapper RVA 0xE80F60
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void * MIAGimmickInteractionComponent__GetInteractionCollision(MIAGimmickInteractionComponent *self)
+
+{
+  return self->InteractionCollisionComponent;
+}
+
+// MIAGimmickInteractionComponent:SetInteractionCollision   [reconstructed]
+// void SetInteractionCollision(UActorComponent* InteractionCollision)
+// Source/MadeInAbyss/Private/MIAGimmickInteractionComponent.cpp line 21
+// Body RVA 0xE80B20   Wrapper RVA 0xE81080
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void MIAGimmickInteractionComponent__SetInteractionCollision
+               (MIAGimmickInteractionComponent *self,void *InteractionCollision)
+
+{
+  self->InteractionCollisionComponent = InteractionCollision;
+  return;
+}

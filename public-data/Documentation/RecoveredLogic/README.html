@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reference notes</title><style>body{max-width:1040px;margin:40px auto;padding:0 24px;background:#f4f6f3;color:#15313b;font:16px/1.6 system-ui}a{color:#00695d}pre{overflow:auto;padding:18px;background:#e8f1ed}code{font-family:Consolas,monospace}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #abc4bd;padding:8px}</style><nav><a href="index.html">Return to reference</a> · <a href="../../index.html">Search all docs</a></nav><main><h1 id="cooked-blueprint-logic">Cooked Blueprint logic</h1>
+<p>Open <a href="index.html">the offline browser</a> in a recent Chromium browser. It searches 2,683 function-bearing packages from Steam build 10136809. Choose a package, select a function, and expand instructions to see decoded operands. Use the caller lookup for exact target paths. Functions in other packages can be followed when their targets resolve. Static target records do not identify every virtual receiver.</p>
+<p>The installed status in the browser reflects the editor recovery snapshot recorded beside this reference. A source listing can include generated wrappers, compiler temporaries, virtual dispatch names and unsupported expressions. The summaries on each instruction are navigation aids. Use the expanded operands and original decoded records for implementation decisions.</p>
+<h2 id="local-queries-for-an-agent">Local queries for an agent</h2>
+<p>Logic.sqlite is self-contained. Open it with SQLite in read-only mode. The companion <a href="../RecoveredBindings/index.html">AngelScript binding browser</a> explains signature defaults.</p>
+<pre><code class="language-python">import gzip, json, sqlite3
+from pathlib import Path
+
+root = Path(__file__).resolve().parent
+db = sqlite3.connect((root / 'Logic.sqlite').as_uri() + '?mode=ro', uri=True)
+for caller, opcode in db.execute(&quot;&quot;&quot;
+    SELECT caller, opcode FROM calls WHERE target = ?
+&quot;&quot;&quot;, ('/Script/MadeInAbyss.MIAAIControllerBase:FlyMoveTo',)):
+    row = db.execute(&quot;SELECT decoded_json_gzip FROM functions WHERE path=?&quot;, (caller,)).fetchone()
+    function = json.loads(gzip.decompress(row[0]))
+    print(caller, opcode, function['bytecode'][0]['Token'])
+</code></pre>
+<p>Use <code>packages.path</code> for game package identities. <code>functions</code> gives the full function path, flags, expression count and decoded operands. <code>object_paths</code> resolves package-local object indexes. <code>calls</code> distinguishes exact targets from virtual names. <code>constants</code> keeps expression locations. <code>symbols</code> is a full-text index of package and function names. Search substrings with <code>LIKE</code> when a partial class or method name does not occur as a standalone term.</p>
+<h2 id="evidence-and-limitations">Evidence and limitations</h2>
+<ul>
+<li><code>source_packages.decoded_kismet_gzip</code> contains the exact original decoded JSON for each of the 2,683 packages. All 20,880 functions, 54,827 calls, 53,651 constants and reference maps matched the independent re-decode. Three functions come from the stock engine sky Blueprint. The remainder are from the game.</li>
+<li><code>blueprint_exports.serialized_json_gzip</code> contains 2,242 newly serialized class records using the package overlay. Compare <code>exact_prior_match</code> before using historical jobs. All 675 open task inputs matched. Two reference packages differ from earlier inputs and were excluded from the recovery queue.</li>
+<li><code>animation_data.cooked_json_gzip</code> contains all 30 newly parsed Animation Blueprint package records, including class defaults, baked machines, node fields and available input mappings. <code>blueprint_timelines</code> records 106 templates found among the 675 initially open Blueprints.</li>
+<li><code>packages.review_state</code> is the initial audit classification. Use the installed-status table and file hashes to check which files were subsequently changed. If the SDK has been modified since this delivery, the current files take precedence over that snapshot.</li>
+</ul>
+<p>This folder is a local development reference. It is separate from cookable SDK content. The browser reads its local data files and requires neither a running game nor an online service.</p>
+<h2 id="local-player-lookups-and-replication">Local player lookups and replication</h2>
+<p><code>Logic.sqlite</code> contains two multiplayer audit tables, also available as CSV files. The data describes build 10136809. Each lookup is a static call site, so loop execution counts and runtime object identities remain unknown.</p>
+<ul>
+<li><a href="player_lookups.csv">player_lookups.csv</a> covers 572 calls in 222 packages. Each row retains its function, expression path, statement offset and index operand. The bytecode passes literal zero in 571 cases. The remaining call reads the <code>PlayerIndex</code> field in <code>Enemies/1080Inbyou/AI/BTTask_FindPlayer</code>. Use the JSON operand for that row. Its SQL index is null.</li>
+<li><a href="blueprint_replication.csv">blueprint_replication.csv</a> records 9,693 directly declared functions and 11,293 directly declared fields across 1,441 function-bearing Blueprint, widget and animation classes. None set <code>FUNC_Net</code> or <code>CPF_Net</code> in those declarations. No <code>CPF_RepNotify</code> bit was set. Inherited native declarations, the game's native code, external hooks and live networking remain outside this check.</li>
+<li>The source flags come from the cooked class records. The Unreal Engine 4.25 masks are defined in <code>UObject/Script.h</code> and <code>UObject/ObjectMacros.h</code>. The decoded <code>functions.flags</code> column stores flag names as text.</li>
+</ul>
+<p>The controller has 19 direct pawn lookups and two controller lookups with literal index zero. Some are for local presentation. Use the source paths to distinguish HUD, camera and sound work from gameplay before making multiplayer changes.</p>
+<pre><code class="language-sql">SELECT package, operation, player_index, count(*) AS sites
+FROM player_lookups
+GROUP BY package, operation, player_index
+ORDER BY sites DESC, package;
+
+SELECT caller, operation, expression_path, index_operand_json
+FROM player_lookups
+WHERE player_index IS NULL OR package LIKE '%/BP_AbyssPlayerController';
+</code></pre>
+<h2 id="angelscript-source-files-and-dialogue">AngelScript source files and dialogue</h2>
+<p>The <a href="scripts.html">script browser</a> opens the original source by file and line and can jump from a message record to a call site. The 193 files match the effective game archives byte for byte. Each script is stored in the SDK’s Script directory and in the database as its original bytes. Use UTF-8 with optional BOM when decoding.</p>
+<p>The index contains 1,582 function and constructor bodies plus three delegate or event declarations. It includes sample and debug files and both branches of conditional compilation. The scanner recognizes balanced blocks and call expressions and leaves the original source intact. The 28,215 syntactic call expressions may include constructors or unexecuted branches. A matching function name alone does not establish dynamic dispatch.</p>
+<table>
+<thead>
+<tr>
+<th>Look up</th>
+<th>Tables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exact files, source paths and line ranges</td>
+<td>script_files, script_imports, script_types, script_functions, script_fields</td>
+</tr>
+<tr>
+<td>Source calls and conditional compilation</td>
+<td>script_calls, script_preprocessor, script_search</td>
+</tr>
+<tr>
+<td>Event picker and flag labels</td>
+<td>event_list, event_flags</td>
+</tr>
+<tr>
+<td>Game message table and localized strings</td>
+<td>event_messages, message_uses, dialogue_search</td>
+</tr>
+<tr>
+<td>Player lookups in original source</td>
+<td>script_player_lookups</td>
+</tr>
+</tbody>
+</table>
+<p>The 24 <a href="script_player_lookups.csv">script player lookups</a> all use literal zero. These are additional to the Blueprint rows. Seventeen are in Core, four in DebugMenu, two in Scenario sample code, and one in Examples. A local camera or UI lookup can be intentional.</p>
+<p>Of 3,755 Msg calls, 3,739 use literal IDs that resolve to 3,660 distinct rows of DT_EventMessage. Five use expressions. Eleven sample references have no matching row. Message ID 9001004 has separate typography and line wrapping in the table’s localized value and the English localization resource. Both are retained. Character and voice IDs are the table’s fields. Call-specific overrides can change presentation.</p>
+<pre><code class="language-sql">SELECT f.file, f.line, f.signature, f.runtime_path, f.editor_path
+FROM script_functions f
+WHERE f.name='OnLevelSetup';
+
+SELECT u.file, u.line, e.message_id, e.character_name, e.en
+FROM message_uses u JOIN event_messages e USING(message_id)
+WHERE e.message_id=1001016;
+</code></pre>
+<p>The authoring plugin registers the recovered script hierarchy, enums, and selected editor helpers. See the original source for script bodies and the class browser for the corresponding native declarations. Steam behavior requires the game's own runtime.</p></main></html>

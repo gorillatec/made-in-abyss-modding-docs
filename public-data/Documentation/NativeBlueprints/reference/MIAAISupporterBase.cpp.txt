@@ -1,0 +1,625 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAAISupporterBase:CalcDamage   [adapter]
+// void CalcDamage(EMIADamageResultEnum& OutPin, float damageAmount, TSubclassOf<UDamageType> DamageTypeClass, AActor* DamageCauser)
+// Source/MadeInAbyss/Private/MIAAISupporterBase.cpp line 100
+// Body RVA 0xC85530   Wrapper RVA 0xE16D50
+// Uses public supporter configuration and UE navigation. Teleport selection, combat reactions and headlight timing may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAISupporterBase__CalcDamage
+               (MIAAISupporterBase *self,uchar *OutPin,float damageAmount,void *DamageTypeClass,
+               void *DamageCauser)
+
+{
+  char cVar1;
+  bool bVar2;
+  MIACharacterBase *self_00;
+  longlong lVar3;
+  undefined8 uStack_48;
+  undefined4 uStack_40;
+  longlong alStack_38 [6];
+  
+  *OutPin = '\x02';
+  alStack_38[0] = 0;
+  alStack_38[1] = 0;
+  alStack_38[2] = 0;
+  alStack_38[3] = 0;
+  FUN_142185f00(alStack_38,0x14466bec0);
+  FUN_142185f00(alStack_38,&DAT_14466be98);
+  cVar1 = (**(code **)(*(longlong *)&self->field_0x4c0 + 0x28))(&self->field_0x4c0,alStack_38);
+  if (cVar1 == '\0') {
+    if (alStack_38[2] != 0) {
+      FUN_140f3d0b0();
+    }
+    if (alStack_38[0] != 0) {
+      FUN_140f3d0b0();
+    }
+    if ((DamageCauser != (void *)0x0) &&
+       (self_00 = MIABattleFunctionLibrary__GetOwnerCauserFromDamageCauser(DamageCauser),
+       self_00 != (MIACharacterBase *)0x0)) {
+      lVar3 = FUN_140e31d70();
+      if ((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+         ((*(longlong *)
+            (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+            (longlong)*(int *)(lVar3 + 0x38) * 8) == lVar3 + 0x30 &&
+          (bVar2 = MIACharacterBase__HasGameplayTag(self_00,(longlong *)0x14466baa8), !bVar2)))) {
+        (**(code **)(*(longlong *)self + 0x918))(self,*(float *)&self->field_0x75c - damageAmount);
+        FUN_141212650(&self->field_0x5d0,self_00);
+        uStack_40 = *(undefined4 *)&self->field_0x908;
+        uStack_48 = *(undefined8 *)&self->field_0x900;
+        (**(code **)(*(longlong *)self + 0x888))(self,&uStack_48,_DAT_14338ffa0);
+        cVar1 = (**(code **)(*(longlong *)self + 0x928))(self);
+        if (cVar1 == '\0') {
+          (**(code **)(*(longlong *)self + 0x8c0))(self,_DAT_14466be98);
+          (**(code **)(*(longlong *)self + 0x8c0))(self,_DAT_14466bf38);
+          *OutPin = '\0';
+        }
+        else {
+          MIAActionVoiceComponent__PlayLotVoice(self->ActionVoiceComponent,'\t');
+          *OutPin = '\x01';
+        }
+      }
+    }
+  }
+  else {
+    if (alStack_38[2] != 0) {
+      FUN_140f3d0b0();
+    }
+    if (alStack_38[0] != 0) {
+      FUN_140f3d0b0();
+      return;
+    }
+  }
+  return;
+}
+
+// MIAAISupporterBase:ComboLottery   [adapter]
+// int32 ComboLottery()
+// Source/MadeInAbyss/Private/MIAAISupporterBase.cpp line 90
+// Body RVA 0xC85720   Wrapper RVA 0xE16EB0
+// Uses public supporter configuration and UE navigation. Teleport selection, combat reactions and headlight timing may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int MIAAISupporterBase__ComboLottery(MIAAISupporterBase *self)
+
+{
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  longlong lVar4;
+  longlong lVar5;
+  float *pfVar6;
+  longlong lVar7;
+  int iVar8;
+  longlong lVar9;
+  longlong lVar10;
+  float fVar11;
+  
+  iVar8 = 0x65;
+  if (self->field_0x7ec == '\x01') {
+    iVar8 = 1;
+  }
+  lVar4 = *(longlong *)&self->field_0x910;
+  if ((lVar4 != 0) && (lVar5 = (longlong)*(int *)(lVar4 + 0x50), *(int *)(lVar4 + 0x50) != 0)) {
+    lVar7 = 0;
+    fVar11 = 0.0;
+    if (lVar5 < 4) {
+      if (0 < lVar5) {
+        lVar9 = *(longlong *)(lVar4 + 0x48);
+        lVar4 = 0;
+        goto LAB_140c857e2;
+      }
+    }
+    else {
+      lVar9 = *(longlong *)(lVar4 + 0x48);
+      lVar10 = (lVar5 - 4U >> 2) + 1;
+      piVar3 = (int *)(lVar9 + 8);
+      pfVar6 = (float *)(lVar9 + 0x14);
+      lVar4 = lVar10 * 4;
+      do {
+        if (piVar3[-2] != 0) {
+          fVar11 = fVar11 + (float)piVar3[-1];
+        }
+        if (*piVar3 != 0) {
+          fVar11 = fVar11 + pfVar6[-2];
+        }
+        if (piVar3[2] != 0) {
+          fVar11 = fVar11 + *pfVar6;
+        }
+        if (piVar3[4] != 0) {
+          fVar11 = fVar11 + pfVar6[2];
+        }
+        piVar3 = piVar3 + 8;
+        pfVar6 = pfVar6 + 8;
+        lVar10 = lVar10 + -1;
+      } while (lVar10 != 0);
+      for (; lVar4 < lVar5; lVar4 = lVar4 + 1) {
+LAB_140c857e2:
+        if (*(int *)(lVar9 + lVar4 * 8) != 0) {
+          fVar11 = fVar11 + *(float *)(lVar9 + 4 + lVar4 * 8);
+        }
+      }
+    }
+    iVar2 = rand();
+    iVar1 = *(int *)(*(longlong *)&self->field_0x910 + 0x50);
+    fVar11 = (float)iVar2 * _DAT_1433474fc * fVar11;
+    if (0 < iVar1) {
+      piVar3 = *(int **)(*(longlong *)&self->field_0x910 + 0x48);
+      do {
+        if ((*piVar3 != 0) && (fVar11 = fVar11 - (float)piVar3[1], fVar11 <= 0.0)) {
+          return *piVar3;
+        }
+        lVar7 = lVar7 + 1;
+        piVar3 = piVar3 + 2;
+      } while (lVar7 < iVar1);
+    }
+  }
+  return iVar8;
+}
+
+// MIAAISupporterBase:FindTeleportableLocation   [adapter]
+// bool FindTeleportableLocation(FVector& OutLocation)
+// Source/MadeInAbyss/Private/MIAAISupporterBase.cpp line 81
+// Body RVA 0xC858D0   Wrapper RVA 0xE16EE0
+// Uses public supporter configuration and UE navigation. Teleport selection, combat reactions and headlight timing may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAAISupporterBase__FindTeleportableLocation(MIAAISupporterBase *self,void *OutLocation)
+
+{
+  float fVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  char cVar6;
+  int iVar7;
+  longlong in_0;
+  longlong lVar8;
+  longlong *plVar9;
+  float *pfVar10;
+  undefined8 uVar11;
+  int iVar12;
+  float fVar13;
+  float fVar14;
+  undefined1 auVar15 [16];
+  float fVar16;
+  float fVar17;
+  float fVar18;
+  float fVar19;
+  ulonglong in_stack_fffffffffffffe98;
+  undefined8 uStack_158;
+  float fStack_150;
+  float fStack_148;
+  float fStack_144;
+  float fStack_140;
+  float fStack_138;
+  float fStack_134;
+  float fStack_130;
+  longlong lStack_128;
+  float fStack_120;
+  float fStack_118;
+  float fStack_114;
+  float fStack_110;
+  float fStack_108;
+  float fStack_104;
+  float fStack_100;
+  undefined8 uStack_f8;
+  float fStack_f0;
+  undefined8 uStack_e8;
+  undefined8 uStack_e0;
+  undefined8 uStack_d8;
+  undefined1 auStack_d0 [16];
+  undefined1 auStack_c0 [168];
+  
+  in_0 = (**(code **)(*(longlong *)self + 0x150))();
+  if ((((in_0 != 0) && (lVar8 = FUN_1428ff020(in_0), lVar8 != 0)) &&
+      (plVar9 = *(longlong **)(lVar8 + 0x2b8), plVar9 != (longlong *)0x0)) &&
+     (lVar8 = FUN_140c87510(in_0,1), lVar8 != 0)) {
+    (**(code **)(*plVar9 + 0x708))(plVar9,&fStack_118);
+    lVar8 = *(longlong *)(lVar8 + 0x130);
+    if (lVar8 == 0) {
+      fStack_120 = _DAT_144755ed0;
+      pfVar10 = (float *)&lStack_128;
+      lStack_128 = CONCAT44(_DAT_144755ecc,_DAT_144755ec8);
+    }
+    else {
+      pfVar10 = &fStack_148;
+      fStack_148 = *(float *)(lVar8 + 0x1d0);
+      fStack_140 = *(float *)(lVar8 + 0x1d8);
+      fStack_144 = *(float *)(lVar8 + 0x1d4);
+    }
+    uStack_158 = *(undefined8 *)pfVar10;
+    fStack_150 = pfVar10[2];
+    FUN_142290400(self,1,auStack_d0,&fStack_138,in_stack_fffffffffffffe98 & 0xffffffffffffff00);
+    fStack_138 = fStack_138 + _DAT_143347534;
+    fStack_134 = fStack_134 + _DAT_143347534;
+    fStack_130 = fStack_130 + _DAT_14338ff9c;
+    plVar9 = (longlong *)FUN_142bf4e70(in_0);
+    fVar5 = _DAT_1434c46c8;
+    fVar4 = _DAT_1434c46c4;
+    fVar3 = _DAT_1434a0aac;
+    fVar2 = _DAT_143347540;
+    fVar1 = _DAT_143347538;
+    if (plVar9 != (longlong *)0x0) {
+      fVar18 = 0.0;
+      fVar16 = fStack_118 - (float)uStack_158;
+      fVar17 = fStack_114 - uStack_158._4_4_;
+      fVar14 = fVar17 * fVar17 + fVar16 * fVar16;
+      fVar19 = SQRT((fStack_110 - fStack_150) * (fStack_110 - fStack_150) + fVar14);
+      if (fVar19 <= _DAT_14349b074) {
+        fVar19 = _DAT_14349b074;
+      }
+      if (fVar14 != _DAT_143343b74) {
+        if (_DAT_143358f60 <= fVar14) {
+          auVar15 = rsqrtss(ZEXT416((uint)fVar14),ZEXT416((uint)fVar14));
+          fVar13 = auVar15._0_4_;
+          fVar13 = fVar13 + fVar13 * (_DAT_143343b70 - fVar14 * _DAT_143343b70 * fVar13 * fVar13);
+          fVar13 = fVar13 + fVar13 * (_DAT_143343b70 - fVar14 * _DAT_143343b70 * fVar13 * fVar13);
+          fVar16 = fVar16 * fVar13;
+          fVar17 = fVar17 * fVar13;
+        }
+        else {
+          fVar16 = _DAT_144755ec8;
+          fVar17 = _DAT_144755ecc;
+          fVar18 = _DAT_144755ed0;
+        }
+      }
+      iVar12 = 0;
+      do {
+        iVar7 = rand();
+        fStack_100 = (float)iVar7 * fVar5 + fVar2 + fVar19;
+        fStack_108 = fVar16 * fStack_100;
+        fStack_104 = fVar17 * fStack_100;
+        fStack_100 = fVar18 * fStack_100;
+        iVar7 = rand();
+        fStack_120 = 0.0;
+        lStack_128 = (ulonglong)(uint)((float)iVar7 * fVar4 - fVar1) << 0x20;
+        pfVar10 = (float *)FUN_140fbf4c0(&lStack_128,auStack_c0,&fStack_108);
+        fStack_148 = (float)uStack_158 + *pfVar10;
+        fStack_140 = fStack_150 + pfVar10[2];
+        fStack_144 = uStack_158._4_4_ + pfVar10[1];
+        uStack_f8 = CONCAT44(_DAT_144755ecc,_DAT_144755ec8);
+        fStack_f0 = _DAT_144755ed0;
+        uStack_e8 = 0;
+        lVar8 = (**(code **)(*(longlong *)((longlong)self->AIController + 0x220) + 0x10))();
+        if (lVar8 == 0) {
+          uVar11 = FUN_142bf5140(plVar9,0);
+        }
+        else {
+          uVar11 = (**(code **)(*plVar9 + 0x2b0))(plVar9,lVar8,&fStack_148,&DAT_144755ec8);
+        }
+        uStack_e0 = 0;
+        uStack_d8 = 0;
+        cVar6 = FUN_142c013e0(plVar9,&fStack_148,&uStack_f8,&fStack_138,uVar11,&uStack_e0);
+        if (((cVar6 != '\0') &&
+            (lVar8 = FUN_142bf1100(in_0,&uStack_f8,&uStack_158,self,0), lVar8 != 0)) &&
+           (iVar7 = *(int *)(lVar8 + 0x40), 1 < iVar7)) {
+          fVar14 = *(float *)(*(longlong *)(lVar8 + 0x38) + -8 + (longlong)iVar7 * 0xc) -
+                   uStack_158._4_4_;
+          fVar13 = *(float *)(*(longlong *)(lVar8 + 0x38) + -0xc + (longlong)iVar7 * 0xc) -
+                   (float)uStack_158;
+          if (fVar14 * fVar14 + fVar13 * fVar13 < fVar3) {
+            *(undefined8 *)OutLocation = uStack_f8;
+            *(float *)((longlong)OutLocation + 8) = fStack_f0;
+            return true;
+          }
+        }
+        iVar12 = iVar12 + 1;
+      } while (iVar12 < 3);
+    }
+  }
+  return false;
+}
+
+// MIAAISupporterBase:HeadLightOnOff   [adapter]
+// void HeadLightOnOff()
+// Source/MadeInAbyss/Private/MIAAISupporterBase.cpp line 75
+// Body RVA 0xC85DB0   Wrapper RVA 0xE16F80
+// Uses public supporter configuration and UE navigation. Teleport selection, combat reactions and headlight timing may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAISupporterBase__HeadLightOnOff(MIAAISupporterBase *self)
+
+{
+  char cVar1;
+  bool bVar2;
+  longlong *plVar3;
+  undefined8 uVar4;
+  longlong lVar5;
+  
+  plVar3 = MIAHoldingItemManagerComponent__GetCurrentHeadLightItem
+                     (self->HoldingItemManagerComponent);
+  if (plVar3 != (longlong *)0x0) {
+    uVar4 = FUN_140e8e2c0();
+    cVar1 = FUN_1410c1ee0(plVar3[2],uVar4);
+    if (cVar1 != '\0') {
+      bVar2 = MIACharacterBase__HasGameplayTag((MIACharacterBase *)self,(longlong *)&DAT_14466c3b0);
+      if (bVar2) {
+        (**(code **)(*(longlong *)self + 0x8d0))();
+        lVar5 = func_0x0001411f7cc0(plVar3,uRam0000000144683cf8);
+        if (lVar5 != 0) {
+                    /* WARNING: Could not recover jumptable at 0x000140e8e64b. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+          (**(code **)(*plVar3 + 0x210))(plVar3,lVar5,0);
+          return;
+        }
+        uVar4 = FUN_140e8e2c0();
+        plVar3 = (longlong *)FUN_1411f9b70(plVar3,uVar4);
+        if (plVar3 == (longlong *)0x0) {
+          return;
+        }
+                    /* WARNING: Could not recover jumptable at 0x000140e8e672. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+        (**(code **)(*plVar3 + 0x20))(plVar3);
+        return;
+      }
+      (**(code **)(*(longlong *)self + 0x8c0))(self,_DAT_14466c3b0);
+      FUN_140e8e680(plVar3);
+    }
+  }
+  return;
+}
+
+// MIAAISupporterBase:OnSupporterTeleport   [adapter]
+// void OnSupporterTeleport(const FVector Location)
+// Source/MadeInAbyss/Private/MIAAISupporterBase.cpp line 66
+// Body RVA 0xC85E90   Wrapper RVA 0xE16FA0
+// The event accepts a ground point and faces a living player zero. With no live player zero the event returns before movement. Updated by the multiplayer dependency pass. Earlier status reflects the original batch. Ghidra reported a warning.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAISupporterBase__OnSupporterTeleport(MIAAISupporterBase *self,void *Location)
+
+{
+  float fVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  undefined8 uStack_98;
+  float fStack_90;
+  ulonglong uStack_88;
+  float fStack_80;
+  undefined1 auStack_78 [112];
+  
+  uVar2 = (**(code **)(*(longlong *)self + 0x150))();
+  lVar3 = FUN_140c87510(uVar2,1);
+  if (lVar3 != 0) {
+    lVar3 = *(longlong *)(lVar3 + 0x130);
+    if (lVar3 == 0) {
+      uStack_98 = _DAT_144755ec8;
+      fStack_90 = _DAT_144755ed0;
+    }
+    else {
+      uStack_98 = *(ulonglong *)(lVar3 + 0x1d0);
+      fStack_90 = *(float *)(lVar3 + 0x1d8);
+    }
+    uVar2 = *(undefined8 *)Location;
+    fVar1 = *(float *)((longlong)Location + 8);
+    fStack_80 = fStack_90;
+    uStack_88 = uStack_98;
+    fStack_90 = fStack_90 - fVar1;
+    uStack_98 = CONCAT44((float)(uStack_98 >> 0x20) - *(float *)((longlong)Location + 4),
+                         (float)uStack_98 - *(float *)Location);
+    uVar4 = FUN_140fba6a0(auStack_78,&uStack_98);
+    FUN_140fbf600(uVar4,&uStack_88);
+    fStack_80 = 0.0;
+    fStack_90 = fVar1 + *(float *)((longlong)self->CapsuleComponent + 0x420);
+    uStack_88 = uStack_88 & 0xffffffff00000000;
+    uStack_98 = uVar2;
+    FUN_1422a1a00(self,&uStack_98,&uStack_88,0,0,1);
+  }
+  return;
+}
+
+// MIAAISupporterBase:RestorePitchRoll   [adapter]
+// void RestorePitchRoll()
+// Source/MadeInAbyss/Private/MIAAISupporterBase.cpp line 62
+// Body RVA 0xC86550   Wrapper RVA 0xE17030
+// Uses public supporter configuration and UE navigation. Teleport selection, combat reactions and headlight timing may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAAISupporterBase__RestorePitchRoll(MIAAISupporterBase *self)
+
+{
+  undefined4 *puVar1;
+  undefined1 auVar2 [16];
+  undefined1 auVar3 [16];
+  float fVar4;
+  uint uVar5;
+  int iVar6;
+  undefined8 *puVar7;
+  longlong lVar8;
+  undefined **ppuVar9;
+  uint uVar10;
+  void *pvVar11;
+  void *pvVar12;
+  undefined8 uVar13;
+  undefined4 uVar14;
+  undefined4 uVar15;
+  undefined1 auStack_128 [32];
+  undefined1 uStack_108;
+  undefined4 uStack_100;
+  MIAAISupporterBase *pMStack_f8;
+  undefined8 uStack_f0;
+  MIAAISupporterBase *pMStack_e8;
+  float fStack_e0;
+  float fStack_dc;
+  float fStack_d8;
+  float fStack_d4;
+  float fStack_d0;
+  float fStack_cc;
+  longlong *plStack_c8;
+  int iStack_c0;
+  undefined1 auStack_b8 [8];
+  undefined8 uStack_b0;
+  undefined *puStack_a8;
+  undefined **ppuStack_98;
+  undefined *puStack_88;
+  MIAAISupporterBase *pMStack_80;
+  undefined4 uStack_78;
+  undefined4 uStack_74;
+  undefined4 uStack_70;
+  undefined4 uStack_6c;
+  undefined *puStack_68;
+  undefined **ppuStack_58;
+  undefined *puStack_48;
+  undefined8 uStack_40;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  ulonglong uStack_28;
+  
+  uStack_28 = _DAT_14463b1c8 ^ (ulonglong)auStack_128;
+  if ((self->field_0x5c & 8) != 0) goto LAB_140c8687f;
+  iVar6 = *(int *)&self->field_0xc;
+  if (iVar6 < _DAT_1447b8594) {
+    uVar10 = iVar6 >> 0x1f & 0xffff;
+    uVar5 = iVar6 + uVar10;
+    lVar8 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar5 >> 0x10) * 8) +
+            (longlong)(int)((uVar5 & 0xffff) - uVar10) * 0x18;
+  }
+  else {
+    lVar8 = 0;
+  }
+  uVar5 = *(uint *)(lVar8 + 8) >> 0x1d;
+  if ((uVar5 & 1) != 0) goto LAB_140c8687f;
+  pvVar12 = self->RootComponent;
+  if (pvVar12 == (void *)0x0) {
+    uVar14 = (undefined4)_DAT_144755ed8;
+    uVar15 = (undefined4)((ulonglong)_DAT_144755ed8 >> 0x20);
+    fStack_e0 = (float)_DAT_144755ee0;
+  }
+  else {
+    fVar4 = *(float *)((longlong)pvVar12 + 0x1c0);
+    pMStack_e8 = *(MIAAISupporterBase **)((longlong)pvVar12 + 0x1c0);
+    fStack_e0 = *(float *)((longlong)pvVar12 + 0x1c8);
+    fStack_dc = *(float *)((longlong)pvVar12 + 0x1cc);
+    auVar2._4_4_ = -(uint)(*(float *)((longlong)pvVar12 + 0x1c4) !=
+                          *(float *)((longlong)pvVar12 + 0x184));
+    auVar2._0_4_ = -(uint)(fVar4 != *(float *)((longlong)pvVar12 + 0x180));
+    auVar2._8_4_ = -(uint)(fStack_e0 != *(float *)((longlong)pvVar12 + 0x188));
+    auVar2._12_4_ = -(uint)(fStack_dc != *(float *)((longlong)pvVar12 + 0x18c));
+    iVar6 = movmskps(uVar5,auVar2);
+    pvVar11 = pvVar12;
+    if (iVar6 != 0) {
+      *(float *)((longlong)pvVar12 + 0x180) = fVar4;
+      *(float *)((longlong)pvVar12 + 0x184) = *(float *)((longlong)pvVar12 + 0x1c4);
+      *(float *)((longlong)pvVar12 + 0x188) = fStack_e0;
+      *(float *)((longlong)pvVar12 + 0x18c) = fStack_dc;
+      puVar7 = (undefined8 *)FUN_140fbf790(&pMStack_e8,&pMStack_f8);
+      *(undefined8 *)((longlong)pvVar12 + 400) = *puVar7;
+      *(undefined4 *)((longlong)pvVar12 + 0x198) = *(undefined4 *)(puVar7 + 1);
+      pvVar11 = self->RootComponent;
+    }
+    uVar14 = (undefined4)*(undefined8 *)((longlong)pvVar12 + 400);
+    uVar15 = (undefined4)((ulonglong)*(undefined8 *)((longlong)pvVar12 + 400) >> 0x20);
+    puVar1 = (undefined4 *)((longlong)pvVar12 + 0x198);
+    pvVar12 = pvVar11;
+    fStack_e0 = (float)*puVar1;
+  }
+  uStack_f0 = CONCAT44(uStack_f0._4_4_,fStack_e0);
+  pMStack_f8 = (MIAAISupporterBase *)CONCAT44(uVar15,uVar14);
+  pMStack_e8 = pMStack_f8;
+  if (pvVar12 != (void *)0x0) {
+    fStack_d8 = *(float *)((longlong)pvVar12 + 0x1c0);
+    fStack_d4 = *(float *)((longlong)pvVar12 + 0x1c4);
+    fStack_d0 = *(float *)((longlong)pvVar12 + 0x1c8);
+    fStack_cc = *(float *)((longlong)pvVar12 + 0x1cc);
+    auVar3._4_4_ = -(uint)(*(float *)((longlong)pvVar12 + 0x184) != fStack_d4);
+    auVar3._0_4_ = -(uint)(*(float *)((longlong)pvVar12 + 0x180) != fStack_d8);
+    auVar3._8_4_ = -(uint)(*(float *)((longlong)pvVar12 + 0x188) != fStack_d0);
+    auVar3._12_4_ = -(uint)(*(float *)((longlong)pvVar12 + 0x18c) != fStack_cc);
+    iVar6 = movmskps(fStack_e0,auVar3);
+    if (iVar6 != 0) {
+      *(float *)((longlong)pvVar12 + 0x180) = fStack_d8;
+      *(float *)((longlong)pvVar12 + 0x184) = fStack_d4;
+      *(float *)((longlong)pvVar12 + 0x188) = fStack_d0;
+      *(float *)((longlong)pvVar12 + 0x18c) = fStack_cc;
+      puVar7 = (undefined8 *)FUN_140fbf790(&fStack_d8,&pMStack_f8);
+      *(undefined8 *)((longlong)pvVar12 + 400) = *puVar7;
+      *(undefined4 *)((longlong)pvVar12 + 0x198) = *(undefined4 *)(puVar7 + 1);
+    }
+  }
+  *(undefined4 *)&self->field_0x958 = pMStack_e8._0_4_;
+  *(undefined4 *)&self->field_0x960 = pMStack_e8._0_4_;
+  *(undefined4 *)&self->field_0x95c = 0;
+  *(undefined4 *)&self->field_0x964 = 0;
+  *(undefined4 *)&self->field_0x968 = 0x3e99999a;
+  self->field_0x96c = 0;
+  *(float *)&self->field_0x980 = fStack_e0;
+  *(float *)&self->field_0x988 = fStack_e0;
+  *(undefined4 *)&self->field_0x984 = 0;
+  *(undefined4 *)&self->field_0x990 = 0x3e99999a;
+  *(undefined4 *)&self->field_0x98c = 0;
+  self->field_0x994 = 0;
+  lVar8 = (**(code **)(*(longlong *)self + 0x150))(self);
+  if (*(longlong *)(lVar8 + 0x188) == 0) {
+    uVar13 = *(undefined8 *)(lVar8 + 0x300);
+  }
+  else {
+    uVar13 = *(undefined8 *)(*(longlong *)(lVar8 + 0x188) + 0xc0);
+  }
+  puStack_48 = &UNK_1433474d8;
+  uStack_f0._0_4_ = (undefined4)uVar13;
+  uStack_f0._4_4_ = (undefined4)((ulonglong)uVar13 >> 0x20);
+  puStack_68 = &UNK_140c85710;
+  ppuStack_58 = (undefined **)0x0;
+  uStack_38 = (undefined4)uStack_f0;
+  uStack_34 = uStack_f0._4_4_;
+  plStack_c8 = (longlong *)0x0;
+  iStack_c0 = 0;
+  pMStack_f8 = self;
+  uStack_f0 = uVar13;
+  uStack_40 = self;
+  FUN_141212650(auStack_b8,0);
+  pMStack_80 = uStack_40;
+  puStack_88 = puStack_48;
+  puStack_a8 = puStack_68;
+  uStack_100 = _DAT_143343b90;
+  uStack_108 = 1;
+  uStack_b0 = 0;
+  ppuStack_98 = ppuStack_58;
+  uStack_78 = uStack_38;
+  uStack_74 = uStack_34;
+  uStack_70 = uStack_30;
+  uStack_6c = uStack_2c;
+  puStack_68 = (undefined *)0x0;
+  FUN_14288fea0(uVar13,&self->field_0x948,&plStack_c8,_DAT_1434c46cc);
+  if (puStack_a8 != (undefined *)0x0) {
+    ppuVar9 = &puStack_88;
+    if (ppuStack_98 != (undefined **)0x0) {
+      ppuVar9 = ppuStack_98;
+    }
+    (**(code **)(*ppuVar9 + 0x10))();
+  }
+  if (iStack_c0 == 0) {
+LAB_140c86852:
+    if (plStack_c8 != (longlong *)0x0) {
+      FUN_140f3d0b0();
+    }
+  }
+  else {
+    if (plStack_c8 != (longlong *)0x0) {
+      (**(code **)(*plStack_c8 + 0x38))(plStack_c8,0);
+      if (plStack_c8 != (longlong *)0x0) {
+        plStack_c8 = (longlong *)FUN_140f42590(plStack_c8,0,0);
+      }
+      iStack_c0 = 0;
+      goto LAB_140c86852;
+    }
+    if (iStack_c0 == 0) goto LAB_140c86852;
+  }
+  if (puStack_68 != (undefined *)0x0) {
+    ppuVar9 = &puStack_48;
+    if (ppuStack_58 != (undefined **)0x0) {
+      ppuVar9 = ppuStack_58;
+    }
+    (**(code **)(*ppuVar9 + 0x10))();
+  }
+LAB_140c8687f:
+  FUN_14327c220(uStack_28 ^ (ulonglong)auStack_128);
+  return;
+}

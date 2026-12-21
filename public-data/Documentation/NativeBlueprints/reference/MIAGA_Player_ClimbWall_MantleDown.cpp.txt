@@ -1,0 +1,172 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGA_Player_ClimbWall_MantleDown:OnMontageFailed   [adapter]
+// void OnMontageFailed()
+// Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall_MantleDown.cpp line 26
+// Body RVA 0xCB5030   Wrapper RVA 0xE6E320
+// Translates shared completion and failure paths through the Gameplay Ability System. Native montage binding and ledge checks are approximate. This address serves 2 catalog entries. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void MIAGA_Player_ClimbWall_MantleDown__OnMontageFailed(MIAGA_Player_ClimbWall_MantleDown *self)
+
+{
+  self->field_0x550 = 1;
+                    /* WARNING: Could not recover jumptable at 0x000140cb503a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*(longlong *)self + 0x3f8))();
+  return;
+}
+
+// MIAGA_Player_ClimbWall_MantleDown:OnMontageFinished   [adapter]
+// void OnMontageFinished()
+// Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall_MantleDown.cpp line 19
+// Body RVA 0xCB5050   Wrapper RVA 0xE6E340
+// Translates shared completion and failure paths through the Gameplay Ability System. Native montage binding and ledge checks are approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output. The multiplayer update uses the available ability set. Retail ability activation is unverified.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGA_Player_ClimbWall_MantleDown__OnMontageFinished(MIAGA_Player_ClimbWall_MantleDown *self)
+
+{
+  char cVar1;
+  ulonglong Tag;
+  int iStackX_c;
+  
+  cVar1 = func_0x000140d0f150(self->RefPlayer);
+  Tag = _DAT_14466bf20;
+  if (cVar1 == '\0') {
+    Tag = _DAT_14466be88;
+  }
+  else {
+    self->field_0x550 = 1;
+  }
+  cVar1 = func_0x00014103b690(Tag & 0xffffffff,0);
+  iStackX_c = (int)(Tag >> 0x20);
+  if (cVar1 == '\0' || iStackX_c != 0) {
+    (**(code **)(*(longlong *)self + 0x3f8))(self);
+    MIACharacterBase__TryActivateAbilityByTag(self->RefPlayer,Tag);
+  }
+  return;
+}
+
+// MIAGA_Player_ClimbWall_MantleDown:OnMoveToFailed   [adapter]
+// void OnMoveToFailed()
+// Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall_MantleDown.cpp line 15
+// Body RVA 0xCB5030   Wrapper RVA 0xE6E320
+// Translates shared completion and failure paths through the Gameplay Ability System. Native montage binding and ledge checks are approximate. Shared implementation typed as MIAGA_Player_ClimbWall_MantleDown:OnMontageFailed. Review this method’s own wrapper. This address serves 2 catalog entries. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void MIAGA_Player_ClimbWall_MantleDown__OnMontageFailed(MIAGA_Player_ClimbWall_MantleDown *self)
+
+{
+  self->field_0x550 = 1;
+                    /* WARNING: Could not recover jumptable at 0x000140cb503a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*(longlong *)self + 0x3f8))();
+  return;
+}
+
+// MIAGA_Player_ClimbWall_MantleDown:OnMoveToFinished   [adapter]
+// void OnMoveToFinished()
+// Source/MadeInAbyss/Private/MIAGA_Player_ClimbWall_MantleDown.cpp line 9
+// Body RVA 0xCB50D0   Wrapper RVA 0xE6E360
+// Translates shared completion and failure paths through the Gameplay Ability System. Native montage binding and ledge checks are approximate. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGA_Player_ClimbWall_MantleDown__OnMoveToFinished(MIAGA_Player_ClimbWall_MantleDown *self)
+
+{
+  int iVar1;
+  void *pvVar2;
+  char cVar3;
+  byte bVar4;
+  int iVar5;
+  longlong lVar6;
+  longlong *plVar7;
+  undefined8 uVar8;
+  int iVar9;
+  longlong *plVar10;
+  undefined1 *puVar11;
+  longlong lVar12;
+  int iVar13;
+  undefined1 auStack_a8 [32];
+  undefined1 auStack_88 [64];
+  undefined1 *puStack_48;
+  int iStack_40;
+  undefined4 uStack_3c;
+  ulonglong uStack_38;
+  undefined8 uStack_30;
+  
+  uStack_30 = 0x140cb50de;
+  FUN_140cb4dc0(self);
+  pvVar2 = self->RefClimbWallComponent;
+  plVar10 = (longlong *)((longlong)pvVar2 + 0x178);
+  uStack_38 = _DAT_14463b1c8 ^ (ulonglong)auStack_a8;
+  iVar5 = *(int *)((longlong)pvVar2 + 0x180);
+  if (0 < iVar5) {
+    iVar13 = 0;
+    lVar12 = *plVar10;
+    puStack_48 = (undefined1 *)0x0;
+    iStack_40 = iVar5;
+    if (iVar5 == 0) {
+      uStack_3c = 4;
+    }
+    else {
+      FUN_140660490(auStack_88,iVar5,0);
+      puVar11 = auStack_88;
+      if (puStack_48 != (undefined1 *)0x0) {
+        puVar11 = puStack_48;
+      }
+      func_0x000143281ac9(puVar11,lVar12,(longlong)iVar5 << 4);
+    }
+    while ((-1 < iVar13 && (iVar13 < iStack_40))) {
+      lVar12 = (longlong)iVar13 * 0x10;
+      puVar11 = auStack_88;
+      if (puStack_48 != (undefined1 *)0x0) {
+        puVar11 = puStack_48;
+      }
+      puVar11 = puVar11 + lVar12;
+      cVar3 = func_0x00014103b690(*(undefined4 *)(puVar11 + 8),0);
+      if (((*(int *)(puVar11 + 0xc) == 0 && cVar3 != '\0') ||
+          (lVar6 = func_0x0001412147f0(puVar11), lVar6 == 0)) ||
+         (lVar6 = func_0x0001411f7cc0(lVar6,*(undefined8 *)(puVar11 + 8)), lVar6 == 0)) {
+        puVar11 = auStack_88;
+        if (puStack_48 != (undefined1 *)0x0) {
+          puVar11 = puStack_48;
+        }
+        puVar11 = puVar11 + lVar12;
+        iVar5 = *(int *)(puVar11 + 0xc);
+        bVar4 = func_0x00014103b690(*(undefined4 *)(puVar11 + 8),0);
+        if (((iVar5 == 0 & bVar4) != 0) || (lVar12 = func_0x000141214850(puVar11), lVar12 == 0)) {
+          iVar5 = FUN_140650d70(plVar10);
+          if (iVar5 != -1) {
+            iVar1 = *(int *)((longlong)pvVar2 + 0x180);
+            iVar9 = (iVar1 - iVar5) + -1;
+            if (0 < iVar9) {
+              iVar9 = 1;
+            }
+            if (iVar9 != 0) {
+              func_0x000143281ac9((longlong)iVar5 * 0x10 + *plVar10,
+                                  (longlong)(iVar1 - iVar9) * 0x10 + *plVar10,(longlong)iVar9 << 4);
+              iVar1 = *(int *)((longlong)pvVar2 + 0x180);
+            }
+            *(int *)((longlong)pvVar2 + 0x180) = iVar1 + -1;
+            FUN_1405edd90(plVar10);
+          }
+        }
+        iVar13 = iVar13 + 1;
+      }
+      else {
+        puVar11 = auStack_88;
+        if (puStack_48 != (undefined1 *)0x0) {
+          puVar11 = puStack_48;
+        }
+        plVar7 = (longlong *)func_0x0001412147f0(puVar11 + lVar12);
+        uVar8 = FUN_1411f7cd0(plVar7,*(undefined8 *)(puVar11 + lVar12 + 8));
+        (**(code **)(*plVar7 + 0x210))(plVar7,uVar8,0);
+        iVar13 = iVar13 + 1;
+      }
+    }
+    if (puStack_48 != (undefined1 *)0x0) {
+      FUN_140f3d0b0();
+    }
+  }
+  FUN_14327c220(uStack_38 ^ (ulonglong)auStack_a8);
+  return;
+}

@@ -1,0 +1,220 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// AccessoryCursor:GetFocus   [reconstructed]
+// void GetFocus(ECostumePart& OutPart, int32& OutIndex)
+// Source/MadeInAbyss/Private/AccessoryCursor.cpp line 37
+// Body RVA 0xDDFEC0   Wrapper RVA 0xDF7130
+// Translated from static evidence. Execution in the retail game is unverified.
+void AccessoryCursor__GetFocus(AccessoryCursor *self,uchar *OutPart,int *OutIndex)
+
+{
+  *OutPart = self->field_0x50;
+  *OutIndex = *(int *)&self->field_0x54;
+  return;
+}
+
+// AccessoryCursor:Initialize   [reconstructed]
+// void Initialize(const FMIAEquipCostume InCostume)
+// Source/MadeInAbyss/Private/AccessoryCursor.cpp line 29
+// Body RVA 0xDDFED0   Wrapper RVA 0xDF7210
+// Translated from static evidence. Execution in the retail game is unverified.
+void AccessoryCursor__Initialize(AccessoryCursor *self,void *InCostume)
+
+{
+  undefined1 *puVar1;
+  longlong *plVar2;
+  undefined1 *puVar3;
+  undefined8 uVar4;
+  longlong lVar5;
+  int iVar6;
+  uint uVar7;
+  
+  uVar7 = 0;
+  puVar1 = &self->field_0x28;
+  if (puVar1 != InCostume) {
+    iVar6 = *(int *)((longlong)InCostume + 8);
+    uVar4 = *(undefined8 *)InCostume;
+    *(int *)&self->field_0x30 = iVar6;
+    if ((iVar6 == 0) && (*(int *)&self->field_0x34 == 0)) {
+      *(undefined4 *)&self->field_0x34 = 0;
+    }
+    else {
+      FUN_1406c5e50(puVar1,iVar6);
+      func_0x000143281ac9(*(undefined8 *)puVar1,uVar4,(longlong)iVar6 << 2);
+    }
+  }
+  plVar2 = (longlong *)((longlong)InCostume + 0x10);
+  puVar3 = &self->field_0x38;
+  if ((longlong *)puVar3 != plVar2) {
+    iVar6 = *(int *)((longlong)InCostume + 0x18);
+    lVar5 = *plVar2;
+    *(int *)&self->field_0x40 = iVar6;
+    if ((iVar6 == 0) && (*(int *)&self->field_0x44 == 0)) {
+      *(undefined4 *)&self->field_0x44 = 0;
+    }
+    else {
+      FUN_1407739d0(puVar3,iVar6);
+      func_0x000143281ac9(*(undefined8 *)puVar3,lVar5,(longlong)iVar6 * 0xc);
+    }
+  }
+  *(undefined8 *)&self->field_0x48 = 0xffffffffffffffff;
+  *(undefined8 *)&self->field_0x50 = 0;
+  if (0 < *(int *)&self->field_0x30) {
+    do {
+      iVar6 = FUN_140ddcb50(puVar1,uVar7 & 0xff);
+      if ((0 < iVar6) && (*(uint *)&self->field_0x48 = uVar7, *(int *)&self->field_0x4c == -1)) {
+        *(uint *)&self->field_0x4c = uVar7;
+      }
+      uVar7 = uVar7 + 1;
+    } while ((int)uVar7 < *(int *)&self->field_0x30);
+    if (*(int *)&self->field_0x4c != -1) {
+      *(int *)&self->field_0x50 = *(int *)&self->field_0x4c;
+    }
+  }
+  if (*plVar2 != 0) {
+    FUN_140f3d0b0();
+  }
+  lVar5 = *(longlong *)InCostume;
+  if (lVar5 == 0) {
+    return;
+  }
+  if (lVar5 != 0) {
+    if (plRam0000000144775f70 == (longlong *)0x0) {
+      FUN_140f3d730();
+    }
+    (**(code **)(*plRam0000000144775f70 + 0x30))(plRam0000000144775f70,lVar5);
+  }
+  return;
+}
+
+// AccessoryCursor:NextPart   [reconstructed]
+// bool NextPart(const bool IsLoop)
+// Source/MadeInAbyss/Private/AccessoryCursor.cpp line 25
+// Body RVA 0xDE0020   Wrapper RVA 0xDF7350
+// Translated from static evidence. Execution in the retail game is unverified.
+bool AccessoryCursor__NextPart(AccessoryCursor *self,bool IsLoop)
+
+{
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  
+  if ((*(int *)&self->field_0x48 != *(int *)&self->field_0x4c) &&
+     ((IsLoop || (*(int *)&self->field_0x48 != *(int *)&self->field_0x50)))) {
+    iVar1 = *(int *)&self->field_0x30;
+    iVar3 = 0;
+    if (iVar1 < 1) {
+      return false;
+    }
+    while( true ) {
+      *(int *)&self->field_0x50 = *(int *)&self->field_0x50 + 1;
+      uVar2 = *(uint *)&self->field_0x50;
+      if (iVar1 <= (int)uVar2) {
+        *(undefined4 *)&self->field_0x50 = 0;
+        uVar2 = 0;
+      }
+      iVar1 = FUN_140ddcb50(&self->field_0x28,uVar2 & 0xff);
+      if (0 < iVar1) break;
+      iVar1 = *(int *)&self->field_0x30;
+      iVar3 = iVar3 + 1;
+      if (iVar1 <= iVar3) {
+        return false;
+      }
+    }
+    if (iVar1 <= *(int *)&self->field_0x54) {
+      *(int *)&self->field_0x54 = iVar1 + -1;
+    }
+    return true;
+  }
+  return false;
+}
+
+// AccessoryCursor:NextSlot   [reconstructed]
+// bool NextSlot(const bool IsLoop)
+// Source/MadeInAbyss/Private/AccessoryCursor.cpp line 18
+// Body RVA 0xDE00C0   Wrapper RVA 0xDF73E0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool AccessoryCursor__NextSlot(AccessoryCursor *self,bool IsLoop)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = FUN_140ddcb50(&self->field_0x28);
+  if ((1 < iVar1) && ((IsLoop || (*(int *)&self->field_0x54 < iVar1 + -1)))) {
+    *(int *)&self->field_0x54 = *(int *)&self->field_0x54 + 1;
+    iVar2 = *(int *)&self->field_0x54;
+    if (iVar1 <= iVar2) {
+      iVar2 = 0;
+    }
+    *(int *)&self->field_0x54 = iVar2;
+    return true;
+  }
+  return false;
+}
+
+// AccessoryCursor:PrevPart   [reconstructed]
+// bool PrevPart(const bool IsLoop)
+// Source/MadeInAbyss/Private/AccessoryCursor.cpp line 14
+// Body RVA 0xDE0120   Wrapper RVA 0xDF7470
+// Translated from static evidence. Execution in the retail game is unverified.
+bool AccessoryCursor__PrevPart(AccessoryCursor *self,bool IsLoop)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  
+  if ((*(int *)&self->field_0x48 != *(int *)&self->field_0x4c) &&
+     ((IsLoop || (*(int *)&self->field_0x4c != *(int *)&self->field_0x50)))) {
+    iVar2 = *(int *)&self->field_0x30;
+    iVar3 = 0;
+    if (iVar2 < 1) {
+      return false;
+    }
+    while( true ) {
+      uVar1 = *(int *)&self->field_0x50 - 1;
+      *(uint *)&self->field_0x50 = uVar1;
+      if ((int)uVar1 < 0) {
+        uVar1 = iVar2 - 1;
+        *(uint *)&self->field_0x50 = uVar1;
+      }
+      iVar2 = FUN_140ddcb50(&self->field_0x28,uVar1 & 0xff);
+      if (0 < iVar2) break;
+      iVar2 = *(int *)&self->field_0x30;
+      iVar3 = iVar3 + 1;
+      if (iVar2 <= iVar3) {
+        return false;
+      }
+    }
+    if (iVar2 <= *(int *)&self->field_0x54) {
+      *(int *)&self->field_0x54 = iVar2 + -1;
+    }
+    return true;
+  }
+  return false;
+}
+
+// AccessoryCursor:PrevSlot   [reconstructed]
+// bool PrevSlot(const bool IsLoop)
+// Source/MadeInAbyss/Private/AccessoryCursor.cpp line 7
+// Body RVA 0xDE01C0   Wrapper RVA 0xDF7500
+// Translated from static evidence. Execution in the retail game is unverified.
+bool AccessoryCursor__PrevSlot(AccessoryCursor *self,bool IsLoop)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  
+  iVar2 = FUN_140ddcb50(&self->field_0x28,self->field_0x50);
+  if ((1 < iVar2) && ((IsLoop || (0 < *(int *)&self->field_0x54)))) {
+    puVar1 = &self->field_0x54;
+    *(int *)puVar1 = *(int *)puVar1 + -1;
+    if (*(int *)puVar1 < 0) {
+      *(int *)&self->field_0x54 = iVar2 + -1;
+    }
+    return true;
+  }
+  return false;
+}

@@ -64,7 +64,7 @@ Attacker + target + collision component
   → FMIADamageType output
 ```
 
-[MIABattleFunctionLibrary](../reference/MadeInAbyss/MIABattleFunctionLibrary.md) declares that type flow. Calculating an attack result is not proof that damage has already been applied. The native stubs do not describe the surrounding combat/ability pipeline.
+[MIABattleFunctionLibrary](../reference/MadeInAbyss/MIABattleFunctionLibrary.md) declares that type flow. Calculating an attack result does not establish that damage was applied. The recovered editor adapters leave some combat modifiers incomplete, so check the method's evidence and the surrounding ability pipeline.
 
 For an already valid gameplay effect container, [MIABlueprintLibrary.AddTargetsToEffectContainerSpec](../reference/MadeInAbyss/MIABlueprintLibrary.md#fn-addtargetstoeffectcontainerspec) returns a container value that can feed [ApplyExternalEffectContainerSpec](../reference/MadeInAbyss/MIABlueprintLibrary.md#fn-applyexternaleffectcontainerspec). Constructing the underlying valid effect specs still requires the relevant game assets and ability context; an empty struct is not a complete combat effect.
 
@@ -90,7 +90,7 @@ PlayLoadingScreen(bPlayUntilStopped, PlayTime)
 StopLoadingScreen()
 ```
 
-The names and parameters suggest a start/stop relationship, but the native implementation here is a stub. Use the game’s established loading sequence to determine when these are appropriate. This API is not a replacement for creating and displaying a regular UMG note widget.
+The SDK includes an editor preview implementation of these calls. Use the game’s established loading sequence to determine when they are appropriate, and test changes in context. This API does not replace a regular UMG note widget.
 
 ## Find adjacent function families
 

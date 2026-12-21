@@ -1,0 +1,12 @@
+﻿Base method,Override,Source,Line
+MIAAICharacterBase:GetDamageMontageAndSection,MIAEnemyBase:GetDamageMontageAndSection,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,339
+MIAAICharacterBase:RestartAI,MIAEnemyBase:RestartAI,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,322
+MIACharacterBase:GetHealth,MIAAICharacterBase:GetHealth,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,246
+MIACharacterBase:GetHealth,MIAPlayerBase:GetHealth,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,432
+MIACharacterBase:GetIsDead,MIAAICharacterBase:GetIsDead,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,254
+MIACharacterBase:GetIsDead,MIAPlayerBase:GetIsDead,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,440
+MIACharacterBase:GetMaxHealth,MIAAICharacterBase:GetMaxHealth,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,250
+MIACharacterBase:GetMaxHealth,MIAPlayerBase:GetMaxHealth,Source/MadeInAbyss/Private/MIAPlayerBase.cpp,436
+MIACharacterBase:SetHealth,MIAAICharacterBase:SetHealth,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,258
+MIACharacterBase:SetHealth,MIAEnemyBase:SetHealth,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,329
+MIACharacterBase:SetHide,MIAAICharacterBase:SetHide,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,265

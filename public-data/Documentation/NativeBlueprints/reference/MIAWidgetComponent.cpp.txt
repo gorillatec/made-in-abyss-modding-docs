@@ -1,0 +1,56 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAWidgetComponent:IsInScreen   [reconstructed]
+// bool IsInScreen(float screenSizeOffsetX, float screenSizeOffsetY)
+// Source/MadeInAbyss/Private/MIAWidgetComponent.cpp line 13
+// Body RVA 0xD4B6E0   Wrapper RVA 0xEEC920
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAWidgetComponent__IsInScreen
+               (MIAWidgetComponent *self,float screenSizeOffsetX,float screenSizeOffsetY)
+
+{
+  float fVar1;
+  float fVar2;
+  char cVar3;
+  longlong lVar4;
+  longlong lVar5;
+  int aiStackX_20 [2];
+  int aiStack_48 [2];
+  float fStack_40;
+  float fStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  
+  lVar4 = FUN_1424f35f0(self,0);
+  if (lVar4 != 0) {
+    uStack_38 = *(undefined4 *)&self->field_0x1d0;
+    uStack_34 = *(undefined4 *)&self->field_0x1d4;
+    uStack_30 = *(undefined4 *)&self->field_0x1d8;
+    cVar3 = FUN_142501d30(lVar4,&uStack_38,&fStack_40,0);
+    if (cVar3 != '\0') {
+      lVar5 = func_0x000142054640(self);
+      if (lVar5 == 0) {
+        fVar1 = _DAT_144755ec4;
+        fVar2 = _DAT_144755ec0;
+      }
+      else {
+        fVar1 = *(float *)(lVar5 + 0x94);
+        fVar2 = *(float *)(lVar5 + 0x90);
+      }
+      fStack_3c = fVar1 + fStack_3c;
+      fStack_40 = fStack_40 + fVar2;
+      if ((0.0 <= fStack_40) && (0.0 <= fStack_3c)) {
+        FUN_14273ae80(lVar4,aiStack_48,aiStackX_20);
+        if ((fStack_40 <= (float)aiStack_48[0] + screenSizeOffsetX) &&
+           (fStack_3c <= (float)aiStackX_20[0] + screenSizeOffsetY)) {
+          return true;
+        }
+      }
+    }
+  }
+  return false;
+}

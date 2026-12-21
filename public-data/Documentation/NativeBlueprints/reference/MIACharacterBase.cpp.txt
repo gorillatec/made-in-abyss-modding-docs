@@ -1,0 +1,806 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIACharacterBase:AddGameplayTag   [existing]
+// void AddGameplayTag(FGameplayTag Tag)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 373
+// Body RVA 0xCF9D90   Wrapper RVA 0xE33100
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIAEnemyBase__AddGameplayTag(MIAEnemyBase *self,longlong Tag)
+
+{
+  longlong alStackX_10 [3];
+  
+  alStackX_10[0] = Tag;
+  FUN_142185f00(&self->field_0x510,alStackX_10);
+  return;
+}
+
+// MIACharacterBase:AddGameplayTags   [reconstructed]
+// void AddGameplayTags(const FGameplayTagContainer& TagContainer)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 369
+// Body RVA 0xCF9DF0   Wrapper RVA 0xE33190
+// 
+void MIACharacterBase__AddGameplayTags(MIACharacterBase *self,void *TagContainer)
+
+{
+  longlong lVar1;
+  uint uVar2;
+  longlong lVar3;
+  
+  uVar2 = *(int *)&self->field_0x518 + *(int *)((longlong)TagContainer + 8);
+  if (*(int *)&self->field_0x51c < (int)uVar2) {
+    FUN_140660ed0(&self->field_0x510,(ulonglong)uVar2);
+  }
+  uVar2 = *(int *)((longlong)TagContainer + 0x18) + *(int *)&self->field_0x528;
+  if (*(int *)&self->field_0x52c < (int)uVar2) {
+    FUN_140660ed0(&self->field_0x520,(ulonglong)uVar2);
+  }
+  lVar3 = *(longlong *)TagContainer;
+  lVar1 = lVar3 + (longlong)*(int *)((longlong)TagContainer + 8) * 8;
+  for (; lVar3 != lVar1; lVar3 = lVar3 + 8) {
+    FUN_14073c610(&self->field_0x510,lVar3);
+  }
+  lVar3 = *(longlong *)((longlong)TagContainer + 0x10);
+  lVar1 = lVar3 + (longlong)*(int *)((longlong)TagContainer + 0x18) * 8;
+  for (; lVar3 != lVar1; lVar3 = lVar3 + 8) {
+    FUN_14073c610(&self->field_0x520,lVar3);
+  }
+  return;
+}
+
+// MIACharacterBase:BindByTrap   [reconstructed]
+// bool BindByTrap(ETrapType TrapType, float& BindTime)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 364
+// Body RVA 0xCFA790   Wrapper RVA 0xE33250
+// 
+bool MIACharacterBase__BindByTrap(MIACharacterBase *self,uchar TrapType,float *BindTime)
+
+{
+  longlong lVar1;
+  char cVar2;
+  undefined8 uVar3;
+  uchar auStack_18 [4];
+  float fStack_14;
+  char cStack_10;
+  
+  lVar1 = *(longlong *)self;
+  *BindTime = 0.0;
+  cVar2 = (**(code **)(lVar1 + 0x980))();
+  if (cVar2 == '\0') {
+    return false;
+  }
+  fStack_14 = *BindTime;
+  lVar1 = *(longlong *)self;
+  cStack_10 = '\0';
+  auStack_18[0] = TrapType;
+  uVar3 = FUN_1411f7cd0(self,uRam0000000144677340);
+  (**(code **)(lVar1 + 0x210))(self,uVar3,auStack_18);
+  *BindTime = fStack_14;
+  return cStack_10 != '\0';
+}
+
+// MIACharacterBase:BranchHasAnyMatchingGameplayTags   [existing]
+// void BranchHasAnyMatchingGameplayTags(EMIAErrorCodeEnum& OutPin, const FGameplayTagContainer TagContainer)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 359
+// Body RVA 0xCFA7F0   Wrapper RVA 0xE33330
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIACharacterBase__BranchHasAnyMatchingGameplayTags
+               (MIACharacterBase *self,uchar *OutPin,void *TagContainer)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_142189df0(&self->field_0x4c0,TagContainer);
+  *OutPin = cVar1 == '\0';
+  if (*(longlong *)((longlong)TagContainer + 0x10) != 0) {
+    FUN_140f3d0b0(*(longlong *)((longlong)TagContainer + 0x10));
+  }
+  if (*(longlong *)TagContainer != 0) {
+    FUN_140f3d0b0(*(longlong *)TagContainer);
+  }
+  return;
+}
+
+// MIACharacterBase:DisableFootIK   [reconstructed]
+// void DisableFootIK(bool bDisable)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 334
+// Body RVA 0xE31D20   Wrapper RVA 0xE33840
+// No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void MIACharacterBase__DisableFootIK(MIACharacterBase *self,bool bDisable)
+
+{
+  int *piVar1;
+  
+  if (self->FootIKComponent == (void *)0x0) {
+    return;
+  }
+  piVar1 = (int *)((longlong)self->FootIKComponent + 0x104);
+  *piVar1 = *piVar1 + (uint)!bDisable * 2 + -1;
+  return;
+}
+
+// MIACharacterBase:GetHealth   [existing]
+// float GetHealth() const
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 270
+// Body RVA 0xC7EC70   Wrapper RVA 0xE33F40
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+float MIAEnemyBase__GetHealth(MIAEnemyBase *self)
+
+{
+  return *(float *)&self->field_0x75c;
+}
+
+// MIACharacterBase:GetIsDead   [existing]
+// bool GetIsDead() const
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 265
+// Body RVA 0xC7EC80   Wrapper RVA 0xE33F80
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. This address serves 2 catalog entries.
+bool MIAEnemyBase__GetIsDead(MIAEnemyBase *self)
+
+{
+  return *(float *)&self->field_0x75c <= 0.0;
+}
+
+// MIACharacterBase:GetMaxHealth   [existing]
+// float GetMaxHealth() const
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 248
+// Body RVA 0xC7EDB0   Wrapper RVA 0xE340A0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+float MIAEnemyBase__GetMaxHealth(MIAEnemyBase *self)
+
+{
+  return *(float *)&self->field_0x760;
+}
+
+// MIACharacterBase:GetShotTargetClosestLocation   [adapter]
+// FVector GetShotTargetClosestLocation(const AActor* Shooter, const bool bWeak) const
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 214
+// Body RVA 0xCFCC90   Wrapper RVA 0xE34290
+// Uses editor mesh bounds, collision and available animation instance. Private weak-point sockets may differ. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIACharacterBase__GetShotTargetClosestLocation
+                 (MIACharacterBase *self,void *resultBuffer,void *Shooter,bool bWeak)
+
+{
+  undefined8 uVar1;
+  void *pvVar2;
+  longlong lVar3;
+  float *pfVar4;
+  undefined8 *puVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
+  undefined4 uVar9;
+  undefined4 uVar10;
+  undefined8 uStack_58;
+  undefined4 uStack_50;
+  undefined8 uStack_48;
+  undefined4 uStack_40;
+  float *pfStack_38;
+  undefined8 uStack_30;
+  
+  pvVar2 = self->RootComponent;
+  if (pvVar2 == (void *)0x0) {
+    puVar5 = &uStack_48;
+    uStack_48 = _DAT_144755ec8;
+    uStack_40 = _DAT_144755ed0;
+  }
+  else {
+    puVar5 = &uStack_58;
+    uStack_50 = *(undefined4 *)((longlong)pvVar2 + 0x1d8);
+    uStack_58 = *(undefined8 *)((longlong)pvVar2 + 0x1d0);
+  }
+  uVar1 = *puVar5;
+  uVar9 = (undefined4)uVar1;
+  uVar10 = (undefined4)((ulonglong)uVar1 >> 0x20);
+  fVar6 = *(float *)(puVar5 + 1);
+  lVar3 = (**(code **)(*(longlong *)self + 0x150))();
+  if (lVar3 == 0) {
+    *(undefined8 *)resultBuffer = uVar1;
+    *(float *)((longlong)resultBuffer + 8) = fVar6;
+  }
+  else {
+    pfStack_38 = (float *)0x0;
+    uStack_30 = 0;
+    (**(code **)(*(longlong *)self + 0x898))(self,&pfStack_38,0);
+    if ((int)uStack_30 == 0) {
+      *(undefined8 *)resultBuffer = uVar1;
+      *(float *)((longlong)resultBuffer + 8) = fVar6;
+    }
+    else {
+      lVar3 = *(longlong *)((longlong)Shooter + 0x130);
+      if (lVar3 == 0) {
+        uStack_58 = _DAT_144755ec8;
+        uStack_50 = _DAT_144755ed0;
+      }
+      else {
+        uStack_58 = *(undefined8 *)(lVar3 + 0x1d0);
+        uStack_50 = *(undefined4 *)(lVar3 + 0x1d8);
+      }
+      if (pfStack_38 != pfStack_38 + (longlong)(int)uStack_30 * 3) {
+        uStack_48._4_4_ = (float)((ulonglong)uStack_58 >> 0x20);
+        uStack_48._0_4_ = (float)uStack_58;
+        pfVar4 = pfStack_38;
+        fVar8 = _DAT_1433bf22c;
+        do {
+          fVar7 = SQRT((uStack_48._4_4_ - pfVar4[1]) * (uStack_48._4_4_ - pfVar4[1]) +
+                       ((float)uStack_48 - *pfVar4) * ((float)uStack_48 - *pfVar4));
+          if (fVar7 < fVar8) {
+            uVar9 = (undefined4)*(undefined8 *)pfVar4;
+            uVar10 = (undefined4)((ulonglong)*(undefined8 *)pfVar4 >> 0x20);
+            fVar6 = pfVar4[2];
+            fVar8 = fVar7;
+          }
+          pfVar4 = pfVar4 + 3;
+        } while (pfVar4 != pfStack_38 + (longlong)(int)uStack_30 * 3);
+      }
+      *(ulonglong *)resultBuffer = CONCAT44(uVar10,uVar9);
+      *(float *)((longlong)resultBuffer + 8) = fVar6;
+      uStack_48 = uStack_58;
+    }
+    if (pfStack_38 != (float *)0x0) {
+      FUN_140f3d0b0(pfStack_38);
+    }
+  }
+  return resultBuffer;
+}
+
+// MIACharacterBase:GetUnderLocation   [existing]
+// FVector GetUnderLocation() const
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 206
+// Body RVA 0x987694   Wrapper RVA 0xE34370
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void * MIACharacterBase__GetUnderLocation(MIACharacterBase *self,void *resultBuffer)
+
+{
+  void *pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x000140987697. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = (void *)(*(code *)**(undefined8 **)self)();
+  return pvVar1;
+}
+
+// MIACharacterBase:HasAnyMatchingGameplayTags   [existing]
+// bool HasAnyMatchingGameplayTags(const FGameplayTagContainer& TagContainer) const
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 202
+// Body RVA 0x11F5810   Wrapper RVA 0xE343C0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIACharacterBase__HasAnyMatchingGameplayTags(MIACharacterBase *self,void *TagContainer)
+
+{
+  int *piVar1;
+  undefined8 *in_0;
+  undefined1 uVar2;
+  uint uVar3;
+  int iVar4;
+  undefined4 *puVar5;
+  uint uVar6;
+  longlong lVar7;
+  ulonglong uVar8;
+  uint uVar9;
+  uint *puVar10;
+  ulonglong uVar11;
+  longlong lVar12;
+  undefined1 auStack_188 [32];
+  undefined1 uStack_168;
+  undefined1 uStack_167;
+  undefined1 auStack_166 [6];
+  longlong lStack_160;
+  undefined8 *puStack_158;
+  undefined8 uStack_150;
+  longlong lStack_148;
+  undefined8 uStack_140;
+  undefined4 auStack_130 [2];
+  longlong lStack_128;
+  undefined4 *puStack_120;
+  longlong lStack_118;
+  undefined4 **ppuStack_110;
+  longlong lStack_108;
+  undefined8 uStack_c0;
+  undefined1 auStack_78 [40];
+  longlong lStack_50;
+  undefined8 uStack_48;
+  undefined1 uStack_40;
+  undefined4 uStack_3c;
+  ulonglong uStack_38;
+  
+  uVar9 = _DAT_1447b8268;
+  uStack_38 = _DAT_14463b1c8 ^ (ulonglong)auStack_188;
+  iVar4 = *(int *)&self->field_0xc;
+  if (iVar4 < _DAT_1447b8594) {
+    uVar6 = iVar4 >> 0x1f & 0xffff;
+    uVar3 = iVar4 + uVar6;
+    lVar7 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar3 >> 0x10) * 8) +
+            (longlong)(int)((uVar3 & 0xffff) - uVar6) * 0x18;
+  }
+  else {
+    lVar7 = 0;
+  }
+  if ((*(int *)(lVar7 + 0xc) == 0) && ((*(byte *)(lVar7 + 0xb) & 1) == 0)) {
+    if (_DAT_1447b8278 == 0) {
+      lVar12 = (longlong)(int)_DAT_1447b8268;
+      _DAT_1447b8268 = _DAT_1447b8268 + 1;
+      if (_DAT_1447b826c < (int)_DAT_1447b8268) {
+        FUN_140660910(&DAT_1447b8260,uVar9);
+      }
+      puVar5 = (undefined4 *)(lVar12 * 0x50 + _DAT_1447b8260);
+      *puVar5 = 0xffffffff;
+      *(undefined8 *)(puVar5 + 2) = 0;
+      *(undefined8 *)(puVar5 + 4) = 0;
+      *(undefined8 *)(puVar5 + 6) = 0;
+      *(undefined8 *)(puVar5 + 8) = 0;
+      *(undefined8 *)(puVar5 + 10) = 0;
+      *(undefined8 *)(puVar5 + 0xc) = 0;
+      *(undefined8 *)(puVar5 + 0xe) = 0;
+      *(undefined8 *)(puVar5 + 0x10) = 0;
+      *(undefined1 *)(puVar5 + 0x12) = 0;
+    }
+    else {
+      uVar9 = *(uint *)(_DAT_1447b8270 + -4 + (longlong)_DAT_1447b8278 * 4);
+      _DAT_1447b8278 = _DAT_1447b8278 + -1;
+    }
+    *(int *)((longlong)(int)uVar9 * 0x50 + _DAT_1447b8260) = iVar4;
+    _DAT_1447b8280 = _DAT_1447b8280 + 1;
+    lVar12 = _DAT_1447b8260 + (longlong)(int)uVar9 * 0x50;
+    if (*(int *)(lVar12 + 0x14) < 0x40) {
+      FUN_1406c6700(lVar12 + 8,0x40);
+    }
+    auStack_130[0] = *(undefined4 *)&self->field_0xc;
+    lStack_128 = lVar12;
+    if (_DAT_1447b5f08 == 0) {
+      _DAT_1447b5f08 = FUN_14119d6c0();
+    }
+    puStack_120 = auStack_130;
+    ppuStack_110 = &puStack_120;
+    uStack_c0 = 0;
+    lStack_118 = _DAT_1447b5f08;
+    lStack_108 = _DAT_1447b5f08;
+    InitializeCriticalSection(auStack_78);
+    SetCriticalSectionSpinCount(auStack_78,4000);
+    lStack_50 = 0;
+    uStack_48 = 0;
+    uStack_40 = 0;
+    uStack_3c = 0;
+    puStack_158 = (undefined8 *)0x0;
+    uStack_150 = 1;
+    lStack_148 = 0;
+    uStack_140 = 0;
+    FUN_1405edaf0(&puStack_158,0);
+    *puStack_158 = self;
+    if ((int)uStack_150 != 0) {
+      lStack_160 = 0;
+      FUN_1411ffba0(&puStack_120,&puStack_158,&lStack_160);
+      if (lStack_160 != 0) {
+        LOCK();
+        piVar1 = (int *)(lStack_160 + 0x48);
+        iVar4 = *piVar1;
+        *piVar1 = *piVar1 + -1;
+        UNLOCK();
+        if (iVar4 == 1) {
+          FUN_140f14300(lStack_160);
+        }
+      }
+    }
+    in_0 = puStack_158;
+    *(uint *)(lVar7 + 8) = *(uint *)(lVar7 + 8) | 0x1000000;
+    *(uint *)(lVar7 + 0xc) = ~uVar9;
+    iVar4 = _DAT_1442d436c;
+    if (_DAT_1442d436c < 2) {
+      iVar4 = 1;
+    }
+    if (*(int *)(lVar12 + 0x10) < iVar4) {
+      uVar11 = 0;
+      puVar10 = *(uint **)(lVar12 + 8);
+      uVar8 = (longlong)*(int *)(lVar12 + 0x10) & 0x3fffffffffffffff;
+      if (puVar10 + *(int *)(lVar12 + 0x10) < puVar10) {
+        uVar8 = 0;
+      }
+      if (uVar8 != 0) {
+        do {
+          uVar3 = *puVar10;
+          uVar6 = uVar3 & 0xffff;
+          if ((int)uVar3 < 0) {
+            uVar3 = uVar3 + 0xffff;
+            uVar6 = uVar6 - 0x10000;
+          }
+          puVar10 = puVar10 + 1;
+          uVar11 = uVar11 + 1;
+          *(undefined4 *)
+           (*(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar3 >> 0x10) * 8) + 0xc +
+           (longlong)(int)uVar6 * 0x18) = 0;
+        } while (uVar11 != uVar8);
+      }
+      FUN_1411f80c0(&DAT_1447b8260,uVar9);
+    }
+    else {
+      FUN_140781600(*(undefined8 *)(lVar12 + 8),*(undefined4 *)(lVar12 + 0x10),uStack_168,
+                    &uStack_168);
+      FUN_140781600(*(undefined8 *)(lVar12 + 0x18),*(undefined4 *)(lVar12 + 0x20),uStack_167,
+                    &uStack_167);
+      FUN_140781600(*(undefined8 *)(lVar12 + 0x28),*(undefined4 *)(lVar12 + 0x30),auStack_166[0],
+                    auStack_166);
+    }
+    if (lStack_148 != 0) {
+      FUN_140f3d0b0(lStack_148);
+    }
+    if (in_0 != (undefined8 *)0x0) {
+      FUN_140f3d0b0(in_0);
+    }
+    if (lStack_50 != 0) {
+      FUN_140f3d0b0(lStack_50);
+    }
+    DeleteCriticalSection(auStack_78);
+  }
+  uVar2 = FUN_14327c220(uStack_38 ^ (ulonglong)auStack_188);
+  return (bool)uVar2;
+}
+
+// MIACharacterBase:IsTrapTarget   [verified]
+// bool IsTrapTarget(ETrapType TrapType) const
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 190
+// Body RVA 0x5DD6D0   Wrapper RVA 0xE34560
+// Win64 returns the same Boolean constant. Shared implementation typed as LibUtilities:IsHiddenEd. Review this method’s own wrapper. This address serves 8 catalog entries.
+bool LibUtilities__IsHiddenEd(void *Actor)
+
+{
+  return false;
+}
+
+// MIACharacterBase:OnBindByTrap   [reconstructed]
+// bool OnBindByTrap(ETrapType TrapType, float& BindTime)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 172
+// Body RVA 0xCFD700   Wrapper RVA 0xE348E0
+// 
+bool MIACharacterBase__OnBindByTrap(MIACharacterBase *self,uchar TrapType,float *BindTime)
+
+{
+  float fVar1;
+  
+  fVar1 = (float)(**(code **)(*(longlong *)self + 0x988))();
+  *BindTime = fVar1;
+  return 0.0 < fVar1;
+}
+
+// MIACharacterBase:OnReleaseTrap   [verified]
+// void OnReleaseTrap(ETrapType TrapType)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 165
+// Body RVA 0x5DD580   Wrapper RVA 0xE349C0
+// Win64 returns immediately. Shared implementation typed as LibDebug:MarkPackageDirty. Review this method’s own wrapper. This address serves 12 catalog entries.
+void LibDebug__MarkPackageDirty(void *Actor)
+
+{
+  return;
+}
+
+// MIACharacterBase:ReleaseTrap   [reconstructed]
+// void ReleaseTrap(ETrapType TrapType)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 161
+// Body RVA 0xCFDE30   Wrapper RVA 0xE34A40
+// 
+void MIACharacterBase__ReleaseTrap(MIACharacterBase *self,uchar TrapType)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  uchar auStackX_10 [24];
+  
+  lVar1 = *(longlong *)self;
+  auStackX_10[0] = TrapType;
+  uVar2 = FUN_1411f7cd0(self,uRam0000000144677368);
+  (**(code **)(lVar1 + 0x210))(self,uVar2,auStackX_10);
+  return;
+}
+
+// MIACharacterBase:RemoveGameplayTag   [existing]
+// void RemoveGameplayTag(FGameplayTag Tag)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 157
+// Body RVA 0xCFDE40   Wrapper RVA 0xE34AC0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIAEnemyBase__RemoveGameplayTag(MIAEnemyBase *self,longlong Tag)
+
+{
+  longlong alStackX_10 [3];
+  
+  alStackX_10[0] = Tag;
+  FUN_14218d8e0(&self->field_0x510,alStackX_10,0);
+  return;
+}
+
+// MIACharacterBase:ResetGameplayTag   [reconstructed]
+// void ResetGameplayTag()
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 150
+// Body RVA 0xCFDF30   Wrapper RVA 0xE34C10
+// 
+void MIACharacterBase__ResetGameplayTag(MIACharacterBase *self)
+
+{
+  *(undefined4 *)&self->field_0x518 = 0;
+  if (*(int *)&self->field_0x51c < 0) {
+    FUN_140660ed0(&self->field_0x510,0);
+  }
+  *(undefined4 *)&self->field_0x528 = 0;
+  if (*(int *)&self->field_0x52c < 0) {
+    FUN_140660ed0(&self->field_0x520,0);
+  }
+  return;
+}
+
+// MIACharacterBase:ResetLookAtClampForEyes   [reconstructed]
+// void ResetLookAtClampForEyes()
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 146
+// Body RVA 0xCFDF40   Wrapper RVA 0xE34C30
+// 
+void MIACharacterBase__ResetLookAtClampForEyes(MIACharacterBase *self)
+
+{
+  void *pvVar1;
+  longlong lVar2;
+  
+  pvVar1 = self->RefAnimInstance;
+  if (pvVar1 != (void *)0x0) {
+    lVar2 = FUN_140e19990();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      *(float *)((longlong)pvVar1 + 0x290) = self->LookAtClampOutside;
+      *(float *)((longlong)pvVar1 + 0x294) = self->LookAtClampInside;
+    }
+  }
+  return;
+}
+
+// MIACharacterBase:SetAnimInstanceClass   [reconstructed]
+// void SetAnimInstanceClass(UClass* NewClass)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 139
+// Body RVA 0xCFE140   Wrapper RVA 0xE34C50
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIACharacterBase__SetAnimInstanceClass(MIACharacterBase *self,void *NewClass)
+
+{
+  void *pvVar1;
+  longlong lVar2;
+  
+  FUN_142411b40(self->Mesh);
+  pvVar1 = (void *)func_0x000142405e10(self->Mesh);
+  if (pvVar1 != (void *)0x0) {
+    lVar2 = FUN_140e19990();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      self->RefAnimInstance = pvVar1;
+      lVar2 = FUN_140e19990();
+      if (*(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38) < *(int *)(lVar2 + 0x38)) {
+        return;
+      }
+      if (*(longlong *)
+           (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+           (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30) {
+        *(float *)((longlong)pvVar1 + 0x290) = self->LookAtClampOutside;
+        *(float *)((longlong)pvVar1 + 0x294) = self->LookAtClampInside;
+        return;
+      }
+      return;
+    }
+  }
+  self->RefAnimInstance = (void *)0x0;
+  return;
+}
+
+// MIACharacterBase:SetCheatFlying   [reconstructed]
+// void SetCheatFlying(bool bCheatFlying)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 131
+// Body RVA 0xCFE220   Wrapper RVA 0xE34D70
+// 
+void MIACharacterBase__SetCheatFlying(MIACharacterBase *self,bool bCheatFlying)
+
+{
+  *(byte *)((longlong)self->CharacterMovement + 0x388) =
+       *(byte *)((longlong)self->CharacterMovement + 0x388) & 0xf7 | bCheatFlying << 3;
+  return;
+}
+
+// MIACharacterBase:SetDisable   [existing]
+// void SetDisable(bool bDisable)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 126
+// Body RVA 0xCFE270   Wrapper RVA 0xE34E00
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void MIACharacterBase__SetDisable(MIACharacterBase *self,bool bDisable)
+
+{
+  self->bIsDisabled = bDisable;
+                    /* WARNING: Could not recover jumptable at 0x000140cfe279. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*(longlong *)self + 0x950))();
+  return;
+}
+
+// MIACharacterBase:SetHealth   [existing]
+// void SetHealth(float NewHealth)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 121
+// Body RVA 0xD87850   Wrapper RVA 0xE34E90
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAEnemyBase__SetHealth(MIAEnemyBase *self,float NewHealth)
+
+{
+  undefined8 unaff_RBX;
+  undefined8 in_R8;
+  undefined8 in_R9;
+  undefined4 unaff_XMM6_Da;
+  undefined4 unaff_XMM6_Db;
+  undefined4 unaff_XMM6_Dc;
+  undefined4 unaff_XMM6_Dd;
+  undefined8 uVar1;
+  undefined8 uVar2;
+  
+  uVar1 = CONCAT44(unaff_XMM6_Db,unaff_XMM6_Da);
+  uVar2 = CONCAT44(unaff_XMM6_Dd,unaff_XMM6_Dc);
+  if ((self->field_0x91d != '\0') && (NewHealth < _DAT_143343b74)) {
+                    /* WARNING: Could not recover jumptable at 0x000140d87884. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (**(code **)(*(longlong *)self + 0x918))();
+    return;
+  }
+  if ((NewHealth <= 0.0) && (self->field_0x94c != '\0')) {
+    FUN_140e4d670(self);
+  }
+  if ((0.0 < *(float *)&self->field_0x75c) && (NewHealth <= 0.0)) {
+    (**(code **)(*(longlong *)self + 0x8c0))(self,_DAT_14466bec0,in_R8,in_R9,uVar1,uVar2,unaff_RBX);
+    *(float *)&self->field_0x75c = NewHealth;
+    return;
+  }
+  *(float *)&self->field_0x75c = NewHealth;
+  return;
+}
+
+// MIACharacterBase:SetHide   [existing]
+// void SetHide(bool bHide)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 110
+// Body RVA 0xC80250   Wrapper RVA 0xE34F10
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAEnemyBase__SetHide(MIAEnemyBase *self,bool bHide)
+
+{
+  longlong *plVar1;
+  char cVar2;
+  void *pvVar3;
+  longlong *plVar4;
+  int iVar5;
+  byte bVar6;
+  bool bVar7;
+  
+  cVar2 = func_0x00014103b690(_DAT_14466bfa8,0);
+  if (_DAT_14466bfac != 0 || cVar2 == '\0') {
+    plVar4 = *(longlong **)&self->field_0x510;
+    plVar1 = plVar4 + *(int *)&self->field_0x518;
+    for (; plVar4 != plVar1; plVar4 = plVar4 + 1) {
+      if (*plVar4 == CONCAT44(_DAT_14466bfac,_DAT_14466bfa8)) goto LAB_140c80300;
+    }
+    plVar4 = *(longlong **)&self->field_0x520;
+    plVar1 = plVar4 + *(int *)&self->field_0x528;
+    for (; plVar4 != plVar1; plVar4 = plVar4 + 1) {
+      if (*plVar4 == CONCAT44(_DAT_14466bfac,_DAT_14466bfa8)) goto LAB_140c80300;
+    }
+  }
+  bVar6 = 0;
+LAB_140c802d9:
+  MIACharacterBase__SetHide((MIACharacterBase *)self,(bool)(bVar6 | bHide));
+  if ((self->bIsHided == false) || (bVar6 != 0)) {
+    (**(code **)(*(longlong *)self + 0x9a8))(self);
+  }
+  else {
+    MIAAICharacterBase__StopAI((MIAAICharacterBase *)self);
+  }
+  if (bHide) {
+    (**(code **)(*(longlong *)self + 0x7c0))(self,0);
+  }
+  if (self->WeaponID != 0) {
+    bVar7 = !bHide;
+    if (((self->RefAnimAI != (void *)0x0) && (self->HoldingItemManagerComponent != (void *)0x0)) &&
+       (self->bWeaponEquipped != bVar7)) {
+      self->bWeaponEquipped = bVar7;
+      func_0x000140c884d0(self->RefAnimAI,bVar7,0);
+      if (*(int *)&self->field_0x774 != 0x14) {
+        if (bVar7) {
+          iVar5 = self->WeaponID;
+        }
+        else {
+          iVar5 = 0;
+        }
+        (**(code **)(*(longlong *)self->HoldingItemManagerComponent + 1000))
+                  (self->HoldingItemManagerComponent,iVar5);
+        pvVar3 = (void *)(**(code **)(*(longlong *)self->HoldingItemManagerComponent + 0x3f0))();
+        self->RefWeapon = pvVar3;
+      }
+    }
+  }
+  return;
+LAB_140c80300:
+  bVar6 = 1;
+  goto LAB_140c802d9;
+}
+
+// MIACharacterBase:SetLookAtClampForEyes   [reconstructed]
+// void SetLookAtClampForEyes(float Outside, float Inside)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 103
+// Body RVA 0xCFE310   Wrapper RVA 0xE34FA0
+// 
+void MIACharacterBase__SetLookAtClampForEyes(MIACharacterBase *self,float Outside,float Inside)
+
+{
+  void *pvVar1;
+  longlong lVar2;
+  
+  pvVar1 = self->RefAnimInstance;
+  if (pvVar1 != (void *)0x0) {
+    lVar2 = FUN_140e19990();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      *(float *)((longlong)pvVar1 + 0x290) = Outside;
+      *(float *)((longlong)pvVar1 + 0x294) = Inside;
+    }
+  }
+  return;
+}
+
+// MIACharacterBase:SetLookAtTargetActor   [adapter]
+// void SetLookAtTargetActor(AActor* Actor, bool bReset)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 96
+// Body RVA 0xCFE380   Wrapper RVA 0xE35060
+// Uses editor mesh bounds, collision and available animation instance. Private weak-point sockets may differ.
+void MIACharacterBase__SetLookAtTargetActor(MIACharacterBase *self,void *Actor,bool bReset)
+
+{
+  void *pvVar1;
+  longlong lVar2;
+  undefined7 in_register_00000081;
+  
+  pvVar1 = self->RefAnimInstance;
+  if (pvVar1 != (void *)0x0) {
+    lVar2 = FUN_140e19990(self,Actor,CONCAT71(in_register_00000081,bReset));
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      *(void **)((longlong)pvVar1 + 0x270) = Actor;
+      FUN_140cf4d10(pvVar1,0,bReset);
+    }
+  }
+  return;
+}
+
+// MIACharacterBase:SetUseLookAt   [existing]
+// void SetUseLookAt(bool bUseLookAt)
+// Source/MadeInAbyss/Private/MIACharacterBase.cpp line 67
+// Body RVA 0xCFE520   Wrapper RVA 0xE35240
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIACharacterBase__SetUseLookAt(MIACharacterBase *self,bool bUseLookAt)
+
+{
+  void *pvVar1;
+  longlong lVar2;
+  
+  pvVar1 = self->RefAnimInstance;
+  if (pvVar1 != (void *)0x0) {
+    lVar2 = FUN_140e19990();
+    if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)((longlong)pvVar1 + 0x10) + 0x30) +
+         (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+      *(bool *)((longlong)pvVar1 + 0x268) = bUseLookAt;
+    }
+  }
+  return;
+}

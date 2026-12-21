@@ -1,0 +1,106 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAAbilityTask_MoveTo:MoveTo   [adapter]
+// static UMIAAbilityTask_MoveTo* MoveTo(UGameplayAbility* OwningAbility, FName TaskInstanceName, FVector TargetLocation, FRotator TargetRotation, float MaxMoveSpeed, float MoveAcceptanceRadius, float RotateInterpSpeed, float RotateAcceptanceDegree, float TargetOffsetZ)
+// Source/MadeInAbyss/Private/MIAAbilityTask_MoveTo.cpp line 29
+// Body RVA 0xC69F70   Wrapper RVA 0xE0A430
+// Recovered the native task constructor. SDK ticking uses swept actor movement and rotation interpolation. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * MIAAbilityTask_MoveTo__MoveTo
+                 (void *OwningAbility,longlong TaskInstanceName,void *TargetLocation,
+                 void *TargetRotation,float MaxMoveSpeed,float MoveAcceptanceRadius,
+                 float RotateInterpSpeed,float RotateAcceptanceDegree,float TargetOffsetZ)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  void *pvVar3;
+  longlong lVar4;
+  undefined8 *puVar5;
+  float fVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  float fVar9;
+  undefined1 auVar10 [16];
+  float fVar11;
+  undefined8 uStack_28;
+  float fStack_20;
+  undefined4 uStack_1c;
+  
+  pvVar3 = (void *)FUN_140c68c20(OwningAbility,TaskInstanceName);
+  lVar4 = FUN_142b23220(pvVar3);
+  if (lVar4 != 0) {
+    lVar1 = *(longlong *)(lVar4 + 0x130);
+    if (lVar1 == 0) {
+      uStack_28 = _DAT_144755ec8;
+      fStack_20 = _DAT_144755ed0;
+    }
+    else {
+      uStack_28 = *(undefined8 *)(lVar1 + 0x1d0);
+      fStack_20 = *(float *)(lVar1 + 0x1d8);
+    }
+    *(undefined8 *)((longlong)pvVar3 + 0xd0) = uStack_28;
+    *(float *)((longlong)pvVar3 + 0xd8) = fStack_20;
+    lVar1 = *(longlong *)(lVar4 + 0x130);
+    if (lVar1 == 0) {
+      uVar7 = _DAT_143343c60;
+      uVar8 = _UNK_143343c64;
+      fStack_20 = _UNK_143343c68;
+      uStack_1c = _UNK_143343c6c;
+    }
+    else {
+      uVar7 = *(undefined4 *)(lVar1 + 0x1c0);
+      uVar8 = *(undefined4 *)(lVar1 + 0x1c4);
+      fStack_20 = *(float *)(lVar1 + 0x1c8);
+      uStack_1c = *(undefined4 *)(lVar1 + 0x1cc);
+    }
+    uStack_28 = CONCAT44(uVar8,uVar7);
+    *(undefined4 *)((longlong)pvVar3 + 0xf0) = uVar7;
+    *(undefined4 *)((longlong)pvVar3 + 0xf4) = uVar8;
+    *(float *)((longlong)pvVar3 + 0xf8) = fStack_20;
+    *(undefined4 *)((longlong)pvVar3 + 0xfc) = uStack_1c;
+  }
+  FUN_140c6a770(&uStack_28,lVar4,TargetLocation);
+  fVar6 = (float)uStack_28 - *(float *)((longlong)pvVar3 + 0xd0);
+  fVar11 = fStack_20 - *(float *)((longlong)pvVar3 + 0xd8);
+  fVar9 = uStack_28._4_4_ - *(float *)((longlong)pvVar3 + 0xd4);
+  fVar6 = fVar9 * fVar9 + fVar6 * fVar6 + fVar11 * fVar11;
+  if (fVar6 != _DAT_143343b74) {
+    if (_DAT_143358f60 <= fVar6) {
+      auVar10 = rsqrtss(ZEXT416((uint)fVar6),ZEXT416((uint)fVar6));
+      fVar9 = auVar10._0_4_;
+      fVar9 = fVar9 + fVar9 * (_DAT_143343b70 - fVar6 * _DAT_143343b70 * fVar9 * fVar9);
+      fVar11 = (fVar9 + fVar9 * (_DAT_143343b70 - fVar6 * _DAT_143343b70 * fVar9 * fVar9)) * fVar11;
+    }
+    else {
+      fVar11 = _DAT_144755ed0;
+    }
+  }
+  if (fVar11 <= _DAT_1434b8684) {
+    fVar11 = (float)uStack_28;
+    fVar6 = uStack_28._4_4_;
+    fVar9 = fStack_20;
+  }
+  else {
+    fVar11 = (float)*(undefined8 *)TargetLocation;
+    fVar6 = (float)((ulonglong)*(undefined8 *)TargetLocation >> 0x20);
+    fVar9 = *(float *)((longlong)TargetLocation + 8);
+  }
+  *(ulonglong *)((longlong)pvVar3 + 0xdc) = CONCAT44(fVar6,fVar11);
+  *(float *)((longlong)pvVar3 + 0xe4) = fVar9;
+  *(float *)((longlong)pvVar3 + 0xec) = MoveAcceptanceRadius;
+  *(float *)((longlong)pvVar3 + 0xe4) = TargetOffsetZ + *(float *)((longlong)pvVar3 + 0xe4);
+  *(float *)((longlong)pvVar3 + 0xe8) = MaxMoveSpeed;
+  puVar5 = (undefined8 *)FUN_140fbeab0(TargetRotation,&uStack_28);
+  uVar2 = puVar5[1];
+  *(undefined8 *)((longlong)pvVar3 + 0x100) = *puVar5;
+  *(undefined8 *)((longlong)pvVar3 + 0x108) = uVar2;
+  *(float *)((longlong)pvVar3 + 0x114) = RotateAcceptanceDegree;
+  fVar11 = RotateAcceptanceDegree * _DAT_143343b60;
+  *(float *)((longlong)pvVar3 + 0x110) = RotateInterpSpeed;
+  uVar7 = func_0x000143281b77(fVar11);
+  *(undefined4 *)((longlong)pvVar3 + 0x1c4) = uVar7;
+  return pvVar3;
+}

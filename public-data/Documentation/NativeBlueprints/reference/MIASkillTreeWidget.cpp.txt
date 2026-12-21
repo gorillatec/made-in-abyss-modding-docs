@@ -1,0 +1,115 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASkillTreeWidget:CollectSkillIcons   [reconstructed]
+// bool CollectSkillIcons(const UPanelWidget* Panel)
+// Source/MadeInAbyss/Private/MIASkillTreeWidget.cpp line 14
+// Body RVA 0xDF21A0   Wrapper RVA 0xED74B0
+// Translated from static evidence. Execution in the retail game is unverified.
+bool MIASkillTreeWidget__CollectSkillIcons(MIASkillTreeWidget *self,void *Panel)
+
+{
+  undefined1 *puVar1;
+  undefined4 *puVar2;
+  longlong lVar3;
+  int iVar4;
+  int iVar5;
+  longlong lVar6;
+  undefined1 *puVar7;
+  int iVar8;
+  int iVar9;
+  longlong lVar10;
+  undefined1 auStackX_10 [8];
+  longlong lStack_38;
+  int iStack_30;
+  
+  if (Panel != (void *)0x0) {
+    FUN_14204d5c0(Panel,&lStack_38);
+    iVar9 = 0;
+    if (0 < iStack_30) {
+      lVar10 = 0;
+      do {
+        lVar3 = *(longlong *)(lVar10 + lStack_38);
+        if (lVar3 == 0) {
+LAB_140df234c:
+          lVar3 = *(longlong *)(lVar10 + lStack_38);
+          if (lVar3 != 0) {
+            lVar6 = FUN_140ed6cb0();
+            if ((*(int *)(lVar6 + 0x38) <= *(int *)(*(longlong *)(lVar3 + 0x10) + 0x38)) &&
+               (*(longlong *)
+                 (*(longlong *)(*(longlong *)(lVar3 + 0x10) + 0x30) +
+                 (longlong)*(int *)(lVar6 + 0x38) * 8) == lVar6 + 0x30)) {
+              iVar8 = *(int *)&self->field_0x2d0;
+              *(int *)&self->field_0x2d0 = iVar8 + 1;
+              if (*(int *)&self->field_0x2d4 < iVar8 + 1) {
+                FUN_1405edaf0(&self->field_0x2c8,iVar8);
+              }
+              *(longlong *)(*(longlong *)&self->field_0x2c8 + (longlong)iVar8 * 8) = lVar3;
+            }
+          }
+        }
+        else {
+          lVar6 = FUN_140ed6bf0();
+          if ((*(int *)(*(longlong *)(lVar3 + 0x10) + 0x38) < *(int *)(lVar6 + 0x38)) ||
+             (*(longlong *)
+               (*(longlong *)(*(longlong *)(lVar3 + 0x10) + 0x30) +
+               (longlong)*(int *)(lVar6 + 0x38) * 8) != lVar6 + 0x30)) goto LAB_140df234c;
+          puVar1 = &self->field_0x278;
+          if (*(int *)&self->field_0x2ac == 0) {
+            iVar8 = *(int *)&self->field_0x280;
+            *(int *)&self->field_0x280 = iVar8 + 1;
+            if (*(int *)&self->field_0x284 < iVar8 + 1) {
+              FUN_1405edb70(puVar1,iVar8);
+            }
+            iVar5 = *(int *)&self->field_0x2a0;
+            FUN_1405ed700(&self->field_0x288,iVar5 + 1);
+            *(int *)&self->field_0x2a0 = *(int *)&self->field_0x2a0 + 1;
+            puVar7 = &self->field_0x288;
+            if (*(undefined1 **)&self->field_0x298 != (undefined1 *)0x0) {
+              puVar7 = *(undefined1 **)&self->field_0x298;
+            }
+            iVar4 = iVar5;
+            if (iVar5 < 0) {
+              iVar4 = iVar5 + 0x1f;
+            }
+            *(uint *)(puVar7 + (longlong)(iVar4 >> 5) * 4) =
+                 *(uint *)(puVar7 + (longlong)(iVar4 >> 5) * 4) & ~(1 << ((byte)iVar5 & 0x1f));
+          }
+          else {
+            iVar8 = *(int *)&self->field_0x2a8;
+            iVar5 = *(int *)&self->field_0x2ac + -1;
+            iVar4 = *(int *)(*(longlong *)puVar1 + 4 + (longlong)iVar8 * 0x18);
+            *(int *)&self->field_0x2a8 = iVar4;
+            *(int *)&self->field_0x2ac = iVar5;
+            if (iVar5 != 0) {
+              *(undefined4 *)(*(longlong *)puVar1 + (longlong)iVar4 * 0x18) = 0xffffffff;
+            }
+          }
+          puVar7 = &self->field_0x288;
+          if (*(undefined1 **)&self->field_0x298 != (undefined1 *)0x0) {
+            puVar7 = *(undefined1 **)&self->field_0x298;
+          }
+          iVar5 = iVar8;
+          if (iVar8 < 0) {
+            iVar5 = iVar8 + 0x1f;
+          }
+          *(uint *)(puVar7 + (longlong)(iVar5 >> 5) * 4) =
+               *(uint *)(puVar7 + (longlong)(iVar5 >> 5) * 4) | 1 << ((byte)iVar8 & 0x1f);
+          puVar2 = (undefined4 *)(*(longlong *)puVar1 + (longlong)iVar8 * 0x18);
+          if (puVar2 != (undefined4 *)0x0) {
+            *puVar2 = *(undefined4 *)(lVar3 + 0x270);
+            *(longlong *)(puVar2 + 2) = lVar3;
+            puVar2[4] = 0xffffffff;
+          }
+          FUN_140df2660(puVar1,auStackX_10,*puVar2,puVar2,iVar8,0);
+        }
+        iVar9 = iVar9 + 1;
+        lVar10 = lVar10 + 8;
+      } while (iVar9 < iStack_30);
+    }
+    if (lStack_38 != 0) {
+      FUN_140f3d0b0();
+    }
+  }
+  return false;
+}

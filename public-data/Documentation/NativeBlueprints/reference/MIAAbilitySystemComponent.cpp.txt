@@ -1,0 +1,54 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAAbilitySystemComponent:BP_CancelAbilities   [reconstructed]
+// void BP_CancelAbilities(const FGameplayTagContainer WithTags, const FGameplayTagContainer WithoutTags, UGameplayAbility* Ignore)
+// Source/MadeInAbyss/Private/MIAAbilitySystemComponent.cpp line 45
+// Body RVA 0xC6CE80   Wrapper RVA 0xE09060
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAAbilitySystemComponent__BP_CancelAbilities
+               (MIAAbilitySystemComponent *self,void *WithTags,void *WithoutTags,void *Ignore)
+
+{
+  FUN_140750f40(self,WithTags,WithoutTags,Ignore);
+  if (*(longlong *)((longlong)WithTags + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)WithTags != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)((longlong)WithoutTags + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)WithoutTags != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}
+
+// MIAAbilitySystemComponent:BP_CancelAbility   [reconstructed]
+// void BP_CancelAbility(const FGameplayTag Tag)
+// Source/MadeInAbyss/Private/MIAAbilitySystemComponent.cpp line 40
+// Body RVA 0xC6CEE0   Wrapper RVA 0xE09200
+// Translated from static evidence. Execution in the retail game is unverified.
+void MIAAbilitySystemComponent__BP_CancelAbility(MIAAbilitySystemComponent *self,longlong Tag)
+
+{
+  longlong alStackX_10 [3];
+  longlong alStack_28 [4];
+  
+  alStack_28[0] = 0;
+  alStack_28[1] = 0;
+  alStack_28[2] = 0;
+  alStack_28[3] = 0;
+  alStackX_10[0] = Tag;
+  FUN_142185f00(alStack_28,alStackX_10);
+  FUN_140750f40(self,alStack_28,0,0);
+  if (alStack_28[2] != 0) {
+    FUN_140f3d0b0();
+  }
+  if (alStack_28[0] != 0) {
+    FUN_140f3d0b0();
+  }
+  return;
+}

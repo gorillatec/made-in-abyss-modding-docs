@@ -1,0 +1,495 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGimmickManagerComponent:UpdateSignificance   [adapter]
+// void UpdateSignificance(const TArray<FTransform>& Viewpoints)
+// Source/MadeInAbyss/Private/MIAGimmickManagerComponent.cpp line 15
+// Body RVA 0xD9F6A0   Wrapper RVA 0xE82280
+// Distance-based editor tiers. Retail bucketing and hysteresis vary. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAGimmickManagerComponent__UpdateSignificance
+               (MIAGimmickManagerComponent *self,void *Viewpoints)
+
+{
+  undefined1 *puVar1;
+  float fVar2;
+  undefined8 *puVar3;
+  longlong *plVar4;
+  code *pcVar5;
+  undefined1 auVar6 [16];
+  float fVar7;
+  MIAGimmickManagerComponent *pMVar8;
+  uint uVar9;
+  int iVar10;
+  longlong lVar11;
+  longlong *plVar12;
+  undefined8 *puVar13;
+  float *pfVar14;
+  undefined8 *puVar15;
+  MIAGimmickManagerComponent *pMVar16;
+  longlong *plVar17;
+  undefined8 uVar18;
+  char cVar19;
+  int iVar20;
+  longlong lVar21;
+  MIAGimmickManagerComponent *pMVar22;
+  uint uVar23;
+  longlong lVar24;
+  ulonglong uVar25;
+  ulonglong uVar26;
+  longlong *plVar27;
+  ulonglong uVar28;
+  MIAGimmickManagerComponent *pMVar30;
+  MIAGimmickManagerComponent *pMVar29;
+  MIAGimmickManagerComponent *pMVar31;
+  longlong *plVar32;
+  longlong **pplVar33;
+  int iVar34;
+  float fVar35;
+  undefined1 auVar36 [12];
+  float fVar37;
+  float fVar38;
+  float fVar39;
+  float fVar40;
+  undefined1 auVar41 [16];
+  undefined1 auVar42 [16];
+  undefined1 auVar43 [16];
+  float fVar44;
+  float fVar45;
+  float fVar46;
+  float fVar47;
+  float fVar48;
+  MIAGimmickManagerComponent *pMStackX_8;
+  longlong *plStackX_10;
+  MIAGimmickManagerComponent *pMStackX_18;
+  ulonglong uStackX_20;
+  undefined8 uStack_158;
+  float fStack_150;
+  undefined8 uStack_148;
+  float fStack_140;
+  undefined8 uStack_138;
+  float fStack_130;
+  longlong *plStack_128;
+  longlong *plStack_120;
+  longlong lStack_118;
+  undefined8 uStack_110;
+  float fStack_108;
+  longlong lStack_100;
+  undefined8 uStack_f8;
+  longlong lStack_f0;
+  
+  if (*(int *)&self->field_0xb8 < 1) {
+    return;
+  }
+  if (*(int *)((longlong)Viewpoints + 8) < 1) {
+    return;
+  }
+  lVar11 = *(longlong *)&self->field_0xa8;
+  pMStackX_8 = self;
+  plStackX_10 = Viewpoints;
+  if ((lVar11 == 0) && (lVar11 = FUN_142397c20(self), lVar11 == 0)) {
+    return;
+  }
+  uVar28 = 0;
+  uStackX_20 = 0;
+  plVar12 = (longlong *)func_0x000140df6b70(0x20);
+  fVar7 = _DAT_143358f60;
+  fVar2 = _DAT_143343b74;
+  *plVar12 = (longlong)plVar12;
+  plVar12[1] = (longlong)plVar12;
+  if ((_DAT_1448f61a8 == 0) || (lVar11 = FUN_1428a9ed0(_DAT_1448f61a8,lVar11), lVar11 == 0)) {
+    plVar32 = (longlong *)0x0;
+  }
+  else {
+    plVar32 = *(longlong **)(lVar11 + 0x2b8);
+    if (plVar32 != (longlong *)0x0) {
+      if (plVar32[0x26] == 0) {
+        fStack_130 = _DAT_1442c93c0;
+        puVar13 = &uStack_138;
+        uStack_138 = _DAT_1442c93b8;
+      }
+      else {
+        puVar13 = (undefined8 *)FUN_1423dd5a0(plVar32[0x26],&uStack_110);
+      }
+      fVar44 = (float)*puVar13;
+      fVar48 = (float)((ulonglong)*puVar13 >> 0x20);
+      fStack_150 = *(float *)(puVar13 + 1);
+      fVar38 = fVar44 * fVar44 + fVar48 * fVar48 + fStack_150 * fStack_150;
+      if (fVar38 == fVar2) {
+LAB_140d9f8bf:
+        uStack_158 = (longlong **)CONCAT44(fVar48,fVar44);
+      }
+      else {
+        if (fVar7 <= fVar38) {
+          auVar41._4_4_ = fVar48;
+          auVar41._0_4_ = fVar38;
+          auVar41._8_8_ = 0;
+          auVar43._4_4_ = fVar48;
+          auVar43._0_4_ = fVar38;
+          auVar43._8_8_ = 0;
+          auVar43 = rsqrtss(auVar41,auVar43);
+          fVar47 = auVar43._0_4_;
+          fVar47 = fVar47 + fVar47 * (_DAT_143343b70 - fVar38 * _DAT_143343b70 * fVar47 * fVar47);
+          fVar47 = fVar47 + fVar47 * (_DAT_143343b70 - fVar38 * _DAT_143343b70 * fVar47 * fVar47);
+          fVar44 = fVar44 * fVar47;
+          fVar48 = fVar48 * fVar47;
+          fStack_150 = fVar47 * fStack_150;
+          goto LAB_140d9f8bf;
+        }
+        fStack_150 = _DAT_144755ed0;
+        uStack_158 = (longlong **)CONCAT44(_DAT_144755ecc,_DAT_144755ec8);
+      }
+      uStack_148 = uStack_158;
+      fStack_140 = fStack_150;
+    }
+  }
+  fVar44 = _DAT_143358fc8;
+  fVar38 = _DAT_143347508;
+  iVar34 = 0;
+  fVar48 = self->SignificanceDistance * self->SignificanceDistance;
+  pMStackX_18 = (MIAGimmickManagerComponent *)((ulonglong)pMStackX_18 & 0xffffffffffffff00);
+  if (*(int *)&self->field_0xb8 < 1) goto LAB_140da017d;
+  puVar1 = &self->field_0xb0;
+  lVar11 = 0;
+  do {
+    plVar27 = *(longlong **)(lVar11 + *(longlong *)puVar1);
+    if (plVar27 == (longlong *)0x0) {
+LAB_140d9fc4a:
+      cVar19 = '\x01';
+      *(undefined8 *)(lVar11 + *(longlong *)puVar1) = 0;
+      pMStackX_18 = (MIAGimmickManagerComponent *)CONCAT71(pMStackX_18._1_7_,1);
+    }
+    else {
+      uVar9 = *(uint *)((longlong)plVar27 + 0xc);
+      if ((int)uVar9 < _DAT_1447b8594) {
+        uVar23 = uVar9 & 0xffff;
+        if ((int)uVar9 < 0) {
+          uVar9 = uVar9 + 0xffff;
+          uVar23 = uVar23 - 0x10000;
+        }
+        lVar21 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar9 >> 0x10) * 8) +
+                 (longlong)(int)uVar23 * 0x18;
+      }
+      else {
+        lVar21 = 0;
+      }
+      if (((*(uint *)(lVar21 + 8) >> 0x1d & 1) != 0) || ((char)plVar27[0x4e] == '\0'))
+      goto LAB_140d9fc4a;
+      lVar21 = plVar27[0x26];
+      if (lVar21 == 0) {
+        fStack_108 = _DAT_144755ed0;
+        puVar13 = &uStack_110;
+        uStack_110 = CONCAT44(_DAT_144755ecc,_DAT_144755ec8);
+      }
+      else {
+        puVar13 = &uStack_158;
+        fStack_150 = *(float *)(lVar21 + 0x1d8);
+        uStack_158 = *(longlong ***)(lVar21 + 0x1d0);
+      }
+      uStack_138 = *puVar13;
+      fVar46 = 0.0;
+      fVar47 = *(float *)(puVar13 + 1);
+      fVar40 = (float)((ulonglong)uStack_138 >> 0x20);
+      fVar45 = (float)uStack_138;
+      lVar21 = *plStackX_10;
+      lVar24 = (longlong)(int)plStackX_10[1] * 0x30 + lVar21;
+      for (; lVar21 != lVar24; lVar21 = lVar21 + 0x30) {
+        fVar35 = *(float *)(lVar21 + 0x10) - (float)uStack_138;
+        fVar39 = *(float *)(lVar21 + 0x14) - fVar40;
+        fVar37 = *(float *)(lVar21 + 0x18) - fVar47;
+        fVar35 = fVar39 * fVar39 + fVar35 * fVar35 + fVar37 * fVar37;
+        if (fVar48 <= fVar35) {
+          auVar36 = ZEXT812(0);
+        }
+        else {
+          auVar36._4_8_ = 0;
+          auVar36._0_4_ = fVar2 - fVar35 / fVar48;
+        }
+        if (auVar36._0_4_ <= fVar46) {
+          auVar36._4_8_ = auVar36._4_8_;
+          auVar36._0_4_ = fVar46;
+        }
+        fVar46 = auVar36._0_4_;
+      }
+      fStack_130 = fVar47;
+      if (plVar32 != (longlong *)0x0) {
+        pfVar14 = (float *)(**(code **)(*plVar32 + 0x708))(plVar32,&lStack_100);
+        fVar45 = fVar45 - *pfVar14;
+        fVar35 = fVar40 - pfVar14[1];
+        fVar47 = fVar47 - pfVar14[2];
+        fVar37 = fVar35 * fVar35 + fVar45 * fVar45 + fVar47 * fVar47;
+        if (fVar37 != fVar2) {
+          if (fVar7 <= fVar37) {
+            auVar42._4_4_ = fVar40;
+            auVar42._0_4_ = fVar37;
+            auVar42._8_4_ = fVar40;
+            auVar42._12_4_ = fVar40;
+            auVar6._4_4_ = fVar40;
+            auVar6._0_4_ = fVar37;
+            auVar6._8_4_ = fVar40;
+            auVar6._12_4_ = fVar40;
+            auVar43 = rsqrtss(auVar42,auVar6);
+            fVar40 = auVar43._0_4_;
+            fVar40 = fVar40 + fVar40 * (_DAT_143343b70 - fVar37 * _DAT_143343b70 * fVar40 * fVar40);
+            fVar40 = fVar40 + fVar40 * (_DAT_143343b70 - fVar37 * _DAT_143343b70 * fVar40 * fVar40);
+            fVar45 = fVar40 * fVar45;
+            fVar35 = fVar40 * fVar35;
+            fVar47 = fVar40 * fVar47;
+          }
+          else {
+            fVar45 = _DAT_144755ec8;
+            fVar35 = _DAT_144755ecc;
+            fVar47 = _DAT_144755ed0;
+          }
+        }
+        if (fVar45 * (float)uStack_148 + fVar35 * uStack_148._4_4_ + fVar47 * fStack_140 < 0.0) {
+          fVar46 = fVar46 * fVar38;
+        }
+      }
+      plStack_128 = (longlong *)
+                    CONCAT44(plStack_128._4_4_,
+                             (float)*(byte *)((longlong)plVar27 + 0x271) * fVar44 + fVar46);
+      plStack_120 = plVar27;
+      if (uVar28 == 0x7ffffffffffffff) {
+        func_0x00014327bae3(&UNK_1435218e8);
+        pcVar5 = (code *)swi(3);
+        (*pcVar5)();
+        return;
+      }
+      puVar15 = (undefined8 *)func_0x000140df6b70(0x20);
+      uVar28 = uVar28 + 1;
+      puVar15[2] = plStack_128;
+      puVar15[3] = plStack_120;
+      puVar13 = (undefined8 *)plVar12[1];
+      puVar15[1] = puVar13;
+      *puVar15 = plVar12;
+      plVar12[1] = (longlong)puVar15;
+      *puVar13 = puVar15;
+      cVar19 = (char)pMStackX_18;
+      uStackX_20 = uVar28;
+    }
+    iVar34 = iVar34 + 1;
+    lVar11 = lVar11 + 8;
+  } while (iVar34 < *(int *)&pMStackX_8->field_0xb8);
+  iVar34 = 0;
+  if ((cVar19 != '\0') && (iVar10 = *(int *)&self->field_0xb8, 0 < iVar10)) {
+    lVar11 = 0;
+    do {
+      lVar21 = *(longlong *)puVar1;
+      if (*(longlong *)(lVar11 + lVar21) == 0) {
+        iVar20 = (iVar10 - iVar34) + -1;
+        if (0 < iVar20) {
+          iVar20 = 1;
+        }
+        if (iVar20 != 0) {
+          func_0x000143281ac9(lVar21 + (longlong)iVar34 * 8,lVar21 + (longlong)(iVar10 - iVar20) * 8
+                              ,(longlong)iVar20 << 3);
+          iVar10 = *(int *)&self->field_0xb8;
+        }
+        *(int *)&self->field_0xb8 = iVar10 + -1;
+        FUN_140a3fd80(puVar1);
+        iVar10 = *(int *)&self->field_0xb8;
+      }
+      else {
+        iVar34 = iVar34 + 1;
+        lVar11 = lVar11 + 8;
+      }
+    } while (iVar34 < iVar10);
+  }
+  uVar26 = 0;
+  if (uVar28 == 0) goto LAB_140da017d;
+  if (uVar28 != 1) {
+    pMStackX_18 = (MIAGimmickManagerComponent *)
+                  FUN_140d9e3a0(plVar12,uVar28 >> 1,(ulonglong)pMStackX_8 & 0xff);
+    pMVar16 = (MIAGimmickManagerComponent *)
+              FUN_140d9e3a0(&pMStackX_18,uVar28 - (uVar28 >> 1),(ulonglong)pMStackX_8 & 0xff);
+    pMVar22 = (MIAGimmickManagerComponent *)*plVar12;
+    fVar2 = *(float *)&pMStackX_18->field_0x10;
+    pMVar29 = pMStackX_18;
+    pMVar31 = pMVar22;
+    pMVar30 = pMStackX_18;
+    pMVar8 = pMStackX_18;
+    if (fVar2 < *(float *)&pMVar22->field_0x10 || fVar2 == *(float *)&pMVar22->field_0x10) {
+      do {
+        pMVar31 = *(MIAGimmickManagerComponent **)pMVar31;
+        if (pMVar31 == pMStackX_18) goto LAB_140d9fdc7;
+        pMVar8 = pMVar22;
+      } while (fVar2 < *(float *)&pMVar31->field_0x10 || fVar2 == *(float *)&pMVar31->field_0x10);
+    }
+LAB_140d9fd73:
+    pMVar22 = pMVar8;
+    pMVar29 = *(MIAGimmickManagerComponent **)pMVar29;
+    pMVar8 = pMVar22;
+    if (pMVar29 != pMVar16) goto code_r0x000140d9fd7b;
+    goto LAB_140d9fd88;
+  }
+  goto LAB_140d9fdcb;
+code_r0x000140d9fd7b:
+  if (*(float *)&pMVar31->field_0x10 < *(float *)&pMVar29->field_0x10) goto LAB_140d9fd73;
+LAB_140d9fd88:
+  puVar13 = *(undefined8 **)&pMVar30->field_0x8;
+  *puVar13 = pMVar29;
+  puVar15 = *(undefined8 **)&pMVar29->field_0x8;
+  *puVar15 = pMVar31;
+  puVar3 = *(undefined8 **)&pMVar31->field_0x8;
+  *puVar3 = pMVar30;
+  *(undefined8 **)&pMVar31->field_0x8 = puVar15;
+  *(undefined8 **)&pMVar29->field_0x8 = puVar13;
+  *(undefined8 **)&pMVar30->field_0x8 = puVar3;
+  if (pMVar29 != pMVar16) {
+    do {
+      pMVar31 = *(MIAGimmickManagerComponent **)pMVar31;
+      if (pMVar31 == pMVar29) goto LAB_140d9fdc7;
+      pMVar30 = pMVar29;
+    } while (*(float *)&pMVar29->field_0x10 <= *(float *)&pMVar31->field_0x10);
+    goto LAB_140d9fd73;
+  }
+LAB_140d9fdc7:
+  *plVar12 = (longlong)pMVar22;
+LAB_140d9fdcb:
+  pMVar22 = pMStackX_8;
+  pplVar33 = (longlong **)&pMStackX_8->field_0xc0;
+  lStack_118 = 0;
+  lStack_f0 = 0;
+  plStack_128 = (longlong *)0x0;
+  plStack_120 = (longlong *)0x0;
+  lStack_100 = 0;
+  uStack_f8 = 0;
+  uStack_158 = pplVar33;
+  FUN_140d61c10(&plStack_128,(*(longlong *)&pMStackX_8->field_0xc8 - (longlong)*pplVar33) / 0x18,
+                &lStack_100);
+  if (lStack_100 != 0) {
+    uVar25 = lStack_f0 - lStack_100 & 0xfffffffffffffff8;
+    lVar11 = lStack_100;
+    if (0xfff < uVar25) {
+      lVar11 = *(longlong *)(lStack_100 + -8);
+      uVar25 = uVar25 + 0x27;
+      if (0x1f < (lStack_100 - lVar11) - 8U) goto LAB_140da016e;
+    }
+    func_0x000140643500(lVar11,uVar25);
+  }
+  plVar32 = plStack_128;
+  lVar21 = *(longlong *)&pMVar22->field_0xc8 - (longlong)*pplVar33;
+  lVar11 = lVar21 >> 0x3f;
+  if (lVar21 / 0x18 + lVar11 != lVar11) {
+    uVar28 = uVar26;
+    do {
+      pMStackX_8 = (MIAGimmickManagerComponent *)0x0;
+      FUN_140d60ae0(uVar26 + (longlong)plVar32,
+                    *(longlong *)(uVar26 + 8 + (longlong)*pplVar33) -
+                    *(longlong *)(uVar26 + (longlong)*pplVar33) >> 3,&pMStackX_8);
+      uVar26 = uVar26 + 0x18;
+      uVar28 = uVar28 + 1;
+    } while (uVar28 < (ulonglong)((*(longlong *)&pMVar22->field_0xc8 - (longlong)*pplVar33) / 0x18))
+    ;
+    uVar28 = uStackX_20;
+  }
+  plVar27 = (longlong *)*plVar12;
+  lVar11 = ((longlong)plStack_120 - (longlong)plVar32) / 6 +
+           ((longlong)plStack_120 - (longlong)plVar32 >> 0x3f);
+  pMStackX_8 = (MIAGimmickManagerComponent *)0x0;
+  pMVar22 = (MIAGimmickManagerComponent *)((lVar11 >> 2) - (lVar11 >> 0x3f));
+  pMStackX_18 = pMVar22;
+  if (pMVar22 != (MIAGimmickManagerComponent *)0x0) {
+    do {
+      if (plVar27 == plVar12) goto LAB_140da009d;
+      plVar4 = *pplVar33;
+      uVar28 = 0;
+      uVar9 = ((int)pMVar22 - (int)pMStackX_8) - 1;
+      lVar21 = (longlong)(int)uVar9;
+      lVar11 = plVar32[lVar21 * 3];
+      if (plVar32[lVar21 * 3 + 1] - lVar11 >> 3 != 0) {
+        do {
+          if (plVar27 == plVar12) break;
+          lVar24 = plVar27[3];
+          *(longlong *)(lVar11 + uVar28 * 8) = lVar24;
+          for (plVar17 = (longlong *)plVar4[lVar21 * 3];
+              plVar17 != (longlong *)plVar4[lVar21 * 3 + 1]; plVar17 = plVar17 + 1) {
+            if (*plVar17 == lVar24) goto LAB_140d9ffb7;
+          }
+          FUN_140e7c690(lVar24,uVar9 & 0xff);
+LAB_140d9ffb7:
+          lVar11 = plVar32[lVar21 * 3];
+          uVar28 = uVar28 + 1;
+          uStackX_20 = uStackX_20 - 1;
+          plVar27 = (longlong *)*plVar27;
+        } while (uVar28 < (ulonglong)(plVar32[lVar21 * 3 + 1] - lVar11 >> 3));
+        pMVar22 = pMStackX_18;
+      }
+      pMStackX_8 = (MIAGimmickManagerComponent *)&pMStackX_8->field_0x1;
+      pplVar33 = uStack_158;
+    } while (pMStackX_8 < pMVar22);
+    uVar28 = uStackX_20;
+  }
+  if (plVar27 != plVar12) {
+    lVar11 = plVar32[1] - *plVar32 >> 3;
+    uVar28 = uVar28 + lVar11;
+    if ((ulonglong)(plVar32[2] - *plVar32 >> 3) < uVar28) {
+      if (0x1fffffffffffffff < uVar28) {
+        FUN_140aecc60();
+        pcVar5 = (code *)swi(3);
+        (*pcVar5)();
+        return;
+      }
+      uVar18 = FUN_140b0b880(plVar32,uVar28);
+      func_0x000143281acf(uVar18,*plVar32,plVar32[1] - *plVar32);
+      FUN_140b0b650(plVar32,uVar18,lVar11,uVar28);
+    }
+    do {
+      pMVar22 = (MIAGimmickManagerComponent *)plVar27[3];
+      pMStackX_8 = pMVar22;
+      FUN_140b03c30(plVar32,&pMStackX_8);
+      FUN_140e7c690(pMVar22,0);
+      plVar27 = (longlong *)*plVar27;
+    } while (plVar27 != plVar12);
+  }
+LAB_140da009d:
+  plVar27 = plStack_120;
+  if (pplVar33 != &plStack_128) {
+    FUN_140d607c0(pplVar33,plVar32,plStack_120,(ulonglong)pMStackX_8 & 0xff);
+  }
+  plVar4 = plVar32;
+  if (plVar32 != (longlong *)0x0) {
+    for (; plVar4 != plVar27; plVar4 = plVar4 + 3) {
+      lVar11 = *plVar4;
+      if (lVar11 != 0) {
+        uVar28 = plVar4[2] - lVar11 & 0xfffffffffffffff8;
+        lVar21 = lVar11;
+        if (0xfff < uVar28) {
+          lVar21 = *(longlong *)(lVar11 + -8);
+          uVar28 = uVar28 + 0x27;
+          if (0x1f < (lVar11 - lVar21) - 8U) goto LAB_140da016e;
+        }
+        func_0x000140643500(lVar21,uVar28);
+        *plVar4 = 0;
+        plVar4[1] = 0;
+        plVar4[2] = 0;
+      }
+    }
+    uVar28 = ((lStack_118 - (longlong)plVar32) / 0x18) * 0x18;
+    plVar27 = plVar32;
+    if (0xfff < uVar28) {
+      plVar27 = (longlong *)plVar32[-1];
+      uVar28 = uVar28 + 0x27;
+      if (0x1f < (ulonglong)((longlong)plVar32 + (-8 - (longlong)plVar27))) {
+LAB_140da016e:
+        _invalid_parameter_noinfo_noreturn();
+        pcVar5 = (code *)swi(3);
+        (*pcVar5)();
+        return;
+      }
+    }
+    func_0x000140643500(plVar27,uVar28);
+  }
+LAB_140da017d:
+  *(undefined8 *)plVar12[1] = 0;
+  puVar13 = (undefined8 *)*plVar12;
+  while (puVar13 != (undefined8 *)0x0) {
+    puVar15 = (undefined8 *)*puVar13;
+    func_0x000140643500(puVar13,0x20);
+    puVar13 = puVar15;
+  }
+  func_0x000140643500(plVar12,0x20);
+  return;
+}

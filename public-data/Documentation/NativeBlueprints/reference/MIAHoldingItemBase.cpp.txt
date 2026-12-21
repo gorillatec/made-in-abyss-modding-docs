@@ -1,0 +1,81 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAHoldingItemBase:GetGenericPurposeInteger   [reconstructed]
+// int32 GetGenericPurposeInteger(int32 idx) const
+// Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp line 68
+// Body RVA 0xDA7F60   Wrapper RVA 0xE890F0
+// 
+int MIAHoldingItemBase__GetGenericPurposeInteger(MIAHoldingItemBase *self,int idx)
+
+{
+  if (idx < *(int *)&self->field_0x280) {
+    return *(int *)(*(longlong *)&self->field_0x278 + (longlong)idx * 4);
+  }
+  return 0;
+}
+
+// MIAHoldingItemBase:GetItemId   [state]
+// int32 GetItemId() const
+// Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp line 64
+// Body RVA 0xE88C20   Wrapper RVA 0xE89180
+// Uses SetItemContext for retail private item initialization. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+int MIAHoldingItemBase__GetItemId(MIAHoldingItemBase *self)
+
+{
+  return *(int *)&self->field_0x268;
+}
+
+// MIAHoldingItemBase:GetItemTag   [state]
+// FGameplayTag GetItemTag() const
+// Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp line 60
+// Body RVA 0xE88C30   Wrapper RVA 0xE891A0
+// Uses SetItemContext for retail private item initialization. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void * MIAHoldingItemBase__GetItemTag(MIAHoldingItemBase *self,void *resultBuffer)
+
+{
+  *(undefined8 *)resultBuffer = *(undefined8 *)&self->field_0x26c;
+  return resultBuffer;
+}
+
+// MIAHoldingItemBase:Hide   [reconstructed]
+// void Hide(bool flg)
+// Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp line 51
+// Body RVA 0xDA7F80   Wrapper RVA 0xE891E0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void MIAHoldingItemBase__Hide(MIAHoldingItemBase *self,bool flg)
+
+{
+  self->bHide = flg;
+  if ((self->bInvalid == false) && (!flg)) {
+                    /* WARNING: Could not recover jumptable at 0x000140da7f96. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (**(code **)(*(longlong *)self + 0x2f8))();
+    return;
+  }
+                    /* WARNING: Could not recover jumptable at 0x000140da7fa2. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*(longlong *)self + 0x2f8))(self,1);
+  return;
+}
+
+// MIAHoldingItemBase:Invalidate   [reconstructed]
+// void Invalidate(bool flg)
+// Source/MadeInAbyss/Private/MIAHoldingItemBase.cpp line 46
+// Body RVA 0xDA7FD0   Wrapper RVA 0xE89270
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+void MIAHoldingItemBase__Invalidate(MIAHoldingItemBase *self,bool flg)
+
+{
+  self->bInvalid = flg;
+  if ((flg) || (self->bHide != false)) {
+                    /* WARNING: Could not recover jumptable at 0x000140da7ff1. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (**(code **)(*(longlong *)self + 0x2f8))(self,1);
+    return;
+  }
+                    /* WARNING: Could not recover jumptable at 0x000140da7fe5. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(*(longlong *)self + 0x2f8))();
+  return;
+}

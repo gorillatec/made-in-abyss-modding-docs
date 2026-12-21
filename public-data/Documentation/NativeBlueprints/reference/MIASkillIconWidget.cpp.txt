@@ -1,0 +1,27 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIASkillIconWidget:CursorControl   [reconstructed]
+// int32 CursorControl(const EDPadAssign Assign, const bool bRepeat)
+// Source/MadeInAbyss/Private/MIASkillIconWidget.cpp line 14
+// Body RVA 0xDF2610   Wrapper RVA 0xED75D0
+// Translated from static evidence. Execution in the retail game is unverified.
+int MIASkillIconWidget__CursorControl(MIASkillIconWidget *self,uchar Assign,bool bRepeat)
+
+{
+  if ((!bRepeat) || (((uint)self->RepeatedlyStop >> (Assign - 1 & 0x1f) & 1) == 0)) {
+    if (Assign == '\x01') {
+      return self->UpId;
+    }
+    if (Assign == '\x02') {
+      return self->DownId;
+    }
+    if (Assign == '\x03') {
+      return self->LeftId;
+    }
+    if (Assign == '\x04') {
+      return self->RightId;
+    }
+  }
+  return -1;
+}

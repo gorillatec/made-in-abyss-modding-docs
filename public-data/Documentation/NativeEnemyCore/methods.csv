@@ -1,0 +1,37 @@
+﻿Method,Direct sites,Name-based sites,Source,Line,Win64 wrapper RVA,Implementation RVA,Recovered behavior
+LibFade:IsFaded,1,0,Source/MadeInAbyss/Private/LibFade.cpp,36,0xe02100,0xc92160,No viewport returns true. Otherwise compare duration and elapsed time.
+LibFade:SetBlackOut,2,0,Source/MadeInAbyss/Private/LibFade.cpp,24,0xe02200,0xc921b0,Start at current opacity and transition to 1. The SDK advances opacity in viewport Tick.
+LibFade:SetFadeIn,3,0,Source/MadeInAbyss/Private/LibFade.cpp,20,0xe022c0,0xc921e0,Start at current opacity and transition to 0. Retail overlay rendering and completion callbacks remain separate.
+LibUtilities:GetAllActorsOfGameplayTags,1,0,Source/MadeInAbyss/Private/LibUtilities.cpp,65,0xe05ef0,0xc93ce0,"Filter the requested class to valid living MIA characters, optionally exclude hidden characters, require any matching tag."
+MIAAICharacterBase:GetDamageMontageAndSection,0,1,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,184,0xe13da0,enemy=0xd866a0 ai=0xc7e400,"Human montage sets, bind/trap state, species 1110, lower-index fallback, Damage%d section. Index and bind producers have limited coverage."
+MIAAICharacterBase:RestartAI,0,1,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,105,0xe14370,enemy=0xd87820 ai=0xc80020,"Checks controller, animation, disabled/dead, numbness, binding, native block and enemy debug pause before restarting a stopped brain."
+MIAAICharacterBase:SetAlpha,4,0,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,98,0xe14390,0xc800c0,"Use the character cel component. Sequence actors force 1, ordinary actors use distance alpha multiplied by request."
+MIAAICharacterBase:StopAI,2,0,Source/MadeInAbyss/Private/MIAAICharacterBase.cpp,77,0xe14540,0xc80430,Stop movement then stop a running brain with an empty reason.
+MIAAnimAIBase:SetWalkAim,1,0,Source/MadeInAbyss/Private/MIAAnimAIBase.cpp,39,0xe19080,in wrapper,Clamp using blend axis 1 and update current angle on the forced path. Deferred animation interpolation is outside this method.
+MIABattleFunctionLibrary:GetDamageTypeFromAttackResult,1,0,Source/MadeInAbyss/Private/MIABattleFunctionLibrary.cpp,20,0xe248b0,0xc8ba70,"Combine normal, weak, critical and effect class defaults with all 16 flags from the extra damage type. Retain attack damage."
+MIACharacterBase:AddGameplayTag,0,3,Source/MadeInAbyss/Private/MIACharacterBase.cpp,283,0xe33100,enemy=0xcf9d90 base=0xcf9d90,Add to the character-owned tag container.
+MIACharacterBase:BranchHasAnyMatchingGameplayTags,2,0,Source/MadeInAbyss/Private/MIACharacterBase.cpp,271,0xe33330,0xcfa7f0,"Combined ability and character tags select Succsess or Failed, matching the shipped enum spelling."
+MIACharacterBase:GetHealth,0,1,Source/MadeInAbyss/Private/MIACharacterBase.cpp,216,0xe33f40,enemy=0xc7ec70 base=0xce05e0,Base returns 1000. AI reads HP. Player reads status life or 1000.
+MIACharacterBase:GetIsDead,0,2,Source/MadeInAbyss/Private/MIACharacterBase.cpp,211,0xe33f80,enemy=0xc7ec80 base=0x5dd6d0 player=0xd0d010,Base returns false. AI compares HP to zero. Player checks status life.
+MIACharacterBase:GetMaxHealth,0,2,Source/MadeInAbyss/Private/MIACharacterBase.cpp,203,0xe340a0,enemy=0xc7edb0 base=0xce05e0 player=0xd0d1b0,Base returns 1000. AI reads maximum HP. Player combines parameter life and a bonus. Bonus calculation is external.
+MIACharacterBase:RemoveGameplayTag,0,3,Source/MadeInAbyss/Private/MIACharacterBase.cpp,121,0xe34ac0,enemy=0xcfde40 base=0xcfde40,Remove from the character-owned tag container.
+MIACharacterBase:SetDisable,0,1,Source/MadeInAbyss/Private/MIACharacterBase.cpp,97,0xe34e00,enemy=0xcfe270 base=0xcfe270,Store the disabled flag then dispatch hide on the actor.
+MIACharacterBase:SetHealth,0,1,Source/MadeInAbyss/Private/MIACharacterBase.cpp,92,0xe34e90,enemy=0xd87850 base=0x5dd580 ai=0xc801f0,Base is a no-op. AI tags the death transition and stores unclamped HP. Enemy pending kill enforces 1 HP.
+MIACharacterBase:SetHide,0,2,Source/MadeInAbyss/Private/MIACharacterBase.cpp,81,0xe34f10,enemy=0xc80250 base=0xcfe280,"Resolve explicit hide, death, disabling and sleeping. Update visibility, collision, tick, AI and equipment. Held-item helpers remain partial."
+MIACharacterBase:SetUseLookAt,1,0,Source/MadeInAbyss/Private/MIACharacterBase.cpp,47,0xe35240,0xcfe520,Write bUseLookAt only when the referenced animation instance exists.
+MIAEnemyBase:CalcDamage,1,0,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,211,0xe4e000,0xd85220,"Attack credit, weapon groups, tag gates, statuses, health subtraction, death and reaction pins. DamageTypeClass is unused here. See damage comparison limits."
+MIAEnemyBase:FailedQTE,1,0,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,164,0xe4e1f0,0xd85ca0,"Recover a fraction of max HP, clear three tags, re-enable and restart, send gauge events, reset player kill credit."
+MIAEnemyBase:GetDeadMontage,1,0,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,143,0xe4e5e0,0xd86ad0,Prefer numbness montage with abnormal mask bit 3 and a valid asset.
+MIAEnemyBase:GetTakingWait,1,0,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,139,0xe4e610,in wrapper,Read the per-enemy interval initialized from the monster table.
+MIAEnemyBase:IsPlayQTE,1,0,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,125,0xe4e630,0xd86c80,"Check kill credit, simple spawner and play target. Camera comes from the first SequenceCameraRoot tagged actor."
+MIAEnemyBase:IsTaking,1,0,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,113,0xe4e7e0,0xd86e70,"Require positive wait, material rows and drop rate rows."
+MIAEnemyBase:KillEnemy,1,0,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,102,0xe4e8a0,enemy=0xd86fe0,Notify the owner spawner before marking end-of-death. Counts the parent implementation call once.
+MIAEnemyBase:OnPreDisappear,1,0,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,85,0xe4eb80,0xd87790,Broadcast and then clear the multicast delegate.
+MIAEnemyBase:SuccessQTE,1,0,Source/MadeInAbyss/Private/MIAEnemyBase.cpp,50,0xe4ee00,0xd87de0,"Suppress or select a death montage based on spawner, remaining live enemies and QTE settings."
+MIAGAExecAbility:ExecAbilityWithArgument,1,0,Source/MadeInAbyss/Private/MIAGAExecAbility.cpp,19,0xe5d6f0,0xc9e8a0,"Construct and register the async proxy and preserve class, weak executor, notify tag and argument record. Activation is a separate path."
+MIAGameInstance:GetGameInstance,2,0,Source/MadeInAbyss/Private/MIAGameInstance.cpp,266,0xe61f80,0xd56000,Resolve the game instance that belongs to the engine game viewport.
+MIAGimmickFunctionLibrary:AddGimmick,1,0,Source/MadeInAbyss/Private/MIAGimmickFunctionLibrary.cpp,31,0xe7e9b0,0xd9a2b0,Forward player interaction and game mode significance registration separately. Both use unique list entries.
+MIAPlayerController:HideInSequence,1,0,Source/MadeInAbyss/Private/MIAPlayerController.cpp,83,0xebc5c0,0xd5ff90,"Save and restore visibility, notify actors and components, destroy DestroyInSequence actors only on hide."
+MIASingletonObject:GetInstance,2,0,Source/MadeInAbyss/Private/MIASingletonObject.cpp,69,0xed4ad0,0xd62800,Cast the engine singleton with null checks.
+MIASpawnManager:HideEnemies,1,0,Source/MadeInAbyss/Private/MIASpawnManager.cpp,22,0xedaa40,0xd91750,Remember only enabled spawns in a weak list and re-enable those on release.
+MIASpawnSimple:PartyLocationReset,1,0,Source/MadeInAbyss/Private/MIASpawnSimple.cpp,25,0xedb450,0xd94f50,"Teleport the first enemy, player and at most three supporters with capsule offsets. Update the player controller and rising-load reference."

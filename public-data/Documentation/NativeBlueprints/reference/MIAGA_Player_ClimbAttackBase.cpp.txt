@@ -1,0 +1,44 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAGA_Player_ClimbAttackBase:GetMontage   [reconstructed]
+// UAnimMontage* GetMontage() const
+// Source/MadeInAbyss/Private/MIAGA_Player_ClimbAttackBase.cpp line 15
+// Body RVA 0xCAFA70   Wrapper RVA 0xE6C200
+// Translated from static evidence. Execution in the retail game is unverified.
+void * MIAGA_Player_ClimbAttackBase__GetMontage(MIAGA_Player_ClimbAttackBase *self)
+
+{
+  char cVar1;
+  ulonglong *puVar2;
+  void *pvVar3;
+  ulonglong uVar4;
+  ulonglong uStackX_8;
+  undefined8 uStackX_10;
+  undefined8 uStackX_18;
+  undefined1 auStack_138 [64];
+  undefined1 auStack_f8 [32];
+  longlong lStack_d8;
+  undefined8 uStack_c8;
+  
+  uVar4 = *(ulonglong *)&self->field_0x548;
+  pvVar3 = self->RefPlayer;
+  if (*(longlong *)((longlong)pvVar3 + 0x7d8) == 0) {
+    return (void *)0x0;
+  }
+  uStackX_10 = uVar4;
+  cVar1 = func_0x00014103b690(uVar4 & 0xffffffff,0);
+  if (cVar1 != '\0' && uStackX_10._4_4_ == 0) {
+    puVar2 = (ulonglong *)FUN_140d21ab0(pvVar3,auStack_138,0);
+    uVar4 = *puVar2;
+  }
+  uStackX_8 = uVar4;
+  (**(code **)(*(longlong *)((longlong)pvVar3 + 0x638) + 0x18))
+            ((longlong *)((longlong)pvVar3 + 0x638),auStack_f8);
+  uStackX_18 = uStack_c8;
+  if (lStack_d8 != 0) {
+    FUN_140f3d0b0();
+  }
+  pvVar3 = (void *)FUN_140c8e320(*(undefined8 *)((longlong)pvVar3 + 0x7d8),&uStackX_18,&uStackX_8);
+  return pvVar3;
+}

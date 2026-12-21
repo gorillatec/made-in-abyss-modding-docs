@@ -1,0 +1,719 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// LibMovement:CheckConeAndDistance   [reconstructed]
+// static void CheckConeAndDistance(EMIAErrorCodeEnum& OutPin, float& Distance, float& Angle, const AActor* CenterActor, const AActor* TargetActor, float DistanceMin, float DistanceMax, float HalfAngle)
+// Source/MadeInAbyss/Private/LibMovement.cpp line 88
+// Body RVA 0xC926A0   Wrapper RVA 0xE031B0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibMovement__CheckConeAndDistance
+               (uchar *OutPin,float *Distance,float *Angle,void *CenterActor,void *TargetActor,
+               float DistanceMin,float DistanceMax,float HalfAngle)
+
+{
+  longlong lVar1;
+  undefined1 auVar2 [16];
+  uchar uVar3;
+  undefined4 uVar4;
+  int iVar5;
+  undefined8 uVar6;
+  undefined8 *puVar7;
+  float fVar8;
+  undefined8 uStack_88;
+  float fStack_80;
+  undefined8 uStack_78;
+  float fStack_70;
+  undefined8 uStack_68;
+  float fStack_60;
+  float fStack_58;
+  float fStack_54;
+  float fStack_50;
+  float fStack_4c;
+  undefined1 auStack_48 [64];
+  
+  if (CenterActor == (void *)0x0) {
+    *OutPin = '\x01';
+  }
+  else if (TargetActor == (void *)0x0) {
+    *OutPin = '\x01';
+  }
+  else {
+    lVar1 = *(longlong *)((longlong)CenterActor + 0x130);
+    if (lVar1 == 0) {
+      uStack_78 = _DAT_144755ec8;
+      fStack_70 = _DAT_144755ed0;
+    }
+    else {
+      uStack_78 = *(undefined8 *)(lVar1 + 0x1d0);
+      fStack_70 = *(float *)(lVar1 + 0x1d8);
+    }
+    fVar8 = fStack_70;
+    uVar6 = uStack_78;
+    fStack_80 = fStack_70;
+    lVar1 = *(longlong *)((longlong)TargetActor + 0x130);
+    uStack_88 = uStack_78;
+    if (lVar1 == 0) {
+      uStack_78 = _DAT_144755ec8;
+      fStack_70 = _DAT_144755ed0;
+    }
+    else {
+      uStack_78 = *(undefined8 *)(lVar1 + 0x1d0);
+      fStack_70 = *(float *)(lVar1 + 0x1d8);
+    }
+    uStack_68 = uStack_78;
+    uStack_88._4_4_ = (float)((ulonglong)uVar6 >> 0x20);
+    uStack_88._4_4_ = (float)((ulonglong)uStack_78 >> 0x20) - uStack_88._4_4_;
+    uStack_88._0_4_ = (float)uVar6;
+    uStack_88._0_4_ = (float)uStack_78 - (float)uStack_88;
+    fStack_60 = fStack_70;
+    uStack_78 = CONCAT44(uStack_88._4_4_,(float)uStack_88);
+    *Distance = SQRT(uStack_88._4_4_ * uStack_88._4_4_ + (float)uStack_88 * (float)uStack_88);
+    fStack_70 = fStack_70 - fVar8;
+    uStack_88 = uVar6;
+    uVar6 = FUN_140fba6a0(auStack_48,&uStack_78);
+    uVar4 = FUN_140fbf600(uVar6,&uStack_88);
+    lVar1 = *(longlong *)((longlong)CenterActor + 0x130);
+    if (lVar1 == 0) {
+      uVar4 = (undefined4)_DAT_144755ed8;
+      fVar8 = (float)((ulonglong)_DAT_144755ed8 >> 0x20);
+      fStack_60 = (float)_DAT_144755ee0;
+    }
+    else {
+      fStack_58 = *(float *)(lVar1 + 0x1c0);
+      fStack_54 = *(float *)(lVar1 + 0x1c4);
+      fStack_50 = *(float *)(lVar1 + 0x1c8);
+      fStack_4c = *(float *)(lVar1 + 0x1cc);
+      auVar2._4_4_ = -(uint)(*(float *)(lVar1 + 0x184) != fStack_54);
+      auVar2._0_4_ = -(uint)(*(float *)(lVar1 + 0x180) != fStack_58);
+      auVar2._8_4_ = -(uint)(*(float *)(lVar1 + 0x188) != fStack_50);
+      auVar2._12_4_ = -(uint)(*(float *)(lVar1 + 0x18c) != fStack_4c);
+      iVar5 = movmskps(uVar4,auVar2);
+      if (iVar5 != 0) {
+        *(float *)(lVar1 + 0x180) = fStack_58;
+        *(float *)(lVar1 + 0x184) = fStack_54;
+        *(float *)(lVar1 + 0x188) = fStack_50;
+        *(float *)(lVar1 + 0x18c) = fStack_4c;
+        puVar7 = (undefined8 *)FUN_140fbf790(&fStack_58,&uStack_78);
+        *(undefined8 *)(lVar1 + 400) = *puVar7;
+        *(undefined4 *)(lVar1 + 0x198) = *(undefined4 *)(puVar7 + 1);
+      }
+      uVar4 = (undefined4)*(undefined8 *)(lVar1 + 400);
+      fVar8 = (float)((ulonglong)*(undefined8 *)(lVar1 + 400) >> 0x20);
+      fStack_60 = (float)*(undefined4 *)(lVar1 + 0x198);
+    }
+    uStack_68 = CONCAT44(fVar8,uVar4);
+    fVar8 = (float)FUN_140f2af60(uStack_88._4_4_ - fVar8);
+    if (fVar8 < 0.0) {
+      fVar8 = fVar8 + _DAT_143359040;
+    }
+    if (_DAT_143343b88 < fVar8) {
+      fVar8 = fVar8 - _DAT_143359040;
+    }
+    *Angle = fVar8;
+    if (((*Distance < DistanceMin) || (DistanceMax < *Distance)) ||
+       (HalfAngle < (float)((uint)fVar8 & _DAT_143343d70))) {
+      uVar3 = '\x01';
+    }
+    else {
+      uVar3 = '\0';
+    }
+    *OutPin = uVar3;
+  }
+  return;
+}
+
+// LibMovement:GetDistanceToTarget   [reconstructed]
+// static float GetDistanceToTarget(const ACharacter* MyActor, const ACharacter* TargetActor, const bool bIncludeCapsuleRadius, const bool bDistance2D, const float ForwardOffset)
+// Source/MadeInAbyss/Private/LibMovement.cpp line 72
+// Body RVA 0xC928F0   Wrapper RVA 0xE03420
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+float LibMovement__GetDistanceToTarget
+                (void *MyActor,void *TargetActor,bool bIncludeCapsuleRadius,bool bDistance2D,
+                float ForwardOffset)
+
+{
+  int iVar1;
+  uint uVar2;
+  undefined8 *puVar3;
+  uint uVar4;
+  longlong lVar5;
+  longlong lVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  float fStack_48;
+  float fStack_44;
+  undefined8 uStack_38;
+  float fStack_30;
+  
+  if (MyActor != (void *)0x0) {
+    iVar1 = *(int *)((longlong)MyActor + 0xc);
+    lVar6 = 0;
+    if (iVar1 < _DAT_1447b8594) {
+      uVar4 = iVar1 >> 0x1f & 0xffff;
+      uVar2 = iVar1 + uVar4;
+      lVar5 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar2 >> 0x10) * 8) +
+              (longlong)(int)((uVar2 & 0xffff) - uVar4) * 0x18;
+    }
+    else {
+      lVar5 = 0;
+    }
+    if (((*(uint *)(lVar5 + 8) >> 0x1d & 1) == 0) && (TargetActor != (void *)0x0)) {
+      iVar1 = *(int *)((longlong)TargetActor + 0xc);
+      if (iVar1 < _DAT_1447b8594) {
+        uVar4 = iVar1 >> 0x1f & 0xffff;
+        uVar2 = iVar1 + uVar4;
+        lVar6 = *(longlong *)(_DAT_1447b8580 + (longlong)((int)uVar2 >> 0x10) * 8) +
+                (longlong)(int)((uVar2 & 0xffff) - uVar4) * 0x18;
+      }
+      if ((*(uint *)(lVar6 + 8) >> 0x1d & 1) == 0) {
+        lVar6 = *(longlong *)((longlong)MyActor + 0x130);
+        if (lVar6 == 0) {
+          uStack_38 = _DAT_144755ec8;
+          fStack_30 = _DAT_144755ed0;
+        }
+        else {
+          uStack_38 = *(undefined8 *)(lVar6 + 0x1d0);
+          fStack_30 = *(float *)(lVar6 + 0x1d8);
+        }
+        fVar7 = fStack_30;
+        fStack_48 = (float)uStack_38;
+        fStack_44 = (float)((ulonglong)uStack_38 >> 0x20);
+        if (ForwardOffset == 0.0) {
+        }
+        else {
+          if (lVar6 == 0) {
+            fStack_30 = (float)_DAT_1442c93c0;
+            puVar3 = &uStack_38;
+            uStack_38 = _DAT_1442c93b8;
+          }
+          else {
+            puVar3 = (undefined8 *)FUN_1423dd5a0(lVar6,&uStack_38);
+          }
+          fStack_48 = fStack_48 + (float)*puVar3 * ForwardOffset;
+          fStack_44 = fStack_44 + (float)((ulonglong)*puVar3 >> 0x20) * ForwardOffset;
+          fVar7 = fVar7 + *(float *)(puVar3 + 1) * ForwardOffset;
+        }
+        lVar6 = *(longlong *)((longlong)TargetActor + 0x130);
+        if (lVar6 == 0) {
+          uStack_38 = _DAT_144755ec8;
+          fStack_30 = _DAT_144755ed0;
+        }
+        else {
+          uStack_38 = *(undefined8 *)(lVar6 + 0x1d0);
+          fStack_30 = *(float *)(lVar6 + 0x1d8);
+        }
+        fStack_48 = fStack_48 - (float)uStack_38;
+        fStack_44 = fStack_44 - (float)((ulonglong)uStack_38 >> 0x20);
+        fVar9 = fStack_44 * fStack_44 + fStack_48 * fStack_48;
+        if (!bDistance2D) {
+          fVar9 = (fVar7 - fStack_30) * (fVar7 - fStack_30) + fVar9;
+        }
+        fVar9 = SQRT(fVar9);
+        if (bIncludeCapsuleRadius) {
+          lVar6 = *(longlong *)((longlong)MyActor + 0x290);
+          lVar5 = *(longlong *)((longlong)TargetActor + 0x290);
+          fVar7 = *(float *)(lVar6 + 0x1e4);
+          if (*(float *)(lVar6 + 0x1e0) <= *(float *)(lVar6 + 0x1e4)) {
+            fVar7 = *(float *)(lVar6 + 0x1e0);
+          }
+          fVar8 = *(float *)(lVar5 + 0x1e4);
+          if (*(float *)(lVar5 + 0x1e0) <= *(float *)(lVar5 + 0x1e4)) {
+            fVar8 = *(float *)(lVar5 + 0x1e0);
+          }
+          fVar9 = (fVar9 - fVar7 * *(float *)(lVar6 + 0x424)) - fVar8 * *(float *)(lVar5 + 0x424);
+        }
+        return fVar9;
+      }
+    }
+  }
+  return 0.0;
+}
+
+// LibMovement:GetLookAtTransform   [reconstructed]
+// static void GetLookAtTransform(FTransform& OutTransform, FVector StartLocation, FVector TargetLocation)
+// Source/MadeInAbyss/Private/LibMovement.cpp line 57
+// Body RVA 0xE02E10   Wrapper RVA 0xE037F0
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibMovement__GetLookAtTransform(void *OutTransform,void *StartLocation,void *TargetLocation)
+
+{
+  undefined1 auVar1 [16];
+  undefined1 auVar2 [16];
+  undefined1 auVar3 [12];
+  undefined4 uVar4;
+  undefined8 uVar5;
+  float fStack_a8;
+  float fStack_a4;
+  float fStack_a0;
+  undefined1 auStack_9c [20];
+  undefined8 uStack_88;
+  undefined8 uStack_80;
+  undefined1 auStack_78 [112];
+  
+  fStack_a4 = *(float *)((longlong)TargetLocation + 4) - *(float *)((longlong)StartLocation + 4);
+  auVar3 = *(undefined1 (*) [12])StartLocation;
+  fStack_a8 = *(float *)TargetLocation - *(float *)StartLocation;
+  fStack_a0 = *(float *)((longlong)TargetLocation + 8) - *(float *)((longlong)StartLocation + 8);
+  uVar5 = FUN_140fba6a0(auStack_78,&fStack_a8);
+  FUN_140fbf600(uVar5,auStack_9c);
+  FUN_140fbeab0(auStack_9c,&uStack_88);
+  uVar4 = _DAT_1442c9390;
+  uVar5 = _DAT_1442c9388;
+  auVar2._12_4_ = 0;
+  auVar2._0_12_ = auVar3;
+  *(undefined1 (*) [16])((longlong)OutTransform + 0x10) = auVar2;
+  *(undefined8 *)OutTransform = uStack_88;
+  *(undefined8 *)((longlong)OutTransform + 8) = uStack_80;
+  auVar1._8_4_ = uVar4;
+  auVar1._0_8_ = uVar5;
+  auVar1._12_4_ = 0;
+  *(undefined1 (*) [16])((longlong)OutTransform + 0x20) = auVar1;
+  return;
+}
+
+// LibMovement:GetNavMeshLocation   [adapter]
+// static FVector GetNavMeshLocation(const UObject* WorldContext, EMIAErrorCodeEnum& OutPin, const AActor* Actor, FVector TargetLocation)
+// Source/MadeInAbyss/Private/LibMovement.cpp line 46
+// Body RVA 0xC92E10   Wrapper RVA 0xE039F0
+// Uses project navmesh defaults for projection and fallback. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void * LibMovement__GetNavMeshLocation
+                 (void *resultBuffer,void *WorldContext,uchar *OutPin,void *Actor,
+                 void *TargetLocation)
+
+{
+  char cVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  longlong *plVar4;
+  ulonglong in_stack_ffffffffffffff78;
+  float fStack_78;
+  float fStack_74;
+  float fStack_70;
+  undefined8 uStack_68;
+  undefined4 uStack_60;
+  undefined1 auStack_58 [16];
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined4 uStack_30;
+  undefined8 uStack_28;
+  
+  uVar2 = FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+  *OutPin = '\x01';
+  uStack_68 = 0;
+  uStack_60 = 0;
+  if (Actor == (void *)0x0) goto LAB_140c92fc7;
+  FUN_142290400(Actor,1,auStack_58,&fStack_78,in_stack_ffffffffffffff78 & 0xffffffffffffff00);
+  fStack_78 = fStack_78 + _DAT_143347534;
+  fStack_74 = fStack_74 + _DAT_143347534;
+  fStack_70 = fStack_70 + _DAT_14338ff98;
+  lVar3 = FUN_140e11600();
+  if ((*(int *)(*(longlong *)((longlong)Actor + 0x10) + 0x38) < *(int *)(lVar3 + 0x38)) ||
+     (*(longlong *)
+       (*(longlong *)(*(longlong *)((longlong)Actor + 0x10) + 0x30) +
+       (longlong)*(int *)(lVar3 + 0x38) * 8) != lVar3 + 0x30)) {
+    uStack_38 = _DAT_144755ec8;
+    uStack_30 = _DAT_144755ed0;
+    uStack_28 = 0;
+    plVar4 = (longlong *)FUN_142bf4e70(uVar2);
+LAB_140c92f66:
+    uVar2 = FUN_142bf5140(plVar4,0);
+  }
+  else {
+    lVar3 = (**(code **)(*(longlong *)(*(longlong *)((longlong)Actor + 0x7b8) + 0x220) + 0x10))();
+    uStack_30 = _DAT_144755ed0;
+    uStack_38 = _DAT_144755ec8;
+    uStack_28 = 0;
+    plVar4 = (longlong *)FUN_142bf4e70(uVar2);
+    if (lVar3 == 0) goto LAB_140c92f66;
+    uVar2 = (**(code **)(*plVar4 + 0x2b0))(plVar4,lVar3,TargetLocation,&DAT_144755ec8);
+  }
+  uStack_48 = 0;
+  uStack_40 = 0;
+  cVar1 = FUN_142c013e0(plVar4,TargetLocation,&uStack_38,&fStack_78,uVar2,&uStack_48);
+  if (cVar1 != '\0') {
+    uStack_60 = uStack_30;
+    uStack_68 = uStack_38;
+    *OutPin = '\0';
+  }
+LAB_140c92fc7:
+  *(undefined8 *)resultBuffer = uStack_68;
+  *(undefined4 *)((longlong)resultBuffer + 8) = uStack_60;
+  return resultBuffer;
+}
+
+// LibMovement:RInterpToActor2D   [reconstructed]
+// static void RInterpToActor2D(const UObject* WorldContext, float& OutAbsYaw, float& OutYaw, AActor* MyActor, const AActor* TargetActor, float InterpSpeed)
+// Source/MadeInAbyss/Private/LibMovement.cpp line 42
+// Body RVA 0xC93000   Wrapper RVA 0xE03B80
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibMovement__RInterpToActor2D
+               (void *WorldContext,float *OutAbsYaw,float *OutYaw,void *MyActor,void *TargetActor,
+               float InterpSpeed)
+
+{
+  longlong lVar1;
+  undefined8 uStack_28;
+  undefined4 uStack_20;
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  
+  if (TargetActor != (void *)0x0) {
+    lVar1 = *(longlong *)((longlong)TargetActor + 0x130);
+    if (lVar1 == 0) {
+      uStack_28 = _DAT_144755ec8;
+      uStack_20 = _DAT_144755ed0;
+    }
+    else {
+      uStack_28 = *(undefined8 *)(lVar1 + 0x1d0);
+      uStack_20 = *(undefined4 *)(lVar1 + 0x1d8);
+    }
+    uStack_18 = uStack_28;
+    uStack_10 = uStack_20;
+    LibMovement__RInterpToVector2D(WorldContext,OutAbsYaw,OutYaw,MyActor,&uStack_18,InterpSpeed);
+  }
+  return;
+}
+
+// LibMovement:RInterpToVector2D   [reconstructed]
+// static void RInterpToVector2D(const UObject* WorldContext, float& OutAbsYaw, float& OutYaw, AActor* MyActor, FVector TargetLocation, float InterpSpeed)
+// Source/MadeInAbyss/Private/LibMovement.cpp line 28
+// Body RVA 0xC930A0   Wrapper RVA 0xE03D60
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibMovement__RInterpToVector2D
+               (void *WorldContext,float *OutAbsYaw,float *OutYaw,void *MyActor,void *TargetLocation
+               ,float InterpSpeed)
+
+{
+  undefined1 auVar1 [16];
+  bool bVar2;
+  undefined4 uVar3;
+  int iVar4;
+  longlong lVar5;
+  undefined8 uVar6;
+  undefined8 *puVar7;
+  longlong lVar8;
+  undefined8 uStack_a8;
+  float fStack_a0;
+  undefined4 uStack_98;
+  float fStack_94;
+  undefined4 uStack_90;
+  undefined8 uStack_88;
+  undefined4 uStack_80;
+  float fStack_78;
+  float fStack_74;
+  float fStack_70;
+  float fStack_6c;
+  undefined1 auStack_68 [4];
+  float fStack_64;
+  undefined1 auStack_58 [64];
+  
+  *OutYaw = 0.0;
+  *OutAbsYaw = 0.0;
+  if ((WorldContext != (void *)0x0) && (MyActor != (void *)0x0)) {
+    lVar5 = FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+    lVar8 = *(longlong *)((longlong)MyActor + 0x130);
+    if (lVar8 == 0) {
+      uStack_a8 = _DAT_144755ec8;
+      fStack_a0 = _DAT_144755ed0;
+    }
+    else {
+      uStack_a8 = *(undefined8 *)(lVar8 + 0x1d0);
+      fStack_a0 = *(float *)(lVar8 + 0x1d8);
+    }
+    fStack_a0 = *(float *)((longlong)TargetLocation + 8) - fStack_a0;
+    uStack_a8 = CONCAT44(*(float *)((longlong)TargetLocation + 4) -
+                         (float)((ulonglong)uStack_a8 >> 0x20),
+                         *(float *)TargetLocation - (float)uStack_a8);
+    uVar6 = FUN_140fba6a0(auStack_58,&uStack_a8);
+    uVar3 = FUN_140fbf600(uVar6,auStack_68);
+    lVar8 = *(longlong *)((longlong)MyActor + 0x130);
+    if (lVar8 == 0) {
+      uStack_98 = (undefined4)_DAT_144755ed8;
+      uVar3 = (undefined4)((ulonglong)_DAT_144755ed8 >> 0x20);
+      fStack_a0 = (float)_DAT_144755ee0;
+    }
+    else {
+      fStack_78 = *(float *)(lVar8 + 0x1c0);
+      fStack_74 = *(float *)(lVar8 + 0x1c4);
+      fStack_70 = *(float *)(lVar8 + 0x1c8);
+      fStack_6c = *(float *)(lVar8 + 0x1cc);
+      auVar1._4_4_ = -(uint)(fStack_74 != *(float *)(lVar8 + 0x184));
+      auVar1._0_4_ = -(uint)(fStack_78 != *(float *)(lVar8 + 0x180));
+      auVar1._8_4_ = -(uint)(fStack_70 != *(float *)(lVar8 + 0x188));
+      auVar1._12_4_ = -(uint)(fStack_6c != *(float *)(lVar8 + 0x18c));
+      iVar4 = movmskps(uVar3,auVar1);
+      if (iVar4 != 0) {
+        *(float *)(lVar8 + 0x180) = fStack_78;
+        *(float *)(lVar8 + 0x184) = fStack_74;
+        *(float *)(lVar8 + 0x188) = fStack_70;
+        *(float *)(lVar8 + 0x18c) = fStack_6c;
+        puVar7 = (undefined8 *)FUN_140fbf790(&fStack_78,&uStack_a8);
+        *(undefined8 *)(lVar8 + 400) = *puVar7;
+        *(undefined4 *)(lVar8 + 0x198) = *(undefined4 *)(puVar7 + 1);
+      }
+      uStack_98 = (undefined4)*(undefined8 *)(lVar8 + 400);
+      uVar3 = (undefined4)((ulonglong)*(undefined8 *)(lVar8 + 400) >> 0x20);
+      fStack_a0 = (float)*(undefined4 *)(lVar8 + 0x198);
+    }
+    uStack_a8 = CONCAT44(uVar3,uStack_98);
+    fStack_94 = fStack_64;
+    uStack_90 = fStack_a0;
+    uStack_88 = uStack_a8;
+    uStack_80 = fStack_a0;
+    puVar7 = (undefined8 *)
+             FUN_140fbef80(&fStack_78,&uStack_88,&uStack_98,*(undefined4 *)(lVar5 + 0x530),
+                           InterpSpeed);
+    uStack_a8 = *puVar7;
+    fStack_a0 = *(float *)(puVar7 + 1);
+    FUN_1422a22c0(MyActor,&uStack_a8,0);
+    lVar8 = FUN_140e11600();
+    if (((*(int *)(lVar8 + 0x38) <= *(int *)(*(longlong *)((longlong)MyActor + 0x10) + 0x38)) &&
+        (*(longlong *)
+          (*(longlong *)(*(longlong *)((longlong)MyActor + 0x10) + 0x30) +
+          (longlong)*(int *)(lVar8 + 0x38) * 8) == lVar8 + 0x30)) &&
+       (*(char *)((longlong)MyActor + 0x77b) != '\0')) {
+      bVar2 = MIAAICharacterBase__GetGroundingDirection(MyActor,&uStack_98);
+      if (bVar2) {
+        uStack_a8 = CONCAT44(fStack_94,uStack_98);
+        fStack_a0 = (float)uStack_90;
+        FUN_1422a22c0(MyActor,&uStack_a8,0);
+      }
+    }
+    fStack_94 = fStack_94 - uStack_88._4_4_;
+    if (fStack_94 <= _DAT_143343b88) {
+      if (fStack_94 < _DAT_14335905c) {
+        fStack_94 = fStack_94 + _DAT_143359040;
+      }
+    }
+    else {
+      fStack_94 = fStack_94 + _DAT_143359060;
+    }
+    fStack_94 = (float)((uint)fStack_94 ^ _DAT_143343d80);
+    *OutYaw = fStack_94;
+    *OutAbsYaw = (float)((uint)fStack_94 & _DAT_143343d70);
+  }
+  return;
+}
+
+// LibMovement:TargetIsCircleInside   [reconstructed]
+// static bool TargetIsCircleInside(const UObject* WorldContext, const TSubclassOf<AActor> ActorClass, const FGameplayTagContainer TagContainer, FVector Center, float Radius)
+// Source/MadeInAbyss/Private/LibMovement.cpp line 19
+// Body RVA 0xC93350   Wrapper RVA 0xE03F50
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool LibMovement__TargetIsCircleInside
+               (void *WorldContext,void *ActorClass,void *TagContainer,void *Center,float Radius)
+
+{
+  longlong lVar1;
+  void *WorldContext_00;
+  undefined8 *puVar2;
+  longlong *plVar3;
+  float fVar4;
+  float fVar5;
+  undefined4 uStack_78;
+  undefined4 uStack_74;
+  undefined4 uStack_70;
+  undefined8 uStack_6c;
+  undefined4 uStack_64;
+  longlong *plStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  
+  WorldContext_00 = (void *)FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+  plStack_50 = (longlong *)0x0;
+  uStack_48 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  FUN_142185860(&uStack_40,TagContainer);
+  LibUtilities__GetAllActorsOfGameplayTags(WorldContext_00,ActorClass,&uStack_40,true,&plStack_50);
+  if (plStack_50 != plStack_50 + (int)uStack_48) {
+    plVar3 = plStack_50;
+    do {
+      lVar1 = *(longlong *)(*plVar3 + 0x130);
+      if (lVar1 == 0) {
+        uStack_6c = _DAT_144755ec8;
+        puVar2 = &uStack_6c;
+        uStack_64 = _DAT_144755ed0;
+      }
+      else {
+        puVar2 = (undefined8 *)&uStack_78;
+        uStack_78 = *(undefined4 *)(lVar1 + 0x1d0);
+        uStack_70 = *(undefined4 *)(lVar1 + 0x1d8);
+        uStack_74 = *(undefined4 *)(lVar1 + 0x1d4);
+      }
+      fVar5 = (float)*puVar2 - *(float *)Center;
+      fVar4 = *(float *)((longlong)puVar2 + 4) - *(float *)((longlong)Center + 4);
+      if (SQRT(fVar4 * fVar4 + fVar5 * fVar5) <= Radius) {
+        if (plStack_50 != (longlong *)0x0) {
+          FUN_140f3d0b0(plStack_50);
+        }
+        if (*(longlong *)((longlong)TagContainer + 0x10) != 0) {
+          FUN_140f3d0b0();
+        }
+        if (*(longlong *)TagContainer != 0) {
+          FUN_140f3d0b0();
+        }
+        return true;
+      }
+      plVar3 = plVar3 + 1;
+    } while (plVar3 != plStack_50 + (int)uStack_48);
+  }
+  if (plStack_50 != (longlong *)0x0) {
+    FUN_140f3d0b0(plStack_50);
+  }
+  if (*(longlong *)((longlong)TagContainer + 0x10) != 0) {
+    FUN_140f3d0b0();
+  }
+  if (*(longlong *)TagContainer != 0) {
+    FUN_140f3d0b0();
+  }
+  return false;
+}
+
+// LibMovement:TurnYourButt2D   [reconstructed]
+// static void TurnYourButt2D(const UObject* WorldContext, float& OutAbsYaw, AActor* MyActor, const AActor* TargetActor, float InterpSpeed)
+// Source/MadeInAbyss/Private/LibMovement.cpp line 13
+// Body RVA 0xC93520   Wrapper RVA 0xE04120
+// Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void LibMovement__TurnYourButt2D
+               (void *WorldContext,float *OutAbsYaw,void *MyActor,void *TargetActor,
+               float InterpSpeed)
+
+{
+  longlong lVar1;
+  undefined1 auVar2 [16];
+  float fVar3;
+  undefined4 uVar4;
+  int iVar5;
+  longlong lVar6;
+  undefined8 uVar7;
+  undefined8 *puVar8;
+  undefined8 uStack_a8;
+  float fStack_a0;
+  float fStack_9c;
+  undefined8 uStack_98;
+  float fStack_90;
+  undefined8 uStack_88;
+  float fStack_80;
+  undefined4 uStack_78;
+  float fStack_74;
+  undefined4 uStack_70;
+  undefined4 uStack_68;
+  float fStack_64;
+  undefined4 uStack_60;
+  undefined1 auStack_58 [4];
+  float fStack_54;
+  undefined1 auStack_48 [64];
+  
+  *OutAbsYaw = 0.0;
+  if ((WorldContext != (void *)0x0) && (MyActor != (void *)0x0)) {
+    lVar6 = FUN_1428ab0d0(_DAT_1448f61a8,WorldContext,1);
+    lVar1 = *(longlong *)((longlong)TargetActor + 0x130);
+    if (lVar1 == 0) {
+      uStack_a8 = _DAT_144755ec8;
+      fStack_a0 = _DAT_144755ed0;
+    }
+    else {
+      uStack_a8 = *(undefined8 *)(lVar1 + 0x1d0);
+      fStack_a0 = *(float *)(lVar1 + 0x1d8);
+    }
+    fVar3 = fStack_a0;
+    uVar7 = uStack_a8;
+    fStack_80 = fStack_a0;
+    lVar1 = *(longlong *)((longlong)MyActor + 0x130);
+    uStack_88 = uStack_a8;
+    if (lVar1 == 0) {
+      uStack_a8 = _DAT_144755ec8;
+      fStack_a0 = _DAT_144755ed0;
+    }
+    else {
+      uStack_a8 = *(undefined8 *)(lVar1 + 0x1d0);
+      fStack_a0 = *(float *)(lVar1 + 0x1d8);
+    }
+    uStack_88._0_4_ = (float)uVar7;
+    uStack_88._4_4_ = (float)((ulonglong)uVar7 >> 0x20);
+    fStack_90 = fStack_a0;
+    uStack_98 = uStack_a8;
+    fStack_a0 = fVar3 - fStack_a0;
+    uStack_a8 = CONCAT44(uStack_88._4_4_ - (float)((ulonglong)uStack_a8 >> 0x20),
+                         (float)uStack_88 - (float)uStack_a8);
+    uStack_88 = uVar7;
+    uVar7 = FUN_140fba6a0(auStack_48,&uStack_a8);
+    uVar4 = FUN_140fbf600(uVar7,auStack_58);
+    lVar1 = *(longlong *)((longlong)MyActor + 0x130);
+    if (lVar1 == 0) {
+      uStack_78 = (undefined4)_DAT_144755ed8;
+      fStack_64 = (float)((ulonglong)_DAT_144755ed8 >> 0x20);
+      fStack_90 = (float)_DAT_144755ee0;
+    }
+    else {
+      fVar3 = *(float *)(lVar1 + 0x1c0);
+      uStack_a8 = *(undefined8 *)(lVar1 + 0x1c0);
+      fStack_a0 = *(float *)(lVar1 + 0x1c8);
+      fStack_9c = *(float *)(lVar1 + 0x1cc);
+      auVar2._4_4_ = -(uint)(*(float *)(lVar1 + 0x184) != *(float *)(lVar1 + 0x1c4));
+      auVar2._0_4_ = -(uint)(*(float *)(lVar1 + 0x180) != fVar3);
+      auVar2._8_4_ = -(uint)(*(float *)(lVar1 + 0x188) != fStack_a0);
+      auVar2._12_4_ = -(uint)(*(float *)(lVar1 + 0x18c) != fStack_9c);
+      iVar5 = movmskps(uVar4,auVar2);
+      if (iVar5 != 0) {
+        *(float *)(lVar1 + 0x180) = fVar3;
+        *(float *)(lVar1 + 0x184) = *(float *)(lVar1 + 0x1c4);
+        *(float *)(lVar1 + 0x188) = fStack_a0;
+        *(float *)(lVar1 + 0x18c) = fStack_9c;
+        puVar8 = (undefined8 *)FUN_140fbf790(&uStack_a8,&uStack_98);
+        *(undefined8 *)(lVar1 + 400) = *puVar8;
+        *(undefined4 *)(lVar1 + 0x198) = *(undefined4 *)(puVar8 + 1);
+      }
+      uStack_78 = (undefined4)*(undefined8 *)(lVar1 + 400);
+      fStack_64 = (float)((ulonglong)*(undefined8 *)(lVar1 + 400) >> 0x20);
+      fStack_90 = (float)*(undefined4 *)(lVar1 + 0x198);
+    }
+    fStack_74 = fStack_54 + _DAT_143343b88;
+    uStack_70 = fStack_90;
+    uStack_60 = fStack_90;
+    uStack_68 = uStack_78;
+    uStack_98._0_4_ = uStack_78;
+    uStack_98._4_4_ = fStack_64;
+    puVar8 = (undefined8 *)
+             FUN_140fbef80(&uStack_a8,&uStack_68,&uStack_78,*(undefined4 *)(lVar6 + 0x530),
+                           InterpSpeed);
+    uStack_98 = *puVar8;
+    fStack_90 = *(float *)(puVar8 + 1);
+    FUN_1422a22c0(MyActor,&uStack_98,0);
+    fStack_74 = fStack_74 - fStack_64;
+    if (fStack_74 <= _DAT_143343b88) {
+      if (fStack_74 < _DAT_14335905c) {
+        fStack_74 = fStack_74 + _DAT_143359040;
+      }
+    }
+    else {
+      fStack_74 = fStack_74 + _DAT_143359060;
+    }
+    *OutAbsYaw = (float)((uint)fStack_74 & _DAT_143343d70);
+  }
+  return;
+}

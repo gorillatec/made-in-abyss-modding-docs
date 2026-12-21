@@ -1,0 +1,719 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAPlayerBase:AddItem   [adapter]
+// void AddItem(const int32 ID, const int32 Num)
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 991
+// Body RVA 0xD058C0   Wrapper RVA 0xEB8CB0
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services.
+void MIAPlayerBase__AddItem(MIAPlayerBase *self,int ID,int Num)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 *puVar4;
+  undefined4 *puVar5;
+  MIAGameInstance *self_00;
+  longlong lVar6;
+  undefined4 *puStack_28;
+  undefined8 uStack_20;
+  undefined1 auStack_18 [16];
+  
+  uStack_20 = 1;
+  puStack_28 = (undefined4 *)0x0;
+  puVar5 = MIADatabaseFunctionLibrary__MakeMIAItem(auStack_18,ID,Num,-1);
+  FUN_1405edd10(&puStack_28,0);
+  puVar4 = puStack_28;
+  uVar1 = puVar5[1];
+  uVar2 = puVar5[2];
+  uVar3 = puVar5[3];
+  *puStack_28 = *puVar5;
+  puStack_28[1] = uVar1;
+  puStack_28[2] = uVar2;
+  puStack_28[3] = uVar3;
+  FUN_140d12980(self,&puStack_28,1);
+  (**(code **)(*(longlong *)self + 0x9b0))(self);
+  self_00 = (MIAGameInstance *)FUN_142293620(self);
+  if (self_00 != (MIAGameInstance *)0x0) {
+    lVar6 = FUN_140e5eb50();
+    if ((*(int *)(lVar6 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+         (longlong)*(int *)(lVar6 + 0x38) * 8) == lVar6 + 0x30)) {
+      MIAGameInstance__UpdateQuestMark(self_00);
+    }
+  }
+  if (puVar4 != (undefined4 *)0x0) {
+    if (plRam0000000144775f70 == (longlong *)0x0) {
+      FUN_140f3d730();
+    }
+    (**(code **)(*plRam0000000144775f70 + 0x30))(plRam0000000144775f70,puVar4);
+  }
+  return;
+}
+
+// MIAPlayerBase:AddItems   [adapter]
+// void AddItems(const TArray<FMIAItem>& List)
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 981
+// Body RVA 0xD05980   Wrapper RVA 0xEB8D70
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services.
+void MIAPlayerBase__AddItems(MIAPlayerBase *self,void *List)
+
+{
+  char cVar1;
+  longlong lVar2;
+  longlong lVar3;
+  void *pvVar4;
+  undefined8 uVar5;
+  int iVar6;
+  undefined1 uVar7;
+  int Number;
+  
+  FUN_140d12980(self,List,1);
+  (**(code **)(*(longlong *)self + 0x9b0))(self);
+  lVar2 = FUN_142293620(self);
+  if (lVar2 != 0) {
+    lVar3 = FUN_140e5eb50();
+    if ((*(int *)(lVar3 + 0x38) <= *(int *)(*(longlong *)(lVar2 + 0x10) + 0x38)) &&
+       (*(longlong *)
+         (*(longlong *)(*(longlong *)(lVar2 + 0x10) + 0x30) + (longlong)*(int *)(lVar3 + 0x38) * 8)
+        == lVar3 + 0x30)) {
+      Number = 0;
+      if ((*(int *)(lVar2 + 0x3e0) == 0x3c) || (*(int *)(lVar2 + 0x3e0) == 0x50)) {
+        uVar7 = 0;
+      }
+      else {
+        uVar7 = 1;
+      }
+      iVar6 = 0;
+      if (0 < *(int *)(lVar2 + 0x3b8)) {
+        do {
+          cVar1 = FUN_140d55300(lVar2,iVar6,uVar7);
+          if (cVar1 != '\0') {
+            Number = Number + 1;
+          }
+          iVar6 = iVar6 + 1;
+        } while (iVar6 < *(int *)(lVar2 + 0x3b8));
+      }
+      lVar2 = FUN_1424f4f50(lVar2);
+      if ((lVar2 != 0) && (pvVar4 = (void *)FUN_1428ff020(lVar2), pvVar4 != (void *)0x0)) {
+        lVar2 = FUN_140ebb4b0();
+        if ((*(int *)(lVar2 + 0x38) <= *(int *)(*(longlong *)((longlong)pvVar4 + 0x10) + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)((longlong)pvVar4 + 0x10) + 0x30) +
+             (longlong)*(int *)(lVar2 + 0x38) * 8) == lVar2 + 0x30)) {
+          uVar5 = FUN_140ec7b70();
+          cVar1 = FUN_1410c1ee0(*(undefined8 *)((longlong)pvVar4 + 0x10),uVar5);
+          if (cVar1 != '\0') {
+            MIAQuestMarkInterface__event_SetNumber(pvVar4,Number);
+            pvVar4 = MIASingletonObject__GetInstance();
+            pvVar4 = *(void **)((longlong)pvVar4 + 0x48);
+            if ((pvVar4 != (void *)0x0) && (*(char *)((longlong)pvVar4 + 0x228) == '\0')) {
+              MIAAngelScriptLevel__event_ExtraEvent(pvVar4,'\x03',0);
+            }
+          }
+        }
+      }
+      return;
+    }
+  }
+  return;
+}
+
+// MIAPlayerBase:ASIsBusy   [adapter]
+// bool ASIsBusy(const bool bIsEvent, const bool bIsTutorial)
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 971
+// Body RVA 0xD05320   Wrapper RVA 0xEB8A40
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services.
+bool MIAPlayerBase__ASIsBusy(MIAPlayerBase *self,bool bIsEvent,bool bIsTutorial)
+
+{
+  longlong *plVar1;
+  undefined1 uVar2;
+  longlong *plVar3;
+  bool bVar4;
+  longlong *plVar5;
+  longlong *plStack_28;
+  undefined8 uStack_20;
+  longlong *plStack_18;
+  undefined8 uStack_10;
+  
+  if (!bIsEvent) {
+    uVar2 = (**(code **)(*(longlong *)&self->field_0x4d0 + 0x80))();
+    return (bool)uVar2;
+  }
+  plStack_28 = (longlong *)0x0;
+  uStack_20 = 0;
+  plStack_18 = (longlong *)0x0;
+  uStack_10 = 0;
+  (**(code **)(*(longlong *)&self->field_0x4c0 + 0x10))(&self->field_0x4c0,&plStack_28);
+  FUN_14218d8e0(&plStack_28,0x14466bfa0,0);
+  FUN_14218d8e0(&plStack_28,0x14466bf90,0);
+  FUN_14218d8e0(&plStack_28,0x14466c318,0);
+  FUN_14218d8e0(&plStack_28,0x14466c160,0);
+  FUN_14218d8e0(&plStack_28,0x14466c168,0);
+  FUN_14218d8e0(&plStack_28,0x14466c360,0);
+  FUN_14218d8e0(&plStack_28,0x14466be60,0);
+  FUN_14218d8e0(&plStack_28,0x14466bfc0,0);
+  FUN_14218d8e0(&plStack_28,0x14466bfc8,0);
+  FUN_14218d8e0(&plStack_28,0x14466c018,0);
+  FUN_14218d8e0(&plStack_28,0x14466bfd8,0);
+  if (bIsTutorial) {
+    FUN_14218d8e0(&plStack_28,&DAT_14466be88,0);
+    FUN_14218d8e0(&plStack_28,&DAT_14466bf50,0);
+  }
+  if (*(int *)&self->field_0xb78 != 0) {
+    plVar5 = *(longlong **)&self->field_0xb70;
+    plVar1 = plVar5 + *(int *)&self->field_0xb78;
+    if (plVar5 != plVar1) {
+      do {
+        if (plStack_28 != plStack_28 + (int)uStack_20) {
+          plVar3 = plStack_28;
+          do {
+            if (*plVar3 == *plVar5) goto LAB_140d0552a;
+            plVar3 = plVar3 + 1;
+          } while (plVar3 != plStack_28 + (int)uStack_20);
+        }
+        if (plStack_18 != plStack_18 + (int)uStack_10) {
+          plVar3 = plStack_18;
+          do {
+            if (*plVar3 == *plVar5) goto LAB_140d0552a;
+            plVar3 = plVar3 + 1;
+          } while (plVar3 != plStack_18 + (int)uStack_10);
+        }
+        plVar5 = plVar5 + 1;
+      } while (plVar5 != plVar1);
+    }
+  }
+  bVar4 = false;
+LAB_140d054f9:
+  if (plStack_18 != (longlong *)0x0) {
+    FUN_140f3d0b0(plStack_18);
+  }
+  if (plStack_28 != (longlong *)0x0) {
+    FUN_140f3d0b0(plStack_28);
+  }
+  return bVar4;
+LAB_140d0552a:
+  bVar4 = true;
+  goto LAB_140d054f9;
+}
+
+// MIAPlayerBase:CanAddItems   [adapter]
+// bool CanAddItems(const TArray<FMIAItem>& List)
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 904
+// Body RVA 0xD08630   Wrapper RVA 0xEB90B0
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Removing unreachable block (ram,0x000140d12b40) */
+/* WARNING: Removing unreachable block (ram,0x000140d12b58) */
+/* WARNING: Removing unreachable block (ram,0x000140d12b72) */
+/* WARNING: Removing unreachable block (ram,0x000140d12b7f) */
+/* WARNING: Removing unreachable block (ram,0x000140d12b8c) */
+/* WARNING: Removing unreachable block (ram,0x000140d12b96) */
+/* WARNING: Removing unreachable block (ram,0x000140d12ba3) */
+/* WARNING: Removing unreachable block (ram,0x000140d12bb0) */
+/* WARNING: Removing unreachable block (ram,0x000140d12bb3) */
+/* WARNING: Removing unreachable block (ram,0x000140d12bce) */
+/* WARNING: Removing unreachable block (ram,0x000140d12be4) */
+/* WARNING: Removing unreachable block (ram,0x000140d12bf1) */
+/* WARNING: Removing unreachable block (ram,0x000140d12bf8) */
+/* WARNING: Removing unreachable block (ram,0x000140d12bfd) */
+/* WARNING: Removing unreachable block (ram,0x000140d12c0d) */
+/* WARNING: Removing unreachable block (ram,0x000140d12c23) */
+/* WARNING: Removing unreachable block (ram,0x000140d12c30) */
+/* WARNING: Removing unreachable block (ram,0x000140d12c35) */
+/* WARNING: Removing unreachable block (ram,0x000140d12c40) */
+/* WARNING: Removing unreachable block (ram,0x000140d12c65) */
+/* WARNING: Removing unreachable block (ram,0x000140d12c6f) */
+/* WARNING: Removing unreachable block (ram,0x000140d12c79) */
+/* WARNING: Removing unreachable block (ram,0x000140d12c84) */
+/* WARNING: Removing unreachable block (ram,0x000140d12c90) */
+/* WARNING: Removing unreachable block (ram,0x000140d12ca5) */
+/* WARNING: Removing unreachable block (ram,0x000140d12cb1) */
+/* WARNING: Removing unreachable block (ram,0x000140d12cb4) */
+/* WARNING: Removing unreachable block (ram,0x000140d12cbf) */
+/* WARNING: Removing unreachable block (ram,0x000140d12cd0) */
+/* WARNING: Removing unreachable block (ram,0x000140d12cdd) */
+/* WARNING: Removing unreachable block (ram,0x000140d12ce2) */
+/* WARNING: Removing unreachable block (ram,0x000140d12cf8) */
+/* WARNING: Removing unreachable block (ram,0x000140d12ce7) */
+/* WARNING: Removing unreachable block (ram,0x000140d12d04) */
+/* WARNING: Removing unreachable block (ram,0x000140d12d13) */
+/* WARNING: Removing unreachable block (ram,0x000140d12d25) */
+/* WARNING: Removing unreachable block (ram,0x000140d12d2f) */
+/* WARNING: Removing unreachable block (ram,0x000140d12d31) */
+/* WARNING: Removing unreachable block (ram,0x000140d12d36) */
+/* WARNING: Removing unreachable block (ram,0x000140d12d48) */
+/* WARNING: Removing unreachable block (ram,0x000140d12d52) */
+/* WARNING: Removing unreachable block (ram,0x000140d12d5e) */
+/* WARNING: Removing unreachable block (ram,0x000140d12d73) */
+
+bool MIAPlayerBase__CanAddItems(MIAPlayerBase *self,void *List)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined8 uVar4;
+  ulonglong uVar5;
+  char cVar6;
+  undefined1 uVar7;
+  int iVar8;
+  longlong lVar9;
+  undefined8 *puVar10;
+  undefined8 *puVar11;
+  undefined4 *puVar12;
+  int iVar13;
+  longlong lVar14;
+  longlong lVar15;
+  int iVar16;
+  int iVar17;
+  int iStackX_10;
+  longlong lStack_78;
+  undefined8 uStack_70;
+  longlong lStack_68;
+  int iStack_60;
+  int iStack_5c;
+  longlong lStack_58;
+  int iStack_50;
+  int iStack_4c;
+  
+  iVar13 = 0;
+  lStack_78 = 0;
+  uStack_70 = 0;
+  lStack_68 = 0;
+  iStack_60 = 0;
+  iStack_5c = 0;
+  iVar17 = 0;
+  if ((0 < *(int *)((longlong)List + 8)) &&
+     (FUN_1405ee190(&lStack_78), 0 < *(int *)((longlong)List + 8))) {
+    FUN_1405ee190(&lStack_68);
+    iVar17 = iStack_60;
+  }
+  self->CannotAddItemReason = -1;
+  if (self->StatusManager != (void *)0x0) {
+    iVar16 = 0;
+    lStack_58 = 0;
+    iStackX_10 = 0;
+    iStack_4c = 0;
+    if (0 < *(int *)((longlong)List + 8)) {
+      lVar14 = 0;
+      do {
+        lVar9 = FUN_140d7c590((ulonglong)*(uint *)(lVar14 + *(longlong *)List));
+        if (lVar9 != 0) {
+          cVar6 = func_0x000140d82760(lVar9,0x16);
+          uVar5 = uStack_70;
+          puVar10 = (undefined8 *)(*(longlong *)List + lVar14);
+          if (cVar6 == '\0') {
+            lVar15 = (longlong)(int)uStack_70;
+            iVar8 = (int)uStack_70 + 1;
+            uStack_70 = CONCAT44(uStack_70._4_4_,iVar8);
+            if (uStack_70._4_4_ < iVar8) {
+              FUN_1405edd10(&lStack_78,uVar5 & 0xffffffff);
+            }
+            puVar12 = (undefined4 *)(lVar15 * 0x10 + lStack_78);
+            uVar1 = *(undefined4 *)((longlong)puVar10 + 4);
+            uVar2 = *(undefined4 *)(puVar10 + 1);
+            uVar3 = *(undefined4 *)((longlong)puVar10 + 0xc);
+            *puVar12 = *(undefined4 *)puVar10;
+            puVar12[1] = uVar1;
+            puVar12[2] = uVar2;
+            puVar12[3] = uVar3;
+            uVar7 = func_0x000140d82770(lVar9,0);
+            iStack_50 = iStackX_10 + 1;
+            if (iVar13 < iStack_50) {
+              FUN_1406605d0(&lStack_58,iStackX_10);
+              iVar13 = iStack_4c;
+            }
+            *(undefined1 *)(iStackX_10 + lStack_58) = uVar7;
+            iStackX_10 = iStack_50;
+          }
+          else {
+            iStack_60 = iVar17 + 1;
+            if (iStack_5c < iStack_60) {
+              FUN_1405edd10(&lStack_68,iVar17);
+            }
+            puVar11 = (undefined8 *)((longlong)iVar17 * 0x10 + lStack_68);
+            uVar4 = puVar10[1];
+            *puVar11 = *puVar10;
+            puVar11[1] = uVar4;
+            iVar17 = iStack_60;
+          }
+        }
+        iVar16 = iVar16 + 1;
+        lVar14 = lVar14 + 0x10;
+      } while (iVar16 < *(int *)((longlong)List + 8));
+    }
+    if (((int)uStack_70 < 1) && (iVar17 < 1)) {
+      iVar13 = 0;
+    }
+    else {
+      iVar13 = 1;
+    }
+    if (lStack_58 != 0) {
+      FUN_140f3d0b0(lStack_58);
+    }
+  }
+  if (lStack_68 != 0) {
+    FUN_140f3d0b0(lStack_68);
+  }
+  if (lStack_78 != 0) {
+    FUN_140f3d0b0();
+  }
+  return SUB41(iVar13,0);
+}
+
+// MIAPlayerBase:CanShowWallClimbingIcon   [adapter]
+// bool CanShowWallClimbingIcon() const
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 870
+// Body RVA 0xD08980   Wrapper RVA 0xEB91D0
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAPlayerBase__CanShowWallClimbingIcon(MIAPlayerBase *self)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  float fVar3;
+  
+  puVar1 = &self->field_0x4c0;
+  cVar2 = (**(code **)(*(longlong *)puVar1 + 0x28))(puVar1,&self->field_0x1290);
+  if ((cVar2 != '\0') ||
+     (cVar2 = (**(code **)(*(longlong *)puVar1 + 0x18))(puVar1,_DAT_14466bd60), cVar2 != '\0')) {
+    return false;
+  }
+  cVar2 = (**(code **)(*(longlong *)puVar1 + 0x28))(puVar1,&self->field_0x11d0);
+  if ((cVar2 == '\0') ||
+     (fVar3 = (float)(**(code **)(*(longlong *)&self->field_0xbf8 + 0x60))
+                               (&self->field_0xbf8,0x14,0x3a), (int)fVar3 != 0)) {
+    return true;
+  }
+  return false;
+}
+
+// MIAPlayerBase:ChangeClothes   [adapter]
+// void ChangeClothes(bool bRoomwear)
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 826
+// Body RVA 0xD08AD0   Wrapper RVA 0xEB9270
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services.
+void MIAPlayerBase__ChangeClothes(MIAPlayerBase *self,bool bRoomwear)
+
+{
+  bool bVar1;
+  undefined8 uVar2;
+  MIAGameInstance *self_00;
+  void *pvVar3;
+  longlong lVar4;
+  undefined8 uStack_68;
+  int iStack_60;
+  undefined4 uStack_5c;
+  undefined8 uStack_58;
+  undefined4 uStack_50;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined1 auStack_28 [32];
+  
+  pvVar3 = self->ModularCharacterComponent;
+  if ((bool)*(char *)((longlong)pvVar3 + 0x1fb) != bRoomwear) {
+    uStack_48 = *(undefined4 *)((longlong)pvVar3 + 0x1a8);
+    uStack_44 = *(undefined4 *)((longlong)pvVar3 + 0x1ac);
+    uStack_40 = *(undefined4 *)((longlong)pvVar3 + 0x1b0);
+    uStack_3c = *(undefined4 *)((longlong)pvVar3 + 0x1b4);
+    uStack_38 = *(undefined4 *)((longlong)pvVar3 + 0x1b8);
+    uStack_34 = *(undefined4 *)((longlong)pvVar3 + 0x1bc);
+    uStack_30 = *(undefined4 *)((longlong)pvVar3 + 0x1c0);
+    uStack_2c = *(undefined4 *)((longlong)pvVar3 + 0x1c4);
+    uStack_58 = 0;
+    uStack_50 = 0;
+    uStack_68 = 0;
+    iStack_60 = *(int *)((longlong)pvVar3 + 0x1f0);
+    lVar4 = (longlong)iStack_60;
+    uVar2 = *(undefined8 *)((longlong)pvVar3 + 0x1e8);
+    if (iStack_60 == 0) {
+      uStack_5c = 0;
+    }
+    else {
+      FUN_1406c5e50(&uStack_68,iStack_60,0);
+      func_0x000143281ac9(uStack_68,uVar2,lVar4 << 2);
+      pvVar3 = self->ModularCharacterComponent;
+    }
+    uVar2 = FUN_140ce8d10(auStack_28,(longlong)pvVar3 + 0x1c8);
+    FUN_140ceb5c0(self->ModularCharacterComponent,&uStack_48,uVar2,&uStack_68,
+                  *(undefined1 *)((longlong)pvVar3 + 0x1fa),bRoomwear,
+                  *(undefined1 *)((longlong)pvVar3 + 0x1f8),
+                  *(undefined1 *)((longlong)pvVar3 + 0x1f9),0,&uStack_58);
+    self_00 = MIAGameInstance__GetGameInstance();
+    bVar1 = MIAGameInstance__IsOrthMap(self_00);
+    lVar4 = *(longlong *)&self->field_0xbf8;
+    if ((bVar1) || (bRoomwear)) {
+      (**(code **)(lVar4 + 0x150))();
+    }
+    else {
+      (**(code **)(lVar4 + 0x148))(&self->field_0xbf8,self->BackpackItemId,1);
+    }
+  }
+  return;
+}
+
+// MIAPlayerBase:ConsumeItem   [adapter]
+// bool ConsumeItem(int32 ItemId)
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 751
+// Body RVA 0xD09A50   Wrapper RVA 0xEB9480
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAPlayerBase__ConsumeItem(MIAPlayerBase *self,int ItemId)
+
+{
+  bool bVar1;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  int aiStack_28 [4];
+  undefined8 uStack_18;
+  undefined8 uStack_10;
+  
+  if (self->StatusManager != (void *)0x0) {
+    if (ItemId != 0) {
+      bVar1 = MIADatabaseFunctionLibrary__IsWeaponSlot(ItemId);
+      if (!bVar1) {
+        MIACharacterStatus__GetSelectOthers(self->StatusManager,aiStack_28);
+        if (aiStack_28[0] == ItemId) {
+          bVar1 = MIACharacterStatus__UseSelectOthers(self->StatusManager);
+          return bVar1;
+        }
+      }
+    }
+    uStack_38 = _DAT_1434c6820;
+    uStack_30 = _UNK_1434c6828;
+    uStack_18 = _DAT_1434c6820;
+    uStack_10 = _UNK_1434c6828;
+    MIACharacterStatus__GetSelectWeapon(self->StatusManager,&uStack_38,&uStack_18);
+    if ((int)uStack_38 == ItemId) {
+      bVar1 = MIACharacterStatus__UseSelectWeapon(self->StatusManager);
+      return bVar1;
+    }
+  }
+  return false;
+}
+
+// MIAPlayerBase:DecItemById   [adapter]
+// void DecItemById(int32 ItemId, int32 Num)
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 734
+// Body RVA 0xD09FA0   Wrapper RVA 0xEB9590
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services.
+void MIAPlayerBase__DecItemById(MIAPlayerBase *self,int ItemId,int Num)
+
+{
+  void *pvVar1;
+  char cVar2;
+  undefined8 uVar3;
+  MIAGameInstance *self_00;
+  longlong lVar4;
+  
+  pvVar1 = self->BackpackComponent;
+  if (pvVar1 != (void *)0x0) {
+    uVar3 = FUN_140e20700();
+    cVar2 = FUN_1410c1ee0(*(undefined8 *)((longlong)pvVar1 + 0x10),uVar3);
+    if (cVar2 != '\0') {
+      MIABagInterface__event_DecItemByIdExcEqWork(pvVar1,ItemId,Num);
+      if (self->StatusManager != (MIACharacterStatus *)0x0) {
+        MIACharacterStatus__UpdateSelectItemInfo(self->StatusManager,ItemId,true);
+      }
+      pvVar1 = self->BackpackComponent;
+      if (pvVar1 != (void *)0x0) {
+        uVar3 = FUN_140e20700();
+        cVar2 = FUN_1410c1ee0(*(undefined8 *)((longlong)pvVar1 + 0x10),uVar3);
+        if (cVar2 != '\0') {
+          FUN_140e21240(pvVar1);
+        }
+      }
+      (**(code **)(*(longlong *)self + 0x9b0))(self);
+      self_00 = (MIAGameInstance *)FUN_142293620(self);
+      if (self_00 != (MIAGameInstance *)0x0) {
+        lVar4 = FUN_140e5eb50();
+        if ((*(int *)(lVar4 + 0x38) <= *(int *)(*(longlong *)&self_00->field_0x10 + 0x38)) &&
+           (*(longlong *)
+             (*(longlong *)(*(longlong *)&self_00->field_0x10 + 0x30) +
+             (longlong)*(int *)(lVar4 + 0x38) * 8) == lVar4 + 0x30)) {
+          MIAGameInstance__UpdateQuestMark(self_00);
+        }
+      }
+    }
+  }
+  return;
+}
+
+// MIAPlayerBase:GetBackPackComponent   [reconstructed]
+// UMIABackPackComponent* GetBackPackComponent()
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 724
+// Body RVA 0xD0C350   Wrapper RVA 0xEB97B0
+// 
+void * MIAPlayerBase__GetBackPackComponent(MIAPlayerBase *self)
+
+{
+  return self->BackpackComponent;
+}
+
+// MIAPlayerBase:GetGenericPurposeInteger   [reconstructed]
+// int32 GetGenericPurposeInteger(int32 idx) const
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 669
+// Body RVA 0xD0CD90   Wrapper RVA 0xEB9AD0
+// 
+int MIAPlayerBase__GetGenericPurposeInteger(MIAPlayerBase *self,int idx)
+
+{
+  if (idx < *(int *)&self->field_0xe60) {
+    return *(int *)(*(longlong *)&self->field_0xe58 + (longlong)idx * 4);
+  }
+  return 0;
+}
+
+// MIAPlayerBase:GetLastInputMoveVector   [adapter]
+// FVector GetLastInputMoveVector() const
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 642
+// Body RVA 0xEB7230   Wrapper RVA 0xEB9CC0
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services. No distinct direct call was matched in the wrapper. Address assigned from registration order.
+void * MIAPlayerBase__GetLastInputMoveVector(MIAPlayerBase *self,void *resultBuffer)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = *(undefined4 *)&self->field_0xfb8;
+  *(undefined8 *)resultBuffer = *(undefined8 *)&self->field_0xfb0;
+  *(undefined4 *)((longlong)resultBuffer + 8) = uVar1;
+  return resultBuffer;
+}
+
+// MIAPlayerBase:HasItemId   [adapter]
+// bool HasItemId(int32 ItemId, bool bCheckRingSlot, bool bCheckBackpack, bool bCheckImportant)
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 577
+// Body RVA 0xD0E080   Wrapper RVA 0xEBA150
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services.
+bool MIAPlayerBase__HasItemId
+               (MIAPlayerBase *self,int ItemId,bool bCheckRingSlot,bool bCheckBackpack,
+               bool bCheckImportant)
+
+{
+  void *receiver;
+  bool bVar1;
+  char cVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  
+  if (((bCheckRingSlot) && (self->StatusManager != (MIACharacterStatus *)0x0)) &&
+     (bVar1 = MIACharacterStatus__CanUseRingItemById(self->StatusManager,ItemId), bVar1)) {
+    return true;
+  }
+  if ((bCheckBackpack) && (receiver = self->BackpackComponent, receiver != (void *)0x0)) {
+    uVar3 = FUN_140e20700();
+    cVar2 = FUN_1410c1ee0(*(undefined8 *)((longlong)receiver + 0x10),uVar3);
+    if ((cVar2 != '\0') && (bVar1 = MIABagInterface__event_IsHaveItem(receiver,ItemId), bVar1)) {
+      return true;
+    }
+  }
+  if ((bCheckImportant) && (lVar4 = FUN_142293620(self), lVar4 != 0)) {
+    lVar5 = FUN_140e5eb50();
+    if ((*(int *)(lVar5 + 0x38) <= *(int *)(*(longlong *)(lVar4 + 0x10) + 0x38)) &&
+       ((*(longlong *)
+          (*(longlong *)(*(longlong *)(lVar4 + 0x10) + 0x30) + (longlong)*(int *)(lVar5 + 0x38) * 8)
+         == lVar5 + 0x30 &&
+        (cVar2 = (**(code **)(*(longlong *)(lVar4 + 0x358) + 0x40))
+                           ((longlong *)(lVar4 + 0x358),ItemId), cVar2 != '\0')))) {
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIAPlayerBase:IsInSafeHouse   [adapter]
+// bool IsInSafeHouse() const
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 552
+// Body RVA 0xD0EF80   Wrapper RVA 0xEBA4E0
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool MIAPlayerBase__IsInSafeHouse(MIAPlayerBase *self)
+
+{
+  char cVar1;
+  
+  if (self->field_0xf08 == '\0') {
+    cVar1 = (**(code **)(*(longlong *)&self->field_0x4c0 + 0x18))(&self->field_0x4c0,_DAT_14466c3c8)
+    ;
+    if (cVar1 != '\0') {
+      return true;
+    }
+  }
+  return false;
+}
+
+// MIAPlayerBase:ReleaseRope   [adapter]
+// void ReleaseRope(bool bWantAutoRetrieveRope)
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 250
+// Body RVA 0xD183D0   Wrapper RVA 0xEBB140
+// Uses available inventory and tag interfaces. Pickup events, rope physics, scripted action gates and character reloads require game-side services. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIAPlayerBase__ReleaseRope(MIAPlayerBase *self,bool bWantAutoRetrieveRope)
+
+{
+  void *pvVar1;
+  longlong lVar2;
+  char cVar3;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  
+  cVar3 = (**(code **)(*(longlong *)&self->field_0x4c0 + 0x18))(&self->field_0x4c0,_DAT_14466c2d0);
+  if (cVar3 == '\0') {
+    return;
+  }
+  (**(code **)(*(longlong *)self + 0x8d0))(self,_DAT_14466c2d0);
+  pvVar1 = self->RopeActor;
+  if (*(longlong *)((longlong)pvVar1 + 0x248) != 0) {
+    lVar2 = *(longlong *)((longlong)pvVar1 + 0x228);
+    uStack_18 = *(undefined4 *)(lVar2 + 0x1d0);
+    uStack_14 = *(undefined4 *)(lVar2 + 0x1d4);
+    uStack_10 = *(undefined4 *)(lVar2 + 0x1d8);
+    FUN_140d37500(*(longlong *)((longlong)pvVar1 + 0x248),&uStack_18);
+  }
+  *(undefined1 *)((longlong)pvVar1 + 0x238) = 0;
+  FUN_140dbcdf0(pvVar1,0);
+  FUN_140dbd1e0(pvVar1);
+  FUN_140d4d6c0(pvVar1,1);
+  (**(code **)(**(longlong **)((longlong)pvVar1 + 0x220) + 0x340))
+            (*(longlong **)((longlong)pvVar1 + 0x220),0);
+  (**(code **)(**(longlong **)((longlong)pvVar1 + 0x228) + 0x340))
+            (*(longlong **)((longlong)pvVar1 + 0x228),0);
+  (**(code **)(**(longlong **)((longlong)pvVar1 + 0x230) + 0x340))
+            (*(longlong **)((longlong)pvVar1 + 0x230),0);
+  *(undefined1 *)(*(longlong *)((longlong)pvVar1 + 0x230) + 0x485) = 0;
+  return;
+}
+
+// MIAPlayerBase:StopGimmickInteraction   [adapter]
+// void StopGimmickInteraction()
+// Source/MadeInAbyss/Private/MIAPlayerBase.cpp line 152
+// Body RVA 0xD14F20   Wrapper RVA 0xEBB470
+// Original component forwarding. Component interaction state is separate.
+void MIAPlayerBase__StopGimmickInteraction(MIAPlayerBase *self)
+
+{
+  longlong lVar1;
+  undefined1 auStackX_8 [32];
+  
+  lVar1 = (**(code **)(*(longlong *)&self->field_0xbf8 + 0xb8))();
+  if (lVar1 != 0) {
+    FUN_140d9d9b0(lVar1,auStackX_8);
+  }
+  return;
+}

@@ -1,0 +1,237 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIAPlayerController:CanOpenMenu   [reconstructed]
+// bool CanOpenMenu() const
+// Source/MadeInAbyss/Private/MIAPlayerController.cpp line 149
+// Body RVA 0xD5F860   Wrapper RVA 0xEBC3F0
+// 
+bool MIAPlayerController__CanOpenMenu(MIAPlayerController *self)
+
+{
+  if (self->bMenuOpenBan == false) {
+    return self->bCanOpenMenu;
+  }
+  return false;
+}
+
+// MIAPlayerController:CanOpenSystemMenu   [reconstructed]
+// bool CanOpenSystemMenu() const
+// Source/MadeInAbyss/Private/MIAPlayerController.cpp line 145
+// Body RVA 0xD5F880   Wrapper RVA 0xEBC420
+// 
+bool MIAPlayerController__CanOpenSystemMenu(MIAPlayerController *self)
+
+{
+  if (self->bMenuOpenBan == false) {
+    return self->bCanOpenSystemMenu;
+  }
+  return false;
+}
+
+// MIAPlayerController:HideInSequence   [existing]
+// void HideInSequence(bool bHide)
+// Source/MadeInAbyss/Private/MIAPlayerController.cpp line 91
+// Body RVA 0xD5FF90   Wrapper RVA 0xEBC5C0
+// Existing SDK implementation retained. Its behavior was not retranslated in this pass.
+void MIAPlayerController__HideInSequence(MIAPlayerController *self,bool bHide)
+
+{
+  longlong lVar1;
+  char cVar2;
+  undefined8 *puVar3;
+  undefined8 uVar4;
+  undefined1 *puVar5;
+  ulonglong uVar6;
+  longlong *plVar7;
+  undefined8 *puVar8;
+  undefined1 uVar9;
+  ulonglong uVar10;
+  ulonglong uVar11;
+  longlong *plVar12;
+  ulonglong uVar13;
+  MIAPlayerController *pMStackX_8;
+  byte abStackX_10 [8];
+  int aiStackX_18 [2];
+  undefined1 auStackX_20 [8];
+  longlong *plStack_88;
+  longlong *plStack_80;
+  longlong *plStack_78;
+  undefined8 uStack_70;
+  undefined8 *puStack_68;
+  int iStack_60;
+  longlong **pplStack_58;
+  byte *pbStack_50;
+  
+  if ((bool)self[1].field_0x7d != bHide) {
+    uVar13 = 0;
+    self[1].field_0x7d = bHide;
+    pMStackX_8 = self;
+    if (bHide) {
+      *(undefined4 *)&self[1].field_0x35 = 0;
+      if (*(int *)&self[1].field_0x39 != 0) {
+        FUN_1405edeb0(&self[1].field_0x2d,0);
+      }
+      *(undefined4 *)&self[1].field_0x5d = 0xffffffff;
+      *(undefined4 *)&self[1].field_0x61 = 0;
+      FUN_1405e3660(&self[1].field_0x3d,0);
+      if (0 < (int)*(uint *)&self[1].field_0x75) {
+        uVar10 = 0;
+        uVar11 = (ulonglong)*(uint *)&self[1].field_0x75;
+        do {
+          uVar6 = (longlong)*(int *)&self[1].field_0x75 - 1U & uVar10;
+          puVar5 = &self[1].field_0x65;
+          if (*(undefined1 **)&self[1].field_0x6d != (undefined1 *)0x0) {
+            puVar5 = *(undefined1 **)&self[1].field_0x6d;
+          }
+          uVar10 = uVar10 + 1;
+          *(undefined4 *)(puVar5 + uVar6 * 4) = 0xffffffff;
+          uVar11 = uVar11 - 1;
+        } while (uVar11 != 0);
+      }
+    }
+    plStack_78 = (longlong *)0x0;
+    uStack_70 = 0;
+    puVar3 = (undefined8 *)FUN_141037de0(aiStackX_18,&UNK_1434eb7f0,1);
+    uVar4 = (**(code **)(*(longlong *)self + 0x150))(self);
+    FUN_1424f1b60(uVar4,*puVar3,&plStack_78);
+    plStack_80 = plStack_78 + (int)uStack_70;
+    plVar12 = plStack_78;
+    if (plStack_78 != plStack_80) {
+      do {
+        plVar7 = (longlong *)*plVar12;
+        uVar9 = bHide;
+        plStack_88 = plVar7;
+        if (bHide) {
+          abStackX_10[0] = *(byte *)(plVar7 + 0xb) >> 5 & 1;
+          pplStack_58 = &plStack_88;
+          pbStack_50 = abStackX_10;
+          FUN_140d5eeb0(&self[1].field_0x2d,auStackX_20,&pplStack_58,0);
+          plVar7 = plStack_88;
+        }
+        else {
+          FUN_1406bcea0(&self[1].field_0x2d,aiStackX_18,plVar7);
+          if (aiStackX_18[0] != -1) {
+            lVar1 = *(longlong *)&self[1].field_0x2d + (longlong)aiStackX_18[0] * 0x18;
+            puVar5 = (undefined1 *)(lVar1 + 8);
+            if (lVar1 == 0) {
+              puVar5 = (undefined1 *)0x0;
+            }
+            if (puVar5 != (undefined1 *)0x0) {
+              uVar9 = *puVar5;
+            }
+          }
+        }
+        (**(code **)(*plVar7 + 0x2f8))(plVar7,uVar9);
+        uVar4 = FUN_140ed25a0();
+        cVar2 = FUN_1410c1ee0(plStack_88[2],uVar4);
+        if (cVar2 != '\0') {
+          MIASequenceInterface__event_OnHideInSequence(plStack_88,(bool)uVar9);
+        }
+        uVar4 = FUN_140ed25a0();
+        FUN_1422923d0(plStack_88,&puStack_68,uVar4);
+        puVar3 = puStack_68 + iStack_60;
+        for (puVar8 = puStack_68; puVar8 != puVar3; puVar8 = puVar8 + 1) {
+          MIASequenceInterface__event_OnHideInSequence((void *)*puVar8,(bool)uVar9);
+        }
+        if (puStack_68 != (undefined8 *)0x0) {
+          FUN_140f3d0b0(puStack_68);
+        }
+        plVar12 = plVar12 + 1;
+      } while (plVar12 != plStack_80);
+      self = pMStackX_8;
+    }
+    if (plStack_78 != (longlong *)0x0) {
+      FUN_140f3d0b0(plStack_78);
+    }
+    if (bHide) {
+      plStack_78 = (longlong *)0x0;
+      uStack_70 = 0;
+      puVar3 = (undefined8 *)FUN_141037de0(&pMStackX_8,&UNK_14350f890,1);
+      uVar4 = (**(code **)(*(longlong *)self + 0x150))(self);
+      FUN_1424f1b60(uVar4,*puVar3,&plStack_78);
+      plVar12 = plStack_78 + (int)uStack_70;
+      for (plVar7 = plStack_78; plVar7 != plVar12; plVar7 = plVar7 + 1) {
+        FUN_1422897c0(*plVar7,0,1);
+      }
+      if (plStack_78 != (longlong *)0x0) {
+        FUN_140f3d0b0(plStack_78);
+      }
+    }
+    else {
+      *(undefined4 *)&self[1].field_0x35 = 0;
+      if (*(int *)&self[1].field_0x39 != 0) {
+        FUN_1405edeb0(&self[1].field_0x2d,0);
+      }
+      *(undefined4 *)&self[1].field_0x5d = 0xffffffff;
+      *(undefined4 *)&self[1].field_0x61 = 0;
+      FUN_1405e3660(&self[1].field_0x3d,0);
+      if (0 < (int)*(uint *)&self[1].field_0x75) {
+        uVar10 = (ulonglong)*(uint *)&self[1].field_0x75;
+        do {
+          uVar11 = (longlong)*(int *)&self[1].field_0x75 - 1U & uVar13;
+          puVar5 = &self[1].field_0x65;
+          if (*(undefined1 **)&self[1].field_0x6d != (undefined1 *)0x0) {
+            puVar5 = *(undefined1 **)&self[1].field_0x6d;
+          }
+          uVar13 = uVar13 + 1;
+          *(undefined4 *)(puVar5 + uVar11 * 4) = 0xffffffff;
+          uVar10 = uVar10 - 1;
+        } while (uVar10 != 0);
+      }
+    }
+  }
+  return;
+}
+
+// MIAPlayerController:IsButtonEnabled   [adapter]
+// bool IsButtonEnabled(const EKeyStateAssign Assign)
+// Source/MadeInAbyss/Private/MIAPlayerController.cpp line 87
+// Body RVA 0xD602F0   Wrapper RVA 0xEBC650
+// Retail key buffers are private. SetWidgetInputState supplies one frame for authoring. No repeat timer or device polling is simulated.
+bool MIAPlayerController__IsButtonEnabled(MIAPlayerController *self,uchar Assign)
+
+{
+  if (*(longlong *)&self->field_0x5b0 == 0) {
+    return false;
+  }
+  return (*(uint *)(*(longlong *)&self->field_0x5b0 + 0x84) >> (Assign & 0x1f) & 1) != 0;
+}
+
+// MIAPlayerController:IsOpenedMenu   [reconstructed]
+// bool IsOpenedMenu() const
+// Source/MadeInAbyss/Private/MIAPlayerController.cpp line 68
+// Body RVA 0xD60390   Wrapper RVA 0xEBC890
+// 
+bool MIAPlayerController__IsOpenedMenu(MIAPlayerController *self)
+
+{
+  if ((self->bShowedMenu == false) && (self->bOpenedSystemMenu == false)) {
+    return false;
+  }
+  return true;
+}
+
+// MIAPlayerController:SetMenuOpenBan   [reconstructed]
+// bool SetMenuOpenBan(const bool bFlag)
+// Source/MadeInAbyss/Private/MIAPlayerController.cpp line 30
+// Body RVA 0xD605A0   Wrapper RVA 0xEBCBB0
+// 
+bool MIAPlayerController__SetMenuOpenBan(MIAPlayerController *self,bool bFlag)
+
+{
+  self->bMenuOpenBan = bFlag;
+  return false;
+}
+
+// MIAPlayerController:SetOpenedSystemMenu   [reconstructed]
+// bool SetOpenedSystemMenu(const bool bFlag)
+// Source/MadeInAbyss/Private/MIAPlayerController.cpp line 24
+// Body RVA 0xD605B0   Wrapper RVA 0xEBCC40
+// 
+bool MIAPlayerController__SetOpenedSystemMenu(MIAPlayerController *self,bool bFlag)
+
+{
+  self->bOpenedSystemMenu = bFlag;
+  return false;
+}

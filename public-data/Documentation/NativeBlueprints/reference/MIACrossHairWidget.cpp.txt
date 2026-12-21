@@ -1,0 +1,321 @@
+// Ghidra C for inspection. Use the listed SDK source for compiled C++.
+// Inferred field names and types may be inaccurate. The original pass is retained in Native.sqlite.
+
+// MIACrossHairWidget:GetSpreadRate   [state]
+// float GetSpreadRate() const
+// Source/MadeInAbyss/Private/MIACrossHairWidget.cpp line 72
+// Body RVA 0xDE4B70   Wrapper RVA 0xE41530
+// Original crosshair state. Editor tick rendering and interpolation use an approximation in OnTick.
+float MIACrossHairWidget__GetSpreadRate(MIACrossHairWidget *self)
+
+{
+  return *(float *)&self->field_0x2cc;
+}
+
+// MIACrossHairWidget:IncreaseSpread   [state]
+// void IncreaseSpread(float Amount)
+// Source/MadeInAbyss/Private/MIACrossHairWidget.cpp line 59
+// Body RVA 0xDE4B80   Wrapper RVA 0xE41560
+// Original crosshair state. Editor tick rendering and interpolation use an approximation in OnTick. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIACrossHairWidget__IncreaseSpread(MIACrossHairWidget *self,float Amount)
+
+{
+  uint uVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  
+  fVar2 = _DAT_143358f60;
+  uVar1 = _DAT_143343d70;
+  if ((float)((uint)Amount & _DAT_143343d70) <= _DAT_143358f60) {
+    self->field_0x2d2 = 1;
+    return;
+  }
+  fVar3 = Amount + *(float *)&self->field_0x2cc;
+  fVar4 = *(float *)&self->field_0x2c4 / *(float *)&self->field_0x2c8;
+  self->field_0x2d2 = 0;
+  if (_DAT_143343b74 <= fVar3) {
+    fVar3 = _DAT_143343b74;
+  }
+  *(float *)&self->field_0x2cc = fVar3;
+  *(float *)&self->field_0x2e0 = fVar3;
+  *(float *)&self->field_0x2e8 = fVar3;
+  *(undefined4 *)&self->field_0x2e4 = 0;
+  if ((float)((uint)fVar4 & uVar1) <= fVar2) {
+    *(undefined4 *)&self->field_0x2e8 = 0;
+    fVar4 = 0.0;
+  }
+  *(float *)&self->field_0x2f0 = fVar4;
+  *(undefined4 *)&self->field_0x2ec = 0;
+  self->field_0x2f4 = 0;
+  return;
+}
+
+// MIACrossHairWidget:Init   [state]
+// void Init(UImage* arrowTop, UImage* arrowBottom, UImage* arrowLeft, UImage* arrowRight, TArray<UImage*> miscParts)
+// Source/MadeInAbyss/Private/MIACrossHairWidget.cpp line 50
+// Body RVA 0xDE4C20   Wrapper RVA 0xE415E0
+// Original crosshair state. Editor tick rendering and interpolation use an approximation in OnTick. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIACrossHairWidget__Init
+               (MIACrossHairWidget *self,void *arrowTop,void *arrowBottom,void *arrowLeft,
+               void *arrowRight,void *miscParts)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  
+  puVar1 = &self->field_0x2b0;
+  self->RefArrowTop = arrowTop;
+  self->RefArrowBottom = arrowBottom;
+  self->RefArrowLeft = arrowLeft;
+  self->RefArrowRight = arrowRight;
+  if (puVar1 != miscParts) {
+    iVar2 = *(int *)((longlong)miscParts + 8);
+    uVar3 = *(undefined8 *)miscParts;
+    *(int *)&self->field_0x2b8 = iVar2;
+    if ((iVar2 == 0) && (*(int *)&self->field_0x2bc == 0)) {
+      *(undefined4 *)&self->field_0x2bc = 0;
+    }
+    else {
+      FUN_140660400(puVar1,iVar2);
+      func_0x000143281ac9(*(undefined8 *)puVar1,uVar3,(longlong)iVar2 << 3);
+    }
+  }
+  MIACrossHairWidget__IncreaseSpread(self,_DAT_143343b74);
+  lVar4 = *(longlong *)miscParts;
+  if (lVar4 == 0) {
+    return;
+  }
+  if (lVar4 != 0) {
+    if (plRam0000000144775f70 == (longlong *)0x0) {
+      FUN_140f3d730();
+    }
+    (**(code **)(*plRam0000000144775f70 + 0x30))(plRam0000000144775f70,lVar4);
+  }
+  return;
+}
+
+// MIACrossHairWidget:InitParam   [state]
+// void InitParam(float maxSpreadUnit, float decSpreadTime, float decSpreadSpeed)
+// Source/MadeInAbyss/Private/MIACrossHairWidget.cpp line 43
+// Body RVA 0xDE4CF0   Wrapper RVA 0xE417B0
+// Original crosshair state. Editor tick rendering and interpolation use an approximation in OnTick. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIACrossHairWidget__InitParam
+               (MIACrossHairWidget *self,float maxSpreadUnit,float decSpreadTime,
+               float decSpreadSpeed)
+
+{
+  uint uVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  
+  *(float *)&self->field_0x2c0 = maxSpreadUnit;
+  fVar3 = _DAT_143343b74;
+  *(float *)&self->field_0x2c4 = decSpreadTime;
+  *(float *)&self->field_0x2c8 = decSpreadSpeed;
+  fVar2 = _DAT_143358f60;
+  uVar1 = _DAT_143343d70;
+  if ((float)((uint)fVar3 & _DAT_143343d70) <= _DAT_143358f60) {
+    self->field_0x2d2 = 1;
+    return;
+  }
+  fVar3 = fVar3 + *(float *)&self->field_0x2cc;
+  fVar4 = *(float *)&self->field_0x2c4 / *(float *)&self->field_0x2c8;
+  self->field_0x2d2 = 0;
+  if (_DAT_143343b74 <= fVar3) {
+    fVar3 = _DAT_143343b74;
+  }
+  *(float *)&self->field_0x2cc = fVar3;
+  *(float *)&self->field_0x2e0 = fVar3;
+  *(float *)&self->field_0x2e8 = fVar3;
+  *(undefined4 *)&self->field_0x2e4 = 0;
+  if ((float)((uint)fVar4 & uVar1) <= fVar2) {
+    *(undefined4 *)&self->field_0x2e8 = 0;
+    fVar4 = 0.0;
+  }
+  *(float *)&self->field_0x2f0 = fVar4;
+  *(undefined4 *)&self->field_0x2ec = 0;
+  self->field_0x2f4 = 0;
+  return;
+}
+
+// MIACrossHairWidget:OnTick   [adapter]
+// void OnTick(float deltaTime)
+// Source/MadeInAbyss/Private/MIACrossHairWidget.cpp line 24
+// Body RVA 0xDE4D20   Wrapper RVA 0xE418C0
+// Applies observed four-direction translation and color. Interpolation uses linear decay. Ghidra reported a decompiler warning. Inspect the listing before relying on this output.
+/* WARNING: Possible PIC construction at 0x000140de4dc6: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x000140de4df5: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x000140de4dcb) */
+/* WARNING: Removing unreachable block (ram,0x000140de4dfa) */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void MIACrossHairWidget__OnTick(MIACrossHairWidget *self,float deltaTime)
+
+{
+  longlong *plVar1;
+  int *piVar2;
+  float fVar3;
+  float fVar4;
+  void *pvVar5;
+  undefined8 uVar6;
+  float *pfVar7;
+  longlong unaff_GS_OFFSET;
+  undefined4 uVar8;
+  float fVar9;
+  undefined8 uVar10;
+  float fVar11;
+  uint extraout_XMM0_Dc;
+  uint extraout_XMM0_Dd;
+  uint uVar12;
+  uint uVar13;
+  uint uVar14;
+  uint uVar15;
+  longlong lStack_118;
+  longlong *plStack_110;
+  float fStack_108;
+  float fStack_104;
+  float fStack_100;
+  float fStack_fc;
+  undefined8 uStack_f8;
+  undefined1 uStack_f0;
+  undefined1 uStack_ec;
+  undefined8 uStack_e8;
+  undefined4 uStack_e0;
+  undefined8 uStack_a8;
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  uint uStack_88;
+  uint uStack_84;
+  uint uStack_80;
+  uint uStack_7c;
+  MIACrossHairWidget *pMStack_78;
+  undefined8 uStack_70;
+  undefined1 auStack_60 [24];
+  undefined4 uStack_48;
+  
+  if ((self->field_0x2d1 == '\0') && (self->field_0x2d2 != '\0')) {
+    if (*(float *)&self->field_0x2f0 < *(float *)&self->field_0x2ec ||
+        *(float *)&self->field_0x2f0 == *(float *)&self->field_0x2ec) {
+      self->field_0x2d2 = 0;
+    }
+    else {
+      uStack_70 = 0x140de4d69;
+      uVar8 = (**(code **)(*(longlong *)&self->field_0x2d8 + 0x18))();
+      *(undefined4 *)&self->field_0x2cc = uVar8;
+    }
+  }
+  uStack_48 = *(undefined4 *)&self->field_0x2c0;
+  uStack_70 = 0x140de4da7;
+  uVar10 = FUN_142598a30(*(undefined4 *)&self->field_0x2cc,0,_DAT_143343b74,0);
+  pvVar5 = self->RefArrowTop;
+  uVar12 = (uint)uVar10 ^ _DAT_143343d80;
+  uVar13 = (uint)((ulonglong)uVar10 >> 0x20) ^ _UNK_143343d84;
+  uVar14 = extraout_XMM0_Dc ^ _UNK_143343d88;
+  uVar15 = extraout_XMM0_Dd ^ _UNK_143343d8c;
+  uStack_70 = 0x140de4dcb;
+  *(ulonglong *)((longlong)pvVar5 + 0x90) = (ulonglong)uVar12 << 0x20;
+  pMStack_78 = self;
+  FUN_14204e510(pvVar5,&lStack_118);
+  if (lStack_118 != 0) {
+    if ((*(int *)(*(longlong *)(*(longlong *)(unaff_GS_OFFSET + 0x58) + (ulonglong)__tls_index * 8)
+                 + 0x34) < iRam00000001448cc07c) &&
+       (FUN_14327bff4(0x1448cc07c), iRam00000001448cc07c == -1)) {
+      fRam00000001448cc068 = fRam00000001442c9378;
+      fRam00000001448cc078 = 0.0;
+      fRam00000001448cc060 = _DAT_144755ec0;
+      fRam00000001448cc064 = _DAT_144755ec4;
+      fRam00000001448cc06c = fRam00000001442c937c;
+      fRam00000001448cc070 = _DAT_144755ec0;
+      fRam00000001448cc074 = _DAT_144755ec4;
+      FUN_14327bf94(0x1448cc07c);
+    }
+    fVar3 = *(float *)((longlong)pvVar5 + 0x98);
+    if ((((fRam00000001448cc068 == fVar3) &&
+         (fRam00000001448cc06c == *(float *)((longlong)pvVar5 + 0x9c))) &&
+        (fRam00000001448cc070 == *(float *)((longlong)pvVar5 + 0xa0))) &&
+       (((fRam00000001448cc074 == *(float *)((longlong)pvVar5 + 0xa4) &&
+         (fRam00000001448cc078 == *(float *)((longlong)pvVar5 + 0xa8))) &&
+        ((fRam00000001448cc060 == *(float *)((longlong)pvVar5 + 0x90) &&
+         (fRam00000001448cc064 == *(float *)((longlong)pvVar5 + 0x94))))))) {
+      uStack_f0 = 0;
+      uStack_e8 = 0;
+      uStack_e0 = 0;
+      uStack_ec = 1;
+      FUN_14201c360(lStack_118,lStack_118 + 0x1c8,&fStack_108,0x11);
+      FUN_140605630(&uStack_e8);
+    }
+    else {
+      uStack_a8 = 0;
+      uStack_a0 = 0;
+      uVar6 = *(undefined8 *)((longlong)pvVar5 + 0x90);
+      uStack_88 = uVar12;
+      uStack_84 = uVar13;
+      uStack_80 = uVar14;
+      uStack_7c = uVar15;
+      uStack_98 = uVar10;
+      uVar10 = func_0x00014327c400(*(float *)((longlong)pvVar5 + 0xa8) * _DAT_143343b60);
+      fVar11 = (float)((ulonglong)uVar10 >> 0x20);
+      fVar9 = (float)uVar10;
+      fVar4 = *(float *)((longlong)pvVar5 + 0x9c);
+      pfVar7 = (float *)FUN_14204ba70(auStack_60,(longlong)pvVar5 + 0xa0);
+      uStack_f0 = 1;
+      uStack_ec = 1;
+      uStack_e8 = 0;
+      uStack_e0 = 0;
+      fStack_108 = (float)((uint)fVar9 ^ _DAT_143343d80) * fVar3 * pfVar7[1] + fVar11 * fVar3;
+      fStack_100 = fVar11 * fVar4 * *pfVar7 + (float)((uint)fVar9 ^ _DAT_143343d80) * fVar4;
+      fStack_104 = fVar11 * fVar3 * pfVar7[1] + fVar9 * fVar3;
+      fStack_fc = fVar9 * fVar4 * *pfVar7 + fVar11 * fVar4;
+      uStack_f8 = uVar6;
+      FUN_14201c360(lStack_118,lStack_118 + 0x1c8,&fStack_108,0x11);
+      FUN_140605630(&uStack_e8);
+    }
+  }
+  if (plStack_110 != (longlong *)0x0) {
+    plVar1 = plStack_110 + 1;
+    *(int *)plVar1 = (int)*plVar1 + -1;
+    if ((int)*plVar1 == 0) {
+      (**(code **)*plStack_110)(plStack_110);
+      piVar2 = (int *)((longlong)plStack_110 + 0xc);
+      *piVar2 = *piVar2 + -1;
+      if (*piVar2 == 0) {
+        (**(code **)(*plStack_110 + 8))(plStack_110,1);
+      }
+    }
+  }
+  return;
+}
+
+// MIACrossHairWidget:PauseDecreaseSpread   [state]
+// void PauseDecreaseSpread(bool bPause)
+// Source/MadeInAbyss/Private/MIACrossHairWidget.cpp line 20
+// Body RVA 0xDE4E30   Wrapper RVA 0xE41940
+// Original crosshair state. Editor tick rendering and interpolation use an approximation in OnTick.
+void MIACrossHairWidget__PauseDecreaseSpread(MIACrossHairWidget *self,bool bPause)
+
+{
+  self->field_0x2d1 = bPause;
+  return;
+}
+
+// MIACrossHairWidget:SetPredictHitFlag   [state]
+// void SetPredictHitFlag(bool bHit)
+// Source/MadeInAbyss/Private/MIACrossHairWidget.cpp line 16
+// Body RVA 0xDE4E40   Wrapper RVA 0xE419D0
+// Original crosshair state. Editor tick rendering and interpolation use an approximation in OnTick.
+void MIACrossHairWidget__SetPredictHitFlag(MIACrossHairWidget *self,bool bHit)
+
+{
+  self->field_0x2d0 = bHit;
+  return;
+}
